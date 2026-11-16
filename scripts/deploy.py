@@ -24,7 +24,7 @@ files = [f for f in sorted(glob.glob("content/**/*.json", recursive=True))
          if os.path.basename(f) != "settings.json"]
 
 for f in files:
-    c = json.load(open(f, encoding="utf-8"))
+c = json.load(open(f, encoding="utf-8"), strict=False)
     y = int(c.get("year", 1)); s = int(c.get("semester", 1)); cname = c.get("course", "General")
     ck = (y, s, cname)
     if ck not in courses:
