@@ -1,20 +1,11 @@
 {
+  "year": 2,
+  "semester": 1,
+  "course": "Engineering Mechanics (Statics)",
   "no": 1,
-  "title": "General Physics⚛️",
-  "free": true,
+  "title": "Force Systems: Resultant & Moment 🏗️",
+  "free": false,
   "items": [
-    {
-      "kind": "notes",
-      "title": "General Physics Notes",
-      "data":
-   {
- "year": 2,
- "semester": 1,
- "course": "Engineering Mechanics (Statics)",
- "no": 1,
- "title": "Force Systems: Resultant & Moment 🏗️",
- "free": false,
- "items": [
   {
    "kind": "notes",
    "title": "📘 Quiz 1 · Full Solutions, Step by Step",
