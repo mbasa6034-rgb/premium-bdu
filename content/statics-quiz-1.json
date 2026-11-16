@@ -1,11 +1,11 @@
 {
- "year": 2,
- "semester": 1,
- "course": "Engineering Mechanics (Statics)",
- "no": 1,
- "title": "Force Systems: Resultant & Moment 🏗️",
- "free": false,
- "items": [
+  "year": 2,
+  "semester": 1,
+  "course": "Engineering Mechanics (Statics)",
+  "no": 1,
+  "title": "Force Systems: Resultant & Moment 🏗️",
+  "free": false,
+  "items": [
   {
    "kind": "notes",
    "title": "📗 Lesson 1 · Components & Slope Triangles",
