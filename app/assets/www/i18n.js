@@ -1,11 +1,84 @@
-(function(){
-var D={
-en:{tagline:'Notes, quizzes and mock exams for Bahir Dar University students.',login:'Login',create_account:'Create account',have_account:'I have an account',login_sub:'Welcome back. Enter your phone number and password.',signup_sub:'Register with your phone number. You will add your name and field on the next page.',phone:'Phone number',password:'Password',password_hint:'At least 6 characters',wait:'Please wait...',err_phone:'Enter a valid phone like 09XXXXXXXX',err_pass:'Password must be at least 6 characters',err_net:'No internet connection',err_server:'Server error, try again',err_device:'This account is used on another phone',err_again:'Please login again',err_exists:'This phone is already registered. Please login.',err_creds:'Wrong phone number or password',complete_title:'Complete your profile',complete_sub:'We need a few details to continue.',full_name:'Full name',campus:'Campus',field:'Field of study',choose:'Choose',save:'Save and continue',err_name:'Enter your full name',err_pick:'Please choose your campus and field of study',retry:'Try again',exit_title:'Exit the app?',exit_msg:'Press Exit to close BDU PREMIUM.',cancel:'Cancel',exit:'Exit'},
-am:{tagline:'ለባሕር ዳር ዩኒቨርሲቲ ተማሪዎች ማስታወሻዎች፣ ጥያቄዎችና የሞክ ፈተናዎች።',login:'ይግቡ',create_account:'አካውንት ይክፈቱ',have_account:'አካውንት አለኝ',login_sub:'እንኳን ደህና መጡ። ስልክ ቁጥርዎንና የይለፍ ቃልዎን ያስገቡ።',signup_sub:'በስልክ ቁጥርዎ ይመዝገቡ። ስምዎንና የትምህርት ዘርፍዎን በቀጣዩ ገጽ ያስገባሉ።',phone:'ስልክ ቁጥር',password:'የይለፍ ቃል',password_hint:'ቢያንስ 6 ቁምፊዎች',wait:'እባክዎ ይጠብቁ...',err_phone:'ትክክለኛ ስልክ ቁጥር ያስገቡ (09XXXXXXXX)',err_pass:'የይለፍ ቃል ቢያንስ 6 ቁምፊዎች መሆን አለበት',err_net:'የኢንተርኔት ግንኙነት የለም',err_server:'የአገልጋይ ስህተት ተፈጥሯል፣ እንደገና ይሞክሩ',err_device:'ይህ አካውንት በሌላ ስልክ ላይ እየተጠቀሙበት ነው',err_again:'እባክዎ እንደገና ይግቡ',err_exists:'ይህ ስልክ ቁጥር ቀድሞ ተመዝግቧል። እባክዎ ይግቡ።',err_creds:'ስልክ ቁጥሩ ወይም የይለፍ ቃሉ ትክክል አይደለም',complete_title:'መገለጫዎን ያጠናቅቁ',complete_sub:'ለመቀጠል ጥቂት መረጃዎች ያስፈልጉናል።',full_name:'ሙሉ ስም',campus:'ካምፓስ',field:'የትምህርት ዘርፍ',choose:'ይምረጡ',save:'አስቀምጥና ቀጥል',err_name:'ሙሉ ስምዎን ያስገቡ',err_pick:'እባክዎ ካምፓስና የትምህርት ዘርፍ ይምረጡ',retry:'እንደገና ይሞክሩ',exit_title:'ከመተግበሪያው መውጣት ይፈልጋሉ?',exit_msg:'BDU PREMIUM ለመዝጋት «ውጣ» ይጫኑ።',cancel:'ሰርዝ',exit:'ውጣ'}};
-var sv=null;try{sv=localStorage.getItem('bdu_lang')}catch(e){}
-var L=sv||(String(navigator.language||'en').toLowerCase().indexOf('am')==0?'am':'en');
-document.documentElement.lang=L;
-window.I18N={lang:L,
- set:function(l){if(!D[l])return;L=l;I18N.lang=l;try{localStorage.setItem('bdu_lang',l)}catch(e){}document.documentElement.lang=l;window.dispatchEvent(new Event('langchange'))},
- t:function(k){return (D[L]&&D[L][k])||D.en[k]||k}};
-})();
+window.I18N = {
+  lang: localStorage.getItem('bdu_lang') || 'en',
+  dict: {
+    en: {
+      appName: "BDU PREMIUM",
+      welcomeTitle: "Bahir Dar University Premium Study",
+      welcomeSub: "Access verified departmental notes, step-by-step exam solutions, and offline-first tools.",
+      login: "Log In",
+      createAccount: "Create Account",
+      phonePlaceholder: "Phone Number (e.g., 09...)",
+      fullName: "Full Name",
+      campus: "Campus",
+      fieldOfStudy: "Field of Study",
+      selectCampus: "Select your campus",
+      selectField: "Select your field",
+      continueBtn: "Continue",
+      back: "Back",
+      exitConfirm: "Press back again to exit.",
+      home: "Home",
+      notes: "Notes",
+      exams: "Exams",
+      profile: "Profile",
+      menu: "Menu",
+      noticeBoard: "Notice Board",
+      updates: "Check for Updates",
+      about: "About & Contact",
+      adminPanel: "Admin Panel",
+      logout: "Log Out",
+      free: "FREE",
+      premium: "PREMIUM",
+      unlockSubject: "Unlock Subject",
+      sendApproval: "Send for Approval",
+      total: "Total",
+      discount: "Discount",
+      subtotal: "Subtotal"
+    },
+    am: {
+      appName: "ቢዲዩ ፕሪሚየም",
+      welcomeTitle: "ባህር ዳር ዩኒቨርሲቲ የፕሪሚየም ጥናት",
+      welcomeSub: "የተረጋገጡ የትምህርት ማስታወሻዎችን፣ ደረጃ በደረጃ የፈተና መልሶችን እና ከመስመር ውጭ መሳሪያዎችን ያግኙ።",
+      login: "ግባ",
+      createAccount: "አካውንት ፍጠር",
+      phonePlaceholder: "ስልክ ቁጥር (ምሳሌ 09...)",
+      fullName: "ሙሉ ስም",
+      campus: "ካምፓስ",
+      fieldOfStudy: "የትምህርት ዘርፍ",
+      selectCampus: "ካምፓስዎን ይምረጡ",
+      selectField: "የትምህርት ዘርፍዎን ይምረጡ",
+      continueBtn: "ቀጥል",
+      back: "ተመለስ",
+      exitConfirm: "ለመውጣት አንዴ እዚህ ይጫኑ።",
+      home: "መነሻ",
+      notes: "ማስታወሻዎች",
+      exams: "ፈተናዎች",
+      profile: "መገለጫ",
+      menu: "ምናሌ",
+      noticeBoard: "የማስታወሻ ሰሌዳ",
+      updates: "ዝማኔዎችን ፈልግ",
+      about: "ስለ እኛ እና እውቂያ",
+      adminPanel: "የአስተዳዳሪ ፓነል",
+      logout: "ውጣ",
+      free: "ነፃ",
+      premium: "ፕሪሚየም",
+      unlockSubject: "ርዕሱን ክፈት",
+      sendApproval: "ለማጽደቅ ላክ",
+      total: "አጠቃላይ",
+      discount: "ቅናሽ",
+      subtotal: "ንዑስ ድምር"
+    }
+  },
+  set(l) {
+    if (this.dict[l]) {
+      this.lang = l;
+      localStorage.setItem('bdu_lang', l);
+      document.documentElement.setAttribute('lang', l);
+      window.dispatchEvent(new CustomEvent('langchange', { detail: l }));
+    }
+  },
+  t(key) {
+    const d = this.dict[this.lang] || this.dict.en;
+    return d[key] || this.dict.en[key] || key;
+  }
+};
+document.documentElement.setAttribute('lang', window.I18N.lang);
