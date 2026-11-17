@@ -1,0 +1,27 @@
+{
+  "slug": "general-physics",
+  "name": "General Physics",
+  "name_am": "አጠቃላይ ፊዚክስ",
+  "year": 1,
+  "semester": 1,
+  "tracks": ["natural", "social"],
+  "price": 200,
+  "sort": 1,
+  "chapters": [
+    {
+      "no": 1,
+      "title": "Vectors and Kinematics",
+      "title_am": "ቬክተሮች እና ኪነማቲክስ",
+      "is_free": true,
+      "items": [
+        {
+          "kind": "notes",
+          "title": "Introduction to Vectors",
+          "data": {
+            "html": "<p>Step-by-step explanation of vector quantities and operations.</p>"
+          }
+        }
+      ]
+    }
+  ]
+}
