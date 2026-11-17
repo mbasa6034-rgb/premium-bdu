@@ -187,6 +187,7 @@ function toast(m){var t=document.getElementById('t');t.textContent=m;t.style.opa
 document.getElementById('thm').onclick=function(){var d=document.documentElement,n=d.dataset.theme=='dark'?'light':'dark';d.dataset.theme=n;localStorage.setItem('bdu_theme',n);document.getElementById('scrim').click()};
 setTimeout(function(){document.getElementById('sp').classList.add('off');setTimeout(function(){document.getElementById('sp').remove()},450)},1100);
 </script>
+<script src="i18n.js"></script>
 <script src="auth.js"></script>
 <script src="app.js"></script>
 </body>
