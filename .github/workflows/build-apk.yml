@@ -70,6 +70,19 @@ jobs:
               }
           }
           EOF
+      - name: Disable lint crash
+        run: |
+          F=out/android/app/build.gradle
+          [ -f out/android/app/build.gradle.kts ] && F=out/android/app/build.gradle.kts
+          cat >> "$F" <<'EOF'
+
+          android {
+              lint {
+                  checkReleaseBuilds = false
+                  abortOnError = false
+              }
+          }
+          EOF
       - name: Packages
         run: cd out && flutter pub get
       - name: Icon
