@@ -6,6 +6,8 @@ import 'package:image_picker/image_picker.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 
+const _secure = MethodChannel('bdu/secure');
+
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
   runApp(const MaterialApp(debugShowCheckedModeBanner: false, home: Shell()));
@@ -33,6 +35,16 @@ class _ShellState extends State<Shell> {
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
       ..setBackgroundColor(const Color(0xFF1E1B4B))
       ..addJavaScriptChannel('Native', onMessageReceived: (m) async {
+        if (m.message == 'exit') {
+          SystemNavigator.pop();
+          return;
+        }
+        if (m.message.startsWith('secure:')) {
+          try {
+            await _secure.invokeMethod('set', {'on': m.message == 'secure:on'});
+          } catch (_) {}
+          return;
+        }
         if (m.message == 'pick') {
           final f = await ImagePicker().pickImage(
               source: ImageSource.gallery, maxWidth: 1280, imageQuality: 70);
