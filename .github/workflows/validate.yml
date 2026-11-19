@@ -1,0 +1,13 @@
+name: Validate
+on:
+  pull_request:
+  push:
+    paths: ['content/**', 'i18n/**', 'app/assets/www/**', 'scripts/**']
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/validate.py
+      - run: python3 scripts/build_i18n.py
+      - run: for f in app/assets/www/*.js; do node --check "$f"; done
