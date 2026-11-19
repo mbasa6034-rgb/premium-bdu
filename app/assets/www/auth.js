@@ -25,7 +25,7 @@ function setAdmin(b){window.BDU_ADMIN=b;SB.admin=b;secure(!b);
  var s=$('au-adm');if(b&&!s){s=document.createElement('style');s.id='au-adm';s.textContent='*{-webkit-user-select:text!important;user-select:text!important}';document.head.appendChild(s)}if(!b&&s)s.remove()}
 function logout(m,quiet){if(!quiet&&S)api('/rest/v1/rpc/log_event',{p_type:'logout'},S.a).catch(function(){});
  try{localStorage.removeItem('bdu_s')}catch(e){}S=null;SB.t=null;SB.name='';setAdmin(false);
- window.dispatchEvent(new Event('loggedout'));ov.style.display='flex';form('in');er(m||'')}
+ window.dispatchEvent(new Event('loggedout'));ov.style.display='flex';if(m){form('in');er(m)}else welcome()}
 SB.logout=function(){logout('')};
 SB.refresh=function(){if(!S)return Promise.resolve(false);
  return api('/auth/v1/token?grant_type=refresh_token',{refresh_token:S.r}).then(function(x){
@@ -40,8 +40,8 @@ function welcome(){cur=welcome;ov.className='dk';
  $('w1').onclick=function(){form('in')};$('w2').onclick=function(){form('up')}}
 function form(m){cur=function(){form(m)};ov.className='';try{localStorage.setItem('bdu_seen','1')}catch(e){}
  var up=m=='up';
- ov.innerHTML=lsw()+'<div class="au-c"><div class="au-m">B</div><h1>'+esc(tt(up?'create_account':'login'))+'</h1><p>'+esc(tt(up?'signup_sub':'login_sub'))+'</p><label for="ph">'+esc(tt('phone'))+'</label><input id="ph" type="tel" inputmode="numeric" maxlength="10" placeholder="09XXXXXXXX"><label for="pw">'+esc(tt('password'))+'</label><input id="pw" type="password" autocomplete="'+(up?'new-password':'current-password')+'" placeholder="'+esc(tt('password_hint'))+'"><div id="au-er" role="alert"></div><button class="au-b" id="go">'+esc(tt(up?'create_account':'login'))+'</button><button class="au-t" id="au-sw">'+esc(tt(up?'have_account':'create_account'))+'</button></div>';
- $('au-sw').onclick=function(){grab();form(up?'in':'up');put()};
+ ov.innerHTML=lsw()+'<div class="au-c"><div class="au-m">B</div><h1>'+esc(tt(up?'create_account':'login'))+'</h1><p>'+esc(tt(up?'signup_sub':'login_sub'))+'</p><label for="ph">'+esc(tt('phone'))+'</label><input id="ph" type="tel" inputmode="numeric" maxlength="10" placeholder="09XXXXXXXX"><label for="pw">'+esc(tt('password'))+'</label><input id="pw" type="password" autocomplete="'+(up?'new-password':'current-password')+'" placeholder="'+esc(tt('password_hint'))+'"><div id="au-er" role="alert"></div><button class="au-b" id="go">'+esc(tt(up?'create_account':'login'))+'</button><button class="au-t" id="au-sw">'+esc(tt(up?'have_account':'create_account'))+'</button>'+(up?'':'<button class="au-t" id="au-fp">'+esc(tt('forgot'))+'</button>')+'</div>';
+ $('au-sw').onclick=function(){grab();form(up?'in':'up');put()};if(!up)$('au-fp').onclick=function(){grab();reset()};
  $('go').onclick=function(){var p=$('ph').value.trim(),w=$('pw').value;
   if(!/^0[79]\d{8}$/.test(p))return er(tt('err_phone'));
   if(w.length<6)return er(tt('err_pass'));
@@ -50,6 +50,15 @@ function form(m){cur=function(){form(m)};ov.className='';try{localStorage.setIte
    if(x.ok&&x.j&&x.j.access_token){S=null;save(x.j,p);fresh=true;boot=false;after()}
    else{$('go').disabled=false;var g=String((x.j&&(x.j.msg||x.j.error_description||x.j.message))||'');er(/already/i.test(g)?tt('err_exists'):/invalid/i.test(g)?tt('err_creds'):tt('err_server'))}
   }).catch(function(){$('go').disabled=false;er(tt('err_net'))})}}
+function reset(){cur=reset;ov.className='';
+ ov.innerHTML=lsw()+'<div class="au-c"><div class="au-m">B</div><h1>'+esc(tt('forgot_title'))+'</h1><p>'+esc(tt('forgot_sub'))+'</p><label for="ph">'+esc(tt('phone'))+'</label><input id="ph" type="tel" inputmode="numeric" maxlength="10" placeholder="09XXXXXXXX"><label for="rc">'+esc(tt('reset_code'))+'</label><input id="rc" type="text" inputmode="numeric" maxlength="8" autocomplete="one-time-code"><label for="pw">'+esc(tt('new_password'))+'</label><input id="pw" type="password" autocomplete="new-password" placeholder="'+esc(tt('password_hint'))+'"><div id="au-er" role="alert"></div><button class="au-b" id="go">'+esc(tt('save'))+'</button><button class="au-t" id="au-bk">'+esc(tt('back'))+'</button></div>';
+ put();$('au-bk').onclick=function(){form('in')};
+ $('go').onclick=function(){var p=$('ph').value.trim(),c=$('rc').value.trim(),w=$('pw').value;
+  if(!/^0[79]\d{8}$/.test(p))return er(tt('err_phone'));if(!/^\d{8}$/.test(c))return er(tt('err_code'));if(w.length<6)return er(tt('err_pass'));
+  er(tt('wait'));$('go').disabled=true;
+  fetch(U+'/functions/v1/account',{method:'POST',headers:{apikey:K,'Content-Type':'application/json'},body:JSON.stringify({a:'use_reset',phone:p,code:c,password:w})}).then(function(r){return r.json().catch(function(){return{}}).then(function(j){return{ok:r.ok,j:j}})}).then(function(x){$('go').disabled=false;if(x.ok){form('in');er(tt('reset_done'))}else er(tt(x.j&&x.j.error=='rate'?'err_rate':'err_code'))}).catch(function(){$('go').disabled=false;er(tt('err_net'))})}}
+function chk(){if(!S||!SB.t)return;api('/rest/v1/rpc/claim_device',{p_device:did()},S.a).then(function(x){if(x.ok&&x.j!==true)logout(tt('err_device'),true)}).catch(function(){})}
+SB.chk=chk;setInterval(chk,300000);
 function loading(){cur=null;ov.className='';ov.innerHTML='<div class="au-c" style="align-items:center"><div class="au-m">B</div></div>'}
 function offline(){SB.name=(S&&S.n)||'';setAdmin(!!(S&&S.adm));ov.style.display='none';window.dispatchEvent(new Event('loggedin'))}
 function done(){ov.style.display='none';setAdmin(SB.admin);if(fresh){fresh=false;api('/rest/v1/rpc/log_event',{p_type:'login'},S.a).catch(function(){})}window.dispatchEvent(new Event('loggedin'))}
