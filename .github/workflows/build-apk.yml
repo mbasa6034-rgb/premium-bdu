@@ -229,8 +229,12 @@ jobs:
           MSG: ${{ github.event.head_commit.message }}
         run: |
           SHA=$(cat apk.sha)
-
+          U="${U%/}"
           URL="https://github.com/${{ github.repository }}/releases/download/v${N}/BDU-PREMIUM.apk"
+
+          # New-style sb_secret_ keys go in apikey only; legacy JWT keys also need Authorization
+          AUTH=()
+          case "$K" in eyJ*) AUTH=(-H "Authorization: Bearer $K");; esac
 
           jq -n \
             --arg v "1.0.$N" \
@@ -240,17 +244,21 @@ jobs:
             --arg c "$(printf '%s' "$MSG" | head -n1)" \
             '{id:1,version:$v,build:$b,apk_url:$u,apk_sha256:$s,changelog:$c}' > cfg.json
 
-          curl -sf -X POST "$U/rest/v1/app_config?on_conflict=id" \
-            -H "apikey: $K" \
+          # No -f: show the real HTTP status and error body instead of a bare exit code 22
+          CODE=$(curl -sS -o resp.txt -w '%{http_code}' -X POST "$U/rest/v1/app_config?on_conflict=id" \
+            -H "apikey: $K" "${AUTH[@]}" \
             -H "Content-Type: application/json" \
             -H "Prefer: resolution=merge-duplicates,return=minimal" \
-            -d @cfg.json
+            -d @cfg.json) || CODE=000
+          echo "Supabase app_config HTTP $CODE"
+          cat resp.txt; echo
+          if [ "${CODE:0:1}" != "2" ]; then
+            echo "::warning::app_config update failed (HTTP $CODE). APK release v${N} is still published."
+          fi
 
-          jq -n --arg v "1.0.$N" \
-            '{type:"release",data:{version:$v}}' > ev.json
-
+          jq -n --arg v "1.0.$N" '{type:"release",data:{version:$v}}' > ev.json
           curl -s -X POST "$U/rest/v1/events" \
-            -H "apikey: $K" \
+            -H "apikey: $K" "${AUTH[@]}" \
             -H "Content-Type: application/json" \
             -H "Prefer: return=minimal" \
             -d @ev.json || true
