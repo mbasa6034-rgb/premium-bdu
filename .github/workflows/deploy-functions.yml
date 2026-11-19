@@ -1,4 +1,3 @@
-
 name: Deploy functions
 
 on:
@@ -22,7 +21,7 @@ jobs:
         with:
           version: latest
 
-      - name: Deploy Edge Functions
+      - name: Deploy
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
           SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
@@ -31,9 +30,8 @@ jobs:
 
           for f in submit-receipt telegram-webhook notify-events announce account; do
             echo "Deploying $f..."
-
             supabase functions deploy "$f" \
-              --project-ref "$REF" \
+              --remote="$REF" \
               --no-verify-jwt \
               --yes
           done
