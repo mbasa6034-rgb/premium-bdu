@@ -1,4 +1,7 @@
 {
   "price": "200 ETB",
-  "payment_info": "Telebirr: 09XXXXXXXX (Name)\nCBE: 10038di38f>diX (Name)\ng."
+  "payment_info": "Telebirr: 09XXXXXXXX (Account name)\nCBE: 1000XXXXXXXXX (Account name)",
+  "payment_info_am": "ቴሌብር፦ 09XXXXXXXX (የአካውንት ስም)\nንግድ ባንክ፦ 1000XXXXXXXXX (የአካውንት ስም)",
+  "contact_phone": "09XXXXXXXX",
+  "contact_telegram": "@your_telegram"
 }
