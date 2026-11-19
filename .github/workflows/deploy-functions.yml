@@ -3,8 +3,10 @@ name: Deploy functions
 
 on:
   push:
-    branches: [main]
-    paths: ['supabase/**']
+    branches:
+      - main
+    paths:
+      - 'supabase/**'
   workflow_dispatch:
 
 jobs:
@@ -12,9 +14,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - uses: supabase/setup-cli@v1
+      - name: Setup Supabase CLI
+        uses: supabase/setup-cli@v1
         with:
           version: latest
 
@@ -25,11 +29,17 @@ jobs:
         run: |
           REF="${SUPABASE_PROJECT_REF:-gpqmzioipdpgfwymjjfp}"
 
+          echo "Deploying functions to Supabase project: $REF"
+
           for f in submit-receipt telegram-webhook notify-events announce account; do
             echo "Deploying $f..."
+
             supabase functions deploy "$f" \
               --remote="$REF" \
               --no-verify-jwt \
               --yes
+
+            echo "$f deployed successfully."
           done
-          
+
+          echo "All five Edge Functions deployed successfully!"
