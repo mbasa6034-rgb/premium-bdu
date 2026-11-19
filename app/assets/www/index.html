@@ -1,55 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>BDU Premium</title>
-  <style>
-    :root {
-      --ink: #141A52;
-      --primary: #27338F;
-      --gold: #E8A317;
-      --success: #1E8E5A;
-      --ground: #F4F5FB;
-      --card: #FFFFFF;
-      --subtext: #566083;
-      --line: #E3E6F2;
-      --error: #B3261E;
-      --radius-card: 16px;
-      --radius-btn: 14px;
-      --radius-chip: 99px;
-    }
-    [data-theme="dark"] {
-      --ink: #F4F5FB;
-      --primary: #5865F2;
-      --gold: #F1C40F;
-      --success: #2ECC71;
-      --ground: #0F111A;
-      --card: #181B28;
-      --subtext: #9BA3AF;
-      --line: #2D3142;
-      --error: #E74C3C;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', 'Noto Sans Ethiopic', sans-serif; -webkit-tap-highlight-color: transparent; }
-    body { background: var(--ground); color: var(--ink); min-height: 100vh; display: flex; flex-direction: column; overflow-x: hidden; user-select: none; }
-    .allow-copy { user-select: text; -webkit-user-select: text; }
-    #app { flex: 1; display: flex; flex-direction: column; width: 100%; max-width: 480px; margin: 0 auto; position: relative; }
-    .screen { flex: 1; display: flex; flex-direction: column; padding: 16px; animation: fadeIn 200ms ease; }
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
-    .btn { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; background: var(--primary); color: #fff; font-weight: 600; border-radius: var(--radius-btn); border: none; cursor: pointer; transition: opacity 150ms; }
-    .btn:active { opacity: 0.85; }
-    .btn-gold { background: var(--gold); color: #141A52; }
-    .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 16px; margin-bottom: 12px; }
-    input, select { width: 100%; height: 48px; padding: 0 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-btn); color: var(--ink); font-size: 16px; margin-bottom: 12px; outline: none; }
-    input:focus, select:focus { border-color: var(--primary); }
-    .icon { width: 24px; height: 24px; stroke: currentColor; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; display: inline-block; vertical-align: middle; }
-    .hidden { display: none !important; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>BDU PREMIUM</title>
+<link rel="stylesheet" href="vendor/fonts/fonts.css">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="app.css">
 </head>
 <body>
-  <div id="app"></div>
-  <script src="i18n.js"></script>
-  <script src="auth.js"></script>
-  <script src="app.js"></script>
+<div id="app"><header id="hd"></header><main id="mn"></main><nav id="nv"></nav></div>
+<div id="wm"></div><div id="ov"></div><div id="zm"></div><div id="tt" role="status"></div>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="vendor/katex/auto-render.min.js"></script>
+<script src="i18n-data.js"></script>
+<script src="i18n.js"></script>
+<script src="auth.js"></script>
+<script src="core.js"></script>
+<script src="student.js"></script>
+<script src="admin.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
