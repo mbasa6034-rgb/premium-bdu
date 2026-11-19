@@ -9,6 +9,7 @@ on:
       - 'i18n/**'
       - 'scripts/build_i18n.py'
       - '.github/workflows/build-apk.yml'
+
   workflow_dispatch:
 
 permissions:
@@ -26,7 +27,8 @@ jobs:
       N: ${{ github.run_number }}
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
       - name: Validate
         run: python3 scripts/validate.py
@@ -39,49 +41,102 @@ jobs:
           W=app/assets/www/vendor
           mkdir -p $W/katex/fonts $W/fonts /tmp/v
           cd /tmp/v
+
           npm pack katex@0.16.11 @fontsource/inter@5.1.0 @fontsource/noto-sans-ethiopic@5.1.0 >/dev/null
+
           for f in *.tgz; do
             mkdir -p "x-${f%.tgz}"
             tar -xzf "$f" -C "x-${f%.tgz}"
           done
+
           K=$(ls -d x-katex*/package)
+
           cp $K/dist/katex.min.js $K/dist/katex.min.css $K/dist/contrib/auto-render.min.js $GITHUB_WORKSPACE/$W/katex/
           cp $K/dist/fonts/*.woff2 $GITHUB_WORKSPACE/$W/katex/fonts/
           cp x-*inter*/package/files/inter-latin-[467]00-normal.woff2 $GITHUB_WORKSPACE/$W/fonts/ || true
           cp x-*ethiopic*/package/files/noto-sans-ethiopic-ethiopic-[47]00-normal.woff2 $GITHUB_WORKSPACE/$W/fonts/ || true
+
           cd $GITHUB_WORKSPACE
           sed -i 's#url(fonts/#url(fonts/#' $W/katex/katex.min.css
           ls $W/katex $W/fonts | head -30
 
-      - uses: actions/setup-java@v4
+      - name: Setup Java
+        uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
 
-      # PINNED FLUTTER VERSION
-      - uses: subosito/flutter-action@v2
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
         with:
           flutter-version: '3.27.1'
           cache: true
 
       - name: Create Android project
-        run: flutter create --platforms=android --org com.bdupremium --project-name premium_bdu out
+        run: |
+          flutter create \
+            --platforms=android \
+            --org com.bdupremium \
+            --project-name premium_bdu \
+            out
+
+      # FIX: Upgrade Android Gradle Plugin from 8.1.0 to 8.1.1
+      - name: Fix Android Gradle Plugin compatibility
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          android = Path("out/android")
+          files = [
+              android / "settings.gradle",
+              android / "settings.gradle.kts"
+          ]
+
+          changed = 0
+
+          for file in files:
+              if file.exists():
+                  content = file.read_text()
+                  count = content.count("8.1.0")
+
+                  if count:
+                      content = content.replace("8.1.0", "8.1.1")
+                      file.write_text(content)
+                      changed += count
+                      print(f"Updated {file}: 8.1.0 -> 8.1.1")
+
+          if changed == 0:
+              print("Could not find Android Gradle Plugin version 8.1.0.")
+              print("Generated Gradle configuration:")
+              for file in files:
+                  if file.exists():
+                      print(f"\n--- {file} ---")
+                      print(file.read_text())
+              raise SystemExit("AGP version was not updated. Stopping build.")
+
+          print("Android Gradle Plugin compatibility fix applied.")
+          PY
 
       - name: Copy my files
         run: |
           cp app/pubspec.yaml out/pubspec.yaml
           sed -i "s/^version: .*/version: 1.0.${N}+${N}/" out/pubspec.yaml
+
           cp -r app/lib/. out/lib/
           mkdir -p out/assets
           cp -r app/assets/. out/assets/
+
           D=$(dirname "$(find out/android/app/src/main -name MainActivity.kt | head -1)")
           cp app/android-overrides/*.kt "$D/"
 
       - name: Android manifest
         run: |
           M=out/android/app/src/main/AndroidManifest.xml
+
           sed -i 's|<application|<uses-permission android:name="android.permission.INTERNET"/><uses-permission android:name="android.permission.POST_NOTIFICATIONS"/><uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/><uses-permission android:name="android.permission.VIBRATE"/><application|' $M
+
           sed -i 's|android:label="premium_bdu"|android:label="BDU PREMIUM"|' $M
+
           sed -i 's|</application>|<receiver android:name=".ReminderReceiver" android:exported="false"/></application>|' $M
 
       - name: Firebase (optional)
@@ -90,12 +145,16 @@ jobs:
         run: |
           if [ -n "$GS" ]; then
             printf '%s' "$GS" | base64 -d > out/android/app/google-services.json
+
             S=out/android/settings.gradle.kts
             A=out/android/app/build.gradle.kts
+
             if [ -f "$S" ]; then
               sed -i '0,/id("com.android.application")/s//id("com.android.application")\n    id("com.google.gms.google-services") version "4.4.2" apply false/' $S
+
               sed -i '0,/id("com.android.application")/s//id("com.android.application")\n    id("com.google.gms.google-services")/' $A
             fi
+
             echo "Firebase enabled"
           else
             echo "No GOOGLE_SERVICES_JSON_B64 secret: push notifications disabled"
@@ -104,7 +163,9 @@ jobs:
       - name: Disable lint crash
         run: |
           F=out/android/app/build.gradle
+
           [ -f out/android/app/build.gradle.kts ] && F=out/android/app/build.gradle.kts
+
           cat >> "$F" <<'EOT'
 
           android {
@@ -119,9 +180,13 @@ jobs:
         run: cd out && flutter pub get
 
       - name: Icon
-        run: cd out && if [ -f assets/www/icon.png ]; then dart run flutter_launcher_icons; fi
+        run: |
+          cd out
+          if [ -f assets/www/icon.png ]; then
+            dart run flutter_launcher_icons
+          fi
 
-      - name: Build
+      - name: Build APK
         run: cd out && flutter build apk --release
 
       - name: Sign with my permanent key
@@ -130,11 +195,23 @@ jobs:
           PW: ${{ secrets.KEYSTORE_PASSWORD }}
         run: |
           printf '%s' "$KS" | base64 -d > k.jks
+
           BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
-          $BT/apksigner sign --ks k.jks --ks-pass env:PW --key-pass env:PW --ks-key-alias bdu --out BDU-PREMIUM.apk out/build/app/outputs/flutter-apk/app-release.apk
+
+          $BT/apksigner sign \
+            --ks k.jks \
+            --ks-pass env:PW \
+            --key-pass env:PW \
+            --ks-key-alias bdu \
+            --out BDU-PREMIUM.apk \
+            out/build/app/outputs/flutter-apk/app-release.apk
+
           $BT/apksigner verify --verbose --print-certs BDU-PREMIUM.apk
+
           $BT/aapt dump badging BDU-PREMIUM.apk | grep -E "^package:|sdkVersion|targetSdkVersion" || true
+
           sha256sum BDU-PREMIUM.apk | cut -d' ' -f1 > apk.sha
+
           ls -l BDU-PREMIUM.apk
           cat apk.sha
 
@@ -152,8 +229,29 @@ jobs:
           MSG: ${{ github.event.head_commit.message }}
         run: |
           SHA=$(cat apk.sha)
+
           URL="https://github.com/${{ github.repository }}/releases/download/v${N}/BDU-PREMIUM.apk"
-          jq -n --arg v "1.0.$N" --argjson b "$N" --arg u "$URL" --arg s "$SHA" --arg c "$(printf '%s' "$MSG" | head -n1)" '{id:1,version:$v,build:$b,apk_url:$u,apk_sha256:$s,changelog:$c}' > cfg.json
-          curl -sf -X POST "$U/rest/v1/app_config?on_conflict=id" -H "apikey: $K" -H "Content-Type: application/json" -H "Prefer: resolution=merge-duplicates,return=minimal" -d @cfg.json
-          jq -n --arg v "1.0.$N" '{type:"release",data:{version:$v}}' > ev.json
-          curl -s -X POST "$U/rest/v1/events" -H "apikey: $K" -H "Content-Type: application/json" -H "Prefer: return=minimal" -d @ev.json || true
+
+          jq -n \
+            --arg v "1.0.$N" \
+            --argjson b "$N" \
+            --arg u "$URL" \
+            --arg s "$SHA" \
+            --arg c "$(printf '%s' "$MSG" | head -n1)" \
+            '{id:1,version:$v,build:$b,apk_url:$u,apk_sha256:$s,changelog:$c}' > cfg.json
+
+          curl -sf -X POST "$U/rest/v1/app_config?on_conflict=id" \
+            -H "apikey: $K" \
+            -H "Content-Type: application/json" \
+            -H "Prefer: resolution=merge-duplicates,return=minimal" \
+            -d @cfg.json
+
+          jq -n --arg v "1.0.$N" \
+            '{type:"release",data:{version:$v}}' > ev.json
+
+          curl -s -X POST "$U/rest/v1/events" \
+            -H "apikey: $K" \
+            -H "Content-Type: application/json" \
+            -H "Prefer: return=minimal" \
+            -d @ev.json || true
+            
