@@ -2,15 +2,23 @@ name: Deploy content
 on:
   push:
     branches: [main]
-    paths: ['content/**', 'scripts/**']
+    paths: ['content/**', 'scripts/deploy.py', 'scripts/validate.py']
   workflow_dispatch:
+    inputs:
+      force_settings:
+        description: 'Overwrite settings in database (1 = yes)'
+        required: false
+        default: '0'
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Validate content
+        run: python3 scripts/validate.py
       - name: Upload to Supabase
         env:
           U: ${{ secrets.SUPABASE_URL }}
           K: ${{ secrets.SB_SECRET }}
+          FORCE_SETTINGS: ${{ github.event.inputs.force_settings }}
         run: python3 scripts/deploy.py
