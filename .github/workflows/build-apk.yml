@@ -1,68 +1,97 @@
+
 name: Build APK
+
 on:
   push:
     branches: [main]
-    paths: ['app/**', 'i18n/**', 'scripts/build_i18n.py', '.github/workflows/build-apk.yml']
+    paths:
+      - 'app/**'
+      - 'i18n/**'
+      - 'scripts/build_i18n.py'
+      - '.github/workflows/build-apk.yml'
   workflow_dispatch:
+
 permissions:
   contents: write
+
 concurrency:
   group: build
   cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
+
     env:
       N: ${{ github.run_number }}
+
     steps:
       - uses: actions/checkout@v4
+
       - name: Validate
         run: python3 scripts/validate.py
+
       - name: Build i18n
         run: python3 scripts/build_i18n.py
+
       - name: Offline assets (KaTeX and fonts)
         run: |
           W=app/assets/www/vendor
-          mkdir -p $W/katex/fonts $W/fonts /tmp/v && cd /tmp/v
+          mkdir -p $W/katex/fonts $W/fonts /tmp/v
+          cd /tmp/v
           npm pack katex@0.16.11 @fontsource/inter@5.1.0 @fontsource/noto-sans-ethiopic@5.1.0 >/dev/null
-          for f in *.tgz; do mkdir -p "x-${f%.tgz}" && tar -xzf "$f" -C "x-${f%.tgz}"; done
+          for f in *.tgz; do
+            mkdir -p "x-${f%.tgz}"
+            tar -xzf "$f" -C "x-${f%.tgz}"
+          done
           K=$(ls -d x-katex*/package)
           cp $K/dist/katex.min.js $K/dist/katex.min.css $K/dist/contrib/auto-render.min.js $GITHUB_WORKSPACE/$W/katex/
           cp $K/dist/fonts/*.woff2 $GITHUB_WORKSPACE/$W/katex/fonts/
           cp x-*inter*/package/files/inter-latin-[467]00-normal.woff2 $GITHUB_WORKSPACE/$W/fonts/ || true
           cp x-*ethiopic*/package/files/noto-sans-ethiopic-ethiopic-[47]00-normal.woff2 $GITHUB_WORKSPACE/$W/fonts/ || true
-          cd $GITHUB_WORKSPACE && sed -i 's#url(fonts/#url(fonts/#' $W/katex/katex.min.css && ls $W/katex $W/fonts | head -30
+          cd $GITHUB_WORKSPACE
+          sed -i 's#url(fonts/#url(fonts/#' $W/katex/katex.min.css
+          ls $W/katex $W/fonts | head -30
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
+
+      # PINNED FLUTTER VERSION
       - uses: subosito/flutter-action@v2
         with:
-          channel: stable
+          flutter-version: '3.27.1'
           cache: true
+
       - name: Create Android project
         run: flutter create --platforms=android --org com.bdupremium --project-name premium_bdu out
+
       - name: Copy my files
         run: |
           cp app/pubspec.yaml out/pubspec.yaml
           sed -i "s/^version: .*/version: 1.0.${N}+${N}/" out/pubspec.yaml
           cp -r app/lib/. out/lib/
-          mkdir -p out/assets && cp -r app/assets/. out/assets/
+          mkdir -p out/assets
+          cp -r app/assets/. out/assets/
           D=$(dirname "$(find out/android/app/src/main -name MainActivity.kt | head -1)")
           cp app/android-overrides/*.kt "$D/"
+
       - name: Android manifest
         run: |
           M=out/android/app/src/main/AndroidManifest.xml
           sed -i 's|<application|<uses-permission android:name="android.permission.INTERNET"/><uses-permission android:name="android.permission.POST_NOTIFICATIONS"/><uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/><uses-permission android:name="android.permission.VIBRATE"/><application|' $M
           sed -i 's|android:label="premium_bdu"|android:label="BDU PREMIUM"|' $M
           sed -i 's|</application>|<receiver android:name=".ReminderReceiver" android:exported="false"/></application>|' $M
+
       - name: Firebase (optional)
         env:
           GS: ${{ secrets.GOOGLE_SERVICES_JSON_B64 }}
         run: |
           if [ -n "$GS" ]; then
             printf '%s' "$GS" | base64 -d > out/android/app/google-services.json
-            S=out/android/settings.gradle.kts; A=out/android/app/build.gradle.kts
+            S=out/android/settings.gradle.kts
+            A=out/android/app/build.gradle.kts
             if [ -f "$S" ]; then
               sed -i '0,/id("com.android.application")/s//id("com.android.application")\n    id("com.google.gms.google-services") version "4.4.2" apply false/' $S
               sed -i '0,/id("com.android.application")/s//id("com.android.application")\n    id("com.google.gms.google-services")/' $A
@@ -71,6 +100,7 @@ jobs:
           else
             echo "No GOOGLE_SERVICES_JSON_B64 secret: push notifications disabled"
           fi
+
       - name: Disable lint crash
         run: |
           F=out/android/app/build.gradle
@@ -84,12 +114,16 @@ jobs:
               }
           }
           EOT
+
       - name: Packages
         run: cd out && flutter pub get
+
       - name: Icon
         run: cd out && if [ -f assets/www/icon.png ]; then dart run flutter_launcher_icons; fi
+
       - name: Build
         run: cd out && flutter build apk --release
+
       - name: Sign with my permanent key
         env:
           KS: ${{ secrets.KEYSTORE_BASE64 }}
@@ -101,13 +135,16 @@ jobs:
           $BT/apksigner verify --verbose --print-certs BDU-PREMIUM.apk
           $BT/aapt dump badging BDU-PREMIUM.apk | grep -E "^package:|sdkVersion|targetSdkVersion" || true
           sha256sum BDU-PREMIUM.apk | cut -d' ' -f1 > apk.sha
-          ls -l BDU-PREMIUM.apk; cat apk.sha
+          ls -l BDU-PREMIUM.apk
+          cat apk.sha
+
       - name: Release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ github.run_number }}
           name: BDU PREMIUM v1.0.${{ github.run_number }}
           files: BDU-PREMIUM.apk
+
       - name: Tell the database about the new version
         env:
           U: ${{ secrets.SUPABASE_URL }}
