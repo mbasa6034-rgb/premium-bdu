@@ -1,0 +1,11 @@
+project_id = "premium-bdu"
+[functions.submit-receipt]
+verify_jwt = false
+[functions.telegram-webhook]
+verify_jwt = false
+[functions.notify-events]
+verify_jwt = false
+[functions.announce]
+verify_jwt = false
+[functions.account]
+verify_jwt = false
