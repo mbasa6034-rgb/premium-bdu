@@ -1,0 +1,14 @@
+name: Daily digest
+on:
+  schedule:
+    - cron: '0 17 * * *'
+  workflow_dispatch:
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send digest to Telegram
+        env:
+          WS: ${{ secrets.WEBHOOK_SECRET }}
+        run: |
+          [ -n "$WS" ] && curl -s "https://gpqmzioipdpgfwymjjfp.supabase.co/functions/v1/notify-events?digest=1" -H "x-webhook-secret: $WS" || echo "WEBHOOK_SECRET not set"
