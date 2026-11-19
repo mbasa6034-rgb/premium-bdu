@@ -29,17 +29,14 @@ jobs:
         run: |
           REF="${SUPABASE_PROJECT_REF:-gpqmzioipdpgfwymjjfp}"
 
-          echo "Deploying functions to Supabase project: $REF"
-
           for f in submit-receipt telegram-webhook notify-events announce account; do
             echo "Deploying $f..."
 
             supabase functions deploy "$f" \
-              --remote="$REF" \
+              --project-ref "$REF" \
               --no-verify-jwt \
               --yes
-
-            echo "$f deployed successfully."
           done
 
-          echo "All five Edge Functions deployed successfully!"
+          echo "All five functions deployed!"
+          
