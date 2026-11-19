@@ -199,6 +199,9 @@ jobs:
           BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
 
           $BT/apksigner sign \
+            --v1-signing-enabled true \
+            --v2-signing-enabled true \
+            --v3-signing-enabled false \
             --ks k.jks \
             --ks-pass env:PW \
             --key-pass env:PW \
