@@ -144,8 +144,8 @@ async function onCallback(q: any) {
   const done = (t?: string) => tg("answerCallbackQuery", { callback_query_id: q.id, text: t });
   const strip = () => tg("editMessageReplyMarkup", { chat_id: q.message.chat.id, message_id: q.message.message_id, reply_markup: { inline_keyboard: [] } });
   let m: RegExpMatchArray | null;
-  if ((m = data.match(/^(ap|dc):(\d+)$/))) {
-    const id = +m[2], { data: p } = await sb.from("payments").select("status,full_name").eq("id", id).maybeSingle();
+  if ((m = data.match(/^(ap|dc):([0-9a-f-]{36})$/))) {
+    const id = m[2], { data: p } = await sb.from("payments").select("status,full_name").eq("id", id).maybeSingle();
     if (!p) return done("Payment not found");
     if (p.status !== "pending") { await strip(); return done("Already " + p.status); }
     await RPC.decide(id, m[1] === "ap"); await notifyPayment(id); await strip(); await done(m[1] === "ap" ? "Approved" : "Declined");
