@@ -11,7 +11,7 @@ S.load=function(){var uid=SB.uid();
   return B.cached('trk','field_tracks?select=track&field_of_study=eq.'+B.enc(S.prof.field_of_study||'')).then(function(t){S.track=(t[0]||{}).track||''});
  }).then(function(){return B.kv.keys()}).then(function(k){S.dl={};k.forEach(function(x){if(String(x).indexOf('ch:')==0)S.dl[String(x).slice(3)]=1})})};
 S.access=function(c){return SB.admin||(S.prof&&S.prof.is_premium)||!!S.own[c.id]};
-S.chOpen=function(ch){return SB.admin||ch.is_free||S.access(S.co[ch.course_id]||{})};
+S.chOpen=function(ch){return SB.admin||ch.is_free||ch.no==1||S.access(S.co[ch.course_id]||{})};
 function trackOk(c){var t=c.tracks;if(SB.admin||!t||!S.track)return true;if(typeof t=='string')t=t.replace(/[{}"]/g,'').split(',');return t.indexOf('all')>=0||t.indexOf(S.track)>=0}
 function ysTag(c){return T('year_n',{n:c.year})+' · '+T('sem_n',{n:c.semester})}
 function courseRow(c){var own=S.access(c);return'<button class="li" data-a="subj" data-id="'+c.id+'"><div class="avt">'+ic('book')+'</div><div class="b"><b>'+esc(B.nm(c))+'</b><small>'+esc(ysTag(c))+'</small></div>'+(own?'<span class="bdg ok">'+ic('check',14)+esc(T('unlocked'))+'</span>':'<span class="bdg g">'+esc(B.money(c.price))+'</span>')+'</button>'}
@@ -21,7 +21,7 @@ R.home=function(){var last=lsget('bdu_last',null),f=lsget('bdu_ys','all'),list=S
  var h=banners()+'<div class="hero"><small>'+esc(T('hello'))+'</small><h2>'+esc(S.prof.full_name||SB.name||'')+'</h2><small>'+esc((S.prof.campus||'')+(S.prof.field_of_study?' · '+S.prof.field_of_study:''))+'</small></div>';
  if(last&&S.ch&&S.ch[last.ch]){h+='<button class="li" data-a="chap" data-id="'+last.ch+'"><div class="avt">'+ic('clock')+'</div><div class="b"><small>'+esc(T('continue'))+'</small><b>'+esc(B.nm(S.ch[last.ch]))+'</b></div>'+ic('chev')+'</button>'}
  h+='<div class="chips">'+chips+'</div>'+(shown.length?shown.map(courseRow).join(''):B.empty('book',T('empty_subjects')));
- return{t:T('app_name'),h:h,act:'<button class="ib" data-a="search" aria-label="'+esc(T('search'))+'">'+ic('search')+'</button><button class="ib" data-a="refresh" aria-label="'+esc(T('refresh'))+'">'+ic('refresh')+'</button>'}};
+ return{t:T('app_name'),h:h,lead:'<button class="ib" data-a="tools" aria-label="'+esc(T('tools'))+'">'+ic('dots')+'</button>',act:'<button class="ib" data-a="search" aria-label="'+esc(T('search'))+'">'+ic('search')+'</button><button class="ib" data-a="refresh" aria-label="'+esc(T('refresh'))+'">'+ic('refresh')+'</button>'}};
 A.ys=function(a){lsset('bdu_ys',a.getAttribute('data-v'));B.refreshView()};
 function banners(){var h='',U=S.U;
  if(S.newContent)h+='<div class="ban">'+ic('download')+'<div style="flex:1"><b>'+esc(T('content_new'))+'</b></div><button class="bt" data-a="updcontent">'+esc(T('update'))+'</button></div>';
@@ -32,7 +32,7 @@ function banners(){var h='',U=S.U;
  return h}
 R.subject=function(p){var c=S.co[p.id],own=S.access(c),chs=S.chs.filter(function(x){return x.course_id==c.id});
  var h='<div class="cd"><h3>'+esc(B.nm(c))+'</h3><div class="sm">'+esc(ysTag(c))+' · '+esc(T('chapters_n',{n:chs.length}))+'</div>'+(own?'':'<button class="bt gd" style="margin-top:12px" data-a="buy1" data-id="'+c.id+'">'+ic('crown',20)+esc(T('unlock_for',{p:B.money(c.price)}))+'</button>')+'<button class="bt gh" style="margin-top:8px" data-a="dlall" data-id="'+c.id+'">'+ic('download',20)+esc(T('download_all'))+'</button></div>';
- h+=chs.length?chs.map(function(x){var open=S.chOpen(x);return'<button class="li" data-a="chap" data-id="'+x.id+'"><div class="avt">'+x.no+'</div><div class="b"><b>'+esc(B.nm(x))+'</b><small>'+(S.dl[x.id]?esc(T('offline_ready')):'')+'</small></div>'+(open?(x.is_free&&!own?'<span class="bdg ok">'+esc(T('free'))+'</span>':''):ic('lock',20))+'</button>'}).join(''):B.empty('book',T('empty_chapters'));
+ h+=chs.length?chs.map(function(x){var open=S.chOpen(x);return'<button class="li" data-a="chap" data-id="'+x.id+'"><div class="avt">'+x.no+'</div><div class="b"><b>'+esc(B.nm(x))+'</b><small>'+(S.dl[x.id]?esc(T('offline_ready')):'')+'</small></div>'+(open?((x.is_free||x.no==1)&&!own?'<span class="bdg ok">'+esc(T('free'))+'</span>':''):ic('lock',20))+'</button>'}).join(''):B.empty('book',T('empty_chapters'));
  return{t:B.nm(c),h:h}};
 A.subj=function(a){B.go('subject',{id:+a.getAttribute('data-id')})};
 A.chap=function(a){B.go('chapter',{id:+a.getAttribute('data-id')})};
@@ -104,17 +104,16 @@ R.buy=function(p){if(p&&p.pre)S.sel[p.pre]=1;
   var list=S.courses.filter(function(c){return trackOk(c)&&!S.access(c)}),h='';
   if(last)h+='<div class="cd"><div class="row"><b>'+esc(T('last_payment'))+'</b><span class="bdg f0 '+(last.status=='approved'?'ok':last.status=='declined'?'er':'g')+'">'+esc(T('st_'+last.status))+'</span></div><div class="sm">'+B.money(last.total)+' · '+B.date(last.created_at)+'</div></div>';
   if(!list.length)return{t:T('nav_premium'),h:h+B.empty('check',T('all_unlocked'))};
-  var info=(B.am()&&S.cfg.payment_info_am)||S.cfg.payment_info||'';
   h+='<h2>'+esc(T('pick_subjects'))+'</h2>'+list.map(function(c){return'<label class="ck'+(S.sel[c.id]?' on':'')+'"><input type="checkbox" data-a="tog" data-id="'+c.id+'"'+(S.sel[c.id]?' checked':'')+'><div style="flex:1"><b>'+esc(B.nm(c))+'</b><div class="sm">'+esc(ysTag(c))+'</div></div><span class="bdg g">'+esc(B.money(c.price))+'</span></label>'}).join('');
-  h+='<div class="cd" id="sum">'+sum()+'</div><div class="cd"><h3>'+esc(T('pay_to'))+'</h3><div class="allow-copy" style="white-space:pre-wrap;margin-bottom:8px">'+esc(info)+'</div><button class="bt gh sm" data-a="cpinfo">'+ic('copy',18)+esc(T('copy'))+'</button></div>';
+  h+='<div class="cd" id="sum">'+sum()+'</div><div class="cd"><h3>'+esc(T('choose_bank'))+'</h3><div class="chips" id="bk"></div><div class="allow-copy" id="bi" style="white-space:pre-wrap;margin:12px 0 8px"></div><button class="bt gh sm" data-a="cpinfo">'+ic('copy',18)+esc(T('copy'))+'</button></div>';
   h+='<div id="rc"></div><button class="bt gh" data-a="rcpick" '+(pend?'disabled':'')+'>'+ic('image',20)+esc(T('choose_receipt'))+'</button><button class="bt gd" style="margin-top:8px" data-a="send" '+(pend?'disabled':'')+'>'+ic('send',20)+esc(T('send_approval'))+'</button>'+(pend?'<p class="sm" style="margin-top:8px">'+esc(T('pending_note'))+'</p>':'');
-  S.pendingPay=pend;return{t:T('nav_premium'),h:h}})};
+  S.pendingPay=pend;return{t:T('nav_premium'),h:h,after:bankView}})};
 A.tog=function(a){var id=a.getAttribute('data-id');if(a.checked)S.sel[id]=1;else delete S.sel[id];a.closest('.ck').className='ck'+(a.checked?' on':'');sum()};
-A.cpinfo=function(){B.copy((B.am()&&S.cfg.payment_info_am)||S.cfg.payment_info||'')};
+A.cpinfo=function(){B.copy(bankInfo(S.bank||'telebirr'))};
 A.buy1=function(a){S.sel={};B.go('buy',{pre:+a.getAttribute('data-id')},1)};
 A.rcpick=function(){B.pick().then(function(b){S.rc=b;var e=$('#rc');if(e)e.innerHTML='<img alt="" style="max-width:100%;border-radius:12px;margin-bottom:12px" src="data:image/jpeg;base64,'+b+'">'})};
 A.send=function(a){var ids=Object.keys(S.sel).map(Number);if(!ids.length)return B.toast(T('err_select'));if(!S.rc)return B.toast(T('err_receipt'));
- a.disabled=true;B.fn('submit-receipt',{course_ids:ids,image:S.rc,mime:'image/jpeg'}).then(function(r){S.rc=null;S.sel={};B.toast(T('sent_ok'));B.go('buy',{},1)}).catch(function(e){a.disabled=false;B.toast(T(e&&e.j&&e.j.error=='pending'?'err_pending':e&&e.s==429?'err_rate':'err_server'))})};
+ a.disabled=true;B.fn('submit-receipt',{course_ids:ids,image:S.rc,mime:'image/jpeg',bank:S.bank||'telebirr'}).then(function(r){S.rc=null;S.sel={};B.toast(T('sent_ok'));B.go('buy',{},1)}).catch(function(e){a.disabled=false;B.toast(T(e&&e.j&&e.j.error=='pending'?'err_pending':e&&e.s==429?'err_rate':'err_server'))})};
 R.notices=function(){return B.cached('ann','announcements?select=*&order=pinned.desc,created_at.desc&limit=100').then(function(an){
  var latest=an.reduce(function(m,x){return Math.max(m,new Date(x.created_at).getTime())},0);lsset('bdu_nseen',latest);S.unread=0;B.nav();
  if(!an.length)return{t:T('notice_board'),h:B.empty('bell',T('empty_notices'))};
@@ -122,11 +121,22 @@ R.notices=function(){return B.cached('ann','announcements?select=*&order=pinned.
   if(x.media_url){var k=x.media_kind;m=k=='image'?'<img data-a="zoom" src="'+esc(x.media_url)+'" alt="" style="width:100%;border-radius:12px;margin:8px 0">':(k=='audio'||k=='voice')?'<audio controls src="'+esc(x.media_url)+'" style="width:100%;margin:8px 0"></audio>':'<a class="bt gh sm" style="margin:8px 0" target="_blank" href="'+esc(x.media_url)+'">'+ic('file',18)+esc(T('open_file'))+'</a>'}
   return'<div class="cd">'+(x.pinned?'<span class="bdg g">'+ic('pin',14)+esc(T('pinned'))+'</span> ':'')+'<h3>'+esc((B.am()&&x.title_am)||x.title||'')+'</h3><div class="nt">'+body+'</div>'+m+'<div class="sm">'+B.date(x.created_at)+'</div></div>'}).join('')}})};
 S.checkUnread=function(){return B.cached('ann','announcements?select=id,created_at&order=created_at.desc&limit=50').then(function(an){var seen=lsget('bdu_nseen',0);S.unread=an.filter(function(x){return new Date(x.created_at).getTime()>seen}).length;B.nav()})};
-R.menu=function(){var h='<h2>'+esc(T('nav_menu'))+'</h2>';
- function it(a,i,t,x){return'<button class="li" data-a="'+a+'"><div class="avt">'+ic(i)+'</div><div class="b"><b>'+esc(T(t))+'</b></div>'+(x||ic('chev'))+'</button>'}
- h+=it('open_notices','bell','notice_board',S.unread?'<i class="bdg er">'+S.unread+'</i>':'')+it('open_bm','bookmark','bookmarks')+it('open_search','search','search')+it('open_settings','settings','settings')+it('refresh','refresh','check_updates')+it('open_log','list','changelog')+it('open_about','info','about')+it('open_terms','file','terms')+it('open_priv','shield','privacy');
- if(SB.admin)h+=it('open_admin','shield','admin');
- h+='<button class="bt dn" style="margin-top:16px" data-a="logout">'+ic('logout',20)+esc(T('logout'))+'</button><p class="sm" style="text-align:center;margin-top:16px">v'+esc(S.U.info.v||'—')+' ('+(S.U.info.b||0)+')</p>';return{t:T('nav_menu'),h:h}};
+function li(a,i,t,x){return'<button class="li" data-a="'+a+'"><div class="avt">'+ic(i)+'</div><div class="b"><b>'+esc(T(t))+'</b></div>'+(x||ic('chev'))+'</button>'}
+R.tools=function(){return{t:T('tools'),h:li('open_notices','bell','ads_board',S.unread?'<i class="bdg er">'+S.unread+'</i>':'')+li('open_gpa','chart','gpa')+li('open_search','search','search')+li('open_bm','bookmark','bookmarks')+li('open_log','list','changelog')+li('open_about','info','about')+li('open_terms','file','terms')+li('open_priv','shield','privacy')+'<p class="sm" style="text-align:center;margin-top:16px">v'+esc(S.U.info.v||'—')+' ('+(S.U.info.b||0)+')</p>'}};
+R.me=function(){var st=R.settings(),pr=S.prof||{};
+ return{t:T('nav_me'),h:'<div class="cd"><div class="row"><div class="avt">'+ic('user')+'</div><div style="flex:1;min-width:0"><b>'+esc(pr.full_name||SB.name||'')+'</b><div class="sm allow-copy">'+esc(pr.phone||SB.phone||'')+'</div><div class="sm">'+esc((pr.campus||'')+(pr.field_of_study?' · '+pr.field_of_study:''))+'</div></div></div></div>'+li('open_stats','chart','nav_stats')+li('open_bm','bookmark','bookmarks')+st.h+(SB.admin?li('open_admin','shield','admin'):'')+'<button class="bt dn" style="margin-top:16px" data-a="logout">'+ic('logout',20)+esc(T('logout'))+'</button>'}};
+R.exams=function(){var l=S.courses.filter(trackOk);return{t:T('nav_exams'),h:l.length?l.map(courseRow).join(''):B.empty('book',T('empty_subjects'))}};
+var GP={'A+':4,'A':4,'A-':3.75,'B+':3.5,'B':3,'B-':2.75,'C+':2.5,'C':2,'C-':1.75,'D':1,'F':0},gr=[{c:3,g:'A'}];
+function gpaSum(){var sc=0,cr=0;gr.forEach(function(r){var c=+r.c||0;sc+=c*GP[r.g];cr+=c});var e=$('#gs');if(e)e.innerHTML='<h2 style="margin:0">'+(cr?(sc/cr).toFixed(2):'0.00')+'</h2><div class="sm">'+cr+' '+esc(T('credits'))+'</div>'}
+function gpaHtml(){return'<div class="cd" style="text-align:center" id="gs"></div>'+gr.map(function(r,i){return'<div class="row" style="margin-bottom:8px"><input class="in" type="number" min="0" data-i="'+i+'" data-k="c" value="'+r.c+'" placeholder="'+esc(T('credit'))+'" style="margin:0;flex:1"><select class="in" data-i="'+i+'" data-k="g" style="margin:0;flex:2">'+Object.keys(GP).map(function(k){return'<option'+(k==r.g?' selected':'')+'>'+k+'</option>'}).join('')+'</select></div>'}).join('')+'<button class="bt gh" data-a="gadd">'+ic('plus',20)+esc(T('add'))+'</button>'}
+R.gpa=function(){return{t:T('gpa'),h:'<div id="gp">'+gpaHtml()+'</div>',after:function(){gpaSum();var g=$('#gp');g.oninput=g.onchange=function(e){var t=e.target,i=+t.getAttribute('data-i');if(gr[i])gr[i][t.getAttribute('data-k')]=t.value;gpaSum()}}}};
+A.gadd=function(){gr.push({c:3,g:'A'});$('#gp').innerHTML=gpaHtml();gpaSum()};
+var BANKS=[{k:'telebirr',n:'Telebirr',key:'bank_telebirr'},{k:'abyssinia',n:'Abyssinia',key:'bank_abyssinia'},{k:'cbe',n:'CBE',key:'bank_cbe'}];
+function bankInfo(k){var b=BANKS.filter(function(x){return x.k==k})[0]||BANKS[0];return(B.am()&&S.cfg[b.key+'_am'])||S.cfg[b.key]||''}
+function bankView(){var k=S.bank||'telebirr';S.bank=k;var e=$('#bi'),c=$('#bk');if(e)e.textContent=bankInfo(k);if(c)c.innerHTML=BANKS.map(function(b){return'<button class="chip'+(k==b.k?' on':'')+'" data-a="bank" data-v="'+b.k+'">'+esc(b.n)+'</button>'}).join('')}
+A.bank=function(a){S.bank=a.getAttribute('data-v');bankView()};
+A.pal=function(a){B.accent(+a.getAttribute('data-v'));B.refreshView()};
+A.tools=function(){B.go('tools')};A.open_gpa=function(){B.go('gpa')};A.open_stats=function(){B.go('stats')};
 A.open_notices=function(){B.go('notices')};A.open_bm=function(){B.go('bookmarks')};A.open_search=A.search=function(){B.go('search')};A.open_settings=function(){B.go('settings')};A.open_log=function(){B.go('changelog')};
 A.open_about=function(){B.go('page',{k:'about'})};A.open_terms=function(){B.go('page',{k:'terms'})};A.open_priv=function(){B.go('page',{k:'privacy'})};A.open_admin=function(){B.go('admin')};
 A.logout=function(){B.confirm(T('logout'),T('logout_q'),T('logout'),true).then(function(y){if(y)SB.logout()})};
@@ -139,6 +149,7 @@ function sw(a,on,t){return'<div class="li" style="min-height:56px"><div class="b
 R.settings=function(){var th=lsget('bdu_theme',null)||(function(){try{return localStorage.getItem('bdu_theme')||'auto'}catch(e){return'auto'}})();
  var h='<h3>'+esc(T('language'))+'</h3><div class="chips"><button class="chip'+(I18N.lang=='en'?' on':'')+'" data-a="lang" data-v="en">English</button><button class="chip'+(I18N.lang=='am'?' on':'')+'" data-a="lang" data-v="am">አማርኛ</button></div>';
  h+='<h3>'+esc(T('theme'))+'</h3><div class="chips">'+['auto','light','dark'].map(function(x){return'<button class="chip'+(th==x?' on':'')+'" data-a="theme" data-v="'+x+'">'+esc(T('theme_'+x))+'</button>'}).join('')+'</div>';
+ h+='<h3>'+esc(T('colour'))+'</h3><div class="pal">'+B.PAL.map(function(p,i){return'<button class="dt'+(B.palIdx==i?' on':'')+'" data-a="pal" data-v="'+i+'" style="background:'+p.l+'" aria-label="'+esc(T('c_'+p.k))+'" title="'+esc(T('c_'+p.k))+'"></button>'}).join('')+'</div>';
  h+=sw('wifi',wifi(),'wifi_only')+sw('rem',lsget('bdu_rem',false),'daily_reminder');
  if(!S.U.info.notif)h+='<button class="bt gh" style="margin-top:8px" data-a="perm">'+ic('bell',20)+esc(T('enable_notif'))+'</button>';
  h+='<button class="bt gh" style="margin-top:8px" data-a="refresh">'+ic('refresh',20)+esc(T('check_updates'))+'</button>';return{t:T('settings'),h:h}};
@@ -157,7 +168,7 @@ function checkAll(manual){return Promise.all([B.get('content_version?select=vers
   var v=r[0]&&r[0][0]&&r[0][0].version,seen=lsget('bdu_cv',null);if(v&&seen!=null&&v!=seen)S.newContent=true;if(v&&seen==null)lsset('bdu_cv',v);S.ver=v||S.ver;if(manual&&v&&!S.newContent)B.toast(T('up_to_date'));
   var cfg=r[1]&&r[1][0];if(cfg){S.U.cfg=cfg;appCheck(cfg)}
   var pm=r[2]&&r[2][0];if(pm){var old=lsget('bdu_pay',null);if(old&&old.id==pm.id&&old.s=='pending'&&pm.status!='pending'){B.toast(T('st_'+pm.status));S.load().then(function(){B.refreshView()})}lsset('bdu_pay',{id:pm.id,s:pm.status})}
-  if(manual)return S.load().then(function(){return S.checkUnread()}).then(function(){B.refreshView()});S.checkUnread();var t=B.top();if(t&&(t.n=='home'||t.n=='menu'))B.refreshView()})}
+  if(manual)return S.load().then(function(){return S.checkUnread()}).then(function(){B.refreshView()});S.checkUnread();var t=B.top();if(t&&(t.n=='home'||t.n=='me'))B.refreshView()})}
 S.checkAll=checkAll;
 function appCheck(c){var U=S.U;if(!U.info.b||!c.build)return;
  if(c.min_build&&U.info.b<c.min_build)block(c);
