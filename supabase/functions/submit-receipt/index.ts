@@ -9,7 +9,7 @@ serve(async (req) => {
   if (!ids.length || ids.length > 30) throw new HttpErr(400, "subjects");
   if (typeof b?.image !== "string" || b.image.length < 100 || b.image.length > 4_000_000) throw new HttpErr(400, "image");
   const mime = b.mime === "image/png" ? "image/png" : "image/jpeg";
-  const bank = ["telebirr", "abyssinia", "cbe"].includes(b.bank) ? b.bank : null;
+  const bank = typeof b.bank === "string" && /^[a-z0-9]{3,20}$/.test(b.bank) ? b.bank : null;
   if (!bank) throw new HttpErr(400, "bank");
 
   const { data: pend } = await sb.from("payments").select("id").eq("user_id", w.u.id).eq("status", "pending").limit(1);
