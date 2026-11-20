@@ -73,18 +73,16 @@ function after(){
  }).catch(function(){if(boot)offline();else er(tt('err_net'))})}
 function pick(id,list){if(!list.length)return '<input id="'+id+'" type="text" maxlength="80">';
  return '<select id="'+id+'"><option value="">'+esc(tt('choose'))+'</option>'+list.map(function(v){return '<option value="'+esc(v)+'">'+esc(v)+'</option>'}).join('')+'</select>'}
+var CAMPUS=['Salam Campus','Peda Campus','Zenzelma Campus','Yibab Campus'],FIELDS=['Natural Science (Semester)','Social Science (Semester)','Other Natural Science','Other Social Science','Pre-Engineering Science'];
 function profileForm(){cur=profileForm;ov.style.display='flex';ov.className='';
- Promise.all([rest('settings?select=value&key=eq.campuses'),rest('field_tracks?select=field_of_study&order=field_of_study')]).then(function(r){
-  var cs=String((r[0][0]||{}).value||'').split('\n').map(function(s){return s.trim()}).filter(Boolean),fs=r[1].map(function(f){return f.field_of_study});
-  ov.innerHTML=lsw()+'<div class="au-c"><h1>'+esc(tt('complete_title'))+'</h1><p>'+esc(tt('complete_sub'))+'</p><label for="nm">'+esc(tt('full_name'))+'</label><input id="nm" type="text" maxlength="80" autocomplete="name"><label for="cp">'+esc(tt('campus'))+'</label>'+pick('cp',cs)+'<label for="fd">'+esc(tt('field'))+'</label>'+pick('fd',fs)+'<div id="au-er" role="alert"></div><button class="au-b" id="sv">'+esc(tt('save'))+'</button></div>';
-  put();
-  $('sv').onclick=function(){var n=$('nm').value.trim(),c=$('cp').value.trim(),f=$('fd').value.trim();
-   if(n.length<2)return er(tt('err_name'));if(!c||!f)return er(tt('err_pick'));
-   er(tt('wait'));$('sv').disabled=true;
-   api('/rest/v1/rpc/save_registration',{p_name:n,p_campus:c,p_field:f,p_lang:I18N.lang},S.a).then(function(x){
-    if(x.ok){SB.name=n;S.n=n;persist();done()}else{$('sv').disabled=false;er(tt('err_server'))}
-   }).catch(function(){$('sv').disabled=false;er(tt('err_net'))})}
- }).catch(function(){ov.innerHTML=lsw()+'<div class="au-c"><div id="au-er" role="alert">'+esc(tt('err_net'))+'</div><button class="au-b" id="rt">'+esc(tt('retry'))+'</button></div>';$('rt').onclick=profileForm})}
+ ov.innerHTML=lsw()+'<div class="au-c"><h1>'+esc(tt('complete_title'))+'</h1><p>'+esc(tt('complete_sub'))+'</p><label for="nm">'+esc(tt('full_name'))+'</label><input id="nm" type="text" maxlength="80" autocomplete="name"><label for="cp">'+esc(tt('campus'))+'</label>'+pick('cp',CAMPUS)+'<label for="fd">'+esc(tt('field'))+'</label>'+pick('fd',FIELDS)+'<div id="au-er" role="alert"></div><button class="au-b" id="sv">'+esc(tt('save'))+'</button></div>';
+ put();
+ $('sv').onclick=function(){var n=$('nm').value.trim(),c=$('cp').value.trim(),f=$('fd').value.trim();
+  if(n.length<2)return er(tt('err_name'));if(!c||!f)return er(tt('err_pick'));
+  er(tt('wait'));$('sv').disabled=true;
+  api('/rest/v1/rpc/save_registration',{p_name:n,p_campus:c,p_field:f,p_lang:I18N.lang},S.a).then(function(x){
+   if(x.ok){SB.name=n;S.n=n;persist();done()}else{$('sv').disabled=false;er(tt('err_server'))}
+  }).catch(function(){$('sv').disabled=false;er(tt('err_net'))})}}
 function start(){var s=null;try{s=localStorage.getItem('bdu_s')}catch(e){}
  if(!s){var seen=null;try{seen=localStorage.getItem('bdu_seen')}catch(e){}seen?form('in'):welcome();return}
  S=JSON.parse(s);SB.t=S.a;SB.phone=S.p;boot=true;loading();
