@@ -207,14 +207,8 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
           c.runJavaScript("window.DEVICE_ID='$id';window.dispatchEvent(new Event('deviceready'));");
         },
       ))
-      ..loadFlutterAsset('assets/www/splash.html');
+      ..loadFlutterAsset('assets/www/index.html');
     setState(() => ready = true);
-    Future.delayed(const Duration(seconds: 5), () async {
-      final u = await c.currentUrl() ?? '';
-      if (u.contains('splash.html')) {
-        c.loadFlutterAsset('assets/www/index.html');
-      }
-    });
   }
 
   @override
