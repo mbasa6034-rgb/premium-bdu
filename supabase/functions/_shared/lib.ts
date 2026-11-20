@@ -23,7 +23,7 @@ export async function rpc(n: string, a: Record<string, unknown> = {}) {
 }
 export const RPC = {
   quote: (ids: number[]) => rpc("quote_price", { p_course_ids: ids }),
-  decide: (id: number, ok: boolean) => rpc("decide_payment", { p_payment_id: id, p_approve: ok }),
+  decide: (id: string, ok: boolean) => rpc("decide_payment", { p_payment_id: id, p_approve: ok }),
   revoke: (phone: string) => rpc("revoke_device", { p_phone: phone }),
   premium: (phone: string, on: boolean) => rpc("set_premium", { p_phone: phone, p_premium: on }),
 };
@@ -134,7 +134,7 @@ export async function publish(a: Ann) {
   const pushed = await pushTo(ids, { en: { title: a.title, body: a.body || "" }, am: a.title_am || a.body_am ? { title: a.title_am || a.title, body: a.body_am || a.body || "" } : undefined });
   return { recipients: ids.length, pushed };
 }
-export async function notifyPayment(paymentId: number) {
+export async function notifyPayment(paymentId: string) {
   const { data: p } = await sb.from("payments").select("user_id,status,total").eq("id", paymentId).maybeSingle();
   if (!p || p.status === "pending") return 0;
   const ok = p.status === "approved";
