@@ -32,7 +32,7 @@ jobs:
 
           echo "Starting BDU PREMIUM Edge Functions deployment..."
 
-          for f in submit-receipt telegram-webhook notify-events announce account ai; do
+          for f in submit-receipt telegram-webhook notify-events announce account ai fb-reply; do
             echo "Deploying $f..."
 
             supabase functions deploy "$f" \
