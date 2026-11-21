@@ -104,8 +104,11 @@ serve(async (req) => {
       .map((m: any) => ({ role: m.role, content: String(m.content || "").slice(0, 1500) }));
     if (b.q) msgs.push({ role: "user", content: String(b.q).slice(0, 1500) });
     if (!msgs.length) throw new HttpErr(400, "q");
+    const style = b.mode === "simple"
+      ? "Rewrite the explanation in very simple words: short sentences, one idea per line, everyday analogies. Start with a 🧩 headline, then a 💡 key idea, then numbered 🪜 steps, then a ✅ one-line takeaway. Use a few relevant emojis (🔍 ⚡ 🌍 🔥 📐), not too many."
+      : "Explain in depth with these sections, each with a heading and an emoji: 🎯 Big idea (one line); 📚 Key concepts (define each term in bold); 📐 Formula or rule (plain text); 🪜 Step-by-step working; 🌍 Real-life example or analogy; ⚠️ Common mistakes; ✅ Quick summary. Use ## headings and **bold** for key terms. Be thorough but clear.";
     const text = await ai([
-      { role: "system", content: `You are a helpful, patient tutor for Bahir Dar University students.${title ? ` Topic: "${title}".` : ""}${ctx.trim() ? `\nUse this material when relevant:\n${ctx}` : ""}\nExplain step by step with short headings and numbered steps, and show the key formula before the working. ${MATH} ${L(b.lang)}` },
+      { role: "system", content: `You are a patient, expert tutor for Bahir Dar University students.${title ? ` Topic: "${title}".` : ""}${ctx.trim() ? `\nUse this material when relevant:\n${ctx}` : ""}\n${style} ${MATH} ${L(b.lang)}` },
       ...msgs,
     ]);
     return json({ text });
