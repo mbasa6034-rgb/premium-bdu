@@ -9,3 +9,5 @@ verify_jwt = false
 verify_jwt = false
 [functions.account]
 verify_jwt = false
+[functions.ai]
+verify_jwt = false
