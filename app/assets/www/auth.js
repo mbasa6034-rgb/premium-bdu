@@ -73,7 +73,7 @@ function after(){
  }).catch(function(){if(boot)offline();else er(tt('err_net'))})}
 function pick(id,list){if(!list.length)return '<input id="'+id+'" type="text" maxlength="80">';
  return '<select id="'+id+'"><option value="">'+esc(tt('choose'))+'</option>'+list.map(function(v){return '<option value="'+esc(v)+'">'+esc(v)+'</option>'}).join('')+'</select>'}
-var CAMPUS=['Salam Campus','Peda Campus','Zenzelma Campus','Yibab Campus'],FIELDS=['Natural Science (Semester)','Social Science (Semester)','Other Natural Science','Other Social Science','Pre-Engineering Science'];
+var CAMPUS=['Salam Campus','Peda Campus','Zenzelma Campus','Yibab Campus'],FIELDS=['Freshman','Natural Science (1st Semester)','Social Science (1st Semester)','Pre-Engineering (2nd Semester)','Other Natural Science (2nd Semester)','Other Social Science (2nd Semester)'];
 function profileForm(){cur=profileForm;ov.style.display='flex';ov.className='';
  ov.innerHTML=lsw()+'<div class="au-c"><h1>'+esc(tt('complete_title'))+'</h1><p>'+esc(tt('complete_sub'))+'</p><label for="nm">'+esc(tt('full_name'))+'</label><input id="nm" type="text" maxlength="80" autocomplete="name"><label for="cp">'+esc(tt('campus'))+'</label>'+pick('cp',CAMPUS)+'<label for="fd">'+esc(tt('field'))+'</label>'+pick('fd',FIELDS)+'<div id="au-er" role="alert"></div><button class="au-b" id="sv">'+esc(tt('save'))+'</button></div>';
  put();
