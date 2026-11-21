@@ -212,9 +212,9 @@ jobs:
 
           $BT/aapt dump badging BDU-PREMIUM.apk | grep -E "^package:|sdkVersion|targetSdkVersion" || true
 
-      - name: Save APK for Telegram upload
-        uses: actions/upload-artifact@v4
+      - name: Release
+        uses: softprops/action-gh-release@v2
         with:
-          name: BDU-PREMIUM-build-${{ github.run_number }}
-          path: BDU-PREMIUM.apk
-          retention-days: 30
+          tag_name: v${{ github.run_number }}
+          name: BDU PREMIUM v1.0.${{ github.run_number }}
+          files: BDU-PREMIUM.apk
