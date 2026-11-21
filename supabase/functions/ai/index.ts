@@ -11,7 +11,10 @@ async function groq(messages: any[], asJson = false): Promise<string> {
     headers: { Authorization: `Bearer ${env("GROQ_API_KEY")}`, "Content-Type": "application/json" },
     body: JSON.stringify({ model: "llama-3.3-70b-versatile", messages, temperature: 0.3, ...(asJson ? { response_format: { type: "json_object" } } : {}) }),
   });
-  if (!r.ok) throw new HttpErr(502, "ai");
+  if (!r.ok) {
+    console.log("groq", r.status, (await r.text()).slice(0, 300));
+    throw new HttpErr(502, "ai");
+  }
   const j = await r.json();
   return j.choices?.[0]?.message?.content ?? "";
 }
