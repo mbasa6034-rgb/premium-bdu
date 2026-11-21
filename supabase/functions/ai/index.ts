@@ -9,7 +9,7 @@ async function groq(messages: any[], asJson = false): Promise<string> {
   const r = await fetch("https://api.groq.com/openai/v1/chat/completions", {
     method: "POST",
     headers: { Authorization: `Bearer ${env("GROQ_API_KEY")}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ model: "llama-3.3-70b-versatile", messages, temperature: 0.3, ...(asJson ? { response_format: { type: "json_object" } } : {}) }),
+    body: JSON.stringify({ model: "openai/gpt-oss-120b", messages, temperature: 0.3, ...(asJson ? { response_format: { type: "json_object" } } : {}) }),
   });
   if (!r.ok) {
     console.log("groq", r.status, (await r.text()).slice(0, 300));
