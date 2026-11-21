@@ -17,9 +17,17 @@ const _sec = MethodChannel('bdu/secure');
 const _nat = MethodChannel('bdu/native');
 void Function(String)? _onErr;
 
+@pragma('vm:entry-point')
+Future<void> _bgMsg(RemoteMessage m) async {
+  try {
+    await Firebase.initializeApp();
+  } catch (_) {}
+}
+
 void main() {
   runZonedGuarded(() {
     WidgetsFlutterBinding.ensureInitialized();
+    FirebaseMessaging.onBackgroundMessage(_bgMsg);
     FlutterError.onError = (d) => _onErr?.call('${d.exception}');
     runApp(const MaterialApp(debugShowCheckedModeBanner: false, home: Shell()));
   }, (e, s) => _onErr?.call('$e'));
