@@ -4,7 +4,7 @@ import {join,relative,basename,sep} from 'node:path';
 const URL_=(process.env.SUPABASE_URL||'').replace(/\/$/,'');
 const KEY=process.env.SUPABASE_SERVICE_KEY;
 if(!URL_||!KEY)throw new Error('Missing SUPABASE_URL or SUPABASE_SERVICE_KEY secret');
-const root=process.argv[2]||'content';
+const root=process.argv[2]||'course-data';
 const H={apikey:KEY,Authorization:`Bearer ${KEY}`,'Content-Type':'application/json'};
 
 async function api(path,method='GET',body,prefer='return=representation'){
@@ -15,6 +15,7 @@ async function api(path,method='GET',body,prefer='return=representation'){
 }
 const files=d=>readdirSync(d).flatMap(f=>{const p=join(d,f);return statSync(p).isDirectory()?files(p):p.endsWith('.json')?[p]:[]});
 const enc=encodeURIComponent;
+const slugify=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const ok=x=>x&&x.q&&Array.isArray(x.o)&&x.o.length===4&&Number.isInteger(x.a)&&x.a>=0&&x.a<4;
 const clean=x=>({q:String(x.q),o:x.o.map(String),a:x.a,explain:String(x.explain||''),steps:Array.isArray(x.steps)?x.steps.map(String):undefined,level:x.level||undefined});
 
@@ -32,9 +33,10 @@ for(const f of files(root)){
 
 for(const g of Object.values(groups)){
   let [c]=await api(`courses?select=id&title=eq.${enc(g.course)}`);
-  if(!c)[c]=await api('courses','POST',{title:g.course});
+  if(!c)[c]=await api('courses','POST',{title:g.course,name:g.course,slug:slugify(g.course),year:1,semester:1});
+  const no=parseInt((g.chapter.match(/\d+/)||['0'])[0],10);
   let [ch]=await api(`chapters?select=id&course_id=eq.${c.id}&title=eq.${enc(g.chapter)}`);
-  if(!ch)[ch]=await api('chapters','POST',{course_id:c.id,title:g.chapter});
+  if(!ch)[ch]=await api('chapters','POST',{course_id:c.id,title:g.chapter,no});
   await api(`chapter_content?chapter_id=eq.${ch.id}&kind=in.(notes,practice,questions)`,'DELETE');
   const qs=[...new Map(g.questions.sort((a,b)=>(a.id||0)-(b.id||0)).filter(ok).map(x=>[x.q,clean(x)])).values()];
   const pr=(g.practice||[]).filter(ok).map(clean);
@@ -47,5 +49,5 @@ for(const g of Object.values(groups)){
 }
 
 const [cv]=await api('content_version?select=version&id=eq.1');
-await api('content_version?on_conflict=id','POST',{id:1,version:(cv?.version||0)+1},'resolution=merge-duplicates,return=minimal');
+await api('content_version?on_conflict=id','POST',{id:1,version:(cv?.version||0)+1},'resolution=merge-duplicates,return=minimal').catch(e=>console.warn(e.message));
 console.log('content_version bumped');
