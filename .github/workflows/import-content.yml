@@ -2,7 +2,7 @@ name: import-content
 on:
   push:
     branches: [main]
-    paths: ['content/**']
+    paths: ['course-data/**']
   workflow_dispatch:
 jobs:
   import:
@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: node scripts/import-content.mjs content
+      - run: node scripts/import-content.mjs course-data
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
