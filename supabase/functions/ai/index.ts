@@ -43,11 +43,12 @@ async function notes(id: number) {
   const { data } = await sb.from("chapter_content").select("kind,data").eq("chapter_id", id);
   return (data || []).map((r: any) => plain(r.data?.html)).join("\n").slice(0, 12000);
 }
-async function isPremium(uid: string) {
+async function tier(uid: string): Promise<"admin" | "premium" | ""> {
   const { data: pr } = await sb.from("profiles").select("is_premium,is_admin").eq("id", uid).maybeSingle();
-  if (pr?.is_premium || pr?.is_admin) return true;
+  if (pr?.is_admin) return "admin";
+  if (pr?.is_premium) return "premium";
   const { count } = await sb.from("purchases").select("course_id", { count: "exact", head: true }).eq("user_id", uid);
-  return (count || 0) > 0;
+  return (count || 0) > 0 ? "premium" : "";
 }
 
 serve(async (req) => {
@@ -89,8 +90,9 @@ serve(async (req) => {
 
   const w = await who(req);
   if (!w) throw new HttpErr(401, "auth");
-  if (!(await isPremium(w.u.id))) throw new HttpErr(403, "premium");
-  await limit(`ai:${w.u.id}`, 60, 86400);
+  const t = await tier(w.u.id);
+  if (!t) throw new HttpErr(403, "premium");
+  if (t !== "admin") await limit(`ai:${w.u.id}`, 60, 86400);
 
   if (a === "ask") {
     let title = "", ctx = String(b.context || "").slice(0, 500);
@@ -132,24 +134,24 @@ serve(async (req) => {
   }
   if (a === "summary") {
     const ch = await chap(+b.chapter_id);
-    const t = await notes(ch.id);
-    if (!t) throw new HttpErr(404, "empty");
+    const t2 = await notes(ch.id);
+    if (!t2) throw new HttpErr(404, "empty");
     const len = b.len === "1" ? "about 80 words" : b.len === "5" ? "about 400 words" : "a complete structured summary covering every section";
-    const text = await cached("sum:" + (await sha256hex([t, b.len, b.lang].join("|"))), () =>
+    const text = await cached("sum:" + (await sha256hex([t2, b.len, b.lang].join("|"))), () =>
       ai([
         { role: "system", content: `Summarize these chapter notes in ${len}. Use bullet points and keep key terms. ${MATH} ${L(b.lang)}` },
-        { role: "user", content: t },
+        { role: "user", content: t2 },
       ]));
     return json({ text });
   }
   if (a === "glossary") {
     const ch = await chap(+b.chapter_id);
-    const t = await notes(ch.id);
-    if (!t) throw new HttpErr(404, "empty");
-    const text = await cached("gl:" + (await sha256hex([t, b.lang].join("|"))), () =>
+    const t2 = await notes(ch.id);
+    if (!t2) throw new HttpErr(404, "empty");
+    const text = await cached("gl:" + (await sha256hex([t2, b.lang].join("|"))), () =>
       ai([
         { role: "system", content: 'Extract 12 key terms from the notes. Return JSON {"terms":[{"en":"","am":"","def":""}]} where am is the Amharic term and def is a short English definition. ' + MATH },
-        { role: "user", content: t },
+        { role: "user", content: t2 },
       ], true));
     return json({ terms: parse(text).terms || [] });
   }
