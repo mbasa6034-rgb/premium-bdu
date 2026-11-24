@@ -1,10 +1,659 @@
 {
   "slug": "global-trend",
   "name": "Global Trend",
+  "name_am": "ዓለም አቀፍ አዝማሚያዎች",
   "year": 1,
   "semester": 1,
-  "tracks": ["social"],
+  "tracks": [
+    "social"
+  ],
   "price": 200,
   "sort": 7,
-  "chapters": []
+  "chapters": [
+    {
+      "no": 1,
+      "title": "Chapter One: Understanding International Relations",
+      "title_am": "ምዕራፍ አንድ፡ ዓለም አቀፍ ግንኙነቶችን መረዳት",
+      "is_free": true,
+      "items": [
+        {
+          "kind": "notes",
+          "title": "🎓 Complete Master Notes – English & Amharic",
+          "title_am": "ሙሉ የጥናት ማስታወሻ – እንግሊዝኛና አማርኛ",
+          "data": {
+            "html": "\n<h1>🎓 CHAPTER ONE: UNDERSTANDING INTERNATIONAL RELATIONS</h1>\n<p><strong>📘 Course:</strong> Global Trend / Global Affairs &nbsp; | &nbsp; <strong>🧭 Chapter:</strong> 1 &nbsp; | &nbsp; <strong>🌍 Main idea:</strong> How people, nations, states and other actors interact across the world.</p>\n\n<h2>🎯 CHAPTER INTRODUCTION</h2>\n<p>Every day we hear about leaders meeting, countries negotiating, wars beginning, terrorism, international agreements, trade, migration and climate change. These events may look separate, but they are connected. International Relations (IR) helps us understand the basic ideas and forces behind them instead of only memorising daily news.</p>\n<p><strong>Easy explanation:</strong> Imagine Ethiopia imports fuel, a war happens in another region, transport becomes difficult and fuel prices rise. Ethiopia may not be fighting in that war, but the event can still affect its economy and people's daily lives. This connection is one reason we study international relations.</p>\n<p><strong>በአማርኛ:</strong> በየቀኑ ስለ ጦርነት፣ የመሪዎች ስብሰባ፣ የሀገራት ስምምነት፣ ንግድ፣ ስደትና የአየር ንብረት ለውጥ እንሰማለን። እነዚህ ክስተቶች የተለያዩ ቢመስሉም እርስ በርሳቸው የተያያዙ ናቸው። International Relations (IR) እነዚህ ክስተቶች ለምን እንደሚፈጠሩ፣ እንዴት እንደሚገናኙና በሀገራትና በሰዎች ሕይወት ላይ ምን ተፅዕኖ እንደሚያሳድሩ እንድንረዳ ይረዳናል።</p>\n\n<h2>🎯 CHAPTER OBJECTIVES</h2>\n<p>After studying this chapter, you should be able to:</p>\n<ul>\n<li>Define the meanings and nature of nation, state and nationalism.</li>\n<li>Describe the meaning and evolution of International Relations.</li>\n<li>Explain different perspectives, approaches and paradigms of IR.</li>\n<li>Identify and analyze the roles of different actors using levels of analysis.</li>\n<li>Examine the structure of the international system and the laws governing its operation.</li>\n</ul>\n<p><strong>አማርኛ:</strong> በዚህ ምዕራፍ መጨረሻ ብሔርተኝነት፣ ብሔርና መንግሥትን መግለጽ፤ IR ምን እንደሆነና እንዴት እንደተፈጠረ ማብራራት፤ ተዋናዮችን፣ የትንተና ደረጃዎችን፣ የዓለም ሥርዓትንና የIR ንድፈ ሐሳቦችን መለየት መቻል አለብህ።</p>\n\n<h2>1.1 🏳️ CONCEPTUALIZING NATIONALISM, NATIONS AND STATES</h2>\n<h3>1.1.1 Nationalism (ብሔርተኝነት)</h3>\n<p><strong>Definition from the module:</strong> According to Heywood (2014), nationalism is the doctrine that asserts the nation as the basic political unit in organizing society.</p>\n<p><strong>In simple English:</strong> Nationalism is an idea or political belief that gives importance to a nation and supports the nation's interests, identity and right to govern itself. It has been a powerful force in international affairs.</p>\n<p>Nationalism has contributed to revolutions and wars, the collapse of old empires, the creation of new borders, the emergence of new states and the reshaping or strengthening of political regimes. Its major political result was the rise of the nation-state as a key actor in world politics.</p>\n<p><strong>በአማርኛ:</strong> Nationalism (ብሔርተኝነት) ማለት አንድ ብሔር የራሱ ማንነት፣ ጥቅምና የራስን ዕድል በራስ የመወሰን መብት እንዲከበር የሚደግፍ የፖለቲካ ሐሳብ ነው። በታሪክ አሮጌ ኢምፓየሮች እንዲፈርሱ፣ አዲስ ድንበሮችና ሀገራት እንዲፈጠሩ፣ አብዮቶችና ጦርነቶች እንዲከሰቱ ተፅዕኖ አድርጓል።</p>\n<p><strong>🧠 Remember:</strong> Nationalism is an idea/doctrine; a nation is a community of people. Do not confuse the two.</p>\n\n<h3>1.1.2 Nation (ብሔር / ማኅበረሰብ)</h3>\n<p><strong>Definition in the module:</strong> Heywood describes nations as historical entities that evolve organically out of more similar ethnic communities and reveal themselves in myths, legends and songs.</p>\n<p><strong>In simple English:</strong> A nation is a community of people who feel that they share a common identity. That identity may be connected with shared history, culture, language, traditions, memories, myths or other common bonds. A nation is about people and their shared sense of belonging; it is not automatically a state.</p>\n<p><strong>በአማርኛ:</strong> Nation ማለት የጋራ ታሪክ፣ ባህል፣ ቋንቋ፣ ወግ፣ ትውፊት ወይም የጋራ ማንነት እንዳላቸው የሚሰማቸው ሰዎች ማኅበረሰብ ነው። ዋናው ነገር ሰዎቹና የጋራ ማንነታቸው ነው፤ የተለየ መንግሥትና ድንበር መኖሩ ግዴታ አይደለም።</p>\n\n<h3>1.1.3 State (መንግሥት / ሀገረ መንግሥት)</h3>\n<p><strong>In simple English:</strong> In this chapter, a state is a political and territorial entity that governs a defined territory and population through public institutions. It has boundaries, governing institutions and claims sovereignty. The module notes that states have capitals, armies, foreign ministries, flags and national anthems, and act in relation to other states.</p>\n<p><strong>በአማርኛ:</strong> State ማለት በተወሰነ ግዛትና ድንበር ውስጥ የሚኖር ሕዝብን በሕግና በመንግሥታዊ ተቋማት የሚያስተዳድር የፖለቲካ አካል ነው። የራሱ የአስተዳደር ተቋማት፣ ድንበርና ሉዓላዊነት ይኖረዋል።</p>\n\n<h3>1.1.4 Nation, State and Country: do not use them as exact synonyms</h3>\n<table border=\"1\" cellpadding=\"6\"><tr><th>Term</th><th>Main meaning</th><th>What to remember</th></tr>\n<tr><td><strong>Nation</strong></td><td>A community of people linked by shared identity</td><td>People / identity</td></tr>\n<tr><td><strong>State</strong></td><td>A political-territorial entity with governing institutions and sovereignty</td><td>Territory / government / authority</td></tr>\n<tr><td><strong>Country</strong></td><td>A common everyday term for a territorial political place</td><td>Often used informally for a state</td></tr></table>\n<p>The module warns that using nation, state and country interchangeably is incorrect. For example, the United Nations is an association of states, not literally an association of nations in the strict political-science meaning used here.</p>\n<p><strong>አማርኛ ልዩነት:</strong> Nation ሰዎችንና የጋራ ማንነታቸውን ይጠቅሳል። State ደግሞ የፖለቲካ አስተዳደር፣ ድንበርና ሉዓላዊነት ያለውን አካል ይጠቅሳል። Country በዕለታዊ ንግግር ሀገር ለማለት የሚጠቀም ቃል ነው።</p>\n\n<h3>1.1.5 Nation-state (ብሔር-መንግሥት)</h3>\n<p>A nation-state developed when the idea of a nation became joined to the state. Nationalist leaders argued that the nation should take over the state and use its institutions to pursue the nation's goals. The module describes the nation as adding an “interior life” or soul to the machinery of the state.</p>\n<p><strong>Simple meaning:</strong> A nation-state is a state in which the state and a nation are closely aligned: a population sharing a national identity is organized within a sovereign political territory. The module also notes that the ideal of a perfectly homogeneous nation-state is difficult to achieve in reality.</p>\n<p><strong>በአማርኛ:</strong> Nation-state ማለት የብሔር ማንነትና የመንግሥት ፖለቲካዊ መዋቅር በቅርብ የተጣመሩበት ሁኔታ ነው። ሕዝቡ የጋራ ብሔራዊ ማንነት ይኖረዋል፣ በተወሰነ ግዛት ውስጥም በራሱ መንግሥት ይተዳደራል። በእውነተኛው ዓለም ግን ሙሉ በሙሉ አንድ ዓይነት ማንነት ያላቸው ሕዝቦች ብቻ የሚኖሩበት ሀገር ማግኘት አስቸጋሪ ነው።</p>\n\n<h3>1.1.6 Historical development of nationalism and the nation-state</h3>\n<ul>\n<li><strong>Late eighteenth century:</strong> The state was transformed as the idea of the nation became joined to it.</li>\n<li><strong>1776:</strong> The revolution in Britain's North American colonies provided a model for nationalist politics; the US Constitution begins with “We the People”.</li>\n<li><strong>1789:</strong> The French Revolution overthrew the old regime and advanced the idea that the French nation should be governed by the people, with liberty, equality and brotherhood.</li>\n<li><strong>1815:</strong> The Congress of Vienna tried to restore pre-revolutionary Europe, but nationalist demands continued to challenge the settlement.</li>\n<li><strong>Nineteenth century:</strong> Nationalism and self-determination spread. Communities such as Finns, Bulgarians and Serbs demanded independent states. Italy became unified in 1861.</li>\n<li><strong>1848:</strong> Nationalist revolutions were defeated by established political powers, but nationalist sentiments continued.</li>\n<li><strong>1918:</strong> After the First World War, self-determination was acknowledged as a right and many Europeans formed nation-states.</li>\n<li><strong>1783:</strong> The word “international” was coined by British philosopher Jeremy Bentham (as stated in the module's historical account); the module later notes the term's use in the academic field in 1798.</li>\n</ul>\n<p><strong>Self-determination:</strong> The right of a people to determine its own political future or fate.</p>\n<p><strong>በአማርኛ:</strong> በ18ኛው መቶ ዘመን መጨረሻ የNation ሐሳብ ከState ጋር ተያይዞ Nation-state የሚባለው ሀሳብ ተጠናከረ። በ1776 የአሜሪካ አብዮት፣ በ1789 የፈረንሳይ አብዮት የሕዝብ ሉዓላዊነትንና የራስን ዕድል በራስ መወሰንን አጠናከሩ። በ1815 የቪየና ጉባኤ የቀድሞውን ሥርዓት ለመመለስ ቢሞክርም ብሔራዊ ጥያቄዎች ቀጠሉ። በ1861 ጣሊያን አንድ ሀገር ሆነች፤ ከ1918 በኋላም የራስን ዕድል በራስ መወሰን መብት እንደሆነ ታወቀ።</p>\n<p><strong>⚠️ Exam trap:</strong> Self-determination does not simply mean “having a flag”. It means the right of a people to decide its political future.</p>\n\n<h3>1.1.7 Nationalism and contemporary world politics</h3>\n<p>The module notes two contrasting discussions: some argue that nation-states are under pressure in contemporary world politics; others point to a revival of nationalism, including the renewed importance of religion, culture and ethnicity after the Cold War. It mentions Samuel P. Huntington's “clash of civilizations” as an alternative to Francis Fukuyama's “End of History” thesis.</p>\n<p><strong>አማርኛ:</strong> በዘመናዊው ዓለም ሀገረ-መንግሥታት በዓለም አቀፍ ግንኙነት ጫና ውስጥ እንዳሉ የሚናገሩ አሉ። በሌላ በኩል ከCold War በኋላ ሃይማኖት፣ ባህልና ብሔር ዳግም ጠንካራ ተፅዕኖ እያሳደሩ ነው የሚሉ አሉ። ሞጁሉ የHuntingtonን “Clash of Civilizations” እና የFukuyamaን “End of History” እንደ ተለያዩ አቀራረቦች ይጠቅሳል።</p>\n\n<h2>1.2 🌍 UNDERSTANDING INTERNATIONAL RELATIONS</h2>\n<h3>1.2.1 Meaning and scope of IR</h3>\n<p>International Relations is not only a university subject. It is part of everyday life because people, firms, groups and states are connected across borders. The module describes IR as interactions among people, groups, firms, associations, political parties, nations, states and governmental or non-governmental international organizations.</p>\n<p><strong>Simple definition:</strong> International Relations is the study and practice of interactions across national boundaries, including political, economic, social, cultural, legal and security relations.</p>\n<p><strong>በአማርኛ:</strong> International Relations ማለት በተለያዩ ሀገራት መካከል ወይም ድንበርን አልፈው በሚገናኙ ሰዎች፣ ቡድኖች፣ ኩባንያዎች፣ መንግሥታትና ድርጅቶች መካከል የሚፈጠሩ ፖለቲካዊ፣ ኢኮኖሚያዊ፣ ማኅበራዊ፣ ባህላዊና የደህንነት ግንኙነቶች ጥናት ነው።</p>\n\n<h3>1.2.2 How IR affects everyday life</h3>\n<ul>\n<li>Watching foreign films or television exposes people to cultures beyond their own.</li>\n<li>International flights depend on agreements about airspace and transport.</li>\n<li>Buying fair-trade products can affect producers and communities in other countries.</li>\n<li>Companies must consider national, regional and international trade, employment and tax rules.</li>\n<li>War, international crime, climate negotiations and global health problems can affect people far from where they begin.</li>\n<li>Trade, finance, education, travel, migration and information technology connect societies.</li>\n</ul>\n<p><strong>Example:</strong> A global supply disruption can affect the price or availability of goods in Ethiopia. This shows that local life can have an international dimension.</p>\n<p><strong>በአማርኛ:</strong> IR በዕለት ተዕለት ሕይወታችን ውስጥ አለ። የውጭ ፊልም ማየት ባህልን ያስተዋውቃል፤ በአየር መንገድ መጓዝ ዓለም አቀፍ ስምምነቶችን ይመለከታል፤ የዓለም ንግድ መቋረጥ በኢትዮጵያ የእቃ ዋጋና አቅርቦት ላይ ተፅዕኖ ሊያሳድር ይችላል።</p>\n\n<h3>1.2.3 Why study IR?</h3>\n<ul>\n<li>To understand information from newspapers, television and radio more deeply.</li>\n<li>To understand how local, national, regional and global events are connected.</li>\n<li>To know people's rights and responsibilities as members of a wider world community.</li>\n<li>To analyze why an event happened, what caused it, who was involved and what consequences followed.</li>\n<li>To understand the problems and decisions facing policy-makers.</li>\n</ul>\n<p><strong>Key point:</strong> IR students should go beyond simply repeating news. They should analyze causes, context, actors and consequences.</p>\n\n<h3>1.2.4 Development of IR as an academic discipline</h3>\n<p>The module explains that IR was originally treated largely as a branch of law, philosophy or history. After the destruction of the First World War, scholars increasingly tried to understand war and how it might be prevented. The first university chair of International Relations was established at the University of Wales in 1919. The module also states that Jeremy Bentham first used the term “international relations” in 1798.</p>\n<p><strong>በአማርኛ:</strong> ቀደም ሲል IR በሕግ፣ በፍልስፍናና በታሪክ ጥናት ውስጥ ይታይ ነበር። ከFirst World War አስከፊ ውጤት በኋላ ጦርነት ለምን እንደሚከሰትና እንዴት መከላከል እንደሚቻል ለመረዳት የተደራጀ የአካዳሚክ ጥናት ተጠናከረ። በ1919 በUniversity of Wales የመጀመሪያው የIR የዩኒቨርሲቲ የሥራ መደብ ተቋቋመ።</p>\n\n<h3>1.2.5 International politics compared with domestic politics</h3>\n<table border=\"1\" cellpadding=\"6\"><tr><th>Domestic politics</th><th>International politics</th></tr>\n<tr><td>Usually has a government with authority over the territory.</td><td>No single world government or common sovereign rules all states.</td></tr>\n<tr><td>Police and courts can generally enforce domestic law.</td><td>There is no single worldwide enforcement authority equivalent to a national police force.</td></tr>\n<tr><td>Government has the legitimate monopoly on the use of force within its territory.</td><td>No one actor has a global monopoly on force.</td></tr>\n<tr><td>People usually share a common political community and legal framework.</td><td>States and peoples have different loyalties, interests and views of justice.</td></tr></table>\n<p><strong>Anarchy in IR:</strong> It means the absence of a central authority above sovereign states. It does not automatically mean constant chaos or that every state is always fighting.</p>\n<p>The module emphasizes that domestic and international politics are different, but the distinction is declining because domestic problems can become international. It gives SARS and avian flu as examples of health incidents that crossed borders and affected foreign policy.</p>\n<p><strong>አማርኛ:</strong> በአንድ ሀገር ውስጥ መንግሥት፣ ፖሊስና ፍርድ ቤት አሉ። በዓለም አቀፍ ደረጃ ግን ከሁሉም ሀገራት በላይ የሚቆጣጠር አንድ የዓለም መንግሥት የለም። ይህን Anarchy ይላሉ። በIR ውስጥ Anarchy ማለት ሁልጊዜ ትርምስ ወይም ጦርነት አለ ማለት አይደለም፤ ከሀገራት በላይ የሚገዛ ማዕከላዊ ሥልጣን የለም ማለት ነው።</p>\n\n<h3>1.2.6 Hobbesian and Lockean views of human nature</h3>\n<p><strong>Thomas Hobbes:</strong> Presented a pessimistic view of human life without a governing authority: fear, danger and conflict are dominant. This idea influenced realist assumptions about international relations.</p>\n<p><strong>John Locke:</strong> Presented a more optimistic view. Human beings can be sociable, equal and free, and natural law can guide them even before a government exists. This view influenced liberal thinking.</p>\n<table border=\"1\" cellpadding=\"6\"><tr><th>Hobbesian view</th><th>Lockean view</th></tr><tr><td>Pessimistic; fear and conflict are central.</td><td>More optimistic; sociability and natural law are possible.</td></tr><tr><td>Often associated with realist assumptions.</td><td>Often associated with liberal assumptions.</td></tr></table>\n<p><strong>Exam trick:</strong> Hobbes = pessimistic view; Locke = more optimistic view. Do not reverse them.</p>\n\n<h2>1.3 🕰️ THE NATURE AND EVOLUTION OF INTERNATIONAL RELATIONS</h2>\n<h3>1.3.1 Medieval Europe: local and universal authorities</h3>\n<p>In medieval Europe, political power was divided among many authorities. Most life and power were local. Political units included feudal lords, independent merchant cities, clerical states, principalities and duchies. Two institutions claimed wider authority across Europe:</p>\n<ul>\n<li><strong>The Catholic Church:</strong> Spiritual authority centred in Rome. It influenced religious, cultural, legal and intellectual life.</li>\n<li><strong>The Holy Roman Empire:</strong> Established in the tenth century in central Europe. It was a loose federation of many political units and had symbolic links to the Roman Empire, but not the same political power.</li>\n</ul>\n<p><strong>Easy picture:</strong> Medieval Europe did not have one simple political map. Local rulers, the Church and the Emperor all had overlapping claims to authority.</p>\n<p><strong>በአማርኛ:</strong> በመካከለኛው ዘመን አውሮፓ ሥልጣን በብዙ አካላት ተከፋፍሎ ነበር። Feudal lords፣ ነፃ የንግድ ከተሞች፣ ትንንሽ መንግሥታዊ ክፍሎች ነበሩ። ከሁሉ በላይ ሥልጣን እንዳላቸው የሚናገሩ ሁለት ታላላቅ ተቋማት የካቶሊክ ቤተክርስቲያንና Holy Roman Empire ነበሩ።</p>\n\n<h3>1.3.2 Rise of independent states</h3>\n<p>From the fourteenth century onward, the state emerged between the local and universal levels. States challenged both the authority of popes and emperors and the power of local rulers. Northern Italian city-states such as Florence, Venice, Ravenna and Milan used conflicts between the Pope and Emperor to strengthen their independence. Kings in France and England also acted more independently.</p>\n<p>Between 1309 and 1377, the French forced the Pope to move to Avignon. In England, the king rejected the Pope's right to tax the people. During the sixteenth-century Reformation, Western Christianity divided; followers of Martin Luther and John Calvin formed churches independent of Rome. Some rulers, including Henry VIII of England and Gustav Vasa of Sweden, used the religious conflict to strengthen state power. Church lands in parts of northern Europe became state property.</p>\n\n<h3>1.3.3 State-building, taxation and armies</h3>\n<p>Emerging states also fought local authorities. Kings tried to establish secure power, while peasants and nobles resisted taxes and the loss of traditional rights. The module mentions major peasant revolts in Germany in the 1520s and uprisings in Sweden, Croatia, England and Switzerland in the later sixteenth century; in France, nobles rebelled in the mid-seventeenth century.</p>\n<p>From the sixteenth century, states developed administrative systems and raised armies to control internal resistance and defend themselves from other states. These activities required money. The early modern state therefore developed institutions to collect resources from society. In return, people received defence and a basic system of justice.</p>\n<p><strong>በአማርኛ:</strong> አዲሶቹ መንግሥታት ሥልጣናቸውን ለማጠናከር ሠራዊትና የአስተዳደር ሥርዓት አቋቋሙ። ለዚህ ገንዘብ ስለሚያስፈልግ ግብር መሰብሰብ አስፈላጊ ሆነ። ሕዝቡ ግብር ይከፍል፤ መንግሥት ደግሞ መከላከያና መሠረታዊ ፍትሕ ያቀርባል የሚል ግንኙነት ተጠናከረ።</p>\n\n<h3>1.3.4 Thirty Years' War and Treaty of Westphalia (1648)</h3>\n<p>The Thirty Years' War (1618–1648) was a long and destructive conflict in Europe. Although it is often called a religious war between Catholic and Protestant states, the module explains that religion was not the only or necessarily the main issue. Political dominance or hegemony over Europe was central. France and Austria were major protagonists; Sweden, a Protestant state, intervened on France's side. No single dominant power emerged.</p>\n<p>The Treaty of Westphalia in 1648 ended the war and became a symbol of a new way of organizing international politics. The module describes the key principles as:</p>\n<ul>\n<li>International politics became mainly relations among states.</li>\n<li>States claimed sovereignty: the exclusive right to rule their own territories and conduct external relations as they saw fit.</li>\n<li>States were formally equal in rights and obligations.</li>\n<li>States interacted without an overarching world authority; this produced the problem of anarchy.</li>\n</ul>\n<p><strong>Memory line:</strong> 1618–1648 = Thirty Years' War; 1648 = Treaty of Westphalia.</p>\n<p><strong>በአማርኛ:</strong> Thirty Years' War ከ1618 እስከ 1648 የቆየ ከባድ ጦርነት ነበር። ሃይማኖት በጦርነቱ ውስጥ ቢኖርም ዋናው ጉዳይ በአውሮፓ ላይ የበላይነትን (Hegemony) ማን እንደሚይዝ ነበር። በ1648 Treaty of Westphalia ጦርነቱን አበቃ፤ ሀገራት በራሳቸው ግዛት ላይ ሉዓላዊ ሥልጣን እንዳላቸው፣ በመደበኛ ሁኔታ እኩል መብትና ግዴታ እንዳላቸው የሚያሳይ የዓለም ፖለቲካ መሠረት ሆነ።</p>\n\n<h3>1.3.5 Growth of diplomacy</h3>\n<p>After becoming independent, states needed ways to communicate and avoid misunderstandings. Rulers sent ambassadors to other courts. Diplomacy helped states gather information, negotiate, conclude agreements and maintain contact. Diplomatic practices included privileges for embassies, legal immunity for diplomats, protection of diplomatic messages and the right of ambassadors to worship according to their beliefs. These practices spread from northern Italian states to other European states by the mid-seventeenth century. Diplomacy did not eliminate war, but it created shared practices and a sense of a common European identity.</p>\n<p><strong>በአማርኛ:</strong> ሀገራት ነፃ ከሆኑ በኋላ እርስ በርሳቸው ለመነጋገርና ግጭትን ለመቀነስ አምባሳደሮችን መላክ ጀመሩ። Diplomacy መረጃ ለመሰብሰብ፣ ለመደራደር፣ ስምምነት ለማድረግና ግንኙነትን ለመጠበቅ ይረዳል። የዲፕሎማቶች የሕግ ጥበቃና የኤምባሲዎች ልዩ መብቶችም ተዳብረዋል።</p>\n\n<h3>1.3.6 Expansion of the European system to the rest of the world</h3>\n<p>Before the nineteenth century, European politics had limited direct impact on many parts of Asia, Africa and other regions, which had their own political arrangements. The module identifies the Industrial Revolution as a major reason for change. From the late eighteenth century, machines powered first by steam and later electricity enabled large-scale production. European states sought overseas markets for mass-produced goods.</p>\n<p>By the late nineteenth century, European powers competed for colonies, especially in Africa. Colonial possessions became signs of great-power status. France expanded in West Africa and Indochina; Germany and Italy joined the colonial competition after unification. By 1914, most of the world was under European control or influence. The module lists China, Japan, Siam, Persia, Ethiopia and Nepal among exceptions that remained formally independent, though European influence was still strong in them.</p>\n<p>Colonized peoples did not enjoy sovereignty or self-determination. In the decades after the Second World War, decolonization allowed new states to become independent. They generally adopted the familiar European model of statehood: defined territory and borders, capital cities, armies, foreign ministries, flags and national anthems.</p>\n<p><strong>በአማርኛ:</strong> በ19ኛው መቶ ዘመን Industrial Revolution በአውሮፓ የማምረት አቅምን አሳደገ። በዚህ ምክንያት አውሮፓውያን ምርታቸውን ለመሸጥ አዳዲስ ገበያዎችንና ቅኝ ግዛቶችን ፈለጉ። በተለይ በአፍሪካ የቅኝ ግዛት ውድድር ተጠናከረ። ከSecond World War በኋላ የDecolonization ሂደት ብዙ ሀገራት ነፃ እንዲሆኑ አደረገ። አዲሶቹ ሀገራት ድንበር፣ ዋና ከተማ፣ ሠራዊት፣ የውጭ ጉዳይ ሚኒስቴር፣ ባንዲራና ብሔራዊ መዝሙር ያለውን የአውሮፓ የState ሞዴል በአብዛኛው ተከተሉ።</p>\n\n<h2>1.4 👥 ACTORS IN INTERNATIONAL RELATIONS</h2>\n<p><strong>Meaning of actor:</strong> An actor is an individual, group, organization or state that can take part in international affairs and influence events or decisions.</p>\n<h3>1.4.1 State actors</h3>\n<p>Traditionally, IR focused on relations among states. States have territory and borders, capitals, armies, foreign ministries, flags and national anthems. They claim sovereignty and make decisions such as declaring war, making peace and negotiating treaties. The module explains that states are often treated as if they were persons with interests and plans. In the traditional realist perspective, states are the primary actors and the international system is anarchical, while domestic politics is hierarchical.</p>\n<p><strong>በአማርኛ:</strong> State actors ማለት በዓለም አቀፍ ግንኙነት ውስጥ በቀጥታ የሚሳተፉ ሀገራት ናቸው። ሀገራት ጦርነት ሊያውጁ፣ ሰላም ሊያደርጉ፣ ውል ሊፈርሙና የውጭ ፖሊሲ ሊያወጡ ይችላሉ።</p>\n\n<h3>1.4.2 Non-state actors</h3>\n<p>Non-state actors are participants in international relations that are not sovereign states. The module discusses:</p>\n<ul>\n<li><strong>International governmental organizations (IGOs):</strong> Organizations formed by states, such as the United Nations.</li>\n<li><strong>Non-governmental organizations (NGOs):</strong> Organizations operating outside direct government structures, such as Amnesty International.</li>\n<li><strong>Multinational corporations (MNCs):</strong> Companies headquartered in one state but operating in several others.</li>\n<li><strong>Trans-governmental networks and markets:</strong> Cross-border relations that are not fully controlled by a state's central foreign policy; the module gives currency exchange rates shaped by money markets as an example.</li>\n<li><strong>Individuals and groups:</strong> Citizens, activists, social movements and other groups can communicate and influence debates across borders.</li>\n</ul>\n<p>Technology, commercial aviation, high-speed internet and social media have made cross-border interaction faster and easier. Social media can spread political ideas and campaigns at low cost, but can also create challenges for governments when harmful or dangerous agendas spread quickly.</p>\n<p><strong>Inter-national vs trans-national:</strong> “Inter-national” emphasizes relations between states; “trans-national” emphasizes interactions across or beyond state borders. The module notes that many modern issues are better understood with attention to both.</p>\n<p><strong>አማርኛ:</strong> Non-state actors ማለት ሉዓላዊ ሀገራት ባይሆኑም በዓለም አቀፍ ጉዳዮች ላይ ተፅዕኖ የሚያሳድሩ አካላት ናቸው። ለምሳሌ UN ያሉ የመንግሥታት ድርጅቶች፣ Amnesty International ያሉ NGOs፣ በብዙ ሀገራት የሚሠሩ ኩባንያዎች፣ ገበያዎች፣ አክቲቪስቶችና ማኅበራዊ እንቅስቃሴዎች ይገኙበታል። ኢንተርኔትና ማኅበራዊ ሚዲያ እነዚህ አካላት ድንበር አልፈው በፍጥነት እንዲገናኙ አድርገዋል።</p>\n<table border=\"1\" cellpadding=\"6\"><tr><th>State actors</th><th>Non-state actors</th></tr><tr><td>Sovereign states and their governments</td><td>IGOs, NGOs, MNCs, markets, individuals and groups</td></tr><tr><td>Can make treaties and claim sovereignty</td><td>Can influence international affairs without being sovereign states</td></tr></table>\n\n<h2>1.5 🔍 LEVELS OF ANALYSIS IN INTERNATIONAL RELATIONS</h2>\n<p>Levels of analysis are different viewpoints used to explain an international event. Being clear about the level helps researchers avoid mixing evidence from different levels without explanation. J. David Singer criticized scholars for moving between levels without being clear. Kenneth Waltz's 1959 work distinguished individual, state and international-system images; the module also treats the group level as important.</p>\n<h3>1.5.1 Individual level</h3>\n<p>Focuses on a person's behavior, motivation, beliefs, emotions, perceptions and decisions. Example: analyzing how a leader's beliefs and personal judgment influence a foreign-policy decision.</p>\n<p><strong>አማርኛ:</strong> Individual level ትንተና በአንድ ግለሰብ ላይ ያተኩራል፤ እምነቱ፣ ፍርሃቱ፣ ፍላጎቱ፣ አመለካከቱና ውሳኔው ክስተቱን እንዴት እንደሚነኩ ይመረምራል።</p>\n<h3>1.5.2 Group level</h3>\n<p>Focuses on groups and how they influence decisions and international issues. Examples include political parties, voters, lobbying groups, technocrats, bank boards, activist groups and social movements. For example, a lobbying group may influence a government's position on a trade agreement.</p>\n<p><strong>አማርኛ:</strong> Group level ትንተና በቡድኖች ላይ ያተኩራል። ፓርቲዎች፣ መራጮች፣ የጥቅም ቡድኖች፣ አክቲቪስቶችና ማኅበራዊ እንቅስቃሴዎች የመንግሥት ውሳኔን ወይም የዓለም ጉዳይን እንዴት እንደሚነኩ ይመለከታል።</p>\n<h3>1.5.3 State level</h3>\n<p>Focuses on the state as a political unit: its institutions, political system, economy, geography, history, internal stability, national security and foreign policy. It examines how governments decide, how states interact, cooperate or compete, and how diplomats and officials act. The module calls the discipline's continuing focus on states “state-centrism”.</p>\n<p><strong>አማርኛ:</strong> State level ትንተና በሀገር ላይ ያተኩራል። የመንግሥት አወቃቀር፣ ኢኮኖሚ፣ ጂኦግራፊ፣ ታሪክ፣ የውስጥ መረጋጋት፣ ደህንነትና የውጭ ፖሊሲ ይመረምራል።</p>\n<h3>1.5.4 System level</h3>\n<p>Focuses on the global system or wider context in which states cooperate, compete and confront each other. It considers the distribution of power, global economic conditions, international structures and issues beyond the control of a single state. The module identifies unipolarity, bipolarity and multipolarity as important patterns of power distribution. The system is often described as anarchic because there is no central world government.</p>\n<p><strong>አማርኛ:</strong> System level ትንተና ከአንድ ሀገር በላይ ያለውን አጠቃላይ የዓለም ሥርዓት ይመለከታል። የኃይል ክፍፍል፣ የዓለም ኢኮኖሚ፣ ዓለም አቀፍ መዋቅሮችና አንድ ሀገር ብቻውን መቆጣጠር የማይችላቸው ጉዳዮች ይመረመራሉ።</p>\n<table border=\"1\" cellpadding=\"6\"><tr><th>Level</th><th>Main question</th><th>Example focus</th></tr>\n<tr><td>Individual</td><td>Which person's beliefs or decisions matter?</td><td>A leader's decision</td></tr>\n<tr><td>Group</td><td>Which group influences the outcome?</td><td>Political party or lobby</td></tr>\n<tr><td>State</td><td>Which national conditions or policies matter?</td><td>Economy, institutions, foreign policy</td></tr>\n<tr><td>System</td><td>What global structure shapes the event?</td><td>Power distribution, global economy</td></tr></table>\n<p><strong>Example used in the module:</strong> Germany's decision in 2015 to open its borders to large numbers of refugees can be studied through the individual level (Angela Merkel's motivations and perceptions) and the system level (economic indicators, refugee flows and partners' attitudes). Other levels can also contribute, but each requires suitable evidence.</p>\n<p><strong>Exam trick:</strong> “Leader's personality” = individual; “lobbying group” = group; “national economy or government policy” = state; “global balance of power” = system.</p>\n\n<h2>1.6 ⚖️ THE STRUCTURE OF THE INTERNATIONAL SYSTEM</h2>\n<h3>1.6.1 Unipolar system</h3>\n<p>A unipolar system has one state with the greatest political, economic, cultural and military power and a strong ability to influence or control other states.</p>\n<p><strong>በአማርኛ:</strong> Unipolarity ማለት በዓለም ሥርዓት ውስጥ ከሌሎች በጣም የበለጠ ፖለቲካዊ፣ ኢኮኖሚያዊ፣ ባህላዊና ወታደራዊ ኃይል ያለው አንድ ዋና ሀገር ሲኖር ነው።</p>\n<h3>1.6.2 Bipolar system</h3>\n<p>A bipolar system has two dominant powers or superpowers. Less powerful states may join one side or the other through alliances and counter-alliances. The module associates the Cold War with bipolarity. It also notes the risk of zero-sum politics: one side's gain may be treated as the other side's loss.</p>\n<p><strong>በአማርኛ:</strong> Bipolarity ማለት ሁለት ዋና ዋና ልዕለ ኃያላን ሀገራት ያሉበት ሥርዓት ነው። ትንንሽ ሀገራት ከአንዱ ጎራ ጋር ወይም ከሌላው ጎራ ጋር ሊተባበሩ ይችላሉ። Cold War የBipolar system ታዋቂ ምሳሌ ነው።</p>\n<h3>1.6.3 Multipolar system</h3>\n<p>A multipolar system has several states with significant and relatively comparable power. The module describes it as the most common pattern through history and gives the period around the First World War as an example. Relations need not always be zero-sum; change can occur without one state necessarily gaining at another's expense.</p>\n<p><strong>በአማርኛ:</strong> Multipolarity ማለት ብዙ በኃይል ተመጣጣኝ ወይም ተቀራራቢ የሆኑ ሀገራት የሚወዳደሩበት ሥርዓት ነው። ሞጁሉ በFirst World War አካባቢ ያለውን ዓለም እንደ ምሳሌ ይጠቅሳል።</p>\n<table border=\"1\" cellpadding=\"6\"><tr><th>System</th><th>Number of major power centres</th><th>Module example</th></tr>\n<tr><td>Unipolar</td><td>One</td><td>One dominant power</td></tr>\n<tr><td>Bipolar</td><td>Two</td><td>Cold War</td></tr>\n<tr><td>Multipolar</td><td>Several</td><td>Period around World War I</td></tr></table>\n\n<h3>1.6.4 Power</h3>\n<p>The module calls power the “currency” of international politics. Power shapes the influence of actors and the structure of the international system. Hans Morgenthau argues that international politics, like all politics, is a struggle for power.</p>\n<p><strong>Relational definition by Robert Dahl:</strong> Power is A's ability to get B to do something B would not otherwise do.</p>\n<p>Power can also be discussed through material capabilities, such as economic and military resources. The module uses the Cold War balance between the United States and Soviet Union and the later change after the Soviet Union's collapse to illustrate changes in power relations.</p>\n<p><strong>አማርኛ:</strong> Power (ኃይል) በዓለም አቀፍ ፖለቲካ ውስጥ ዋና መለኪያ ነው። Robert Dahl እንደሚገልጸው ኃይል ማለት A የሚባል አካል B በራሱ ፈቃድ የማያደርገውን ነገር እንዲያደርግ የማስቻል ችሎታ ነው። የገንዘብ፣ የወታደርና የሌሎች አቅሞች መጠንም በኃይል ግንኙነት ውስጥ ይጠቅማሉ።</p>\n\n<h3>1.6.5 Anarchy</h3>\n<p>In international relations, anarchy means the absence of a central government or international sovereign above states. It does not mean that there are no rules, agreements or cooperation. It means that no single world authority has final control over all states. States may rely on their own resources or form alliances to balance power. The module notes that such balances can be unstable and that competition over territory can contribute to war.</p>\n<p><strong>አማርኛ:</strong> Anarchy በIR ውስጥ ከሀገራት በላይ የሚቆጣጠር አንድ የዓለም መንግሥት አለመኖሩ ነው። ሕግ፣ ስምምነትና ትብብር የሉም ማለት አይደለም። ግን ሁሉንም ሀገራት በአንድ ማዕከላዊ ሥልጣን የሚያስገድድ የዓለም መንግሥት የለም ማለት ነው።</p>\n\n<h3>1.6.6 Sovereignty</h3>\n<p>Sovereignty has two dimensions in the module:</p>\n<ul>\n<li><strong>Internal sovereignty:</strong> The state's ultimate authority within its own territory.</li>\n<li><strong>External sovereignty:</strong> The state's independent involvement in the international community and its ability to conduct foreign relations.</li>\n</ul>\n<p><strong>በአማርኛ:</strong> Sovereignty (ሉዓላዊነት) ሁለት ገጽታዎች አሉት። Internal sovereignty ማለት በራስ ግዛት ውስጥ የመጨረሻ የመግዛት ሥልጣን መኖር ነው። External sovereignty ማለት ከሌሎች ሀገራት ጋር በነፃነት ግንኙነት ማድረግና የውጭ ፖሊሲን በራስ መወሰን ነው።</p>\n\n<h2>1.7 🧠 THEORIES OF INTERNATIONAL RELATIONS</h2>\n<p><strong>What is a theory?</strong> A theory is a way of looking at and explaining events. The module compares theories to different lenses: different theories may look at the same world but highlight different causes, actors and consequences. The chapter introduces traditional theories, middle-ground approaches and critical theories.</p>\n<p><strong>በአማርኛ:</strong> Theory (ንድፈ ሐሳብ) ማለት ክስተቶችን ለመረዳትና ለማብራራት የምንጠቀምበት የአስተሳሰብ መንገድ ነው። ሞጁሉ ንድፈ ሐሳቦችን እንደ የተለያዩ መነጽሮች ያቀርባል፤ አንድን ዓለም ቢመለከቱም የተለያዩ ነገሮችን ያጎላሉ።</p>\n\n<h3>1.7.1 Idealism / Liberalism (አይዲያሊዝም / ሊበራሊዝም)</h3>\n<p>Liberalism was sometimes called a utopian theory. It generally views human beings as capable of good and argues that peace and harmony among nations are achievable and desirable. Immanuel Kant argued in the late eighteenth century that states sharing liberal values should have little reason to fight one another. He believed that citizens in liberal states are less likely to desire war than unelected rulers pursuing selfish interests.</p>\n<p><strong>Democratic Peace Theory:</strong> A theory developed from this line of thought which argues that democracies do not go to war with each other.</p>\n<p><strong>Woodrow Wilson and the League of Nations:</strong> In January 1918, US President Woodrow Wilson presented his Fourteen Points. The final point proposed a general association of nations, which became the League of Nations in 1920. It aimed to oversee relations among states and maintain international peace.</p>\n<p><strong>Liberal internationalism (1919–1930s):</strong> After World War I, liberal internationalists sought to prevent another devastating war. They supported democracy over aristocracy, free trade over autarky (economic self-sufficiency), and collective security over balance-of-power rivalry. They promoted democratic governance and institutionalized, law-governed cooperation.</p>\n<p><strong>Collective security:</strong> States cooperate to maintain peace and respond collectively to violations, rather than relying only on rival alliances. The League of Nations was intended to settle disputes through arbitration and protect international order. Its collapse following the outbreak of World War II in 1939 weakened confidence in liberal internationalism.</p>\n<p><strong>International law:</strong> The module describes it as customary and conventional rules governing relations among states. It provides a normative framework for international political discourse and can help regulate government conduct and individual behavior. It has two functions:</p>\n<ul>\n<li><strong>Operating system:</strong> Provides mechanisms and procedures for cross-border interaction.</li>\n<li><strong>Normative system:</strong> Shapes the values and goals pursued through those interactions.</li>\n</ul>\n<p>The module notes disagreement over the legal status of international law: some regard it as international morality rather than law; others regard it as law in the full sense; others say the answer depends on definition.</p>\n<p><strong>በአማርኛ:</strong> Liberalism ሰዎች በመሠረታቸው ጥሩ ሊሆኑ እንደሚችሉ፣ ትብብር እንደሚቻልና ሰላም ሊመጣ እንደሚችል የሚያምን አቀራረብ ነው። Kant የሊበራል እሴቶችን የሚጋሩ ሀገራት እርስ በርሳቸው ለመዋጋት ትንሽ ምክንያት እንዳላቸው አስተምሯል። Woodrow Wilson በ1918 Fourteen Points አቀረበ፤ የመጨረሻው ሐሳብ የሀገራት ማኅበር እንዲፈጠር ነበር፣ ይህም League of Nations ሆነ። Liberalism ዲሞክራሲን፣ ነፃ ንግድን፣ ዓለም አቀፍ ሕግንና Collective Security የሚባለውን የጋራ ደህንነት ይደግፋል።</p>\n\n<h3>1.7.2 Realism (ሪያሊዝም)</h3>\n<p>Realism rose as a response to the perceived failure of liberal/idealist hopes between the world wars. E. H. Carr's <em>The Twenty Years' Crisis</em> (1939) criticized utopian thinking and emphasized power and self-interest. Realists argue that international politics takes place in an anarchic system without an all-encompassing authority. Therefore, conflict is a continuing possibility and states focus on survival, security and power.</p>\n<p><strong>Important realist assumptions:</strong></p>\n<ul>\n<li>The state is the primary actor in traditional realism.</li>\n<li>The international system is anarchic because there is no world government above states.</li>\n<li>States pursue national interests, especially security, survival and power.</li>\n<li>Conflict is persistent; international law cannot always prevent states from pursuing their interests.</li>\n<li>Power and self-help are central to understanding international politics.</li>\n</ul>\n<p><strong>Historical thinkers:</strong> Realists refer to Thucydides, Machiavelli and Hobbes. Thucydides' account of the Peloponnesian War discusses power, conquest, alliances and bargaining. Hobbes described a “state of nature” as a war of all against all and proposed a social contract within the state to establish order.</p>\n<p><strong>Hans Morgenthau:</strong> His <em>Politics Among Nations</em> (1948) is a major realist work. He argued that international politics, like all politics, is a struggle for power and treated interest defined as power as a central concept.</p>\n<p><strong>Hedley Bull:</strong> Criticized reducing international relations only to measurable power or decision-making. His <em>The Anarchical Society</em> (1977) became associated with the English School, which considers rules and elements of society in relations among states.</p>\n<p><strong>Neorealism / Structural realism:</strong> Kenneth Waltz's <em>Man, the State and War</em> (1959) and <em>Theory of International Politics</em> (1979) focus on the structure of the international system and the distribution of capabilities, rather than only the motives of individual states. Waltz sees anarchy as a continuing constraint that makes the system threatening and conflictual.</p>\n<p><strong>በአማርኛ:</strong> Realism በዓለም አቀፍ ፖለቲካ ውስጥ ኃይልና የራስ ጥቅም ዋና ናቸው ይላል። ከሀገራት በላይ የሚገዛ የዓለም መንግሥት ስለሌለ ሀገራት ራሳቸውን መጠበቅ፣ ደህንነታቸውን ማስጠበቅና ኃይላቸውን ማሳደግ ይፈልጋሉ። ስለዚህ ግጭት ሊቀጥል ይችላል። Morgenthau ፖለቲካ የኃይል ትግል ነው ብሏል። Kenneth Waltz ደግሞ በተለይ የዓለም ሥርዓቱ መዋቅርና የኃይል ክፍፍል በሀገራት ባህሪ ላይ ያሳድራሉ ብሎ ያብራራል።</p>\n\n<h3>1.7.3 Structuralism / Marxism (ስትራክቸራሊዝም / ማርክሲዝም)</h3>\n<p>Marxism argues that capitalist society is divided into two opposing classes: the <strong>bourgeoisie</strong> (business-owning class) and the <strong>proletariat</strong> (working class). The bourgeoisie controls productive resources and wages, while workers depend on them for their livelihoods. Marx hoped for the end of class society and the overthrow of bourgeois domination by the proletariat.</p>\n<p>In IR, structuralist approaches focus on inequalities in the international system, especially between the rich North/First World and poor South/Third World. They examine dependency, exploitation and the international division of labour. They argue that economic structures can restrict states' freedom and produce unequal exchange, debt, poverty and instability. The module notes that this perspective sees global economic interdependence not only as cooperation but also as a possible source of inequality and exploitation.</p>\n<p><strong>Key scholars:</strong> Andre Gunder Frank and Samir Amin are associated with dependency theory; Immanuel Wallerstein developed world-systems analysis, examining the spread of capitalism from the sixteenth century onward.</p>\n<p><strong>በአማርኛ:</strong> Marxism የካፒታሊስት ማኅበረሰብ በሁለት ተቃራኒ ክፍሎች እንደሚከፈል ያብራራል። Bourgeoisie የንግድና የምርት ሀብት ባለቤቶች ናቸው፤ Proletariat ደግሞ በሥራ ኃይላቸው የሚተዳደሩ ሠራተኞች ናቸው። በIR ውስጥ Structuralism/Marxism በሀብታም ሰሜንና በድሃ ደቡብ መካከል ያለውን ኢ-እኩልነት፣ ጥገኝነትና ብዝበዛ ይመረምራል።</p>\n\n<h3>1.7.4 Constructivism (ኮንስትራክቲቪዝም)</h3>\n<p>Constructivism is often presented as a middle-ground approach between mainstream theories and critical theories. It emphasizes ideas, values, shared interests, norms and the interaction of people. Alexander Wendt argues that structures such as the state do not only constrain individuals; they also help construct their identities and interests.</p>\n<p><strong>Famous phrase:</strong> “Anarchy is what states make of it.” This means that anarchy does not have one unchangeable meaning. How states understand and respond to it depends partly on their interactions, shared ideas and accepted norms. These norms can change over time.</p>\n<p><strong>በአማርኛ:</strong> Constructivism ሐሳቦች፣ እሴቶች፣ የጋራ ፍላጎቶችና Norms (የተቀበሉ የባህሪ መመሪያዎች) በዓለም አቀፍ ግንኙነት ላይ ያላቸውን ተፅዕኖ ያጎላል። Alexander Wendt የታወቀው “Anarchy is what states make of it” የሚለው ሐረግ የAnarchy ትርጉም በሀገራት ግንኙነትና በሚቀበሏቸው ሐሳቦች ሊቀየር እንደሚችል ያሳያል።</p>\n\n<h3>1.7.5 Critical theories (ክሪቲካል ቲዎሪዎች)</h3>\n<p>Critical approaches are a wide range of theories that challenge assumptions of mainstream IR, especially liberalism and realism. They ask whose interests are served, whose voices are missing and which groups are marginalized. They seek to bring attention to people who have often been overlooked, including women and people from the Global South.</p>\n<p><strong>Marxist critical view:</strong> It questions the legitimacy of the state as the standard framework of international relations and argues that state structures can divide and alienate ordinary people. Some critical approaches seek emancipation from oppressive structures.</p>\n<p><strong>Post-colonialism:</strong> Focuses on inequalities between nations or regions and the continuing effects of colonialism. It argues that Western accounts have often misrepresented other regions. Edward Said's <em>Orientalism</em> (1978) criticized Western portrayals of the Middle East and Asia. Post-colonial scholars call for voices and perspectives from the Global South to be included.</p>\n<p><strong>Module example – United Nations and Iraq:</strong> The module contrasts perspectives on the 2003 US invasion of Iraq. Liberals value international institutions because they can reduce disorder. Constructivists emphasize that ignoring the UN violated an established norm and could have consequences. Marxist critical approaches argue that international bodies can serve capitalist and powerful-state interests. Post-colonialists question unequal representation and the influence of former colonial powers in the Security Council.</p>\n<p><strong>በአማርኛ:</strong> Critical theories በIR ውስጥ በተለመዱ ሐሳቦች ላይ ጥያቄ ያነሳሉ። “ማን ይጠቀማል? የማን ድምፅ አልተሰማም? ማን ተገለለ?” የሚሉ ጥያቄዎችን ይመረምራሉ። Post-colonialism የቅኝ ግዛት ተፅዕኖ እንዴት እንደቀጠለና የGlobal South ድምፅ ለምን እንደሚያስፈልግ ያጎላል። Edward Said በ1978 Orientalism የሚባለውን ትችት አቀረበ።</p>\n\n<h3>1.7.6 Compare the major theories</h3>\n<table border=\"1\" cellpadding=\"6\">\n<tr><th>Theory</th><th>Main focus</th><th>View of conflict/cooperation</th><th>Key names / clue</th></tr>\n<tr><td>Idealism / Liberalism</td><td>Human improvement, democracy, law, institutions, trade and cooperation</td><td>Peace and cooperation are possible</td><td>Kant, Woodrow Wilson, League of Nations</td></tr>\n<tr><td>Realism</td><td>State, national interest, security, survival and power</td><td>Conflict is persistent in an anarchic system</td><td>Carr, Morgenthau, Hobbes, Thucydides</td></tr>\n<tr><td>Neorealism</td><td>Structure of the international system and distribution of capabilities</td><td>System structure constrains states and creates insecurity</td><td>Kenneth Waltz</td></tr>\n<tr><td>Structuralism / Marxism</td><td>Capitalism, class, dependency, exploitation and North–South inequality</td><td>Interdependence can reproduce inequality</td><td>Marx, Lenin, Frank, Amin, Wallerstein</td></tr>\n<tr><td>Constructivism</td><td>Ideas, identities, values, norms and interactions</td><td>Meanings and behavior can change as norms change</td><td>Alexander Wendt</td></tr>\n<tr><td>Critical theories / Post-colonialism</td><td>Power hidden in dominant assumptions; marginalized voices; colonial legacies</td><td>Questions existing structures and unequal representation</td><td>Edward Said; Global South perspectives</td></tr>\n</table>\n<p><strong>🧠 Easy memory:</strong> Liberalism = cooperation; Realism = power and security; Marxism = inequality and exploitation; Constructivism = ideas and norms; Critical theories = question dominance and give voice to the marginalized.</p>\n\n<h2>📌 CHAPTER SUMMARY – QUICK REVISION</h2>\n<ol>\n<li><strong>Nationalism:</strong> Doctrine that places the nation at the centre of political organization.</li>\n<li><strong>Nation:</strong> A community linked by shared identity and historical/cultural bonds.</li>\n<li><strong>State:</strong> A political-territorial entity with governing institutions and sovereignty.</li>\n<li><strong>Nation-state:</strong> The joining of nation and state.</li>\n<li><strong>Self-determination:</strong> The right of a people to determine its political future.</li>\n<li><strong>IR:</strong> Study of interactions across borders among states and many other actors.</li>\n<li><strong>Westphalia 1648:</strong> Symbolizes sovereign states and the modern state system.</li>\n<li><strong>Actors:</strong> State actors and non-state actors.</li>\n<li><strong>Levels of analysis:</strong> Individual, group, state and system.</li>\n<li><strong>System structures:</strong> Unipolar, bipolar and multipolar.</li>\n<li><strong>Power:</strong> Ability to influence another actor; Dahl's A makes B do what B would not otherwise do.</li>\n<li><strong>Anarchy:</strong> No central world government above sovereign states.</li>\n<li><strong>Sovereignty:</strong> Internal authority and external independence.</li>\n<li><strong>Theories:</strong> Liberalism, realism, structuralism/Marxism, constructivism and critical theories.</li>\n</ol>\n\n<h2>⚠️ TEACHER'S TRICKS & COMMON CONFUSIONS</h2>\n<ul>\n<li><strong>Nation ≠ State:</strong> nation = people and identity; state = political territory and institutions.</li>\n<li><strong>Nationalism ≠ nation:</strong> nationalism = doctrine/idea; nation = community.</li>\n<li><strong>Anarchy in IR ≠ daily chaos:</strong> it means no central world sovereign.</li>\n<li><strong>Westphalia:</strong> remember 1648, not 1918.</li>\n<li><strong>Thirty Years' War:</strong> 1618–1648; do not confuse the war's start date with the treaty year.</li>\n<li><strong>Levels:</strong> a leader's personal belief is individual-level; a party or lobby is group-level; a state's economy is state-level; global power distribution is system-level.</li>\n<li><strong>Unipolar / bipolar / multipolar:</strong> one / two / several major power centres.</li>\n<li><strong>Internal / external sovereignty:</strong> authority inside the territory / independence in external relations.</li>\n<li><strong>Liberalism vs realism:</strong> liberalism emphasizes cooperation and institutions; realism emphasizes power, security and self-interest.</li>\n<li><strong>Structuralism vs constructivism:</strong> structuralism/Marxism focuses on economic structures and exploitation; constructivism focuses on ideas, identities and norms.</li>\n<li><strong>Critical theories:</strong> do not merely mean “criticizing”; they question dominant assumptions and examine marginalized voices and unequal power.</li>\n</ul>\n\n<h2>📝 SELF-CHECK QUESTIONS FROM THE MODULE – ANSWERS</h2>\n<ol>\n<li>Realists consider the <strong>state</strong> as the primary or unitary actor of international relations.</li>\n<li><strong>Anarchy</strong> is the absence of a central authority/government above states in international relations.</li>\n<li><strong>Intergovernmental organizations (IGOs)</strong> are international organizations composed of sovereign states.</li>\n<li>Afro-Asian states emerged through the process of <strong>decolonization</strong>.</li>\n<li>The state as the only and primary actor is most closely associated with traditional <strong>Realism</strong> (among the given options).</li>\n<li>In liberal accounts, a major problem of cooperation is <strong>defection</strong> (failure to keep cooperation commitments).</li>\n<li>The realist assumptions listed in the module include state primacy, anarchy as a problem for cooperation, and security/survival as core concerns; therefore the best answer is <strong>All</strong>.</li>\n<li>For neorealism/structural realism, the underlying cause identified among the options is <strong>Anarchy</strong>.</li>\n</ol>\n<p><strong>Note:</strong> The module's visible self-check text ends partway through question 8's options on the page extract; the answer above follows the question wording and the chapter's explanation of neorealism.</p>\n\n<h2>🇪🇹 አጠቃላይ የምዕራፉ ማጠቃለያ በአማርኛ</h2>\n<p>ይህ ምዕራፍ የዓለም አቀፍ ግንኙነትን መሠረታዊ ግንዛቤ ይሰጣል። መጀመሪያ Nationalism፣ Nation፣ State እና Nation-state ይለያሉ። ብሔርተኝነት የብሔርን ጥቅምና ማንነት የሚያጎላ የፖለቲካ ሐሳብ ነው፤ Nation የጋራ ማንነት ያላቸው ሰዎች ማኅበረሰብ ነው፤ State ደግሞ ድንበር፣ መንግሥታዊ ተቋማትና ሉዓላዊነት ያለው የፖለቲካ አካል ነው።</p>\n<p>IR ሀገራትን ብቻ ሳይሆን ሰዎችን፣ ቡድኖችን፣ ድርጅቶችንና ኩባንያዎችን የሚያካትት ድንበር ተሻጋሪ ግንኙነት ነው። የዘመናዊ የሀገራት ሥርዓት በWestphalia ስምምነት 1648 ጋር ይያያዛል። በዚያ ሀገራት ሉዓላዊ እንደሆኑና ከሁሉ በላይ የሚገዛ የዓለም መንግሥት እንደሌለ የሚያሳይ ሥርዓት ተጠናከረ።</p>\n<p>በIR ውስጥ State actors እና Non-state actors አሉ። ክስተቶችን በIndividual፣ Group፣ State እና System levels መተንተን ይቻላል። የዓለም ኃይል ክፍፍል Unipolar፣ Bipolar ወይም Multipolar ሊሆን ይችላል። Power ተፅዕኖ የማሳደር ችሎታ ነው፤ Anarchy ከሀገራት በላይ የሚገዛ ማዕከላዊ ሥልጣን አለመኖር ነው፤ Sovereignty ደግሞ በውስጥ ግዛት ላይ ሥልጣንና በውጭ ግንኙነት ነፃነት ማለት ነው።</p>\n<p>በመጨረሻ አምስት ዋና የIR አቀራረቦችን እንማራለን፤ Liberalism ትብብርና ሰላምን፣ Realism ኃይልና ደህንነትን፣ Structuralism/Marxism ኢ-እኩልነትና ብዝበዛን፣ Constructivism ሐሳብና Normsን፣ Critical theories ደግሞ የተገለሉ ድምፆችንና የሥልጣን ኢ-እኩልነትን ያጎላሉ።</p>\n"
+          }
+        },
+        {
+          "kind": "quiz",
+          "title": "🧠 Chapter One Exam Practice – 31 Questions",
+          "title_am": "የምዕራፍ አንድ የፈተና ልምምድ – 31 ጥያቄዎች",
+          "data": {
+            "items": [
+              {
+                "id": 1,
+                "q": "What is nationalism according to Heywood as presented in the module?",
+                "o": [
+                  "The doctrine that asserts the nation as the basic political unit",
+                  "A system of international trade",
+                  "A type of government court",
+                  "A military alliance"
+                ],
+                "a": 0,
+                "explain": "Nationalism places the nation at the centre of political organization.",
+                "q_am": "በሞጁሉ መሠረት Nationalism ምንድነው?",
+                "options_am": [
+                  "ብሔርን መሠረታዊ የፖለቲካ ክፍል የሚያደርግ ሐሳብ",
+                  "ዓለም አቀፍ ንግድ",
+                  "የፍርድ ቤት ሥርዓት",
+                  "ወታደራዊ ጥምረት"
+                ],
+                "explain_am": "ብሔርተኝነት ብሔርን በፖለቲካ ድርጅት መሠረታዊ ክፍል አድርጎ ያያል።"
+              },
+              {
+                "id": 2,
+                "q": "Which concept mainly refers to a community of people with a shared identity?",
+                "o": [
+                  "State",
+                  "Nation",
+                  "Anarchy",
+                  "Sovereignty"
+                ],
+                "a": 1,
+                "explain": "A nation is a community connected by a shared identity.",
+                "q_am": "የጋራ ማንነት ያላቸውን ሰዎች ማኅበረሰብ የሚገልጸው የትኛው ነው?",
+                "options_am": [
+                  "State",
+                  "Nation",
+                  "Anarchy",
+                  "Sovereignty"
+                ],
+                "explain_am": "Nation የጋራ ማንነት ያላቸው ሰዎች ማኅበረሰብ ነው።"
+              },
+              {
+                "id": 3,
+                "q": "Which is the best distinction between a nation and a state?",
+                "o": [
+                  "They always mean exactly the same thing",
+                  "A nation is people/identity; a state is a political-territorial entity",
+                  "A state is only a language",
+                  "A nation must always have an army"
+                ],
+                "a": 1,
+                "explain": "Nation concerns people and identity; state concerns political authority and territory.",
+                "q_am": "በNation እና State መካከል ትክክለኛው ልዩነት የትኛው ነው?",
+                "options_am": [
+                  "ሁልጊዜ ተመሳሳይ ናቸው",
+                  "Nation ሰዎችና ማንነት ነው፤ State የፖለቲካ ግዛትና ሥልጣን ነው",
+                  "State ቋንቋ ብቻ ነው",
+                  "Nation ሁልጊዜ ሠራዊት ሊኖረው ይገባል"
+                ],
+                "explain_am": "Nation ሰዎችንና ማንነትን፤ State ደግሞ የፖለቲካ ግዛትንና ሥልጣንን ይገልጻል።"
+              },
+              {
+                "id": 4,
+                "q": "Self-determination means:",
+                "o": [
+                  "The right of a people to determine its own political future",
+                  "The right to control all other states",
+                  "The end of all international law",
+                  "The creation of a global army"
+                ],
+                "a": 0,
+                "explain": "Self-determination is the right of a people to determine its own fate.",
+                "q_am": "Self-determination ማለት ምንድነው?",
+                "options_am": [
+                  "ሕዝብ የራሱን የፖለቲካ ዕጣ ፈንታ የመወሰን መብት",
+                  "ሌሎችን ሀገራት መግዛት",
+                  "ዓለም አቀፍ ሕግን ማጥፋት",
+                  "የዓለም ሠራዊት መፍጠር"
+                ],
+                "explain_am": "Self-determination ማለት ሕዝብ የራሱን የፖለቲካ ዕጣ ፈንታ የመወሰን መብት ነው።"
+              },
+              {
+                "id": 5,
+                "q": "Which year is associated with the Treaty of Westphalia?",
+                "o": [
+                  "1776",
+                  "1789",
+                  "1648",
+                  "1919"
+                ],
+                "a": 2,
+                "explain": "The Treaty of Westphalia ended the Thirty Years' War in 1648.",
+                "q_am": "Treaty of Westphalia ከየትኛው ዓመት ጋር ይያያዛል?",
+                "options_am": [
+                  "1776",
+                  "1789",
+                  "1648",
+                  "1919"
+                ],
+                "explain_am": "የWestphalia ስምምነት በ1648 የThirty Years' Warን አበቃ።"
+              },
+              {
+                "id": 6,
+                "q": "The Thirty Years' War lasted from:",
+                "o": [
+                  "1618–1648",
+                  "1648–1776",
+                  "1789–1815",
+                  "1914–1918"
+                ],
+                "a": 0,
+                "explain": "The war lasted thirty years, from 1618 to 1648.",
+                "q_am": "Thirty Years' War ከየትኛው ዓመት እስከ የትኛው ዓመት ቆየ?",
+                "options_am": [
+                  "1618–1648",
+                  "1648–1776",
+                  "1789–1815",
+                  "1914–1918"
+                ],
+                "explain_am": "ጦርነቱ ከ1618 እስከ 1648 ቆይቷል።"
+              },
+              {
+                "id": 7,
+                "q": "Which institution was the spiritual authority centred in Rome in medieval Europe?",
+                "o": [
+                  "Holy Roman Empire",
+                  "Catholic Church",
+                  "League of Nations",
+                  "United Nations"
+                ],
+                "a": 1,
+                "explain": "The Catholic Church was the spiritual authority centred in Rome.",
+                "q_am": "በመካከለኛው ዘመን ሮም ላይ የተመሠረተው መንፈሳዊ ተቋም የትኛው ነበር?",
+                "options_am": [
+                  "Holy Roman Empire",
+                  "Catholic Church",
+                  "League of Nations",
+                  "United Nations"
+                ],
+                "explain_am": "የካቶሊክ ቤተክርስቲያን በሮም የተመሠረተ መንፈሳዊ ሥልጣን ነበራት።"
+              },
+              {
+                "id": 8,
+                "q": "Which event helped spread the European model of statehood through overseas economic expansion?",
+                "o": [
+                  "Industrial Revolution",
+                  "French Revolution only",
+                  "Cold War",
+                  "Reformation only"
+                ],
+                "a": 0,
+                "explain": "The Industrial Revolution increased production and the search for overseas markets and colonies.",
+                "q_am": "የአውሮፓን የState ሞዴል በዓለም ላይ እንዲስፋፋ ያገዘው ክስተት የትኛው ነው?",
+                "options_am": [
+                  "Industrial Revolution",
+                  "French Revolution ብቻ",
+                  "Cold War",
+                  "Reformation ብቻ"
+                ],
+                "explain_am": "Industrial Revolution ምርትን አሳድጎ አዳዲስ ገበያዎችና ቅኝ ግዛቶች ፍለጋን አበረታታ።"
+              },
+              {
+                "id": 9,
+                "q": "The first university chair of International Relations was established in:",
+                "o": [
+                  "1648",
+                  "1783",
+                  "1919",
+                  "1945"
+                ],
+                "a": 2,
+                "explain": "The module identifies the University of Wales in 1919.",
+                "q_am": "የመጀመሪያው የIR የዩኒቨርሲቲ የሥራ መደብ መቼ ተቋቋመ?",
+                "options_am": [
+                  "1648",
+                  "1783",
+                  "1919",
+                  "1945"
+                ],
+                "explain_am": "በሞጁሉ መሠረት በ1919 በUniversity of Wales ተቋቋመ።"
+              },
+              {
+                "id": 10,
+                "q": "In IR, anarchy means:",
+                "o": [
+                  "Everywhere is in constant chaos",
+                  "No central world authority above sovereign states",
+                  "There are no agreements",
+                  "All states are equal in military power"
+                ],
+                "a": 1,
+                "explain": "Anarchy means the absence of a central authority above states, not constant chaos.",
+                "q_am": "በIR ውስጥ Anarchy ማለት ምንድነው?",
+                "options_am": [
+                  "ሁሉም ቦታ ሁልጊዜ ትርምስ ነው",
+                  "ከሉዓላዊ ሀገራት በላይ ማዕከላዊ የዓለም ሥልጣን የለም",
+                  "ስምምነት የለም",
+                  "ሁሉም ሀገራት በወታደራዊ ኃይል እኩል ናቸው"
+                ],
+                "explain_am": "Anarchy ማለት ከሀገራት በላይ ማዕከላዊ የዓለም መንግሥት አለመኖር ነው።"
+              },
+              {
+                "id": 11,
+                "q": "Which of the following is a non-state actor?",
+                "o": [
+                  "Ethiopia as a sovereign state",
+                  "A multinational corporation",
+                  "A national government",
+                  "A sovereign state"
+                ],
+                "a": 1,
+                "explain": "A multinational corporation can operate across borders but is not a sovereign state.",
+                "q_am": "ከሚከተሉት ውስጥ Non-state actor የትኛው ነው?",
+                "options_am": [
+                  "ኢትዮጵያ እንደ ሉዓላዊ ሀገር",
+                  "ብዙ ሀገራት ውስጥ የሚሠራ ኩባንያ",
+                  "ብሔራዊ መንግሥት",
+                  "ሉዓላዊ ሀገር"
+                ],
+                "explain_am": "Multinational corporation ድንበር አልፎ ይሠራል ነገር ግን ሉዓላዊ ሀገር አይደለም።"
+              },
+              {
+                "id": 12,
+                "q": "Which level of analysis focuses on a leader's beliefs and decisions?",
+                "o": [
+                  "System",
+                  "State",
+                  "Group",
+                  "Individual"
+                ],
+                "a": 3,
+                "explain": "Personal beliefs and decisions belong to the individual level.",
+                "q_am": "የመሪ እምነትና ውሳኔ የትኛው የትንተና ደረጃ ነው?",
+                "options_am": [
+                  "System",
+                  "State",
+                  "Group",
+                  "Individual"
+                ],
+                "explain_am": "የአንድ ግለሰብ እምነትና ውሳኔ Individual level ነው።"
+              },
+              {
+                "id": 13,
+                "q": "A lobbying group influencing government policy is mainly studied at which level?",
+                "o": [
+                  "Individual",
+                  "Group",
+                  "System",
+                  "World level only"
+                ],
+                "a": 1,
+                "explain": "Lobbying groups are groups of individuals, so this is group-level analysis.",
+                "q_am": "የጥቅም ቡድን የመንግሥት ፖሊሲን ሲነካ በየትኛው ደረጃ ይተነተናል?",
+                "options_am": [
+                  "Individual",
+                  "Group",
+                  "System",
+                  "World level only"
+                ],
+                "explain_am": "Lobbying group ቡድን ስለሆነ Group level ነው።"
+              },
+              {
+                "id": 14,
+                "q": "A country's domestic economy and foreign policy are most directly examined at which level?",
+                "o": [
+                  "State",
+                  "Individual",
+                  "Group",
+                  "System"
+                ],
+                "a": 0,
+                "explain": "The state level examines national institutions, economy and foreign policy.",
+                "q_am": "የአንድ ሀገር የውስጥ ኢኮኖሚና የውጭ ፖሊሲ በየትኛው ደረጃ ይመረመራሉ?",
+                "options_am": [
+                  "State",
+                  "Individual",
+                  "Group",
+                  "System"
+                ],
+                "explain_am": "የሀገር ኢኮኖሚና የውጭ ፖሊሲ State level ውስጥ ይገኛሉ።"
+              },
+              {
+                "id": 15,
+                "q": "Global distribution of power is mainly examined at which level?",
+                "o": [
+                  "Individual",
+                  "Group",
+                  "System",
+                  "Local"
+                ],
+                "a": 2,
+                "explain": "System-level analysis examines the wider global structure and distribution of power.",
+                "q_am": "የዓለም ኃይል ክፍፍል በየትኛው ደረጃ ይመረመራል?",
+                "options_am": [
+                  "Individual",
+                  "Group",
+                  "System",
+                  "Local"
+                ],
+                "explain_am": "የዓለም ኃይል ክፍፍል System level ውስጥ ይመረመራል።"
+              },
+              {
+                "id": 16,
+                "q": "A unipolar system has:",
+                "o": [
+                  "One major power centre",
+                  "Two major power centres",
+                  "Several equal power centres",
+                  "No states"
+                ],
+                "a": 0,
+                "explain": "Uni = one; a unipolar system has one dominant power centre.",
+                "q_am": "Unipolar system ምን ዓይነት ነው?",
+                "options_am": [
+                  "አንድ ዋና የኃይል ማዕከል",
+                  "ሁለት ዋና የኃይል ማዕከላት",
+                  "ብዙ እኩል የኃይል ማዕከላት",
+                  "ሀገራት የሉትም"
+                ],
+                "explain_am": "Uni አንድ ማለት ነው፤ Unipolar አንድ ዋና የኃይል ማዕከል አለው።"
+              },
+              {
+                "id": 17,
+                "q": "The Cold War is the module's example of:",
+                "o": [
+                  "Unipolarity",
+                  "Bipolarity",
+                  "Multipolarity",
+                  "No polarity"
+                ],
+                "a": 1,
+                "explain": "The Cold War involved two dominant superpowers.",
+                "q_am": "Cold War የየትኛው ሥርዓት ምሳሌ ነው?",
+                "options_am": [
+                  "Unipolarity",
+                  "Bipolarity",
+                  "Multipolarity",
+                  "No polarity"
+                ],
+                "explain_am": "Cold War ሁለት ዋና ልዕለ ኃያላን ስለነበሩት Bipolarity ምሳሌ ነው።"
+              },
+              {
+                "id": 18,
+                "q": "A multipolar system has:",
+                "o": [
+                  "One dominant state",
+                  "Two superpowers only",
+                  "Several important power centres",
+                  "No international actors"
+                ],
+                "a": 2,
+                "explain": "Multi = several; multiple states have significant power.",
+                "q_am": "Multipolar system ምን ይዟል?",
+                "options_am": [
+                  "አንድ የበላይ ሀገር",
+                  "ሁለት ልዕለ ኃያላን ብቻ",
+                  "ብዙ አስፈላጊ የኃይል ማዕከላት",
+                  "ዓለም አቀፍ ተዋናዮች የሉም"
+                ],
+                "explain_am": "Multi ብዙ ማለት ነው፤ ብዙ ኃያላን ሀገራት ይኖራሉ።"
+              },
+              {
+                "id": 19,
+                "q": "Robert Dahl defines power as:",
+                "o": [
+                  "The ability of A to get B to do what B would not otherwise do",
+                  "Having the largest population only",
+                  "Having a flag",
+                  "Being a member of the UN"
+                ],
+                "a": 0,
+                "explain": "This is Dahl's relational definition of power.",
+                "q_am": "Robert Dahl ኃይልን እንዴት ይገልጻል?",
+                "options_am": [
+                  "A የሚባል አካል B በራሱ የማያደርገውን እንዲያደርግ የማስቻል ችሎታ",
+                  "ብዙ ሕዝብ መኖር ብቻ",
+                  "ባንዲራ መኖር",
+                  "የUN አባል መሆን"
+                ],
+                "explain_am": "ይህ የRobert Dahl የPower ግንኙነታዊ ትርጉም ነው።"
+              },
+              {
+                "id": 20,
+                "q": "Internal sovereignty refers to:",
+                "o": [
+                  "A state's ultimate authority within its territory",
+                  "A state's membership in a sports federation",
+                  "A state's foreign trade only",
+                  "The absence of borders"
+                ],
+                "a": 0,
+                "explain": "Internal sovereignty is authority inside the state's territory.",
+                "q_am": "Internal sovereignty ምንን ይገልጻል?",
+                "options_am": [
+                  "በሀገር ግዛት ውስጥ ያለ የመጨረሻ ሥልጣን",
+                  "በስፖርት ፌዴሬሽን አባልነት",
+                  "የውጭ ንግድ ብቻ",
+                  "ድንበር አለመኖር"
+                ],
+                "explain_am": "Internal sovereignty በሀገር ውስጥ የመጨረሻ የመግዛት ሥልጣን ነው።"
+              },
+              {
+                "id": 21,
+                "q": "Which theory emphasizes peace, institutions, democracy and cooperation?",
+                "o": [
+                  "Realism",
+                  "Liberalism",
+                  "Structuralism",
+                  "Post-colonialism"
+                ],
+                "a": 1,
+                "explain": "Liberalism sees cooperation and peaceful progress as possible.",
+                "q_am": "ሰላምን፣ ተቋማትን፣ ዲሞክራሲንና ትብብርን የሚያጎላው የትኛው ነው?",
+                "options_am": [
+                  "Realism",
+                  "Liberalism",
+                  "Structuralism",
+                  "Post-colonialism"
+                ],
+                "explain_am": "Liberalism ትብብርና ሰላም ሊቻሉ እንደሚችሉ ያምናል።"
+              },
+              {
+                "id": 22,
+                "q": "Which theory places power, security and survival at the centre?",
+                "o": [
+                  "Liberalism",
+                  "Constructivism",
+                  "Realism",
+                  "Critical theory"
+                ],
+                "a": 2,
+                "explain": "Realism emphasizes power, security, survival and self-interest.",
+                "q_am": "ኃይልን፣ ደህንነትንና መኖርን መሠረት የሚያደርገው የትኛው ነው?",
+                "options_am": [
+                  "Liberalism",
+                  "Constructivism",
+                  "Realism",
+                  "Critical theory"
+                ],
+                "explain_am": "Realism ኃይል፣ ደህንነትና የራስ ጥቅምን ያጎላል።"
+              },
+              {
+                "id": 23,
+                "q": "Who wrote Politics Among Nations (1948), a major realist work?",
+                "o": [
+                  "Immanuel Kant",
+                  "Hans Morgenthau",
+                  "Alexander Wendt",
+                  "Edward Said"
+                ],
+                "a": 1,
+                "explain": "Hans Morgenthau is associated with Politics Among Nations.",
+                "q_am": "Politics Among Nations (1948) የጻፈው ማን ነው?",
+                "options_am": [
+                  "Immanuel Kant",
+                  "Hans Morgenthau",
+                  "Alexander Wendt",
+                  "Edward Said"
+                ],
+                "explain_am": "Hans Morgenthau የRealism ዋና ምሁር ነው።"
+              },
+              {
+                "id": 24,
+                "q": "Neorealism is strongly associated with:",
+                "o": [
+                  "Kenneth Waltz",
+                  "Woodrow Wilson",
+                  "Samir Amin",
+                  "Edward Said"
+                ],
+                "a": 0,
+                "explain": "Kenneth Waltz focused on the structure of the international system.",
+                "q_am": "Neorealism ከማን ጋር በጣም ይያያዛል?",
+                "options_am": [
+                  "Kenneth Waltz",
+                  "Woodrow Wilson",
+                  "Samir Amin",
+                  "Edward Said"
+                ],
+                "explain_am": "Kenneth Waltz የዓለም ሥርዓት መዋቅርን አጎላ።"
+              },
+              {
+                "id": 25,
+                "q": "Structuralism/Marxism mainly examines:",
+                "o": [
+                  "Shared norms only",
+                  "Dependency, exploitation and global inequality",
+                  "Only leaders' personalities",
+                  "Diplomatic immunity"
+                ],
+                "a": 1,
+                "explain": "Structuralism/Marxism focuses on dependency, exploitation and unequal global economic structures.",
+                "q_am": "Structuralism/Marxism በዋናነት ምንን ይመረምራል?",
+                "options_am": [
+                  "የጋራ Norms ብቻ",
+                  "ጥገኝነት፣ ብዝበዛና ዓለም አቀፍ ኢ-እኩልነት",
+                  "የመሪዎች ባህሪ ብቻ",
+                  "የዲፕሎማት መብት"
+                ],
+                "explain_am": "Structuralism/Marxism ጥገኝነትን፣ ብዝበዛንና ኢ-እኩልነትን ይመረምራል።"
+              },
+              {
+                "id": 26,
+                "q": "The bourgeoisie refers to:",
+                "o": [
+                  "The working class",
+                  "The business-owning class",
+                  "All diplomats",
+                  "The peasantry only"
+                ],
+                "a": 1,
+                "explain": "Bourgeoisie refers to the business-owning class in Marxist terminology.",
+                "q_am": "Bourgeoisie ማለት ማን ነው?",
+                "options_am": [
+                  "የሠራተኛ ክፍል",
+                  "የንግድና የምርት ሀብት ባለቤት ክፍል",
+                  "ሁሉም ዲፕሎማቶች",
+                  "ገበሬዎች ብቻ"
+                ],
+                "explain_am": "Bourgeoisie በMarxism የንግድ/የምርት ሀብት ባለቤቶች ናቸው።"
+              },
+              {
+                "id": 27,
+                "q": "Constructivism emphasizes:",
+                "o": [
+                  "Only military resources",
+                  "Ideas, identities, values and norms",
+                  "Only colonial borders",
+                  "Only trade tariffs"
+                ],
+                "a": 1,
+                "explain": "Constructivism studies how ideas and norms shape international relations.",
+                "q_am": "Constructivism ምንን ያጎላል?",
+                "options_am": [
+                  "ወታደራዊ ሀብት ብቻ",
+                  "ሐሳቦች፣ ማንነቶች፣ እሴቶችና Norms",
+                  "የቅኝ ግዛት ድንበሮች ብቻ",
+                  "የንግድ ታሪፍ ብቻ"
+                ],
+                "explain_am": "Constructivism ሐሳቦችና Norms የIR ባህሪን እንዴት እንደሚቀርጹ ያጠናል።"
+              },
+              {
+                "id": 28,
+                "q": "Who is associated with the phrase 'Anarchy is what states make of it'?",
+                "o": [
+                  "Alexander Wendt",
+                  "Hans Morgenthau",
+                  "Thomas Hobbes",
+                  "Woodrow Wilson"
+                ],
+                "a": 0,
+                "explain": "Alexander Wendt is a prominent constructivist.",
+                "q_am": "“Anarchy is what states make of it” ከማን ጋር ይያያዛል?",
+                "options_am": [
+                  "Alexander Wendt",
+                  "Hans Morgenthau",
+                  "Thomas Hobbes",
+                  "Woodrow Wilson"
+                ],
+                "explain_am": "Alexander Wendt የConstructivism ዋና ምሁር ነው።"
+              },
+              {
+                "id": 29,
+                "q": "Critical theories mainly:",
+                "o": [
+                  "Accept all mainstream assumptions",
+                  "Question dominant assumptions and highlight marginalized voices",
+                  "Focus only on military power",
+                  "Reject all study of history"
+                ],
+                "a": 1,
+                "explain": "Critical approaches question dominant IR assumptions and give attention to marginalized people.",
+                "q_am": "Critical theories በዋናነት ምን ያደርጋሉ?",
+                "options_am": [
+                  "ሁሉንም የተለመዱ ሐሳቦች ያለ ጥያቄ ይቀበላሉ",
+                  "የበላይ ሐሳቦችን ይጠይቃሉና የተገለሉ ድምፆችን ያጎላሉ",
+                  "ወታደራዊ ኃይል ብቻ ያጠናሉ",
+                  "ታሪክን ሁሉ ይክዳሉ"
+                ],
+                "explain_am": "Critical theories የተለመዱ የበላይ ሐሳቦችን ይመረምራሉ፤ የተገለሉ ሰዎችን ድምፅ ያካትታሉ።"
+              },
+              {
+                "id": 30,
+                "q": "Edward Said is associated with which work/critique?",
+                "o": [
+                  "The Twenty Years' Crisis",
+                  "Orientalism",
+                  "Politics Among Nations",
+                  "The Anarchical Society"
+                ],
+                "a": 1,
+                "explain": "Edward Said developed the prominent Orientalist critique in 1978.",
+                "q_am": "Edward Said ከየትኛው ሥራ/ትችት ጋር ይያያዛል?",
+                "options_am": [
+                  "The Twenty Years' Crisis",
+                  "Orientalism",
+                  "Politics Among Nations",
+                  "The Anarchical Society"
+                ],
+                "explain_am": "Edward Said በ1978 Orientalism የሚባለውን ትችት አቀረበ።"
+              },
+              {
+                "id": 31,
+                "q": "Which pair is correctly matched?",
+                "o": [
+                  "Liberalism – exploitation and class inequality",
+                  "Realism – power and security",
+                  "Constructivism – only military capability",
+                  "Marxism – democratic peace theory"
+                ],
+                "a": 1,
+                "explain": "Realism is associated with power, security and survival.",
+                "q_am": "ትክክለኛ ጥምረት የትኛው ነው?",
+                "options_am": [
+                  "Liberalism – ብዝበዛና የክፍል ኢ-እኩልነት",
+                  "Realism – ኃይልና ደህንነት",
+                  "Constructivism – ወታደራዊ አቅም ብቻ",
+                  "Marxism – Democratic Peace Theory"
+                ],
+                "explain_am": "Realism ከኃይል፣ ደህንነትና መኖር ጋር ይያያዛል።"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
 }
