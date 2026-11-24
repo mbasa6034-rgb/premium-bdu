@@ -5,7 +5,7 @@ var GR={theta:'θ',alpha:'α',beta:'β',gamma:'γ',delta:'δ',lambda:'λ',mu:'μ
 function clean(s){return String(s==null?'':s).replace(/\\\(|\\\)|\\\[|\\\]|\$\$?/g,'').replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g,'($1)/($2)').replace(/\\sqrt\{([^{}]*)\}/g,'√($1)').replace(/\\text\{([^{}]*)\}/g,'$1').replace(/\\([a-zA-Z]+)/g,function(m,g){return GR[g]||m}).replace(/\^2\b/g,'²').replace(/\^3\b/g,'³').replace(/\\[,;!]/g,' ').replace(/[{}]/g,'')}
 function fmt(s){return esc(clean(s)).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/^#+\s*(.+)$/gm,'<b>$1</b>')}
 function show(el,text){el.innerHTML='<div class="cd nt" style="font-family:Georgia,\'Noto Sans Ethiopic\',serif;white-space:pre-wrap;line-height:1.9;font-size:16px">'+fmt(text)+'</div>'}
-function canAI(){return !!((W.SB&&W.SB.admin)||(S.prof&&S.prof.is_premium)||Object.keys(S.own||{}).length)}
+function canAI(){return !!(W.SB&&W.SB.admin)}
 function noPremium(){B.toast(L('ai_premium','AI is for premium users. Unlock a subject to use it.'))}
 B.aiShow=show;B.aiClean=clean;B.canAI=canAI;B.aiNoPremium=noPremium;
 B.aiBar=function(ctx){return'<div class="row" style="margin:8px 0"><button class="bt gh sm" data-a="ask" data-ctx="'+esc(ctx)+'">'+ic('star',18)+esc(L('ask_ai','Ask AI'))+'</button></div>'};
