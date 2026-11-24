@@ -48,7 +48,13 @@
                   "የፍርድ ቤት ሥርዓት",
                   "ወታደራዊ ጥምረት"
                 ],
-                "explain_am": "ብሔርተኝነት ብሔርን በፖለቲካ ድርጅት መሠረታዊ ክፍል አድርጎ ያያል።"
+                "explain_am": "ብሔርተኝነት ብሔርን በፖለቲካ ድርጅት መሠረታዊ ክፍል አድርጎ ያያል።",
+                "options": [
+                  "The doctrine that asserts the nation as the basic political unit",
+                  "A system of international trade",
+                  "A type of government court",
+                  "A military alliance"
+                ]
               },
               {
                 "id": 2,
@@ -68,7 +74,13 @@
                   "Anarchy",
                   "Sovereignty"
                 ],
-                "explain_am": "Nation የጋራ ማንነት ያላቸው ሰዎች ማኅበረሰብ ነው።"
+                "explain_am": "Nation የጋራ ማንነት ያላቸው ሰዎች ማኅበረሰብ ነው።",
+                "options": [
+                  "State",
+                  "Nation",
+                  "Anarchy",
+                  "Sovereignty"
+                ]
               },
               {
                 "id": 3,
@@ -88,7 +100,13 @@
                   "State ቋንቋ ብቻ ነው",
                   "Nation ሁልጊዜ ሠራዊት ሊኖረው ይገባል"
                 ],
-                "explain_am": "Nation ሰዎችንና ማንነትን፤ State ደግሞ የፖለቲካ ግዛትንና ሥልጣንን ይገልጻል።"
+                "explain_am": "Nation ሰዎችንና ማንነትን፤ State ደግሞ የፖለቲካ ግዛትንና ሥልጣንን ይገልጻል።",
+                "options": [
+                  "They always mean exactly the same thing",
+                  "A nation is people/identity; a state is a political-territorial entity",
+                  "A state is only a language",
+                  "A nation must always have an army"
+                ]
               },
               {
                 "id": 4,
@@ -108,7 +126,13 @@
                   "ዓለም አቀፍ ሕግን ማጥፋት",
                   "የዓለም ሠራዊት መፍጠር"
                 ],
-                "explain_am": "Self-determination ማለት ሕዝብ የራሱን የፖለቲካ ዕጣ ፈንታ የመወሰን መብት ነው።"
+                "explain_am": "Self-determination ማለት ሕዝብ የራሱን የፖለቲካ ዕጣ ፈንታ የመወሰን መብት ነው።",
+                "options": [
+                  "The right of a people to determine its own political future",
+                  "The right to control all other states",
+                  "The end of all international law",
+                  "The creation of a global army"
+                ]
               },
               {
                 "id": 5,
@@ -128,7 +152,13 @@
                   "1648",
                   "1919"
                 ],
-                "explain_am": "የWestphalia ስምምነት በ1648 የThirty Years' Warን አበቃ።"
+                "explain_am": "የWestphalia ስምምነት በ1648 የThirty Years' Warን አበቃ።",
+                "options": [
+                  "1776",
+                  "1789",
+                  "1648",
+                  "1919"
+                ]
               },
               {
                 "id": 6,
@@ -148,7 +178,13 @@
                   "1789–1815",
                   "1914–1918"
                 ],
-                "explain_am": "ጦርነቱ ከ1618 እስከ 1648 ቆይቷል።"
+                "explain_am": "ጦርነቱ ከ1618 እስከ 1648 ቆይቷል።",
+                "options": [
+                  "1618–1648",
+                  "1648–1776",
+                  "1789–1815",
+                  "1914–1918"
+                ]
               },
               {
                 "id": 7,
@@ -168,7 +204,13 @@
                   "League of Nations",
                   "United Nations"
                 ],
-                "explain_am": "የካቶሊክ ቤተክርስቲያን በሮም የተመሠረተ መንፈሳዊ ሥልጣን ነበራት።"
+                "explain_am": "የካቶሊክ ቤተክርስቲያን በሮም የተመሠረተ መንፈሳዊ ሥልጣን ነበራት።",
+                "options": [
+                  "Holy Roman Empire",
+                  "Catholic Church",
+                  "League of Nations",
+                  "United Nations"
+                ]
               },
               {
                 "id": 8,
@@ -188,7 +230,13 @@
                   "Cold War",
                   "Reformation ብቻ"
                 ],
-                "explain_am": "Industrial Revolution ምርትን አሳድጎ አዳዲስ ገበያዎችና ቅኝ ግዛቶች ፍለጋን አበረታታ።"
+                "explain_am": "Industrial Revolution ምርትን አሳድጎ አዳዲስ ገበያዎችና ቅኝ ግዛቶች ፍለጋን አበረታታ።",
+                "options": [
+                  "Industrial Revolution",
+                  "French Revolution only",
+                  "Cold War",
+                  "Reformation only"
+                ]
               },
               {
                 "id": 9,
@@ -208,7 +256,13 @@
                   "1919",
                   "1945"
                 ],
-                "explain_am": "በሞጁሉ መሠረት በ1919 በUniversity of Wales ተቋቋመ።"
+                "explain_am": "በሞጁሉ መሠረት በ1919 በUniversity of Wales ተቋቋመ።",
+                "options": [
+                  "1648",
+                  "1783",
+                  "1919",
+                  "1945"
+                ]
               },
               {
                 "id": 10,
@@ -228,7 +282,13 @@
                   "ስምምነት የለም",
                   "ሁሉም ሀገራት በወታደራዊ ኃይል እኩል ናቸው"
                 ],
-                "explain_am": "Anarchy ማለት ከሀገራት በላይ ማዕከላዊ የዓለም መንግሥት አለመኖር ነው።"
+                "explain_am": "Anarchy ማለት ከሀገራት በላይ ማዕከላዊ የዓለም መንግሥት አለመኖር ነው።",
+                "options": [
+                  "Everywhere is in constant chaos",
+                  "No central world authority above sovereign states",
+                  "There are no agreements",
+                  "All states are equal in military power"
+                ]
               },
               {
                 "id": 11,
@@ -248,7 +308,13 @@
                   "ብሔራዊ መንግሥት",
                   "ሉዓላዊ ሀገር"
                 ],
-                "explain_am": "Multinational corporation ድንበር አልፎ ይሠራል ነገር ግን ሉዓላዊ ሀገር አይደለም።"
+                "explain_am": "Multinational corporation ድንበር አልፎ ይሠራል ነገር ግን ሉዓላዊ ሀገር አይደለም።",
+                "options": [
+                  "Ethiopia as a sovereign state",
+                  "A multinational corporation",
+                  "A national government",
+                  "A sovereign state"
+                ]
               },
               {
                 "id": 12,
@@ -268,7 +334,13 @@
                   "Group",
                   "Individual"
                 ],
-                "explain_am": "የአንድ ግለሰብ እምነትና ውሳኔ Individual level ነው።"
+                "explain_am": "የአንድ ግለሰብ እምነትና ውሳኔ Individual level ነው።",
+                "options": [
+                  "System",
+                  "State",
+                  "Group",
+                  "Individual"
+                ]
               },
               {
                 "id": 13,
@@ -288,7 +360,13 @@
                   "System",
                   "World level only"
                 ],
-                "explain_am": "Lobbying group ቡድን ስለሆነ Group level ነው።"
+                "explain_am": "Lobbying group ቡድን ስለሆነ Group level ነው።",
+                "options": [
+                  "Individual",
+                  "Group",
+                  "System",
+                  "World level only"
+                ]
               },
               {
                 "id": 14,
@@ -308,7 +386,13 @@
                   "Group",
                   "System"
                 ],
-                "explain_am": "የሀገር ኢኮኖሚና የውጭ ፖሊሲ State level ውስጥ ይገኛሉ።"
+                "explain_am": "የሀገር ኢኮኖሚና የውጭ ፖሊሲ State level ውስጥ ይገኛሉ።",
+                "options": [
+                  "State",
+                  "Individual",
+                  "Group",
+                  "System"
+                ]
               },
               {
                 "id": 15,
@@ -328,7 +412,13 @@
                   "System",
                   "Local"
                 ],
-                "explain_am": "የዓለም ኃይል ክፍፍል System level ውስጥ ይመረመራል።"
+                "explain_am": "የዓለም ኃይል ክፍፍል System level ውስጥ ይመረመራል።",
+                "options": [
+                  "Individual",
+                  "Group",
+                  "System",
+                  "Local"
+                ]
               },
               {
                 "id": 16,
@@ -348,7 +438,13 @@
                   "ብዙ እኩል የኃይል ማዕከላት",
                   "ሀገራት የሉትም"
                 ],
-                "explain_am": "Uni አንድ ማለት ነው፤ Unipolar አንድ ዋና የኃይል ማዕከል አለው።"
+                "explain_am": "Uni አንድ ማለት ነው፤ Unipolar አንድ ዋና የኃይል ማዕከል አለው።",
+                "options": [
+                  "One major power centre",
+                  "Two major power centres",
+                  "Several equal power centres",
+                  "No states"
+                ]
               },
               {
                 "id": 17,
@@ -368,7 +464,13 @@
                   "Multipolarity",
                   "No polarity"
                 ],
-                "explain_am": "Cold War ሁለት ዋና ልዕለ ኃያላን ስለነበሩት Bipolarity ምሳሌ ነው።"
+                "explain_am": "Cold War ሁለት ዋና ልዕለ ኃያላን ስለነበሩት Bipolarity ምሳሌ ነው።",
+                "options": [
+                  "Unipolarity",
+                  "Bipolarity",
+                  "Multipolarity",
+                  "No polarity"
+                ]
               },
               {
                 "id": 18,
@@ -388,7 +490,13 @@
                   "ብዙ አስፈላጊ የኃይል ማዕከላት",
                   "ዓለም አቀፍ ተዋናዮች የሉም"
                 ],
-                "explain_am": "Multi ብዙ ማለት ነው፤ ብዙ ኃያላን ሀገራት ይኖራሉ።"
+                "explain_am": "Multi ብዙ ማለት ነው፤ ብዙ ኃያላን ሀገራት ይኖራሉ።",
+                "options": [
+                  "One dominant state",
+                  "Two superpowers only",
+                  "Several important power centres",
+                  "No international actors"
+                ]
               },
               {
                 "id": 19,
@@ -408,7 +516,13 @@
                   "ባንዲራ መኖር",
                   "የUN አባል መሆን"
                 ],
-                "explain_am": "ይህ የRobert Dahl የPower ግንኙነታዊ ትርጉም ነው።"
+                "explain_am": "ይህ የRobert Dahl የPower ግንኙነታዊ ትርጉም ነው።",
+                "options": [
+                  "The ability of A to get B to do what B would not otherwise do",
+                  "Having the largest population only",
+                  "Having a flag",
+                  "Being a member of the UN"
+                ]
               },
               {
                 "id": 20,
@@ -428,7 +542,13 @@
                   "የውጭ ንግድ ብቻ",
                   "ድንበር አለመኖር"
                 ],
-                "explain_am": "Internal sovereignty በሀገር ውስጥ የመጨረሻ የመግዛት ሥልጣን ነው።"
+                "explain_am": "Internal sovereignty በሀገር ውስጥ የመጨረሻ የመግዛት ሥልጣን ነው።",
+                "options": [
+                  "A state's ultimate authority within its territory",
+                  "A state's membership in a sports federation",
+                  "A state's foreign trade only",
+                  "The absence of borders"
+                ]
               },
               {
                 "id": 21,
@@ -448,7 +568,13 @@
                   "Structuralism",
                   "Post-colonialism"
                 ],
-                "explain_am": "Liberalism ትብብርና ሰላም ሊቻሉ እንደሚችሉ ያምናል።"
+                "explain_am": "Liberalism ትብብርና ሰላም ሊቻሉ እንደሚችሉ ያምናል።",
+                "options": [
+                  "Realism",
+                  "Liberalism",
+                  "Structuralism",
+                  "Post-colonialism"
+                ]
               },
               {
                 "id": 22,
@@ -468,7 +594,13 @@
                   "Realism",
                   "Critical theory"
                 ],
-                "explain_am": "Realism ኃይል፣ ደህንነትና የራስ ጥቅምን ያጎላል።"
+                "explain_am": "Realism ኃይል፣ ደህንነትና የራስ ጥቅምን ያጎላል።",
+                "options": [
+                  "Liberalism",
+                  "Constructivism",
+                  "Realism",
+                  "Critical theory"
+                ]
               },
               {
                 "id": 23,
@@ -488,7 +620,13 @@
                   "Alexander Wendt",
                   "Edward Said"
                 ],
-                "explain_am": "Hans Morgenthau የRealism ዋና ምሁር ነው።"
+                "explain_am": "Hans Morgenthau የRealism ዋና ምሁር ነው።",
+                "options": [
+                  "Immanuel Kant",
+                  "Hans Morgenthau",
+                  "Alexander Wendt",
+                  "Edward Said"
+                ]
               },
               {
                 "id": 24,
@@ -508,7 +646,13 @@
                   "Samir Amin",
                   "Edward Said"
                 ],
-                "explain_am": "Kenneth Waltz የዓለም ሥርዓት መዋቅርን አጎላ።"
+                "explain_am": "Kenneth Waltz የዓለም ሥርዓት መዋቅርን አጎላ።",
+                "options": [
+                  "Kenneth Waltz",
+                  "Woodrow Wilson",
+                  "Samir Amin",
+                  "Edward Said"
+                ]
               },
               {
                 "id": 25,
@@ -528,7 +672,13 @@
                   "የመሪዎች ባህሪ ብቻ",
                   "የዲፕሎማት መብት"
                 ],
-                "explain_am": "Structuralism/Marxism ጥገኝነትን፣ ብዝበዛንና ኢ-እኩልነትን ይመረምራል።"
+                "explain_am": "Structuralism/Marxism ጥገኝነትን፣ ብዝበዛንና ኢ-እኩልነትን ይመረምራል።",
+                "options": [
+                  "Shared norms only",
+                  "Dependency, exploitation and global inequality",
+                  "Only leaders' personalities",
+                  "Diplomatic immunity"
+                ]
               },
               {
                 "id": 26,
@@ -548,7 +698,13 @@
                   "ሁሉም ዲፕሎማቶች",
                   "ገበሬዎች ብቻ"
                 ],
-                "explain_am": "Bourgeoisie በMarxism የንግድ/የምርት ሀብት ባለቤቶች ናቸው።"
+                "explain_am": "Bourgeoisie በMarxism የንግድ/የምርት ሀብት ባለቤቶች ናቸው።",
+                "options": [
+                  "The working class",
+                  "The business-owning class",
+                  "All diplomats",
+                  "The peasantry only"
+                ]
               },
               {
                 "id": 27,
@@ -568,7 +724,13 @@
                   "የቅኝ ግዛት ድንበሮች ብቻ",
                   "የንግድ ታሪፍ ብቻ"
                 ],
-                "explain_am": "Constructivism ሐሳቦችና Norms የIR ባህሪን እንዴት እንደሚቀርጹ ያጠናል።"
+                "explain_am": "Constructivism ሐሳቦችና Norms የIR ባህሪን እንዴት እንደሚቀርጹ ያጠናል።",
+                "options": [
+                  "Only military resources",
+                  "Ideas, identities, values and norms",
+                  "Only colonial borders",
+                  "Only trade tariffs"
+                ]
               },
               {
                 "id": 28,
@@ -588,7 +750,13 @@
                   "Thomas Hobbes",
                   "Woodrow Wilson"
                 ],
-                "explain_am": "Alexander Wendt የConstructivism ዋና ምሁር ነው።"
+                "explain_am": "Alexander Wendt የConstructivism ዋና ምሁር ነው።",
+                "options": [
+                  "Alexander Wendt",
+                  "Hans Morgenthau",
+                  "Thomas Hobbes",
+                  "Woodrow Wilson"
+                ]
               },
               {
                 "id": 29,
@@ -608,7 +776,13 @@
                   "ወታደራዊ ኃይል ብቻ ያጠናሉ",
                   "ታሪክን ሁሉ ይክዳሉ"
                 ],
-                "explain_am": "Critical theories የተለመዱ የበላይ ሐሳቦችን ይመረምራሉ፤ የተገለሉ ሰዎችን ድምፅ ያካትታሉ።"
+                "explain_am": "Critical theories የተለመዱ የበላይ ሐሳቦችን ይመረምራሉ፤ የተገለሉ ሰዎችን ድምፅ ያካትታሉ።",
+                "options": [
+                  "Accept all mainstream assumptions",
+                  "Question dominant assumptions and highlight marginalized voices",
+                  "Focus only on military power",
+                  "Reject all study of history"
+                ]
               },
               {
                 "id": 30,
@@ -628,7 +802,13 @@
                   "Politics Among Nations",
                   "The Anarchical Society"
                 ],
-                "explain_am": "Edward Said በ1978 Orientalism የሚባለውን ትችት አቀረበ።"
+                "explain_am": "Edward Said በ1978 Orientalism የሚባለውን ትችት አቀረበ።",
+                "options": [
+                  "The Twenty Years' Crisis",
+                  "Orientalism",
+                  "Politics Among Nations",
+                  "The Anarchical Society"
+                ]
               },
               {
                 "id": 31,
@@ -648,7 +828,13 @@
                   "Constructivism – ወታደራዊ አቅም ብቻ",
                   "Marxism – Democratic Peace Theory"
                 ],
-                "explain_am": "Realism ከኃይል፣ ደህንነትና መኖር ጋር ይያያዛል።"
+                "explain_am": "Realism ከኃይል፣ ደህንነትና መኖር ጋር ይያያዛል።",
+                "options": [
+                  "Liberalism – exploitation and class inequality",
+                  "Realism – power and security",
+                  "Constructivism – only military capability",
+                  "Marxism – democratic peace theory"
+                ]
               }
             ]
           }
