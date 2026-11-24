@@ -1,0 +1,1 @@
+(function(){var S=window.BDU.S,d=document;setInterval(function(){d.body.classList.toggle('adm',!!(window.SB&&window.SB.admin));d.querySelectorAll('[data-a=chap]').forEach(function(e){if(e.querySelector('.dlm')||!S.dl||!S.dl[e.getAttribute('data-id')])return;var s=d.createElement('span');s.className='dlm';s.textContent='✓';e.appendChild(s)})},700)})();
