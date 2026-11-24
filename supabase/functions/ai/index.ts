@@ -91,9 +91,7 @@ serve(async (req) => {
   const w = await who(req);
   if (!w) throw new HttpErr(401, "auth");
   const t = await tier(w.u.id);
-  if (!t) throw new HttpErr(403, "premium");
-  if (t !== "admin") await limit(`ai:${w.u.id}`, 60, 86400);
-
+if (t !== "admin") throw new HttpErr(403, "admin");
   if (a === "ask") {
     let title = "", ctx = String(b.context || "").slice(0, 500);
     if (b.chapter_id) {
