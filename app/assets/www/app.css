@@ -93,3 +93,11 @@ label.lb{display:block;font-size:13px;font-weight:600;margin:4px 0 4px;color:var
 body:not(.adm) [data-a=ask],body:not(.adm) [data-a=aiexp],body:not(.adm) [data-a=aimis],body:not(.adm) [data-a=aisum],body:not(.adm) [data-a=aigl],body:not(.adm) [data-a=aitut],body:not(.adm) [data-a=cardgen],body:not(.adm) [data-a=nsum]{display:none!important}
 .dlm{color:#16a34a;font-weight:700;margin-left:8px}
 .row>.bt[data-a=quiz]{flex:1;min-height:36px;padding:6px 10px;font-size:13px}
+.ck{padding:8px 10px!important;margin:4px 0!important}
+.ck b{font-size:14px}
+.ck .sm{font-size:11px}
+.ck .bdg{font-size:12px}
+#mn h2{font-size:15px;margin:8px 0 4px}
+#mn .cd{padding:10px;margin:6px 0}
+[data-a=rcpick]{min-height:38px;padding:6px 12px;font-size:13px}
+[data-a=send]{position:sticky;bottom:10px;z-index:5;min-height:40px;padding:8px 18px;margin:8px auto 0;font-size:14px}
