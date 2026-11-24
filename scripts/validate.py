@@ -8,8 +8,10 @@ import sys
 E = []
 W = []
 
+
 def err(message):
     E.append(message)
+
 
 EX = ("questions", "quiz", "mid", "final", "mock")
 KINDS = ("notes",) + EX
@@ -17,6 +19,7 @@ KINDS = ("notes",) + EX
 IMG = re.compile(
     r'^[a-z0-9][a-z0-9/_.-]*\.(png|jpe?g|webp|svg|gif)$'
 )
+
 
 def img_ok(src, where):
     if not isinstance(src, str):
@@ -41,6 +44,7 @@ def img_ok(src, where):
             % (where, s)
         )
 
+
 def imgs(obj, where):
     for m in re.findall(
         r'src=\\?["\']([^"\'\\]+)',
@@ -53,11 +57,13 @@ def imgs(obj, where):
             if isinstance(obj.get(k), str):
                 img_ok(obj[k], where)
 
+
 def check_q(q, i, where, ids):
     w = "%s q%d" % (where, i + 1)
 
     if not isinstance(q, dict):
-        return err(w + ": not an object")
+        err(w + ": not an object")
+        return
 
     if not (
         q.get("q")
@@ -73,7 +79,8 @@ def check_q(q, i, where, ids):
     )
 
     if not isinstance(o, list) or len(o) < 2:
-        return err(w + ": needs at least 2 options")
+        err(w + ": needs at least 2 options")
+        return
 
     a = q.get(
         "answer",
@@ -108,6 +115,7 @@ def check_q(q, i, where, ids):
 
     imgs(q, w)
 
+
 def check_am(items, where):
     am = [
         any(k.endswith("_am") for k in q)
@@ -137,7 +145,12 @@ def check_am(items, where):
                     % (where, i + 1)
                 )
 
+
 def check_chapter(c, where, free_default=None):
+    if not isinstance(c, dict):
+        err(where + ": chapter must be an object")
+        return
+
     for k in ("no", "title"):
         if k not in c:
             err(where + ": missing '%s'" % k)
@@ -145,15 +158,25 @@ def check_chapter(c, where, free_default=None):
     if not c.get("title_am"):
         W.append(where + ": title_am missing")
 
-    items = c.get("items") or []
+    items = c.get("items", [])
+
+    if not isinstance(items, list):
+        err(where + ": items must be an array")
+        return
 
     if not items:
         err(where + ": chapter has no items")
+        return
 
     ids = set()
 
     for j, it in enumerate(items):
         w = "%s item%d" % (where, j + 1)
+
+        if not isinstance(it, dict):
+            err(w + ": item must be an object")
+            continue
+
         k = it.get("kind")
 
         if k not in KINDS:
@@ -170,20 +193,21 @@ def check_chapter(c, where, free_default=None):
             continue
 
         if k == "notes":
-            if not d.get("html", "").strip():
+            if not isinstance(d.get("html"), str) or not d.get("html", "").strip():
                 err(w + ": notes html is empty")
             imgs(d, w)
 
         else:
             qs = d.get("items")
 
-            if not qs:
+            if not isinstance(qs, list) or not qs:
                 err(w + ": no questions")
             else:
                 for i, q in enumerate(qs):
                     check_q(q, i, w, ids)
 
                 check_am(qs, w)
+
 
 slugs = set()
 
@@ -205,6 +229,7 @@ for f in files:
 
     if not isinstance(c, dict):
         err(f + ": top-level JSON value must be an object")
+        continue
 
     elif "chapters" in c:
         for k in (
@@ -220,13 +245,16 @@ for f in files:
         if not c.get("name_am"):
             W.append(f + ": name_am missing")
 
-        if c.get("slug") in slugs:
+        slug = c.get("slug")
+
+        if slug in slugs:
             err(
                 "%s: duplicate slug %s"
-                % (f, c.get("slug"))
+                % (f, slug)
             )
 
-        slugs.add(c.get("slug"))
+        if slug:
+            slugs.add(slug)
 
         t = c.get("tracks")
 
@@ -243,23 +271,33 @@ for f in files:
                 "or a list of natural/social"
             )
 
-        if not c["chapters"]:
-            err(f + ": subject has no chapters")
+        chapters = c.get("chapters")
+
+        # Empty chapters are allowed for registered subjects.
+        if not isinstance(chapters, list):
+            err(f + ": chapters must be an array")
+            continue
 
         nos = set()
 
-        for ch in c["chapters"]:
-            if ch.get("no") in nos:
+        for ch in chapters:
+            if not isinstance(ch, dict):
+                err(f + ": chapter must be an object")
+                continue
+
+            no = ch.get("no")
+
+            if no in nos:
                 err(
                     "%s: duplicate chapter no %s"
-                    % (f, ch.get("no"))
+                    % (f, no)
                 )
 
-            nos.add(ch.get("no"))
+            nos.add(no)
 
             check_chapter(
                 ch,
-                "%s ch%s" % (f, ch.get("no"))
+                "%s ch%s" % (f, no)
             )
 
     elif "items" in c:
@@ -267,7 +305,6 @@ for f in files:
 
     elif "course" in c and "chapter" in c:
         # Import-source format used by scripts/import-content.mjs.
-        # Supports course/chapter/notes/questions/practice JSON.
 
         if not str(c.get("course", "")).strip():
             err(f + ": missing course name")
@@ -280,7 +317,8 @@ for f in files:
         if notes is not None:
             if (
                 not isinstance(notes, dict)
-                or not str(notes.get("html", "")).strip()
+                or not isinstance(notes.get("html"), str)
+                or not notes.get("html", "").strip()
             ):
                 err(
                     f + ": notes.html is missing or empty"
@@ -321,30 +359,39 @@ for f in files:
             "or import-source 'course'/'chapter')"
         )
 
+
 # Validate translations
 
-with open("i18n/en.json", encoding="utf-8") as file:
-    en = json.load(file)
+try:
+    with open("i18n/en.json", encoding="utf-8") as file:
+        en = json.load(file)
 
-with open("i18n/am.json", encoding="utf-8") as file:
-    am = json.load(file)
+    with open("i18n/am.json", encoding="utf-8") as file:
+        am = json.load(file)
 
-for k in sorted(set(en) - set(am)):
-    err("i18n: key '%s' missing in am.json" % k)
+except Exception as e:
+    err("i18n: cannot load translation files (%s)" % e)
+    en = {}
+    am = {}
 
-for k in sorted(set(am) - set(en)):
-    err("i18n: key '%s' missing in en.json" % k)
+if isinstance(en, dict) and isinstance(am, dict):
+    for k in sorted(set(en) - set(am)):
+        err("i18n: key '%s' missing in am.json" % k)
 
-for k, v in am.items():
-    if not v.strip():
-        err("i18n: empty am value for %s" % k)
+    for k in sorted(set(am) - set(en)):
+        err("i18n: key '%s' missing in en.json" % k)
 
-    if sorted(re.findall(r"\{\w+\}", v)) != sorted(
-        re.findall(r"\{\w+\}", en.get(k, ""))
-    ):
-        err(
-            "i18n: placeholders differ in '%s'" % k
-        )
+    for k, v in am.items():
+        if not isinstance(v, str) or not v.strip():
+            err("i18n: empty or invalid am value for %s" % k)
+
+        elif sorted(re.findall(r"\{\w+\}", v)) != sorted(
+            re.findall(r"\{\w+\}", en.get(k, ""))
+        ):
+            err(
+                "i18n: placeholders differ in '%s'" % k
+            )
+
 
 # Validate translation keys used in JavaScript
 
@@ -354,8 +401,12 @@ for f in glob.glob("app/assets/www/*.js"):
     if f.endswith("i18n-data.js"):
         continue
 
-    with open(f, encoding="utf-8") as file:
-        s = file.read()
+    try:
+        with open(f, encoding="utf-8") as file:
+            s = file.read()
+    except Exception as e:
+        err("%s: cannot read JavaScript (%s)" % (f, e))
+        continue
 
     for call in re.findall(
         r"\b(?:T|tt)\(([^()]*(?:\([^()]*\)[^()]*)*)\)",
@@ -373,6 +424,7 @@ for k in sorted(used):
             "i18n: key '%s' used in code "
             "but missing in en.json" % k
         )
+
 
 # Print results
 
