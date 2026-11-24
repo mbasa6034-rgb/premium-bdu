@@ -179,8 +179,60 @@ A.rem=function(a){lsset('bdu_rem',a.checked);remind();if(a.checked&&!S.U.info.no
 function remind(){var on=lsget('bdu_rem',false);B.nat({a:'remind',on:on,h:19,m:0,title:T('app_name'),body:T('reminder_text')})}
 A.perm=function(){lsset('bdu_asked',true);B.nat({a:'perm'});setTimeout(function(){B.nat({a:'info'})},1500)};
 B.askNotif=function(){if(lsget('bdu_asked',false))return;B.dlg({title:T('notif_title'),body:T('notif_why'),ok:T('allow'),cancel:T('later'),onok:A.perm,oncancel:function(){lsset('bdu_asked',true)}})};
-A.dlall=function(a){var id=+a.getAttribute('data-id'),chs=S.chs.filter(function(x){return x.course_id==id&&S.chOpen(x)});B.toast(T('downloading'));
- chs.reduce(function(p,ch){return p.then(function(){S.dl[ch.id]=1;return getRows(ch.id).then(function(rows){var urls={};rows.forEach(function(r){(JSON.stringify(r.data||{}).match(/src=\\?"([^"\\]+)/g)||[]).forEach(function(m){urls[m.replace(/src=\\?"/,'')]=1})});return Promise.all(Object.keys(urls).map(function(u){var full=B.media(u);return fetch(full).then(function(r){return r.blob()}).then(function(b){return B.kv.set('img:'+full,b)}).catch(function(){})}))})}).catch(function(){delete S.dl[ch.id]})},Promise.resolve()).then(function(){B.toast(T('downloaded'));B.refreshView()})};
+ A.dlall=function(a){
+  var id=+a.getAttribute('data-id');
+
+  var chs=S.chs.filter(function(x){
+    return x.course_id==id && S.chOpen(x);
+  });
+
+  // Do not download an empty subject
+  if(!chs.length){
+    B.toast(T('empty_chapters'));
+    return Promise.resolve();
+  }
+
+  B.toast(T('downloading'));
+
+  return chs.reduce(function(p,ch){
+    return p.then(function(){
+      S.dl[ch.id]=1;
+
+      return getRows(ch.id).then(function(rows){
+        var urls={};
+
+        rows.forEach(function(r){
+          var data=JSON.stringify(r.data||{});
+          var matches=data.match(/src=\\?"([^"\\]+)/g)||[];
+
+          matches.forEach(function(m){
+            urls[m.replace(/src=\\?"/,'')]=1;
+          });
+        });
+
+        return Promise.all(Object.keys(urls).map(function(u){
+          var full=B.media(u);
+
+          return fetch(full).then(function(r){
+            if(!r.ok) throw new Error('Download failed');
+
+            return r.blob();
+          }).then(function(b){
+            return B.kv.set('img:'+full,b);
+          }).catch(function(e){
+            console.warn('Image download failed:',e);
+          });
+        }));
+      }).catch(function(e){
+        delete S.dl[ch.id];
+        console.error('Chapter download failed:',e);
+      });
+    });
+  },Promise.resolve()).then(function(){
+    B.toast(T('downloaded'));
+    B.refreshView();
+  });
+};
 A.refresh=function(){B.toast(T('checking'));return checkAll(true)};
 A.updcontent=function(){S.newContent=false;S.load().then(function(){var ids=Object.keys(S.dl);return ids.reduce(function(p,i){return p.then(function(){return getRows(i)})},Promise.resolve())}).then(function(){B.toast(T('updated'));B.refreshView()})};
 function checkAll(manual){return Promise.all([B.get('content_version?select=version&id=eq.1').catch(function(){return null}),B.get('app_config?select=*&id=eq.1').catch(function(){return null}),B.get('payments?select=id,status&user_id=eq.'+SB.uid()+'&order=created_at.desc&limit=1').catch(function(){return null})]).then(function(r){
