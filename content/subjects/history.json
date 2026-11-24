@@ -1,0 +1,10 @@
+{
+  "slug": "history",
+  "name": "History",
+  "year": 1,
+  "semester": 1,
+  "tracks": ["social"],
+  "price": 200,
+  "sort": 3,
+  "chapters": []
+}
