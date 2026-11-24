@@ -1,7 +1,7 @@
 (function(){
 var W=window,B=W.BDU,R=B.R,A=B.A,S=B.S,SB=W.SB,T=B.T,esc=B.esc,ic=B.ic;
 function L(k,en){var x=T(k);return x==k?en:x}
-var FIELDS=['Freshman','Natural Science (1st Semester)','Social Science (1st Semester)','Pre-Engineering (2nd Semester)','Other Natural Science (2nd Semester)','Other Social Science (2nd Semester)'];
+var FIELDS=['Natural Science (1st Semester)','Social Science (1st Semester)','Pre-Engineering (2nd Semester)','Other Natural Science (2nd Semester)','Other Social Science (2nd Semester)'];
 function wrap(fn,f){return function(){var r=fn.apply(this,arguments);return r&&r.then?r.then(f):f(r)}}
 function fieldRow(){return'<div class="cd"><h3>'+esc(L('field_study','Field of study'))+'</h3><div class="sm">'+esc((S.prof&&S.prof.field_of_study)||'—')+'</div><button class="bt gh sm" style="margin-top:10px" data-a="field">'+esc(L('change','Change'))+'</button></div>'}
 R.settings=wrap(R.settings,function(r){if(r&&r.h!=null)r.h=fieldRow()+r.h;return r});
