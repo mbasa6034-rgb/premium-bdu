@@ -1,0 +1,10 @@
+{
+  "slug": "anthropology",
+  "name": "Anthropology",
+  "year": 1,
+  "semester": 1,
+  "tracks": ["social"],
+  "price": 200,
+  "sort": 4,
+  "chapters": []
+}
