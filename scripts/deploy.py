@@ -139,7 +139,7 @@ files = [
     f for f in sorted(
         glob.glob("content/**/*.json", recursive=True)
     )
-    if os.path.basename(f) != "settings.json"
+    if os.path.basename(f) not in ("settings.json", "curriculum.json")
 ]
 
 subjects = {}
