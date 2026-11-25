@@ -1,0 +1,20 @@
+name: Unzip content
+on:
+  workflow_dispatch:
+  push:
+    paths: ['content-folders.zip']
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o content-folders.zip
+          rm content-folders.zip
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m "Add content"
+          git push
