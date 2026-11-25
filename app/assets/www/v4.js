@@ -14,13 +14,14 @@ function prog(t,p){if(!pe){pe=D.createElement('div');pe.id='dlp';D.body.appendCh
 function rows(id){return B.get('chapter_content?select=*&chapter_id=eq.'+id+'&order=part,id').then(function(r){return B.kv.set('ch:'+id,{rows:r,at:S.ver||0}).then(function(){return r})})}
 function imgs(r){var u={};r.forEach(function(x){(JSON.stringify(x.data||{}).match(/src=\\?"([^"\\]+)/g)||[]).forEach(function(m){u[m.replace(/src=\\?"/,'')]=1})});
 return Promise.all(Object.keys(u).map(function(s){var f=B.media(s);return fetch(f).then(function(r){return r.blob()}).then(function(b){return B.kv.set('img:'+f,b)}).catch(function(){})}))}
-function job(ids,label,load,el){var tot=ids.length*2+(load?1:0),d=0;
-function up(){var p=Math.min(100,Math.round(d/tot*100));prog(label,p);if(el&&el.isConnected)el.textContent=label+' '+p+'%'}
+function hide(){if(pe)pe.className=''}
+function job(ids,label,load,el){var tot=ids.length*2+(load?1:0),d=0;if(!tot){hide();return Promise.resolve()}
+function up(){var p=Math.min(100,Math.round(d/tot*100)||0);prog(label,p);if(el&&el.isConnected)el.textContent=label+' '+p+'%'}
 up();var p0=load?S.load().catch(function(){}).then(function(){d++;up()}):Promise.resolve();
 return ids.reduce(function(p,id){return p.then(function(){return rows(id).then(function(r){d++;up();S.dl[id]=1;return imgs(r)}).then(function(){d++;up()}).catch(function(){delete S.dl[id];d+=2;up()})})},p0).then(function(){d=tot;up()})}
 var busy={};
-A.dlall=function(a){var id=+a.getAttribute('data-id');if(busy[id])return;busy[id]=1;
-var ids=S.chs.filter(function(x){return x.course_id==id&&S.chOpen(x)}).map(function(x){return x.id});a.disabled=true;
+A.dlall=function(a){var id=+a.getAttribute('data-id');if(busy[id])return;
+var ids=S.chs.filter(function(x){return x.course_id==id&&S.chOpen(x)}).map(function(x){return x.id});if(!ids.length){hide();return B.toast(L('nothing_dl','Nothing to download'))}busy[id]=1;a.disabled=true;
 job(ids,L('downloading','Downloading'),0,a).then(function(){return B.kv.set('sdl:'+id,1)}).then(function(){busy[id]=0;B.toast(T('downloaded'));B.refreshView()})};
 A.updcontent=function(a){if(busy.u)return;busy.u=1;var v=S.ver,el=a&&a.tagName?a:$('[data-a=updcontent]');if(el)el.disabled=true;
 job(Object.keys(S.dl),L('updating','Updating'),1,el).then(function(){S.newContent=false;if(v!=null)try{localStorage.setItem('bdu_cv',JSON.stringify(v))}catch(e){}busy.u=0;B.toast(T('updated'));B.refreshView()})};
