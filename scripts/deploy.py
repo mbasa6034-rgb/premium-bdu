@@ -1,4 +1,3 @@
-
 import os
 import json
 import glob
@@ -130,6 +129,7 @@ for f in glob.glob("content/media/**/*", recursive=True):
 #   content/subjects/global-trend/subject.json
 #   content/subjects/global-trend/chapter-1.json
 #   content/subjects/global-trend/chapter-2.json
+#   exam files: {"exam": "mid" | "final", "course": "...", "year": 2023, "items": [...]}
 #
 # Also supports the old subject JSON format
 # containing a "chapters" array.
@@ -217,17 +217,8 @@ for f in files:
             sub["chapters"].append(chapter)
 
 
-# Second pass: add standalone chapter files.
-for f, c in loaded:
-    # Subject metadata / legacy subject files were handled above.
-    if "chapters" in c:
-        continue
-
-    if "no" not in c or "items" not in c:
-        raise SystemExit(
-            "Chapter file must contain 'no' and 'items': " + f
-        )
-
+# Second pass: add standalone chapter files and exam files.
+def resolve_key(f, c, exam=False):
     parent = os.path.dirname(f)
     metadata_key = folder_metadata.get(parent)
 
@@ -238,8 +229,23 @@ for f, c in loaded:
 
     if not name:
         raise SystemExit(
-            "Chapter file needs 'course' or a subject.json "
+            "File needs 'course' or a subject.json "
             "in the same folder: " + f
+        )
+
+    if exam:
+        if metadata_key and metadata_key[2] == name:
+            return metadata_key
+
+        found = [k for k in subjects if k[2] == str(name).strip()]
+
+        if len(found) == 1:
+            return found[0]
+
+        return subject_key(
+            c.get("subject_year", 1),
+            c.get("subject_semester", 1),
+            name
         )
 
     year = c.get(
@@ -260,7 +266,25 @@ for f, c in loaded:
             "a different course/year/semester." % f
         )
 
-    sub = get_subject(key)
+    return key
+
+
+for f, c in loaded:
+    # Subject metadata / legacy subject files were handled above.
+    if "chapters" in c:
+        continue
+
+    if c.get("exam") in ("mid", "final"):
+        sub = get_subject(resolve_key(f, c, True))
+        sub.setdefault("_exams", []).append((f, c))
+        continue
+
+    if "no" not in c or "items" not in c:
+        raise SystemExit(
+            "Chapter file must contain 'no' and 'items': " + f
+        )
+
+    sub = get_subject(resolve_key(f, c))
     sub["chapters"].append(c)
 
 
@@ -298,6 +322,55 @@ for key, sub in subjects.items():
             )
 
     sub["chapters"].sort(key=lambda x: int(x["no"]))
+
+
+# Attach exam files (mid/final) to the first chapter of the subject.
+for key, sub in subjects.items():
+    exams = sub.pop("_exams", [])
+
+    if not exams:
+        continue
+
+    if not sub["chapters"]:
+        sub["chapters"].append({
+            "no": 0,
+            "title": "Exams",
+            "title_am": "ፈተናዎች",
+            "items": []
+        })
+
+    first = sub["chapters"][0]
+    seen_ex = set()
+
+    for f, e in exams:
+        items = e.get("items") or e.get("questions")
+
+        if not e.get("year") or not isinstance(items, list) or not items:
+            raise SystemExit(
+                "Exam file needs 'year' and a non-empty 'items': " + f
+            )
+
+        kind = e["exam"]
+        year = str(e["year"])
+        label = "Mid Exam" if kind == "mid" else "Final Exam"
+        title = e.get("title") or "%s %s" % (label, year)
+        sig = (kind, year, title)
+
+        if sig in seen_ex:
+            raise SystemExit("DUPLICATE EXAM %s in %s" % (sig, f))
+
+        seen_ex.add(sig)
+
+        item = {
+            "kind": kind,
+            "title": title,
+            "data": {"year": year, "items": items}
+        }
+
+        if e.get("title_am"):
+            item["title_am"] = e["title_am"]
+
+        first["items"].append(item)
 
 
 # --------------------------------------------------
@@ -459,7 +532,17 @@ for (y, s, name), sub in subjects.items():
             if it.get("title_am"):
                 base["title_am"] = it["title_am"]
 
-            if it["kind"] in EX:
+            if it["kind"] in ("mid", "final"):
+                rows.append(
+                    dict(
+                        base,
+                        part=0,
+                        premium_part=True,
+                        data=dict(d, total=len(d.get("items", [])))
+                    )
+                )
+
+            elif it["kind"] in EX:
                 qs = d.get("items", [])
                 total = len(qs)
 
