@@ -47,8 +47,9 @@ A.send=function(){if(SENDING)return;var ids=Object.keys(S.sel).map(Number);if(!i
 function watchPay(){if(!SB.t)return;B.get('payments?select=id,status,total&user_id=eq.'+SB.uid()+'&order=created_at.desc&limit=1').then(function(r){var l=r[0];if(!l)return;var k='bdu_paystat',prev=null,cur=l.id+':'+l.status;try{prev=localStorage.getItem(k)}catch(e){}
  if(prev&&prev!=cur&&prev.indexOf(l.id+':')==0&&l.status!='pending'){var ap=l.status=='approved';if(ap)return Promise.all([B.get('purchases?select=course_id&user_id=eq.'+SB.uid()),B.get('profiles?select=is_premium&id=eq.'+SB.uid())]).then(function(x){S.own={};x[0].forEach(function(o){S.own[o.course_id]=1});if(x[1][0]&&S.prof)S.prof.is_premium=x[1][0].is_premium;B.dlg({title:L('pay_update','Payment update'),body:L('is_approved','Approved. Your access is updated.'),ok:'OK'});B.refreshView()});B.dlg({title:L('pay_update','Payment update'),body:L('is_declined','Declined. You can send a new receipt.'),ok:'OK'});B.refreshView()}
  try{localStorage.setItem(k,cur)}catch(e){}}).catch(function(){})}
+A.open_report=function(){B.go('report')};
 var rt=R.tools;
-R.tools=function(){var r=rt.apply(this,arguments);function f(r){if(!r||r.h==null)return r;r.h='<button class="li" data-a="vgo" data-n="report"><div class="avt">'+ic('chart')+'</div><div class="b"><b>'+esc(L('report','Report card'))+'</b></div>'+ic('chev')+'</button>'+r.h;return r}return r&&r.then?r.then(f):f(r)};
+R.tools=function(){var r=rt.apply(this,arguments);function f(r){if(!r||r.h==null)return r;r.h='<button class="li" data-a="open_report"><div class="avt">'+ic('chart')+'</div><div class="b"><b>'+esc(L('report','Report card'))+'</b></div>'+ic('chev')+'</button>'+r.h;return r}return r&&r.then?r.then(f):f(r)};
 setInterval(watchPay,30000);setTimeout(watchPay,4000);
 setInterval(retryPending,60000);setTimeout(retryPending,6000);
 })();
