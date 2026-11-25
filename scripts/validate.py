@@ -232,7 +232,7 @@ files = [
     f for f in sorted(
         glob.glob("content/**/*.json", recursive=True)
     )
-    if os.path.basename(f) != "settings.json"
+    if os.path.basename(f) not in ("settings.json", "curriculum.json")
 ]
 
 for f in files:
@@ -275,17 +275,16 @@ for f in files:
 
         t = c.get("tracks")
 
-        if t != "all" and not (
+        if not (
             isinstance(t, list)
             and t
-            and all(
-                x in ("natural", "social", "all")
-                for x in t
-            )
+            and all(x in ("natural", "social") for x in t)
         ):
             err(
-                f + ": tracks must be 'all' "
-                "or a list of natural/social"
+                f + ": tracks must be a LIST such as "
+                "[\"natural\"], [\"social\"] or "
+                "[\"natural\", \"social\"] (the word \"all\" "
+                "breaks the database upload)"
             )
 
         chapters = c.get("chapters")
@@ -444,6 +443,120 @@ for k in sorted(used):
             "i18n: key '%s' used in code "
             "but missing in en.json" % k
         )
+
+
+# ---------------------------------------------------------------
+# PERMANENT CHECKS: folders, names, tracks, order, chapter numbers
+# ---------------------------------------------------------------
+
+def load_json(path):
+    try:
+        with open(path, encoding="utf-8-sig") as fh:
+            return json.load(fh, strict=False)
+    except Exception:
+        return None
+
+
+plan = {}
+plan_path = "content/curriculum.json"
+
+if os.path.exists(plan_path):
+    cj = load_json(plan_path)
+
+    if not isinstance(cj, dict) or not isinstance(cj.get("subjects"), list):
+        err(plan_path + ": needs a 'subjects' list")
+    else:
+        used = {"natural": {}, "social": {}}
+
+        for e in cj["subjects"]:
+            slug = e.get("slug")
+            tr = [t for t in ("natural", "social") if e.get(t)]
+
+            if not slug or not e.get("name") or not tr:
+                err(plan_path + ": bad entry %r" % (e,))
+                continue
+
+            nums = {e[t] for t in tr}
+
+            if len(nums) != 1:
+                err("%s: %s must have the same number in both tracks" % (plan_path, slug))
+                continue
+
+            for t in tr:
+                if e[t] in used[t]:
+                    err("%s: number %s used twice in %s track (%s, %s)"
+                        % (plan_path, e[t], t, used[t][e[t]], slug))
+                used[t][e[t]] = slug
+
+            plan[slug] = {
+                "name": e["name"],
+                "tracks": tr,
+                "sort": nums.pop(),
+                "year": cj.get("year", 1),
+                "semester": cj.get("semester", 1),
+            }
+
+for sj in sorted(glob.glob("content/subjects/*/subject.json")):
+    folder = os.path.dirname(sj)
+    slug = os.path.basename(folder)
+    sub = load_json(sj)
+
+    if not isinstance(sub, dict):
+        continue
+
+    if sub.get("slug") != slug:
+        err("%s: slug '%s' must equal the folder name '%s'" % (sj, sub.get("slug"), slug))
+
+    if plan:
+        exp = plan.get(slug)
+
+        if not exp:
+            W.append("%s: not listed in content/curriculum.json" % sj)
+        else:
+            if sub.get("name") != exp["name"]:
+                err("%s: name must be exactly '%s' (curriculum.json)" % (sj, exp["name"]))
+            if sub.get("tracks") != exp["tracks"]:
+                err("%s: tracks must be %s (curriculum.json)" % (sj, json.dumps(exp["tracks"])))
+            if sub.get("sort") != exp["sort"]:
+                err("%s: sort must be %s (curriculum.json)" % (sj, exp["sort"]))
+            if sub.get("year") != exp["year"] or sub.get("semester") != exp["semester"]:
+                err("%s: year/semester must be %s/%s (curriculum.json)"
+                    % (sj, exp["year"], exp["semester"]))
+
+    seen = {}
+
+    for cf in sorted(glob.glob(folder + "/chapter-*.json")):
+        ch = load_json(cf)
+
+        if not isinstance(ch, dict):
+            continue
+
+        if ch.get("course") != sub.get("name"):
+            err("%s: course '%s' must be exactly '%s' (the subject name in subject.json)"
+                % (cf, ch.get("course"), sub.get("name")))
+
+        if ch.get("year", 1) != sub.get("year") or ch.get("semester", 1) != sub.get("semester"):
+            err("%s: year/semester must match subject.json" % cf)
+
+        m = re.search(r"chapter-(\d+)\.json$", cf)
+
+        if m and ch.get("no") != int(m.group(1)):
+            err("%s: file name says chapter %s but \"no\" is %s"
+                % (cf, m.group(1), ch.get("no")))
+
+        seen.setdefault(ch.get("no"), []).append(cf)
+
+    for no, fl in seen.items():
+        if len(fl) > 1:
+            err("duplicate chapter %s in %s: %s" % (no, folder, ", ".join(fl)))
+
+for cf in sorted(glob.glob("content/subjects/*/chapter-*.json")):
+    if not os.path.exists(os.path.join(os.path.dirname(cf), "subject.json")):
+        err(cf + ": folder has no subject.json")
+
+for cf in sorted(glob.glob("content/subjects/*.json")):
+    W.append(cf + ": loose file; put it in its own folder content/subjects/<slug>/")
+
 
 
 # Print results
