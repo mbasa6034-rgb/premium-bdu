@@ -1,4 +1,3 @@
-
 import json
 import glob
 import os
@@ -144,6 +143,24 @@ def check_am(items, where):
                     "%s q%d: explain_am missing"
                     % (where, i + 1)
                 )
+
+
+def check_exam(c, where):
+    if not c.get("year"):
+        err(where + ": exam needs 'year'")
+
+    qs = c.get("items") or c.get("questions")
+
+    if not isinstance(qs, list) or not qs:
+        err(where + ": exam has no questions")
+        return
+
+    ids = set()
+
+    for i, q in enumerate(qs):
+        check_q(q, i, where, ids)
+
+    check_am(qs, where)
 
 
 def check_chapter(c, where, free_default=None):
@@ -299,6 +316,9 @@ for f in files:
                 ch,
                 "%s ch%s" % (f, no)
             )
+
+    elif c.get("exam") in ("mid", "final"):
+        check_exam(c, f)
 
     elif "items" in c:
         check_chapter(c, f)
