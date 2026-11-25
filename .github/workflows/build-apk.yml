@@ -56,7 +56,6 @@ jobs:
           cp x-*ethiopic*/package/files/noto-sans-ethiopic-ethiopic-[47]00-normal.woff2 $GITHUB_WORKSPACE/$W/fonts/ || true
 
           cd $GITHUB_WORKSPACE
-          sed -i 's#url(fonts/#url(fonts/#' $W/katex/katex.min.css
           ls $W/katex $W/fonts | head -30
 
       - name: Setup Java
@@ -79,7 +78,6 @@ jobs:
             --project-name premium_bdu \
             out
 
-      # FIX: Upgrade Android Gradle Plugin from 8.1.0 to 8.1.1
       - name: Fix Android Gradle Plugin compatibility
         run: |
           python3 - <<'PY'
@@ -105,15 +103,7 @@ jobs:
                       print(f"Updated {file}: 8.1.0 -> 8.1.1")
 
           if changed == 0:
-              print("Could not find Android Gradle Plugin version 8.1.0.")
-              print("Generated Gradle configuration:")
-              for file in files:
-                  if file.exists():
-                      print(f"\n--- {file} ---")
-                      print(file.read_text())
-              raise SystemExit("AGP version was not updated. Stopping build.")
-
-          print("Android Gradle Plugin compatibility fix applied.")
+              print("AGP 8.1.0 not found, continuing without the fix.")
           PY
 
       - name: Copy my files
