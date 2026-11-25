@@ -1,11 +1,11 @@
 {
   "slug": "global-trend",
-  "name": "Global Affairs",
-  "name_am": "ዓለም አቀፍ ጉዳዮች",
+  "name": "Global Trend",
+  "name_am": "ዓለም አቀፍ አዝማሚያዎች",
   "year": 1,
   "semester": 1,
-  "tracks": "all",
+  "tracks": ["social"],
   "price": 200,
-  "sort": 8,
+  "sort": 7,
   "chapters": []
 }
