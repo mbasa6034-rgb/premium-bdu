@@ -1,0 +1,12 @@
+{
+  "slug": "entrepreneurship",
+  "name": "Entrepreneurship",
+  "year": 1,
+  "semester": 1,
+  "tracks": [
+    "social"
+  ],
+  "price": 200,
+  "sort": 1,
+  "chapters": []
+}

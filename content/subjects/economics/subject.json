@@ -1,0 +1,12 @@
+{
+  "slug": "economics",
+  "name": "Economics",
+  "year": 1,
+  "semester": 1,
+  "tracks": [
+    "social"
+  ],
+  "price": 200,
+  "sort": 5,
+  "chapters": []
+}
