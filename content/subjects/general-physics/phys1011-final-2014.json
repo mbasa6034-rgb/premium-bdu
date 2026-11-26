@@ -1,0 +1,633 @@
+{
+ "exam": "final",
+ "course": "General Physics",
+ "year": 2014,
+ "title": "Final Exam 2014 E.C. – General Physics (Bahir Dar University)",
+ "title_am": "የመጨረሻ ፈተና 2014 ዓ.ም. – አጠቃላይ ፊዚክስ (ባሕር ዳር ዩኒቨርሲቲ)",
+ "items": [
+  {
+   "id": 1,
+   "q": "A hydraulic press has one piston of diameter 2.0 cm and the other piston of diameter 8.0 cm. What force must be applied to the smaller piston to obtain a force of 1600 N at the larger piston?",
+   "o": [
+    "400 N",
+    "100 N",
+    "25 N",
+    "6.25 N"
+   ],
+   "options": [
+    "400 N",
+    "100 N",
+    "25 N",
+    "6.25 N"
+   ],
+   "a": 1,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>We need the force F₁ on the small piston that gives F₂ = 1600 N on the large piston.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Pascal’s principle: pressure is equal on both sides, so F₁/A₁ = F₂/A₂. Area is proportional to diameter², so A₁/A₂ = (2/8)² = 1/16.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>F₁ = F₂ × (A₁/A₂)</li><li>F₁ = 1600 × (1/16)</li><li>F₁ = 100 N</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>B) 100 N.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 400 N: uses the diameter ratio 1/4 but forgets to square it.</li><li>C) 25 N: uses (1/4)³, which is the wrong power.</li><li>D) 6.25 N: squares the area ratio again, giving (1/16)².</li></ul>",
+   "q_am": "ሃይድሮሊክ ፕሬስ አንድ ፒስተን ዲያሜትር 2.0 cm እና ሌላው ዲያሜትር 8.0 cm አለው። በትልቁ ፒስተን 1600 N ኃይል ለማግኘት በትንሹ ፒስተን ላይ ምን ኃይል መደረግ አለበት?",
+   "options_am": [
+    "400 N",
+    "100 N",
+    "25 N",
+    "6.25 N"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በትንሹ ፒስተን ላይ ያለው ኃይል F₁ ምን ያህል እንደሆነ ማግኘት አለብን፤ ይህም በትልቁ ፒስተን ላይ F₂ = 1600 N ይሰጣል።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የፓስካል መርህ፦ ግፊቱ በሁለቱ ጎኖች እኩል ነው፤ ስለዚህ F₁/A₁ = F₂/A₂። ስፋት ከዲያሜትር² ጋር ተመጣጣኝ ነው፤ A₁/A₂ = (2/8)² = 1/16።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>F₁ = F₂ × (A₁/A₂)</li><li>F₁ = 1600 × (1/16)</li><li>F₁ = 100 N</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>B) 100 N።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 400 N፦ የዲያሜትር ጥምርታ 1/4 ን ይጠቀማል፤ ግን ካሬ ማድረግን ረሳ።</li><li>C) 25 N፦ (1/4)³ ይጠቀማል፤ ይህ የተሳሳተ ሃይል ነው።</li><li>D) 6.25 N፦ የስፋቱን ጥምርታ እንደገና ካሬ ያደርጋል፤ (1/16)²።</li></ul>"
+  },
+  {
+   "id": 2,
+   "q": "A sample of ideal gas has an internal energy U and is then compressed to one-half of its original volume while the temperature stays the same. What is the new internal energy of the ideal gas?",
+   "o": [
+    "2U",
+    "U/2",
+    "U/4",
+    "U"
+   ],
+   "options": [
+    "2U",
+    "U/2",
+    "U/4",
+    "U"
+   ],
+   "a": 3,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the internal energy after an isothermal (constant temperature) compression.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>For an ideal gas, internal energy depends only on temperature (U = nCᵥT).</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>The volume changes from V to V/2.</li><li>The temperature stays constant.</li><li>So the internal energy does not change: U_new = U.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>D) U.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 2U: would need the temperature to double.</li><li>B) U/2: wrong, the internal energy of an ideal gas does not depend on volume.</li><li>C) U/4: same mistake as B.</li></ul>",
+   "q_am": "ተስማሚ ጋዝ ውስጣዊ ኃይል U አለው። ሙቀቱ ሳይለወጥ መጠኑ ወደ ግማሽ ይጨመቃል። አዲሱ ውስጣዊ ኃይል ምን ይሆናል?",
+   "options_am": [
+    "2U",
+    "U/2",
+    "U/4",
+    "U"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ሙቀቱ ቋሚ ሆኖ ከተጨመቀ በኋላ ውስጣዊ ኃይሉን ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>ለተስማሚ ጋዝ ውስጣዊ ኃይል የሚወሰነው በሙቀቱ ብቻ ነው (U = nCᵥT)።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>መጠኑ ከ V ወደ V/2 ይቀየራል።</li><li>ሙቀቱ ቋሚ ነው።</li><li>ስለዚህ ውስጣዊ ኃይሉ አይለወጥም፤ U_አዲስ = U።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>D) U።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 2U፦ ሙቀቱ በእጥፍ መጨመር ነበረበት።</li><li>B) U/2፦ የተስማሚ ጋዝ ውስጣዊ ኃይል በመጠን ላይ አይወሰንም።</li><li>C) U/4፦ ከB ጋር ተመሳሳይ ስህተት።</li></ul>"
+  },
+  {
+   "id": 3,
+   "q": "A weight suspended from an ideal spring undergoes simple harmonic motion with a period T. If the amplitude of the oscillation is doubled, the period will be:",
+   "o": [
+    "T/2",
+    "1.5T",
+    "2T",
+    "T"
+   ],
+   "options": [
+    "T/2",
+    "1.5T",
+    "2T",
+    "T"
+   ],
+   "a": 3,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find how the period of a spring oscillator changes when the amplitude doubles.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>For a spring, T = 2π√(m/k). It depends only on the mass m and spring constant k, not on amplitude.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Doubling the amplitude changes how far it swings, not m or k.</li><li>So T stays the same.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>D) T.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) T/2: amplitude does not change the frequency.</li><li>B) 1.5T and C) 2T: no formula makes the period depend on amplitude.</li></ul>",
+   "q_am": "ተስማሚ ምንጭ ላይ የተንጠለጠለ ክብደት በቀላል ሃርሞኒክ እንቅስቃሴ ጊዜ T ይወዛወዛል። ስፋቱ በእጥፍ ቢጨምር ጊዜው ስንት ይሆናል?",
+   "options_am": [
+    "T/2",
+    "1.5T",
+    "2T",
+    "T"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ስፋቱ በእጥፍ ሲጨምር የምንጩ ጊዜ እንዴት ይለወጣል?</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>ለምንጭ T = 2π√(m/k) ነው። የሚወሰነው በክብደቱ m እና በምንጩ ቋሚ k ላይ ብቻ ነው፤ በስፋቱ አይደለም።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ስፋቱ በእጥፍ መጨመር የሚቀየረው የመወዛወዙን ርቀት ነው፤ m ወይም k አይደለም።</li><li>ስለዚህ ጊዜው ቋሚ ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>D) T።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) T/2፦ ስፋቱ ድግግሞሹን አይለውጥም።</li><li>B) 1.5T እና C) 2T፦ ጊዜው በስፋት ላይ የሚወሰንበት ቀመር የለም።</li></ul>"
+  },
+  {
+   "id": 4,
+   "q": "A sample of an unknown material weighs 400 N in air and 300 N when submerged in a liquid with density 0.5×10³ kg/m³. What is the density of the material?",
+   "o": [
+    "3.0×10³ kg/m³",
+    "0.6×10³ kg/m³",
+    "2.0×10³ kg/m³",
+    "0.25×10³ kg/m³"
+   ],
+   "options": [
+    "3.0×10³ kg/m³",
+    "0.6×10³ kg/m³",
+    "2.0×10³ kg/m³",
+    "0.25×10³ kg/m³"
+   ],
+   "a": 2,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Use Archimedes’ principle to find the volume, then the density.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>The loss of weight in the liquid equals the buoyant force: F_b = ρ_liquid · g · V.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>F_b = 400 − 300 = 100 N</li><li>V = F_b / (ρ_liquid · g) = 100 / (500 × 10) = 0.02 m³</li><li>Mass m = 400 / 10 = 40 kg</li><li>ρ = m / V = 40 / 0.02 = 2000 kg/m³ = 2.0×10³ kg/m³</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>C) 2.0×10³ kg/m³.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 3.0×10³: arithmetic error in the mass or volume.</li><li>B) 0.6×10³: divides the apparent weight (300) by the liquid density, which is wrong.</li><li>D) 0.25×10³: arithmetic error.</li></ul>",
+   "q_am": "ያልታወቀ ቁሳቁስ በአየር 400 N ይመዝናል፤ ጥግግቱ 0.5×10³ kg/m³ በሆነ ፈሳሽ ውስጥ ሲጠመቅ 300 N ይሆናል። የቁሳቁሱ ጥግግት ስንት ነው?",
+   "options_am": [
+    "3.0×10³ kg/m³",
+    "0.6×10³ kg/m³",
+    "2.0×10³ kg/m³",
+    "0.25×10³ kg/m³"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የአርኪሜደስ መርህን በመጠቀም መጠኑን፣ ከዚያም ጥግግቱን ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>በፈሳሽ ውስጥ የሚጠፋው ክብደት ከተንሳፋፊ ኃይሉ ጋር እኩል ነው፦ F_b = ρ_ፈሳሽ · g · V።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>F_b = 400 − 300 = 100 N</li><li>V = F_b / (ρ_ፈሳሽ · g) = 100 / (500 × 10) = 0.02 m³</li><li>ክብደት m = 400 / 10 = 40 kg</li><li>ρ = m / V = 40 / 0.02 = 2000 kg/m³ = 2.0×10³ kg/m³</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>C) 2.0×10³ kg/m³።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 3.0×10³፦ በክብደት ወይም በመጠን ስሌት ስህተት።</li><li>B) 0.6×10³፦ የሚታየውን ክብደት (300) በፈሳሹ ጥግግት ከፍሏል፤ ይህ ስህተት ነው።</li><li>D) 0.25×10³፦ የስሌት ስህተት።</li></ul>"
+  },
+  {
+   "id": 5,
+   "q": "Which of the following statements about the pressure of a fluid within a container is correct?",
+   "o": [
+    "It depends on the density of the fluid",
+    "It is independent of the depth of the fluid",
+    "It depends on the volume of the fluid",
+    "It depends on the shape of the container"
+   ],
+   "options": [
+    "It depends on the density of the fluid",
+    "It is independent of the depth of the fluid",
+    "It depends on the volume of the fluid",
+    "It depends on the shape of the container"
+   ],
+   "a": 0,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Decide which factor changes fluid pressure.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Pressure at depth h in a fluid: P = P₀ + ρgh.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Only density ρ, gravity g and depth h matter.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A) It depends on the density of the fluid.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Pressure increases with depth, so it is not independent of depth.</li><li>C) Volume does not matter: a wide and a narrow container with the same depth have the same pressure.</li><li>D) Shape does not matter (hydrostatic paradox).</li></ul>",
+   "q_am": "በመያዣ ውስጥ ስላለ ፈሳሽ ግፊት ከሚከተሉት ውስጥ ትክክለኛው መግለጫ የቱ ነው?",
+   "options_am": [
+    "በፈሳሹ ጥግግት ላይ ይወሰናል",
+    "ከጥልቀቱ ነጻ ነው",
+    "በፈሳሹ መጠን ላይ ይወሰናል",
+    "በመያዣው ቅርጽ ላይ ይወሰናል"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የፈሳሽን ግፊት የሚቀይረውን ነገር መወሰን።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>በጥልቀት h ያለ ፈሳሽ ግፊት፦ P = P₀ + ρgh።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>የሚጎዳው ጥግግት ρ፣ ስበት g እና ጥልቀት h ብቻ ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A) በፈሳሹ ጥግግት ላይ ይወሰናል።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>B) ግፊቱ ከጥልቀት ጋር ይጨምራል፤ ስለዚህ ከጥልቀት ነጻ አይደለም።</li><li>C) መጠኑ አይጎዳም፤ ጥልቀቱ ተመሳሳይ ከሆነ ግፊቱ እኩል ነው።</li><li>D) ቅርጹ አይጎዳም (የሃይድሮስታቲክ ፓራዶክስ)።</li></ul>"
+  },
+  {
+   "id": 6,
+   "q": "Salt water is more dense than fresh water. A ship floats in both fresh water and salt water. Compared to fresh water, the amount of water displaced in the salt water is:",
+   "o": [
+    "Cannot be determined from the information given",
+    "The same",
+    "More",
+    "Less"
+   ],
+   "options": [
+    "Cannot be determined from the information given",
+    "The same",
+    "More",
+    "Less"
+   ],
+   "a": 3,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Compare the displaced water when the ship floats in each liquid.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>A floating ship displaces fluid whose weight equals the ship’s weight, which is the same in both cases.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>ρ_salt · V_salt · g = ρ_fresh · V_fresh · g</li><li>Since ρ_salt > ρ_fresh, V_salt < V_fresh.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>D) Less.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) The floating condition gives enough information.</li><li>B) The density is different, so the volume displaced is different.</li><li>C) A denser liquid displaces less volume, not more.</li></ul>",
+   "q_am": "የጨው ውሃ ከንጹህ ውሃ ይበልጥ ጥግግቱ ከፍ ያለ ነው። መርከብ በሁለቱም ውሃዎች ላይ ይንሳፈፋል። ከንጹህ ውሃ ጋር ሲነጻጸር፣ በጨው ውሃ የተፈናቀለው ውሃ መጠን፦",
+   "options_am": [
+    "ከተሰጠው መረጃ ሊወሰን አይችልም",
+    "ተመሳሳይ ነው",
+    "ይበልጣል",
+    "ያንሳል"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>መርከቡ በእያንዳንዱ ፈሳሽ ላይ ሲንሳፈፍ የተፈናቀለውን ውሃ ማነጻጸር።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የሚንሳፈፍ መርከብ የሚያፈናቅለው ፈሳሽ ክብደት ከመርከቡ ክብደት ጋር እኩል ነው፤ ይህም በሁለቱም ጉዳዮች እኩል ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ρ_ጨው · V_ጨው · g = ρ_ንጹህ · V_ንጹህ · g</li><li>ρ_ጨው > ρ_ንጹህ ስለሆነ፣ V_ጨው < V_ንጹህ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>D) ያንሳል።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) የመንሳፈፍ ሁኔታ በቂ መረጃ ይሰጣል።</li><li>B) ጥግግቱ የተለያየ ነው፤ ስለዚህ የተፈናቀለው መጠንም የተለያየ ነው።</li><li>C) ጥቅጥቅ ያለ ፈሳሽ ያነሰ መጠን ያፈናቅላል፤ ብዙ አይደለም።</li></ul>"
+  },
+  {
+   "id": 7,
+   "q": "The pressure exerted on the ground by a man is greatest when:",
+   "o": [
+    "he stands with both feet flat on the ground",
+    "he lies down on the ground",
+    "he stands on the toes of one foot",
+    "all of the above yield the same pressure"
+   ],
+   "options": [
+    "he stands with both feet flat on the ground",
+    "he lies down on the ground",
+    "he stands on the toes of one foot",
+    "all of the above yield the same pressure"
+   ],
+   "a": 2,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Pressure = force / area. Compare the contact areas.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>The man’s weight is the same in every case. A smaller contact area gives a larger pressure.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Standing on the toes of one foot gives the smallest contact area.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>C) He stands on the toes of one foot.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Two feet flat: larger contact area, so lower pressure.</li><li>B) Lying down: the largest contact area, so the lowest pressure.</li><li>D) The area changes, so the pressures are not the same.</li></ul>",
+   "q_am": "ሰው በመሬት ላይ የሚያደርገው ግፊት ከፍተኛ የሚሆነው መቼ ነው?",
+   "options_am": [
+    "ሁለት እግሮቹን ወደ መሬት ሙሉ በሙሉ አስቀምጦ ሲቆም",
+    "መሬት ላይ ሲተኛ",
+    "በአንድ እግሩ ጣቶች ላይ ሲቆም",
+    "ሁሉም እኩል ግፊት ይፈጥራሉ"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ግፊት = ኃይል / ስፋት። የመነካኪያ ስፋቶችን ማነጻጸር።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የሰውየው ክብደት በሁሉም ጉዳዮች አንድ ነው። ትንሽ የመነካኪያ ስፋት ከፍተኛ ግፊት ይሰጣል።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>በአንድ እግር ጣቶች ላይ ሲቆም ትንሹ የመነካኪያ ስፋት ይገኛል።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>C) በአንድ እግሩ ጣቶች ላይ ይቆማል።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) ሁለት እግሮች ሙሉ በሙሉ፦ ስፋቱ ትልቅ ነው፤ ግፊቱ ዝቅተኛ ነው።</li><li>B) ሲተኛ፦ ስፋቱ ከፍተኛ ነው፤ ግፊቱ ዝቅተኛ ነው።</li><li>D) ስፋቱ ይለወጣል፤ ግፊቶቹ እኩል አይደሉም።</li></ul>"
+  },
+  {
+   "id": 8,
+   "q": "A solid cube of wood has sides of length 0.1 m. The mass of the cube is 0.3 kg. The specific gravity of the wood is ______.",
+   "o": [
+    "0.3",
+    "3.3",
+    "1.3",
+    "0.6"
+   ],
+   "options": [
+    "0.3",
+    "3.3",
+    "1.3",
+    "0.6"
+   ],
+   "a": 0,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Specific gravity = density of wood / density of water.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Water has density 1000 kg/m³.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>V = (0.1)³ = 0.001 m³</li><li>ρ_wood = 0.3 / 0.001 = 300 kg/m³</li><li>SG = 300 / 1000 = 0.3</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A) 0.3.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) 3.3: adds 3 to 0.3, not a valid calculation.</li><li>C) 1.3: adds 1 to 0.3, not a valid calculation.</li><li>D) 0.6: arithmetic slip (double the answer).</li></ul>",
+   "q_am": "የእንጨት ኩብ ጎኖቹ 0.1 m ናቸው። የኩቡ ክብደት 0.3 kg ነው። የእንጨቱ ልዩ ስበት ስንት ነው?",
+   "options_am": [
+    "0.3",
+    "3.3",
+    "1.3",
+    "0.6"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ልዩ ስበት = የእንጨቱ ጥግግት / የውሃ ጥግግት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የውሃ ጥግግት 1000 kg/m³ ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>V = (0.1)³ = 0.001 m³</li><li>ρ_እንጨት = 0.3 / 0.001 = 300 kg/m³</li><li>SG = 300 / 1000 = 0.3</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A) 0.3።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>B) 3.3፦ ወደ 0.3 3 መጨመር ትክክለኛ ስሌት አይደለም።</li><li>C) 1.3፦ ወደ 0.3 1 መጨመር ትክክለኛ ስሌት አይደለም።</li><li>D) 0.6፦ የስሌት ስህተት (መልሱን በእጥፍ)።</li></ul>"
+  },
+  {
+   "id": 9,
+   "q": "A system undergoes an adiabatic process in which its internal energy increases by 20 J. Which of the following statements is true?",
+   "o": [
+    "20 J of work was done by the system",
+    "20 J of work was done on the system",
+    "the system received 20 J of energy as heat",
+    "the system lost 20 J of energy as heat"
+   ],
+   "options": [
+    "20 J of work was done by the system",
+    "20 J of work was done on the system",
+    "the system received 20 J of energy as heat",
+    "the system lost 20 J of energy as heat"
+   ],
+   "a": 1,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Use the first law of thermodynamics with an adiabatic process.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>First law: ΔU = Q − W_by. Adiabatic means Q = 0.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>ΔU = 0 − W_by = +20 J</li><li>W_by = −20 J, so 20 J of work is done on the system.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>B) 20 J of work was done on the system.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Wrong sign: the work is done on the system, not by it.</li><li>C) Adiabatic means no heat flows.</li><li>D) Losing energy would decrease the internal energy, but it increased.</li></ul>",
+   "q_am": "ስርዓት አዲያባቲክ ሂደት ያልፋል፤ ውስጣዊ ኃይሉ በ20 J ይጨምራል። ከሚከተሉት ትክክለኛው መግለጫ የቱ ነው?",
+   "options_am": [
+    "ስርዓቱ 20 J ሥራ ሠርቷል",
+    "በስርዓቱ ላይ 20 J ሥራ ተሠርቷል",
+    "ስርዓቱ 20 J ኃይል በሙቀት መልክ ተቀብሏል",
+    "ስርዓቱ 20 J ኃይል በሙቀት መልክ አጥቷል"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የአንደኛውን የቴርሞዳይናሚክስ ህግ በአዲያባቲክ ሂደት ላይ መጠቀም።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የመጀመሪያ ህግ፦ ΔU = Q − W_በ። አዲያባቲክ ማለት Q = 0 ማለት ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ΔU = 0 − W_በ = +20 J</li><li>W_በ = −20 J፤ ስለዚህ በስርዓቱ ላይ 20 J ሥራ ተሠርቷል።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>B) በስርዓቱ ላይ 20 J ሥራ ተሠርቷል።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) ምልክቱ ተሳስቷል፤ ሥራው በስርዓቱ ላይ ነው እንጂ በስርዓቱ አይደለም።</li><li>C) አዲያባቲክ ማለት ሙቀት አይፈስም ማለት ነው።</li><li>D) ኃይል ማጣት ውስጣዊ ኃይሉን ይቀንሳል፤ ግን ጨምሯል።</li></ul>"
+  },
+  {
+   "id": 10,
+   "q": "A 2 m-long rod of cross-section 4×10⁻⁶ m² was found to stretch by 2 mm when a force of 120 N was applied. The Young’s modulus of the rod is:",
+   "o": [
+    "6×10¹⁰ N/m²",
+    "4.5×10¹⁰ N/m²",
+    "1.5×10¹⁰ N/m²",
+    "3×10¹⁰ N/m²"
+   ],
+   "options": [
+    "6×10¹⁰ N/m²",
+    "4.5×10¹⁰ N/m²",
+    "1.5×10¹⁰ N/m²",
+    "3×10¹⁰ N/m²"
+   ],
+   "a": 3,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Young’s modulus Y = stress / strain.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Stress = F / A. Strain = ΔL / L.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Stress = 120 / (4×10⁻⁶) = 3×10⁷ N/m²</li><li>Strain = 0.002 / 2 = 1×10⁻³</li><li>Y = 3×10⁷ / 1×10⁻³ = 3×10¹⁰ N/m²</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>D) 3×10¹⁰ N/m².</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 6×10¹⁰: uses a wrong strain value (half of the correct one).</li><li>B) 4.5×10¹⁰ and C) 1.5×10¹⁰: arithmetic errors in stress or strain.</li></ul>",
+   "q_am": "የ2 m ርዝመትና 4×10⁻⁶ m² ስፋት ያለው ዘንግ 120 N ኃይል ሲደረግበት 2 mm ተዘረጋ። የዘንጉ የያንግ ሞዱለስ ስንት ነው?",
+   "options_am": [
+    "6×10¹⁰ N/m²",
+    "4.5×10¹⁰ N/m²",
+    "1.5×10¹⁰ N/m²",
+    "3×10¹⁰ N/m²"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የያንግ ሞዱለስ Y = ጭንቀት / መለጠጥ።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>ጭንቀት = F / A። መለጠጥ = ΔL / L።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ጭንቀት = 120 / (4×10⁻⁶) = 3×10⁷ N/m²</li><li>መለጠጥ = 0.002 / 2 = 1×10⁻³</li><li>Y = 3×10⁷ / 1×10⁻³ = 3×10¹⁰ N/m²</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>D) 3×10¹⁰ N/m²።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 6×10¹⁰፦ የመለጠጥ ዋጋ ስህተት (ትክክለኛው ግማሽ)።</li><li>B) 4.5×10¹⁰ እና C) 1.5×10¹⁰፦ በጭንቀት ወይም በመለጠጥ ስሌት ስህተት።</li></ul>"
+  },
+  {
+   "id": 11,
+   "q": "As a liquid goes through a phase change from liquid to solid, heat is released and the temperature:",
+   "o": [
+    "remains the same",
+    "fluctuates",
+    "increases",
+    "decreases"
+   ],
+   "options": [
+    "remains the same",
+    "fluctuates",
+    "increases",
+    "decreases"
+   ],
+   "a": 0,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>What happens to temperature during freezing (a phase change)?</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>During a phase change, the temperature stays constant at the freezing point while latent heat is released.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>The liquid turns into a solid at the same temperature.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A) Remains the same.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Fluctuates: a pure substance keeps a steady temperature during a phase change.</li><li>C) Increases: heat is released, not added.</li><li>D) Decreases: the temperature does not drop until all the liquid has frozen.</li></ul>",
+   "q_am": "ፈሳሽ ወደ ጠጣር ሲለወጥ ሙቀት ይለቀቃል። በዚህ ጊዜ ሙቀቱ፦",
+   "options_am": [
+    "ቋሚ ሆኖ ይቆያል",
+    "ይለዋወጣል",
+    "ይጨምራል",
+    "ይቀንሳል"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በመቀዝቀዝ (በደረጃ ለውጥ) ጊዜ ሙቀቱ ምን ይሆናል?</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>በደረጃ ለውጥ ጊዜ ሙቀቱ በመቀዝቀዣ ነጥቡ ቋሚ ሆኖ ይቆያል፤ ድብቅ ሙቀት ይለቀቃል።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ፈሳሹ በተመሳሳይ ሙቀት ወደ ጠጣር ይቀየራል።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A) ቋሚ ሆኖ ይቆያል።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>B) ይለዋወጣል፦ ንጹህ ንጥረ ነገር በደረጃ ለውጥ ጊዜ ሙቀቱ ቋሚ ነው።</li><li>C) ይጨምራል፦ ሙቀት ይለቀቃል እንጂ አይጨመርም።</li><li>D) ይቀንሳል፦ ፈሳሹ ሁሉ እስኪቀዘቅዝ ሙቀቱ አይቀንስም።</li></ul>"
+  },
+  {
+   "id": 12,
+   "q": "For simple harmonic motion, there is a restoring force proportional to the:",
+   "o": [
+    "amplitude",
+    "frequency",
+    "velocity",
+    "displacement"
+   ],
+   "options": [
+    "amplitude",
+    "frequency",
+    "velocity",
+    "displacement"
+   ],
+   "a": 3,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Which quantity is the restoring force proportional to in SHM?</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>In SHM, F = −kx, so the restoring force is proportional to displacement from equilibrium.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Force is −kx, where x is the displacement.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>D) Displacement.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Amplitude is the maximum displacement, not the variable in F = −kx.</li><li>B) Frequency is a constant property of the motion, not a variable in the force.</li><li>C) Velocity is 90° out of phase with displacement; the force depends on displacement.</li></ul>",
+   "q_am": "በቀላል ሃርሞኒክ እንቅስቃሴ መልሶ ጠባቂው ኃይል ከምን ጋር ተመጣጣኝ ነው?",
+   "options_am": [
+    "ስፋት",
+    "ድግግሞሽ",
+    "ፍጥነት",
+    "መፈናቀል"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በSHM መልሶ ጠባቂው ኃይል ከምን ጋር ተመጣጣኝ ነው?</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>በSHM F = −kx ነው፤ ስለዚህ መልሶ ጠባቂው ኃይል ከሚዛናዊ ቦታ ካለው መፈናቀል ጋር ተመጣጣኝ ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ኃይሉ −kx ነው፤ x መፈናቀል ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>D) መፈናቀል።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) ስፋት ከፍተኛው መፈናቀል ነው፤ በF = −kx ውስጥ ያለው ተለዋዋጭ አይደለም።</li><li>B) ድግግሞሽ የእንቅስቃሴው ቋሚ ባሕሪ ነው፤ በኃይሉ ውስጥ ተለዋዋጭ አይደለም።</li><li>C) ፍጥነት ከመፈናቀል 90° ይለያል፤ ኃይሉ በመፈናቀሉ ላይ ይወሰናል።</li></ul>"
+  },
+  {
+   "id": 13,
+   "q": "A magnetic field is directed perpendicular to the plane of a circular coil of area 0.2 m² and has 250 turns. The magnetic field increases from 0.01 T to 0.06 T in a time interval of 0.25 s. What is the average electromotive force induced in the coil?",
+   "o": [
+    "10 V",
+    "0.1 V",
+    "2.5 V",
+    "0.04 V"
+   ],
+   "options": [
+    "10 V",
+    "0.1 V",
+    "2.5 V",
+    "0.04 V"
+   ],
+   "a": 0,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Use Faraday’s law. The field is perpendicular to the coil, so the flux is Φ = B·A.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Average emf = N · ΔΦ / Δt.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>ΔB = 0.06 − 0.01 = 0.05 T</li><li>ΔΦ = ΔB · A = 0.05 × 0.2 = 0.01 Wb</li><li>ε = 250 × 0.01 / 0.25 = 10 V</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A) 10 V.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) 0.1 V: arithmetic error.</li><li>C) 2.5 V: forgot to divide by the time interval.</li><li>D) 0.04 V: forgot the 250 turns.</li></ul>",
+   "q_am": "የ0.2 m² ስፋት ያለው ክብ ጥቅል በ250 ጠምዛዛ አለው። መግነጢሳዊ መስኩ በ0.25 s ውስጥ ከ0.01 T ወደ 0.06 T ይጨምራል። በጥቅሉ ውስጥ የሚፈጠረው አማካይ ኤሌክትሮሞቲቭ ኃይል ስንት ነው?",
+   "options_am": [
+    "10 V",
+    "0.1 V",
+    "2.5 V",
+    "0.04 V"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የፋራዴይን ህግ ተጠቀም። መግነጢሳዊ መስኩ ከጥቅሉ ጋር ቀጥ ያለ ነው፤ ስለዚህ ፍሉክስ Φ = B·A ነው።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>አማካይ ኤሌክትሮሞቲቭ ኃይል = N · ΔΦ / Δt።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ΔB = 0.06 − 0.01 = 0.05 T</li><li>ΔΦ = ΔB · A = 0.05 × 0.2 = 0.01 Wb</li><li>ε = 250 × 0.01 / 0.25 = 10 V</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A) 10 V።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>B) 0.1 V፦ የስሌት ስህተት።</li><li>C) 2.5 V፦ በጊዜ ክፍተቱ መከፋፈል ረሳ።</li><li>D) 0.04 V፦ 250 ጠምዛዛዎችን ረሳ።</li></ul>"
+  },
+  {
+   "id": 14,
+   "q": "Which one of the following waves does not require a material medium for propagation?",
+   "o": [
+    "water wave",
+    "sound wave",
+    "electromagnetic wave",
+    "wave on a string"
+   ],
+   "options": [
+    "water wave",
+    "sound wave",
+    "electromagnetic wave",
+    "wave on a string"
+   ],
+   "a": 2,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Which wave can travel through empty space?</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Electromagnetic waves are oscillations of electric and magnetic fields. They travel through a vacuum.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>They need no material to carry them.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>C) Electromagnetic wave.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Water waves need water.</li><li>B) Sound needs a material medium such as air.</li><li>D) A wave on a string needs the string.</li></ul>",
+   "q_am": "ከሚከተሉት ውስጥ ለመሰራጨት ቁሳዊ መካከለኛ የማያስፈልገው ማዕበል የቱ ነው?",
+   "options_am": [
+    "የውሃ ማዕበል",
+    "የድምፅ ማዕበል",
+    "ኤሌክትሮማግኔቲክ ማዕበል",
+    "በገመድ ላይ ያለ ማዕበል"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ባዶ ቦታ ውስጥ መሄድ የሚችል ማዕበል የቱ ነው?</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>ኤሌክትሮማግኔቲክ ማዕበል የኤሌክትሪክ እና መግነጢሳዊ መስኮች ንዝረት ነው። በባዶ ቦታ ይጓዛል።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ለመሸከም ቁሳዊ መካከለኛ አያስፈልገውም።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>C) ኤሌክትሮማግኔቲክ ማዕበል።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) የውሃ ማዕበል ውሃ ያስፈልገዋል።</li><li>B) ድምፅ እንደ አየር ያለ ቁሳዊ መካከለኛ ያስፈልገዋል።</li><li>D) በገመድ ላይ ያለ ማዕበል ገመዱን ያስፈልገዋል።</li></ul>"
+  },
+  {
+   "id": 15,
+   "q": "The diagram shows two negative charges −Q each placed on the y-axis at equal distances from the origin. The direction of the electric field at point P on the x-axis is: <svg viewBox=\"0 0 220 160\" width=\"100%\" role=\"img\" aria-label=\"Two negative charges on the y-axis and point P on the x-axis\"><line x1=\"20\" y1=\"80\" x2=\"200\" y2=\"80\" stroke=\"currentColor\" fill=\"none\"/><line x1=\"60\" y1=\"10\" x2=\"60\" y2=\"150\" stroke=\"currentColor\" fill=\"none\"/><circle cx=\"60\" cy=\"40\" r=\"8\" stroke=\"currentColor\" fill=\"none\"/><circle cx=\"60\" cy=\"120\" r=\"8\" stroke=\"currentColor\" fill=\"none\"/><text x=\"74\" y=\"44\" fill=\"currentColor\">−Q</text><text x=\"74\" y=\"124\" fill=\"currentColor\">−Q</text><circle cx=\"180\" cy=\"80\" r=\"3\" fill=\"currentColor\"/><text x=\"170\" y=\"72\" fill=\"currentColor\">P</text><text x=\"46\" y=\"92\" fill=\"currentColor\">O</text></svg>",
+   "o": [
+    "to the left",
+    "to the right",
+    "downward",
+    "upward"
+   ],
+   "options": [
+    "to the left",
+    "to the right",
+    "downward",
+    "upward"
+   ],
+   "a": 0,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the direction of the total electric field at P, due to both negative charges.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>The electric field of a negative charge points toward that charge.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Each charge pulls the field at P toward itself, so each field has a leftward (−x) component.</li><li>The two y-components are equal and opposite, so they cancel.</li><li>Only the leftward components remain.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A) To the left.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) To the right: fields from negative charges point toward them, which is to the left at P.</li><li>C) Downward: the y-components cancel.</li><li>D) Upward: the y-components cancel too.</li></ul>",
+   "q_am": "ስዕሉ እያንዳንዱ −Q የሆኑ ሁለት አሉታዊ ኃይሎችን ከመነሻው እኩል ርቀት ባለው የy-ዘንግ ላይ ያሳያል። በx-ዘንግ ላይ ባለው ነጥብ P ላይ የኤሌክትሪክ መስኩ አቅጣጫ፦",
+   "options_am": [
+    "ወደ ግራ",
+    "ወደ ቀኝ",
+    "ወደ ታች",
+    "ወደ ላይ"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ከሁለቱም አሉታዊ ኃይሎች የተነሳ በP ላይ ያለውን አጠቃላይ የኤሌክትሪክ መስክ አቅጣጫ ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የአሉታዊ ኃይል መስክ ወደ ኃይሉ ያመለክታል።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>እያንዳንዱ ኃይል በP ያለውን መስክ ወደ ራሱ ይስባል፤ ስለዚህ እያንዳንዱ መስክ ወደ ግራ (−x) አካል አለው።</li><li>ሁለቱ y-አካላት እኩል እና ተቃራኒ ስለሆኑ ይሰረዛሉ።</li><li>ወደ ግራ ያሉት አካላት ብቻ ይቀራሉ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A) ወደ ግራ።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>B) ወደ ቀኝ፦ የአሉታዊ ኃይሎች መስክ ወደ ኃይሎቹ ነው፤ በP ወደ ግራ ነው።</li><li>C) ወደ ታች፦ y-አካላቱ ይሰረዛሉ።</li><li>D) ወደ ላይ፦ y-አካላቱ ይሰረዛሉ።</li></ul>"
+  },
+  {
+   "id": 16,
+   "q": "A resistor in a circuit dissipates energy at a rate of 1 W. If the voltage across the resistor is doubled, what will be the new rate of energy dissipation?",
+   "o": [
+    "0.5 W",
+    "4 W",
+    "0.25 W",
+    "2 W"
+   ],
+   "options": [
+    "0.5 W",
+    "4 W",
+    "0.25 W",
+    "2 W"
+   ],
+   "a": 1,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Power dissipated in a resistor depends on the voltage.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>P = V² / R.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>New voltage 2V: P′ = (2V)² / R = 4V² / R</li><li>P′ = 4 × 1 W = 4 W</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>B) 4 W.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 0.5 W: halving would be the wrong direction.</li><li>C) 0.25 W: this is what happens if the voltage is halved.</li><li>D) 2 W: doubles the voltage, but the power depends on V², not V.</li></ul>",
+   "q_am": "በወረዳ ውስጥ ያለ ተቃዋሚ በ1 W ፍጥነት ኃይል ይበትናል። በተቃዋሚው ላይ ያለው ቮልቴጅ በእጥፍ ቢጨምር አዲሱ የኃይል መበተን ፍጥነት ስንት ይሆናል?",
+   "options_am": [
+    "0.5 W",
+    "4 W",
+    "0.25 W",
+    "2 W"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በተቃዋሚ የሚበተነው ኃይል በቮልቴጅ ይወሰናል።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>P = V² / R።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>አዲሱ ቮልቴጅ 2V፦ P′ = (2V)² / R = 4V² / R</li><li>P′ = 4 × 1 W = 4 W</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>B) 4 W።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 0.5 W፦ በግማሽ መቀነስ የተሳሳተ አቅጣጫ ነው።</li><li>C) 0.25 W፦ ቮልቴጁ በግማሽ ቢሆን የሚሆነው ይህ ነው።</li><li>D) 2 W፦ ቮልቴጁን በእጥፍ ያደርጋል፤ ግን ኃይሉ በV² ላይ ነው እንጂ በV ላይ አይደለም።</li></ul>"
+  },
+  {
+   "id": 17,
+   "q": "How much work is done on a proton to move it from the negative plate to a positive plate 2 m away, if the electric field between the plates is 200 N/C?",
+   "o": [
+    "1.6×10⁻¹⁷ J",
+    "3.2×10⁻¹⁷ J",
+    "4.8×10⁻¹⁷ J",
+    "6.4×10⁻¹⁷ J"
+   ],
+   "options": [
+    "1.6×10⁻¹⁷ J",
+    "3.2×10⁻¹⁷ J",
+    "4.8×10⁻¹⁷ J",
+    "6.4×10⁻¹⁷ J"
+   ],
+   "a": 3,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Work on a charge in a uniform field: W = qEd.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>The proton charge is q = +1.6×10⁻¹⁹ C.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>W = (1.6×10⁻¹⁹)(200)(2)</li><li>W = 6.4×10⁻¹⁷ J</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>D) 6.4×10⁻¹⁷ J.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) and C): arithmetic errors.</li><li>B) 3.2×10⁻¹⁷ J: uses the distance as 1 m instead of 2 m.</li></ul>",
+   "q_am": "ፕሮቶንን ከአሉታዊ ሳህን ወደ አዎንታዊ ሳህን 2 m ርቀት ለማንቀሳቀስ፣ በሳህኖቹ መካከል ያለው የኤሌክትሪክ መስክ 200 N/C ቢሆን፣ በፕሮቶኑ ላይ ምን ያህል ሥራ ይሠራል?",
+   "options_am": [
+    "1.6×10⁻¹⁷ J",
+    "3.2×10⁻¹⁷ J",
+    "4.8×10⁻¹⁷ J",
+    "6.4×10⁻¹⁷ J"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በተመሳሳይ መስክ ላይ ያለ ቻርጅ ሥራ፦ W = qEd።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የፕሮቶን ቻርጅ q = +1.6×10⁻¹⁹ C ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>W = (1.6×10⁻¹⁹)(200)(2)</li><li>W = 6.4×10⁻¹⁷ J</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>D) 6.4×10⁻¹⁷ J።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) እና C)፦ የስሌት ስህተቶች።</li><li>B) 3.2×10⁻¹⁷ J፦ ርቀቱን 2 m ሳይሆን 1 m ወስዷል።</li></ul>"
+  },
+  {
+   "id": 18,
+   "q": "A proton is moving to the right edge of this page in a uniform magnetic field directed upward (in the plane of the page). The direction of the magnetic force is:",
+   "o": [
+    "out of this page",
+    "to the top of this page",
+    "into this page",
+    "to the bottom of this page"
+   ],
+   "options": [
+    "out of this page",
+    "to the top of this page",
+    "into this page",
+    "to the bottom of this page"
+   ],
+   "a": 0,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the direction of the magnetic force on a moving positive proton.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>F = q (v × B). Use the right-hand rule for a positive charge.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>v points right (+x), B points up (+y).</li><li>v × B = x̂ × ŷ = ẑ</li><li>ẑ points out of the page, so F is out of the page.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A) Out of this page.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) To the top: the force is perpendicular to both v and B, not along B.</li><li>C) Into the page: the opposite direction.</li><li>D) To the bottom: the opposite of the upward direction.</li></ul>",
+   "q_am": "ፕሮቶን በዚህ ገጽ ላይ ወደ ቀኝ ጠርዝ እየሄደ ነው፤ መግነጢሳዊ መስኩ ወደ ላይ (በገጹ ላይ) ነው። የመግነጢሳዊ ኃይሉ አቅጣጫ፦",
+   "options_am": [
+    "ከዚህ ገጽ ወጪ",
+    "ወደ ገጹ ላይኛ ጫፍ",
+    "ወደ ገጹ ውስጥ",
+    "ወደ ገጹ ታችኛ ጫፍ"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በሚንቀሳቀስ አዎንታዊ ፕሮቶን ላይ ያለውን መግነጢሳዊ ኃይል አቅጣጫ ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>F = q (v × B)። ለአዎንታዊ ቻርጅ የቀኝ-እጅ ህግን ተጠቀም።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>v ወደ ቀኝ (+x)፣ B ወደ ላይ (+y) ነው።</li><li>v × B = x̂ × ŷ = ẑ</li><li>ẑ ከገጹ ወጪ ነው፤ ስለዚህ F ከገጹ ወጪ ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A) ከዚህ ገጽ ወጪ።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>B) ወደ ላይኛው ጫፍ፦ ኃይሉ ከv እና ከB ቀጥ ያለ ነው፤ ከB ጋር አይደለም።</li><li>C) ወደ ገጹ ውስጥ፦ ተቃራኒ አቅጣጫ ነው።</li><li>D) ወደ ታች፦ ከወደ ላይ ተቃራኒ ነው።</li></ul>"
+  },
+  {
+   "id": 19,
+   "q": "A simple pendulum of length l has a bob of mass m and oscillates with a frequency f. If the pendulum is replaced by another of length l/4, the frequency of oscillation will be:",
+   "o": [
+    "f",
+    "f/4",
+    "2f",
+    "f/2"
+   ],
+   "options": [
+    "f",
+    "f/4",
+    "2f",
+    "f/2"
+   ],
+   "a": 2,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>How does the frequency depend on the length of a pendulum?</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>f = (1/2π)√(g/l), so f is proportional to 1/√l.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>l becomes l/4, so √(1/l) doubles.</li><li>f′ = 2f.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>C) 2f.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) f: the length matters, so the frequency changes.</li><li>B) f/4: this is the length ratio, not the frequency ratio.</li><li>D) f/2: the inverse of the correct factor.</li></ul>",
+   "q_am": "ርዝመቱ l የሆነ ቀላል ፔንዱለም ክብደት m አለው እና በድግግሞሽ f ይወዛወዛል። ፔንዱለሙ በርዝመቱ l/4 በሌላ ቢተካ ድግግሞሹ ስንት ይሆናል?",
+   "options_am": [
+    "f",
+    "f/4",
+    "2f",
+    "f/2"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ድግግሞሹ በፔንዱለም ርዝመት ላይ እንዴት ይወሰናል?</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>f = (1/2π)√(g/l) ነው፤ ስለዚህ f ከ1/√l ጋር ተመጣጣኝ ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>l ወደ l/4 ይቀየራል፤ ስለዚህ √(1/l) በእጥፍ ይጨምራል።</li><li>f′ = 2f።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>C) 2f።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) f፦ ርዝመቱ ይጎዳል፤ ድግግሞሹ ይለወጣል።</li><li>B) f/4፦ ይህ የርዝመት ጥምርታ ነው፤ የድግግሞሽ ጥምርታ አይደለም።</li><li>D) f/2፦ ትክክለኛው ጥምርታ ተገልብጦ ነው።</li></ul>"
+  },
+  {
+   "id": 20,
+   "q": "Two small charged objects repel each other with a force F when separated by a distance d. If the charge on each object is reduced to half of its initial value and the distance between them is increased to 2d, the new force in terms of F becomes:",
+   "o": [
+    "F/16",
+    "F/4",
+    "F/8",
+    "F/2"
+   ],
+   "options": [
+    "F/16",
+    "F/4",
+    "F/8",
+    "F/2"
+   ],
+   "a": 0,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Apply Coulomb’s law twice, once for the new charges and once for the new distance.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Coulomb’s law: F = k·q₁q₂ / d².</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>New charges q/2 and q/2: the product becomes q²/4 (factor 1/4).</li><li>New distance 2d: divide by (2d)² = 4d² (factor 1/4).</li><li>F′ = F × (1/4) × (1/4) = F/16.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A) F/16.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) F/4: forgot to square the distance factor.</li><li>C) F/8: wrong combination of factors.</li><li>D) F/2: wrong.</li></ul>",
+   "q_am": "ሁለት ትናንሽ ቻርጅ ያላቸው ነገሮች በርቀት d ሲለያዩ በኃይል F ይገፋፋሉ። የእያንዳንዱ ቻርጅ መጠን ግማሽ ቢሆን እና ርቀቱ ወደ 2d ቢጨምር አዲሱ ኃይል በF ሲገለጽ ስንት ይሆናል?",
+   "options_am": [
+    "F/16",
+    "F/4",
+    "F/8",
+    "F/2"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የኩሎምብን ህግ ሁለት ጊዜ ተጠቀም፤ አንዱ ለአዲሱ ቻርጅ እና አንዱ ለአዲሱ ርቀት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የኩሎምብ ህግ፦ F = k·q₁q₂ / d²።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>አዲስ ቻርጆች q/2 እና q/2፦ ውጤቱ q²/4 ይሆናል (ምክንያት 1/4)።</li><li>አዲስ ርቀት 2d፦ በ(2d)² = 4d² መከፋፈል (ምክንያት 1/4)።</li><li>F′ = F × (1/4) × (1/4) = F/16።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A) F/16።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>B) F/4፦ የርቀቱን ካሬ ረሳ።</li><li>C) F/8፦ የተሳሳተ የምክንያቶች ጥምረት።</li><li>D) F/2፦ ስህተት።</li></ul>"
+  },
+  {
+   "id": 21,
+   "q": "An object oscillates with simple harmonic motion along the x-axis. Its position is x = (5/π) sin(4πt − π/4) m, where t is in seconds and the angles are in radians. The period of the oscillation is ______ s.",
+   "o": [
+    "0.5",
+    "2",
+    "0.25",
+    "1"
+   ],
+   "options": [
+    "0.5",
+    "2",
+    "0.25",
+    "1"
+   ],
+   "a": 0,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the period from the angular frequency ω.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>T = 2π / ω, where ω is the coefficient of t.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>ω = 4π rad/s</li><li>T = 2π / 4π = 0.5 s</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A) 0.5 s.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) 2 s: uses ω = π.</li><li>C) 0.25 s: uses ω = 8π.</li><li>D) 1 s: uses ω = 2π.</li></ul>",
+   "q_am": "ነገር በx-ዘንግ ላይ በቀላል ሃርሞኒክ እንቅስቃሴ ይወዛወዛል። ቦታው x = (5/π) sin(4πt − π/4) m ነው፤ t በሰከንድ ነው፣ አንግሎቹ በራዲያን ናቸው። የመወዛወዙ ጊዜ ስንት s ነው?",
+   "options_am": [
+    "0.5",
+    "2",
+    "0.25",
+    "1"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ጊዜውን ከማዕዘናዊ ድግግሞሽ ω ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>T = 2π / ω፤ ω የt ኮፊሸንት ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ω = 4π rad/s</li><li>T = 2π / 4π = 0.5 s</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A) 0.5 s።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>B) 2 s፦ ω = π ተጠቅሟል።</li><li>C) 0.25 s፦ ω = 8π ተጠቅሟል።</li><li>D) 1 s፦ ω = 2π ተጠቅሟል።</li></ul>"
+  },
+  {
+   "id": 22,
+   "q": "For the same oscillation, x = (5/π) sin(4πt − π/4) m, the maximum speed of the object is ______ m/s.",
+   "o": [
+    "20",
+    "5",
+    "10",
+    "40"
+   ],
+   "options": [
+    "20",
+    "5",
+    "10",
+    "40"
+   ],
+   "a": 0,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Maximum speed = amplitude × angular frequency.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Amplitude A = 5/π m and ω = 4π rad/s.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>v_max = (5/π)(4π) = 20 m/s</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A) 20 m/s.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) 5 m/s: uses the amplitude only, without ω.</li><li>C) 10 m/s: uses ω = 2π.</li><li>D) 40 m/s: uses ω = 8π.</li></ul>",
+   "q_am": "ለተመሳሳዩ መወዛወዝ x = (5/π) sin(4πt − π/4) m፣ የነገሩ ከፍተኛ ፍጥነት ስንት m/s ነው?",
+   "options_am": [
+    "20",
+    "5",
+    "10",
+    "40"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ከፍተኛ ፍጥነት = ስፋት × ማዕዘናዊ ድግግሞሽ።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>ስፋት A = 5/π m እና ω = 4π rad/s ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>v_max = (5/π)(4π) = 20 m/s</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A) 20 m/s።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>B) 5 m/s፦ ω ሳይጠቀም ስፋቱን ብቻ ተጠቅሟል።</li><li>C) 10 m/s፦ ω = 2π ተጠቅሟል።</li><li>D) 40 m/s፦ ω = 8π ተጠቅሟል።</li></ul>"
+  },
+  {
+   "id": 23,
+   "q": "Metal A has a coefficient of area expansion three times the coefficient of area expansion of metal B. The coefficient of volume expansion of metal B, in terms of the coefficient of volume expansion of metal A, is γ_B = ______ γ_A.",
+   "o": [
+    "3γ_A",
+    "γ_A/3",
+    "γ_A",
+    "γ_A/9"
+   ],
+   "options": [
+    "3γ_A",
+    "γ_A/3",
+    "γ_A",
+    "γ_A/9"
+   ],
+   "a": 1,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Relate area and volume expansion coefficients to the linear coefficient α.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Area coefficient β = 2α; volume coefficient γ = 3α.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>β_A = 3β_B ⇒ 2α_A = 3(2α_B) ⇒ α_A = 3α_B</li><li>γ_B = 3α_B = α_A</li><li>γ_A = 3α_A, so α_A = γ_A / 3</li><li>γ_B = γ_A / 3</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>B) γ_A / 3.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 3γ_A: inverted the ratio.</li><li>C) γ_A: forgot the factor 3.</li><li>D) γ_A / 9: squared the ratio by mistake.</li></ul>",
+   "q_am": "የብረት A የስፋት መስፋፋት ኮፊሸንት ከብረት B የስፋት መስፋፋት ኮፊሸንት ሦስት እጥፍ ነው። የብረት B የመጠን መስፋፋት ኮፊሸንት በብረት A የመጠን መስፋፋት ኮፊሸንት ሲገለጽ γ_B = ______ γ_A ነው።",
+   "options_am": [
+    "3γ_A",
+    "γ_A/3",
+    "γ_A",
+    "γ_A/9"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የስፋትና የመጠን መስፋፋት ኮፊሸንቶችን ከመስመራዊው α ጋር ማዛመድ።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የስፋት ኮፊሸንት β = 2α፤ የመጠን ኮፊሸንት γ = 3α ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>β_A = 3β_B ⇒ 2α_A = 3(2α_B) ⇒ α_A = 3α_B</li><li>γ_B = 3α_B = α_A</li><li>γ_A = 3α_A፤ ስለዚህ α_A = γ_A / 3</li><li>γ_B = γ_A / 3</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>B) γ_A / 3።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 3γ_A፦ ጥምርታውን ገልብጧል።</li><li>C) γ_A፦ ምክንያት 3 ን ረሳ።</li><li>D) γ_A / 9፦ ጥምርታውን በስህተት ካሬ አድርጓል።</li></ul>"
+  },
+  {
+   "id": 24,
+   "q": "Water and oil in a U-tube are in equilibrium as shown. The height difference h, as a function of H, density of water ρ_w and density of oil ρ_o, is h = ______. (Both ends of the tube are open and the air pressure is the same at both ends.)",
+   "o": [
+    "ρ_w H / ρ_o",
+    "ρ_o H / ρ_w",
+    "H",
+    "(ρ_w − ρ_o) H"
+   ],
+   "options": [
+    "ρ_w H / ρ_o",
+    "ρ_o H / ρ_w",
+    "H",
+    "(ρ_w − ρ_o) H"
+   ],
+   "a": 1,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Use the fact that pressure at the same level in one connected liquid is equal.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>The oil column H balances the water column h at the boundary level.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Oil side: P_atm + ρ_o g H</li><li>Water side: P_atm + ρ_w g h</li><li>Equal pressures: ρ_o g H = ρ_w g h</li><li>h = ρ_o H / ρ_w</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>B) h = ρ_o H / ρ_w.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Densities swapped.</li><li>C) Ignores the densities.</li><li>D) Not a pressure difference, so the formula is wrong.</li></ul>",
+   "q_am": "በU ቱቦ ውስጥ ውሃና ዘይት በሚዛን ላይ ናቸው። የከፍታ ልዩነቱ h በH፣ በውሃ ጥግግት ρ_w እና በዘይት ጥግግት ρ_o ሲገለጽ h = ______ ነው። (የቱቦው ሁለቱም ጫፎች ክፍት ሲሆኑ የአየር ግፊቱ በሁለቱም ጫፎች እኩል ነው።)",
+   "options_am": [
+    "ρ_w H / ρ_o",
+    "ρ_o H / ρ_w",
+    "H",
+    "(ρ_w − ρ_o) H"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በአንድ የተገናኘ ፈሳሽ ውስጥ በተመሳሳይ ደረጃ ያለው ግፊት እኩል ነው የሚለውን ተጠቀም።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የዘይት አምድ H በድንበሩ ደረጃ የውሃ አምድ h ን ያመጣጥናል።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>የዘይት ጎን፦ P_አየር + ρ_o g H</li><li>የውሃ ጎን፦ P_አየር + ρ_w g h</li><li>ግፊቶቹ እኩል፦ ρ_o g H = ρ_w g h</li><li>h = ρ_o H / ρ_w</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>B) h = ρ_o H / ρ_w።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) ጥግግቶቹ ተለዋውጠዋል።</li><li>C) ጥግግቶቹን ችላ ብሏል።</li><li>D) የግፊት ልዩነት አይደለም፤ ቀመሩ ስህተት ነው።</li></ul>"
+  }
+ ]
+}
