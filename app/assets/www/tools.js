@@ -105,12 +105,11 @@ function trackOk(c){var t=c.tracks;if(SB.admin||!t||!S.track)return true;if(type
 function quoteT(ids){var sub=0;ids.forEach(function(i){sub+=+(S.co[i]||{}).price||0});var best=null;(S.tiers||[]).forEach(function(x){if(ids.length>=x.min_subjects&&(!best||x.min_subjects>best.min_subjects))best=x});var pct=best?+best.percent:0;return{sub:sub,pct:pct,tot:Math.round(sub*(100-pct))/100}}
 function sumHtml(q){return'<table class="tb"><tr><td>'+esc(T('subtotal'))+'</td><td>'+B.money(q.sub)+'</td></tr><tr><td>'+esc(T('discount'))+' ('+q.pct+'%)</td><td>−'+B.money(q.sub-q.tot)+'</td></tr><tr><td>'+esc(T('total'))+'</td><td style="font-size:18px">'+B.money(q.tot)+'</td></tr></table>'}
 function pmAcc(id){var v=(S.cfg['pay_'+id]||'').replace(/account\s*(name|number)\s*:/ig,'').trim(),i=v.indexOf('|');var a=i<0?v:v.slice(0,i),h=i<0?'':v.slice(i+1);return{a:a.replace(/\D/g,''),h:h.replace(/\s+/g,' ').trim()}}
+function pmDetail(id,name){var acc=pmAcc(id);
+ return'<div class="cd" style="margin:4px 0 12px"><div class="sm">'+esc(T('pay_to'))+'</div><h3 style="margin:4px 0 12px">'+esc(name)+'</h3>'+(acc.a?'<div class="sm">'+esc(L('acc_no','Account number'))+'</div><div class="row" style="margin:4px 0 12px"><b class="allow-copy" style="font-size:20px;flex:1;word-break:break-all">'+esc(acc.a)+'</b><button class="bt gh sm" data-a="pmcopy" data-v="'+esc(acc.a)+'">'+ic('copy',18)+esc(T('copy'))+'</button></div><div class="sm">'+esc(L('acc_name','Account name'))+'</div><div style="font-weight:600">'+esc(acc.h)+'</div>':'<p class="sm">'+esc(L('acc_soon','Account details will be added soon.'))+'</p>')+'</div>'}
 function pmView(){var l=$('#pml'),d=$('#pmd');if(!l)return;
- l.innerHTML=PM.map(function(m){var on=S.bank==m[0];return'<button class="li'+(on?' on':'')+'" data-a="pm" data-v="'+m[0]+'"><div class="avt">'+esc(m[1].charAt(0))+'</div><div class="b"><b>'+esc(m[1])+'</b></div>'+(on?ic('check',20):ic('chev'))+'</button>'}).join('');
- var nm=PM.filter(function(m){return m[0]==S.bank})[0];
- if(!nm){d.innerHTML='';return}
- var acc=pmAcc(S.bank);
- d.innerHTML='<div class="cd" style="margin-top:12px"><div class="sm">'+esc(T('pay_to'))+'</div><h3 style="margin:4px 0 12px">'+esc(nm[1])+'</h3>'+(acc.a?'<div class="sm">'+esc(L('acc_no','Account number'))+'</div><div class="row" style="margin:4px 0 12px"><b class="allow-copy" style="font-size:20px;flex:1;word-break:break-all">'+esc(acc.a)+'</b><button class="bt gh sm" data-a="pmcopy" data-v="'+esc(acc.a)+'">'+ic('copy',18)+esc(T('copy'))+'</button></div><div class="sm">'+esc(L('acc_name','Account name'))+'</div><div style="font-weight:600">'+esc(acc.h)+'</div>':'<p class="sm">'+esc(L('acc_soon','Account details will be added soon.'))+'</p>')+'</div>'}
+ if(d)d.innerHTML='';
+ l.innerHTML=PM.map(function(m){var on=S.bank==m[0];return'<button class="li'+(on?' on':'')+'" data-a="pm" data-v="'+m[0]+'"><div class="avt">'+esc(m[1].charAt(0))+'</div><div class="b"><b>'+esc(m[1])+'</b></div>'+(on?ic('check',20):ic('chev'))+'</button>'+(on?pmDetail(m[0],m[1]):'')}).join('')}
 A.pm=function(a){S.bank=a.getAttribute('data-v');pmView()};
 A.pmcopy=function(a){B.copy(a.getAttribute('data-v'))};
 var sendOld=A.send;A.send=function(a){if(!S.bank)return B.toast(L('err_method','Choose a payment method first'));return sendOld(a)};
