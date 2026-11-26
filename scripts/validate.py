@@ -1,684 +1,576 @@
-import os
 import json
 import glob
-import time
+import os
 import re
-import mimetypes
-import urllib.request as r
-import urllib.error as ue
+import sys
 
-U = os.environ["U"].rstrip("/")
-K = os.environ["K"]
+E = []
+W = []
+
+
+def err(message):
+    E.append(message)
+
 
 EX = ("questions", "quiz", "mid", "final", "mock")
-FREE_Q = 10
+KINDS = ("notes",) + EX
+
+IMG = re.compile(
+    r'^[a-z0-9][a-z0-9/_.-]*\.(png|jpe?g|webp|svg|gif)$'
+)
 
 
-class Err(Exception):
-    def __init__(self, code, body):
-        super().__init__("%s %s" % (code, body))
-        self.code = code
-        self.body = body
+def img_ok(src, where):
+    if not isinstance(src, str):
+        return
+
+    if re.match(r'^(https?:|data:)', src):
+        return
+
+    s = re.sub(r'^/?(media/)?', '', src)
+
+    if not IMG.match(s):
+        err(
+            "%s: bad image name '%s' "
+            "(lowercase letters, digits, - _ . / only)"
+            % (where, src)
+        )
+    elif not os.path.exists(
+        os.path.join("content", "media", s)
+    ):
+        err(
+            "%s: image file missing content/media/%s"
+            % (where, s)
+        )
 
 
-def call(m, path, body=None, prefer=None, raw=None,
-         ct="application/json", base="/rest/v1/", extra=None):
-    h = {"apikey": K, "Content-Type": ct}
+def imgs(obj, where):
+    for m in re.findall(
+        r'src=\\?["\']([^"\'\\]+)',
+        json.dumps(obj, ensure_ascii=False)
+    ):
+        img_ok(m, where)
 
-    if prefer:
-        h["Prefer"] = prefer
-    if extra:
-        h.update(extra)
+    if isinstance(obj, dict):
+        for k in ("img", "image"):
+            if isinstance(obj.get(k), str):
+                img_ok(obj[k], where)
 
-    data = raw if raw is not None else (
-        json.dumps(body).encode() if body is not None else None
+
+def check_q(q, i, where, ids):
+    w = "%s q%d" % (where, i + 1)
+
+    if not isinstance(q, dict):
+        err(w + ": not an object")
+        return
+
+    if not (
+        q.get("q")
+        or q.get("question")
+        or q.get("text")
+    ):
+        err(w + ": missing question text")
+
+    o = (
+        q.get("options")
+        or q.get("o")
+        or q.get("choices")
     )
 
-    q = r.Request(
-        U + base + path,
-        method=m,
-        headers=h,
-        data=data
+    if not isinstance(o, list) or len(o) < 2:
+        err(w + ": needs at least 2 options")
+        return
+
+    a = q.get(
+        "answer",
+        q.get("a", q.get("correct"))
     )
 
-    try:
-        with r.urlopen(q) as x:
-            t = x.read().decode()
-            return json.loads(t) if t else None
-    except ue.HTTPError as e:
-        raise Err(e.code, e.read().decode())
+    if a is None:
+        err(w + ": missing answer")
 
+    elif isinstance(a, int):
+        if not 0 <= a < len(o):
+            err(w + ": answer index out of range")
 
-def adaptive(m, path, rows, prefer=None):
-    rows = [dict(x) for x in rows]
-
-    for _ in range(10):
-        try:
-            return call(m, path, rows, prefer)
-
-        except Err as e:
-            mm = re.search(
-                r"Could not find the '(\w+)' column",
-                e.body
+    elif isinstance(a, str):
+        if not (
+            (len(a) == 1 and
+             "ABCDEFGH".find(a.upper()) in range(len(o)))
+            or a in o
+        ):
+            err(
+                w + ": answer '%s' not found in options"
+                % a
             )
 
-            if e.code == 400 and mm:
-                c = mm.group(1)
-                print("  note: column '%s' not in database, skipped" % c)
+    else:
+        err(w + ": bad answer type")
 
-                for x in rows:
-                    x.pop(c, None)
+    if "id" in q:
+        if q["id"] in ids:
+            err(w + ": duplicate id %s" % q["id"])
+        ids.add(q["id"])
+
+    imgs(q, w)
+
+
+def check_am(items, where):
+    am = [
+        any(k.endswith("_am") for k in q)
+        for q in items
+        if isinstance(q, dict)
+    ]
+
+    if any(am) and not all(am):
+        W.append(
+            "%s: some questions have Amharic fields "
+            "and some do not" % where
+        )
+
+    for i, q in enumerate(items):
+        if isinstance(q, dict) and q.get("q_am"):
+            if len(q.get("options_am", [])) != len(
+                q.get("options", [])
+            ):
+                err(
+                    "%s q%d: options_am length differs "
+                    "from options" % (where, i + 1)
+                )
+
+            if q.get("explain") and not q.get("explain_am"):
+                W.append(
+                    "%s q%d: explain_am missing"
+                    % (where, i + 1)
+                )
+
+
+def check_exam(c, where):
+    if c.get("year") is None:
+        err(where + ": exam needs 'year'")
+
+    qs = c.get("items") or c.get("questions")
+
+    if not isinstance(qs, list) or not qs:
+        err(where + ": exam has no questions")
+        return
+
+    ids = set()
+
+    for i, q in enumerate(qs):
+        check_q(q, i, where, ids)
+
+    check_am(qs, where)
+
+
+def check_chapter(c, where, free_default=None):
+    if not isinstance(c, dict):
+        err(where + ": chapter must be an object")
+        return
+
+    for k in ("no", "title"):
+        if k not in c:
+            err(where + ": missing '%s'" % k)
+
+    if not c.get("title_am"):
+        W.append(where + ": title_am missing")
+
+    items = c.get("items", [])
+
+    if not isinstance(items, list):
+        err(where + ": items must be an array")
+        return
+
+    if not items:
+        err(where + ": chapter has no items")
+        return
+
+    ids = set()
+
+    for j, it in enumerate(items):
+        w = "%s item%d" % (where, j + 1)
+
+        if not isinstance(it, dict):
+            err(w + ": item must be an object")
+            continue
+
+        k = it.get("kind")
+
+        if k not in KINDS:
+            err(w + ": kind must be one of %s" % (KINDS,))
+            continue
+
+        if not it.get("title"):
+            err(w + ": missing title")
+
+        d = it.get("data")
+
+        if not isinstance(d, dict):
+            err(w + ": missing data")
+            continue
+
+        if k == "notes":
+            if not isinstance(d.get("html"), str) or not d.get("html", "").strip():
+                err(w + ": notes html is empty")
+            imgs(d, w)
+
+        else:
+            qs = d.get("items")
+
+            if not isinstance(qs, list) or not qs:
+                err(w + ": no questions")
             else:
-                raise SystemExit(
-                    "FAILED %s %s: %s" % (m, path, e)
-                )
+                for i, q in enumerate(qs):
+                    check_q(q, i, w, ids)
 
-    raise SystemExit("too many missing columns")
-
-
-def fetch(table, cols, extra="&limit=10000"):
-    try:
-        return call(
-            "GET",
-            "%s?select=%s%s" % (table, cols, extra)
-        ) or [], True
-
-    except Err:
-        base = cols.replace(",edited_in_app", "")
-
-        try:
-            return call(
-                "GET",
-                "%s?select=%s%s" % (table, base, extra)
-            ) or [], False
-
-        except Err as e:
-            raise SystemExit("FAILED read %s: %s" % (table, e))
+                check_am(qs, w)
 
 
-# --------------------------------------------------
-# 1. UPLOAD MEDIA
-# --------------------------------------------------
-
-for f in glob.glob("content/media/**/*", recursive=True):
-    if os.path.isfile(f) and not f.endswith(".gitkeep"):
-        rel = os.path.relpath(f, "content/media").replace(os.sep, "/")
-
-        try:
-            with open(f, "rb") as image_file:
-                call(
-                    "POST",
-                    "content-media/" + rel,
-                    raw=image_file.read(),
-                    ct=mimetypes.guess_type(f)[0]
-                    or "application/octet-stream",
-                    base="/storage/v1/object/",
-                    extra={"x-upsert": "true"}
-                )
-
-            print("media", rel)
-
-        except Err as e:
-            print("WARN media %s not uploaded: %s" % (rel, e))
-
-
-# --------------------------------------------------
-# 2. READ AND ORGANIZE CONTENT JSON FILES
-#
-# Supports:
-#   content/subjects/global-trend/subject.json
-#   content/subjects/global-trend/chapter-1.json
-#   content/subjects/global-trend/chapter-2.json
-#   exam files: {"exam": "mid" | "final", "course": "...", "year": 2023, "items": [...]}
-#
-# Also supports the old subject JSON format
-# containing a "chapters" array.
-# --------------------------------------------------
+slugs = set()
 
 files = [
     f for f in sorted(
         glob.glob("content/**/*.json", recursive=True)
     )
-       if os.path.basename(f) not in ("settings.json", "curriculum.json")
+    if os.path.basename(f) not in ("settings.json", "curriculum.json")
 ]
-
-subjects = {}
-folder_metadata = {}
-
-
-def subject_key(year, semester, name):
-    return (
-        int(year),
-        int(semester),
-        str(name).strip()
-    )
-
-
-def get_subject(key):
-    if key not in subjects:
-        subjects[key] = {
-            "name": key[2],
-            "year": key[0],
-            "semester": key[1],
-            "chapters": [],
-            "_chapter_numbers": set()
-        }
-
-    return subjects[key]
-
-
-# First pass: read subject metadata and legacy subject files.
-loaded = []
 
 for f in files:
     try:
-        with open(f, encoding="utf-8") as fp:
-            c = json.load(fp, strict=False)
+        with open(f, encoding="utf-8-sig") as file:
+            c = json.load(file, strict=False)
+
     except Exception as e:
-        raise SystemExit("INVALID JSON %s: %s" % (f, e))
+        err("%s: invalid JSON (%s)" % (f, e))
+        continue
 
     if not isinstance(c, dict):
-        raise SystemExit("INVALID JSON ROOT (expected object): " + f)
+        err(f + ": top-level JSON value must be an object")
+        continue
 
-    loaded.append((f, c))
-
-    if "chapters" in c:
-        name = c.get("name") or c.get("course")
-
-        if not name:
-            raise SystemExit(
-                "Subject file needs 'name' or 'course': " + f
-            )
-
-        key = subject_key(
-            c.get("year", 1),
-            c.get("semester", 1),
-            name
-        )
-
-        sub = get_subject(key)
-
-        for field in (
-            "name", "name_am", "slug", "price",
-            "tracks", "sort", "year", "semester"
+    elif "chapters" in c:
+        for k in (
+            "slug",
+            "name",
+            "year",
+            "semester",
+            "tracks"
         ):
-            if field in c and c[field] is not None:
-                sub[field] = c[field]
+            if k not in c:
+                err("%s: missing '%s'" % (f, k))
 
-        folder_metadata[os.path.dirname(f)] = key
+        if not c.get("name_am"):
+            W.append(f + ": name_am missing")
 
-        # Preserve legacy files containing chapters directly.
-        for chapter in c.get("chapters") or []:
-            if not isinstance(chapter, dict):
-                raise SystemExit(
-                    "Invalid chapter entry in " + f
-                )
+        slug = c.get("slug")
 
-            sub["chapters"].append(chapter)
-
-
-# Second pass: add standalone chapter files and exam files.
-def resolve_key(f, c, exam=False):
-    parent = os.path.dirname(f)
-    metadata_key = folder_metadata.get(parent)
-
-    name = c.get("course")
-
-    if not name and metadata_key:
-        name = metadata_key[2]
-
-    if not name:
-        raise SystemExit(
-            "File needs 'course' or a subject.json "
-            "in the same folder: " + f
-        )
-
-    if exam:
-        if metadata_key and metadata_key[2] == name:
-            return metadata_key
-
-        found = [k for k in subjects if k[2] == str(name).strip()]
-
-        if len(found) == 1:
-            return found[0]
-
-        return subject_key(
-            c.get("subject_year", 1),
-            c.get("subject_semester", 1),
-            name
-        )
-
-    year = c.get(
-        "year",
-        metadata_key[0] if metadata_key else 1
-    )
-
-    semester = c.get(
-        "semester",
-        metadata_key[1] if metadata_key else 1
-    )
-
-    key = subject_key(year, semester, name)
-
-    if metadata_key and key != metadata_key:
-        raise SystemExit(
-            "Subject mismatch in %s. Its metadata file identifies "
-            "a different course/year/semester." % f
-        )
-
-    return key
-
-
-for f, c in loaded:
-    # Subject metadata / legacy subject files were handled above.
-    if "chapters" in c:
-        continue
-
-    if c.get("exam") in ("mid", "final"):
-        sub = get_subject(resolve_key(f, c, True))
-        sub.setdefault("_exams", []).append((f, c))
-        continue
-
-    if "no" not in c or "items" not in c:
-        raise SystemExit(
-            "Chapter file must contain 'no' and 'items': " + f
-        )
-
-    sub = get_subject(resolve_key(f, c))
-    sub["chapters"].append(c)
-
-
-# Third pass: detect duplicate chapter numbers.
-for key, sub in subjects.items():
-    seen = set()
-
-    for chapter in sub["chapters"]:
-        if "no" not in chapter:
-            raise SystemExit(
-                "Chapter is missing 'no' in subject " + key[2]
+        if slug in slugs:
+            err(
+                "%s: duplicate slug %s"
+                % (f, slug)
             )
 
-        no = int(chapter["no"])
+        if slug:
+            slugs.add(slug)
 
-        if no in seen:
-            raise SystemExit(
-                "DUPLICATE CHAPTER: %s chapter %s. "
-                "Keep only one JSON file for each chapter."
-                % (key[2], no)
+        t = c.get("tracks")
+
+        if not (
+            isinstance(t, list)
+            and t
+            and all(x in ("natural", "social") for x in t)
+        ):
+            err(
+                f + ": tracks must be a LIST such as "
+                "[\"natural\"], [\"social\"] or "
+                "[\"natural\", \"social\"] (the word \"all\" "
+                "breaks the database upload)"
             )
 
-        seen.add(no)
+        chapters = c.get("chapters")
 
-        if "title" not in chapter or "items" not in chapter:
-            raise SystemExit(
-                "Chapter %s in %s needs 'title' and 'items'."
-                % (no, key[2])
-            )
-
-        if not isinstance(chapter["items"], list):
-            raise SystemExit(
-                "Chapter items must be a list: %s chapter %s"
-                % (key[2], no)
-            )
-
-    sub["chapters"].sort(key=lambda x: int(x["no"]))
-
-
-# Attach exam files (mid/final) to the first chapter of the subject.
-for key, sub in subjects.items():
-    exams = sub.pop("_exams", [])
-
-    if not exams:
-        continue
-
-    if not sub["chapters"]:
-        sub["chapters"].append({
-            "no": 0,
-            "title": "Exams",
-            "title_am": "ፈተናዎች",
-            "items": []
-        })
-
-    first = sub["chapters"][0]
-    seen_ex = set()
-
-    for f, e in exams:
-        items = e.get("items") or e.get("questions")
-
-        if e.get("year") is None or not isinstance(items, list) or not items:
-            raise SystemExit(
-                "Exam file needs 'year' and a non-empty 'items': " + f
-            )
-
-        kind = e["exam"]
-        year = str(e["year"])
-        label = "Mid Exam" if kind == "mid" else "Final Exam"
-        title = e.get("title") or "%s %s" % (label, year)
-        sig = (kind, year, title)
-
-        if sig in seen_ex:
-            raise SystemExit("DUPLICATE EXAM %s in %s" % (sig, f))
-
-        seen_ex.add(sig)
-
-        item = {
-            "kind": kind,
-            "title": title,
-            "data": {"year": year, "items": items}
-        }
-
-        if e.get("title_am"):
-            item["title_am"] = e["title_am"]
-
-        first["items"].append(item)
-
-
-# --------------------------------------------------
-# 3. READ EXISTING SUPABASE DATA
-# --------------------------------------------------
-
-ex_courses, hc = fetch(
-    "courses",
-    "id,year,semester,title,edited_in_app"
-)
-
-ex_chs, hh = fetch(
-    "chapters",
-    "id,course_id,no,edited_in_app"
-)
-
-ecourse = {
-    (c["year"], c["semester"], c["title"]): c
-    for c in ex_courses
-}
-
-ech = {
-    (c["course_id"], c["no"]): c
-    for c in ex_chs
-}
-
-keep_c = set()
-keep_ch = set()
-
-
-# --------------------------------------------------
-# 4. UPLOAD SUBJECTS AND CHAPTERS
-# --------------------------------------------------
-
-for (y, s, name), sub in subjects.items():
-
-    cur = ecourse.get((y, s, name))
-
-    if cur and cur.get("edited_in_app"):
-        cid = cur["id"]
-        print("SKIP course (edited in app):", name)
-
-    else:
-        row = {
-            "year": y,
-            "semester": s,
-            "title": name,
-            "name_am": sub.get("name_am"),
-            "slug": sub.get("slug"),
-            "price": sub.get("price"),
-            "tracks": sub.get("tracks"),
-            "sort": sub.get("sort")
-        }
-
-        row = {
-            k: v for k, v in row.items()
-            if v is not None
-        }
-
-        result = adaptive(
-            "POST",
-            "courses?on_conflict=year,semester,title",
-            [row],
-            "resolution=merge-duplicates,return=representation"
-        )
-
-        if not result:
-            raise SystemExit(
-                "Could not retrieve course ID for " + name
-            )
-
-        cid = result[0]["id"]
-
-    keep_c.add(cid)
-
-    for c in sub["chapters"]:
-
-        no = int(c["no"])
-
-        free = (
-            bool(c["is_free"])
-            if "is_free" in c
-            else (
-                bool(c["free"])
-                if "free" in c
-                else no == 1
-            )
-        )
-
-        cc = ech.get((cid, no))
-        keep_ch.add((cid, no))
-
-        if cc and cc.get("edited_in_app"):
-            print(
-                "SKIP chapter (edited in app):",
-                name,
-                no
-            )
+        # Empty chapters are allowed for registered subjects.
+        if not isinstance(chapters, list):
+            err(f + ": chapters must be an array")
             continue
 
-        chapter_row = {
-            "course_id": cid,
-            "no": no,
-            "title": c["title"],
-            "title_am": c.get("title_am"),
-            "is_free": free
-        }
+        nos = set()
 
-        chapter_row = {
-            k: v for k, v in chapter_row.items()
-            if v is not None
-        }
+        for ch in chapters:
+            if not isinstance(ch, dict):
+                err(f + ": chapter must be an object")
+                continue
 
-        result = adaptive(
-            "POST",
-            "chapters?on_conflict=course_id,no",
-            [chapter_row],
-            "resolution=merge-duplicates,return=representation"
-        )
+            no = ch.get("no")
 
-        if not result:
-            raise SystemExit(
-                "Could not retrieve chapter ID: %s chapter %s"
-                % (name, no)
+            if no in nos:
+                err(
+                    "%s: duplicate chapter no %s"
+                    % (f, no)
+                )
+
+            nos.add(no)
+
+            check_chapter(
+                ch,
+                "%s ch%s" % (f, no)
             )
 
-        chid = result[0]["id"]
+    elif c.get("exam") in ("mid", "final"):
+        check_exam(c, f)
 
-        flt = "chapter_content?chapter_id=eq.%d" % chid
+    elif "items" in c:
+        check_chapter(c, f)
 
-        if hh:
-            flt += "&or=(edited_in_app.is.null,edited_in_app.eq.false)"
+    elif "course" in c and "chapter" in c:
+        # Import-source format used by scripts/import-content.mjs.
 
-        call("DELETE", flt)
+        if not str(c.get("course", "")).strip():
+            err(f + ": missing course name")
 
-        rows = []
+        if not str(c.get("chapter", "")).strip():
+            err(f + ": missing chapter title")
 
-        for it in c["items"]:
-            if not isinstance(it, dict):
-                raise SystemExit(
-                    "Invalid item in %s chapter %s"
-                    % (name, no)
+        notes = c.get("notes")
+
+        if notes is not None:
+            if (
+                not isinstance(notes, dict)
+                or not isinstance(notes.get("html"), str)
+                or not notes.get("html", "").strip()
+            ):
+                err(
+                    f + ": notes.html is missing or empty"
                 )
+            else:
+                imgs(notes, f + " notes")
 
-            if "kind" not in it or "title" not in it or "data" not in it:
-                raise SystemExit(
-                    "Each item needs kind, title, and data: "
-                    "%s chapter %s" % (name, no)
+        for field in ("questions", "practice"):
+            qs = c.get(field, [])
+
+            if not isinstance(qs, list):
+                err(
+                    f + ": '{field}' must be an array"
                 )
+                continue
 
-            d = it["data"]
+            ids = set()
 
-            base = {
-                "chapter_id": chid,
-                "kind": it["kind"],
-                "title": it["title"]
+            for i, q in enumerate(qs):
+                check_q(q, i, f + " " + field, ids)
+
+            check_am(qs, f + " " + field)
+
+        if (
+            not notes
+            and not c.get("questions")
+            and not c.get("practice")
+        ):
+            err(
+                f + ": no notes, questions, "
+                "or practice content found"
+            )
+
+    else:
+        err(
+            f + ": unknown format "
+            "(needs 'chapters', legacy 'items', "
+            "or import-source 'course'/'chapter')"
+        )
+
+
+# Validate translations
+
+try:
+    with open("i18n/en.json", encoding="utf-8") as file:
+        en = json.load(file)
+
+    with open("i18n/am.json", encoding="utf-8") as file:
+        am = json.load(file)
+
+except Exception as e:
+    err("i18n: cannot load translation files (%s)" % e)
+    en = {}
+    am = {}
+
+if isinstance(en, dict) and isinstance(am, dict):
+    for k in sorted(set(en) - set(am)):
+        err("i18n: key '%s' missing in am.json" % k)
+
+    for k in sorted(set(am) - set(en)):
+        err("i18n: key '%s' missing in en.json" % k)
+
+    for k, v in am.items():
+        if not isinstance(v, str) or not v.strip():
+            err("i18n: empty or invalid am value for %s" % k)
+
+        elif sorted(re.findall(r"\{\w+\}", v)) != sorted(
+            re.findall(r"\{\w+\}", en.get(k, ""))
+        ):
+            err(
+                "i18n: placeholders differ in '%s'" % k
+            )
+
+
+# Validate translation keys used in JavaScript
+
+used = set()
+
+for f in glob.glob("app/assets/www/*.js"):
+    if f.endswith("i18n-data.js"):
+        continue
+
+    try:
+        with open(f, encoding="utf-8") as file:
+            s = file.read()
+    except Exception as e:
+        err("%s: cannot read JavaScript (%s)" % (f, e))
+        continue
+
+    for call in re.findall(
+        r"\b(?:T|tt)\(([^()]*(?:\([^()]*\)[^()]*)*)\)",
+        s
+    ):
+        for k in re.findall(
+            r"(?:^|[?:])\s*'([a-z0-9_]+)'(?!\s*\+)",
+            call
+        ):
+            used.add(k)
+
+for k in sorted(used):
+    if k not in en and not k.endswith("_"):
+        err(
+            "i18n: key '%s' used in code "
+            "but missing in en.json" % k
+        )
+
+
+# ---------------------------------------------------------------
+# PERMANENT CHECKS: folders, names, tracks, order, chapter numbers
+# ---------------------------------------------------------------
+
+def load_json(path):
+    try:
+        with open(path, encoding="utf-8-sig") as fh:
+            return json.load(fh, strict=False)
+    except Exception:
+        return None
+
+
+plan = {}
+plan_path = "content/curriculum.json"
+
+if os.path.exists(plan_path):
+    cj = load_json(plan_path)
+
+    if not isinstance(cj, dict) or not isinstance(cj.get("subjects"), list):
+        err(plan_path + ": needs a 'subjects' list")
+    else:
+        used = {"natural": {}, "social": {}}
+
+        for e in cj["subjects"]:
+            slug = e.get("slug")
+            tr = [t for t in ("natural", "social") if e.get(t)]
+
+            if not slug or not e.get("name") or not tr:
+                err(plan_path + ": bad entry %r" % (e,))
+                continue
+
+            nums = {e[t] for t in tr}
+
+            if len(nums) != 1:
+                err("%s: %s must have the same number in both tracks" % (plan_path, slug))
+                continue
+
+            for t in tr:
+                if e[t] in used[t]:
+                    err("%s: number %s used twice in %s track (%s, %s)"
+                        % (plan_path, e[t], t, used[t][e[t]], slug))
+                used[t][e[t]] = slug
+
+            plan[slug] = {
+                "name": e["name"],
+                "tracks": tr,
+                "sort": nums.pop(),
+                "year": cj.get("year", 1),
+                "semester": cj.get("semester", 1),
             }
 
-            if it.get("title_am"):
-                base["title_am"] = it["title_am"]
+for sj in sorted(glob.glob("content/subjects/*/subject.json")):
+    folder = os.path.dirname(sj)
+    slug = os.path.basename(folder)
+    sub = load_json(sj)
 
-            if it["kind"] in ("mid", "final"):
-                rows.append(
-                    dict(
-                        base,
-                        part=0,
-                        premium_part=True,
-                        data=dict(d, total=len(d.get("items", [])))
-                    )
-                )
+    if not isinstance(sub, dict):
+        continue
 
-            elif it["kind"] in EX:
-                qs = d.get("items", [])
-                total = len(qs)
+    if sub.get("slug") != slug:
+        err("%s: slug '%s' must equal the folder name '%s'" % (sj, sub.get("slug"), slug))
 
-                if free:
-                    rows.append(
-                        dict(
-                            base,
-                            part=0,
-                            premium_part=False,
-                            data=dict(d, total=total)
-                        )
-                    )
+    if plan:
+        exp = plan.get(slug)
 
-                elif total > FREE_Q:
-                    rows.append(
-                        dict(
-                            base,
-                            part=0,
-                            premium_part=False,
-                            data=dict(
-                                d,
-                                items=qs[:FREE_Q],
-                                total=total
-                            )
-                        )
-                    )
+        if not exp:
+            W.append("%s: not listed in content/curriculum.json" % sj)
+        else:
+            if sub.get("name") != exp["name"]:
+                err("%s: name must be exactly '%s' (curriculum.json)" % (sj, exp["name"]))
+            if sub.get("tracks") != exp["tracks"]:
+                err("%s: tracks must be %s (curriculum.json)" % (sj, json.dumps(exp["tracks"])))
+            if sub.get("sort") != exp["sort"]:
+                err("%s: sort must be %s (curriculum.json)" % (sj, exp["sort"]))
+            if sub.get("year") != exp["year"] or sub.get("semester") != exp["semester"]:
+                err("%s: year/semester must be %s/%s (curriculum.json)"
+                    % (sj, exp["year"], exp["semester"]))
 
-                    rows.append(
-                        dict(
-                            base,
-                            part=1,
-                            premium_part=True,
-                            data=dict(
-                                d,
-                                items=qs[FREE_Q:]
-                            )
-                        )
-                    )
+    seen = {}
 
-                else:
-                    rows.append(
-                        dict(
-                            base,
-                            part=0,
-                            premium_part=True,
-                            data=dict(d, total=total)
-                        )
-                    )
+    for cf in sorted(glob.glob(folder + "/chapter-*.json")):
+        ch = load_json(cf)
 
-            else:
-                rows.append(
-                    dict(
-                        base,
-                        part=0,
-                        premium_part=not free,
-                        data=d
-                    )
-                )
+        if not isinstance(ch, dict):
+            continue
 
-        if rows:
-            adaptive("POST", "chapter_content", rows)
+        if ch.get("course") != sub.get("name"):
+            err("%s: course '%s' must be exactly '%s' (the subject name in subject.json)"
+                % (cf, ch.get("course"), sub.get("name")))
 
-        print(
-            "OK",
-            name,
-            "Y%d S%d" % (y, s),
-            "chapter",
-            no,
-            "free" if free else "premium"
-        )
+        if ch.get("year", 1) != sub.get("year") or ch.get("semester", 1) != sub.get("semester"):
+            err("%s: year/semester must match subject.json" % cf)
+
+        m = re.search(r"chapter-(\d+)\.json$", cf)
+
+        if m and ch.get("no") != int(m.group(1)):
+            err("%s: file name says chapter %s but \"no\" is %s"
+                % (cf, m.group(1), ch.get("no")))
+
+        seen.setdefault(ch.get("no"), []).append(cf)
+
+    for no, fl in seen.items():
+        if len(fl) > 1:
+            err("duplicate chapter %s in %s: %s" % (no, folder, ", ".join(fl)))
+
+for cf in sorted(glob.glob("content/subjects/*/chapter-*.json")):
+    if not os.path.exists(os.path.join(os.path.dirname(cf), "subject.json")):
+        err(cf + ": folder has no subject.json")
+
+for cf in sorted(glob.glob("content/subjects/*.json")):
+    W.append(cf + ": loose file; put it in its own folder content/subjects/<slug>/")
 
 
-# --------------------------------------------------
-# 5. REMOVE CONTENT NO LONGER IN REPOSITORY
-# --------------------------------------------------
 
-for ch in ex_chs:
-    if (
-        (ch["course_id"], ch["no"]) not in keep_ch
-        and not ch.get("edited_in_app")
-    ):
-        call(
-            "DELETE",
-            "chapters?id=eq.%d" % ch["id"]
-        )
-        print("Removed chapter", ch["id"])
+# Print results
 
+for w in W:
+    print("WARN", w)
 
-for co in ex_courses:
-    if (
-        co["id"] not in keep_c
-        and not co.get("edited_in_app")
-    ):
-        call(
-            "DELETE",
-            "courses?id=eq.%d" % co["id"]
-        )
-        print("Removed course", co["id"])
+for e in E:
+    print("ERROR", e)
 
-
-# --------------------------------------------------
-# 6. SETTINGS
-# --------------------------------------------------
-
-if os.path.exists("content/settings.json"):
-    with open("content/settings.json", encoding="utf-8") as fp:
-        st = json.load(fp)
-
-    force = os.environ.get("FORCE_SETTINGS") == "1"
-
-    call(
-        "POST",
-        "settings?on_conflict=key",
-        [
-            {"key": k, "value": str(v)}
-            for k, v in st.items()
-        ],
-        "resolution=merge-duplicates"
-        if force
-        else "resolution=ignore-duplicates"
-    )
-
-    print(
-        "OK settings (%s)"
-        % ("overwritten" if force else "new keys only")
-    )
-
-
-# --------------------------------------------------
-# 7. UPDATE APP CONTENT VERSION
-# --------------------------------------------------
-
-call(
-    "PATCH",
-    "content_version?id=eq.1",
-    {"version": int(time.time())}
+print(
+    "validated %d content file(s); "
+    "%d error(s), %d warning(s)"
+    % (len(files), len(E), len(W))
 )
 
-print("Done. Users will see the update banner.")
+sys.exit(1 if E else 0)

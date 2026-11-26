@@ -345,7 +345,7 @@ for key, sub in subjects.items():
     for f, e in exams:
         items = e.get("items") or e.get("questions")
 
-        if not e.get("year") or not isinstance(items, list) or not items:
+        if e.get("year") is None or not isinstance(items, list) or not items:
             raise SystemExit(
                 "Exam file needs 'year' and a non-empty 'items': " + f
             )
