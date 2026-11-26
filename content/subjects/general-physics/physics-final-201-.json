@@ -1,0 +1,943 @@
+{
+  "exam": "final",
+  "course": "Physics",
+  "year": "201-",
+  "title": "Final Exam 201- – Physics (Bahir Dar University)",
+  "title_am": "የፊዚክስ የመጨረሻ ፈተና 201- – ባህር ዳር ዩኒቨርሲቲ",
+  "items": [
+    {
+      "id": 1,
+      "q": "A spring with force constant k is stretched by a distance x. A second spring is stretched by half this distance and requires twice as much work. What is the force constant of the second spring?",
+      "o": [
+        "k",
+        "2k",
+        "4k",
+        "8k",
+        "16k"
+      ],
+      "options": [
+        "k",
+        "2k",
+        "4k",
+        "8k",
+        "16k"
+      ],
+      "a": 4,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the second spring constant when its extension is x/2 and its stored work is twice the first spring's work.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Elastic potential energy is W = ½kx². Work depends on both spring constant and the square of extension.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>For spring 1: W₁ = ½kx².</li><li>For spring 2: W₂ = ½k₂(x/2)² = k₂x²/8.</li><li>Given W₂ = 2W₁ = kx².</li><li>Thus k₂x²/8 = kx², so k₂ = 8k.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The second spring constant is 8k.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) k gives one-eighth of the required relation.</li><li>B) 2k is too small.</li><li>C) 4k is too small.</li><li>D) 16k is twice the required value.</li></ul>",
+      "q_am": "የስፕሪንግ ኃይል ቋሚው k የሆነ ስፕሪንግ በ x ርቀት ተዘርግቷል። ሁለተኛው ስፕሪንግ በዚህ ርቀት ግማሽ ሲዘረጋ ሁለት እጥፍ ሥራ ይፈልጋል። የሁለተኛው ስፕሪንግ ቋሚ ስንት ነው?",
+      "options_am": [
+        "ምርጫ A: k",
+        "ምርጫ B: 2k",
+        "ምርጫ C: 4k",
+        "ምርጫ D: 8k",
+        "ምርጫ E: 16k"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የስፕሪንግ ኃይል ቋሚው k የሆነ ስፕሪንግ በ x ርቀት ተዘርግቷል። ሁለተኛው ስፕሪንግ በዚህ ርቀት ግማሽ ሲዘረጋ ሁለት እጥፍ ሥራ ይፈልጋል። የሁለተኛው ስፕሪንግ ቋሚ ስንት ነው?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>የስፕሪንግ የተከማቸ ኃይል W = ½kx² ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>የመጀመሪያው W₁ = ½kx² ነው።</li><li>ሁለተኛው W₂ = ½k₂(x/2)² = k₂x²/8 ነው።</li><li>W₂ = 2W₁ = kx² ስለሆነ k₂x²/8 = kx² ነው።</li><li>ስለዚህ k₂ = 8k ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>The second spring constant is 8k.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) k gives one-eighth of the required relation.</li><li>B) 2k is too small.</li><li>C) 4k is too small.</li><li>D) 16k is twice the required value.</li></ul>"
+    },
+    {
+      "id": 2,
+      "q": "On a frictionless surface, a block of mass M moving at speed v collides elastically with an identical block initially at rest. After collision, the first block moves at speed v/2 at an angle θ to its initial direction. Find the second block's speed.",
+      "o": [
+        "(√3/4)v",
+        "v/2",
+        "(√3/2)v",
+        "(√5/4)v",
+        "v + (v/2)cosθ"
+      ],
+      "options": [
+        "(√3/4)v",
+        "v/2",
+        "(√3/2)v",
+        "(√5/4)v",
+        "v + (v/2)cosθ"
+      ],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the speed of the initially stationary identical block after an elastic collision.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>In an elastic collision, total kinetic energy is conserved. The masses are equal, so the common mass cancels.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Initial kinetic energy = ½Mv².</li><li>Final kinetic energy = ½M(v/2)² + ½Mu².</li><li>Set them equal: v² = v²/4 + u².</li><li>Therefore u² = 3v²/4 and u = (√3/2)v.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The second block's speed is (√3/2)v.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) (√3/4)v is half the correct speed.</li><li>B) v/2 does not satisfy energy conservation.</li><li>D) (√5/4)v does not satisfy the energy equation.</li><li>E) This is not obtained from energy conservation and incorrectly depends on θ.</li></ul>",
+      "q_am": "ግጭት በሌለው ወለል ላይ በ v ፍጥነት የሚንቀሳቀስ የ M ክብደት ያለው እቃ ከተመሳሳይ ክብደት ያለው በእረፍት ያለ እቃ ጋር በelastic ግጭት ይጋጫል። የመጀመሪያው እቃ ከግጭቱ በኋላ v/2 ፍጥነት ካለው፣ የሁለተኛው ፍጥነት ስንት ነው?",
+      "options_am": [
+        "ምርጫ A: (√3/4)v",
+        "ምርጫ B: v/2",
+        "ምርጫ C: (√3/2)v",
+        "ምርጫ D: (√5/4)v",
+        "ምርጫ E: v + (v/2)cosθ"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ግጭት በሌለው ወለል ላይ በ v ፍጥነት የሚንቀሳቀስ የ M ክብደት ያለው እቃ ከተመሳሳይ ክብደት ያለው በእረፍት ያለ እቃ ጋር በelastic ግጭት ይጋጫል። የመጀመሪያው እቃ ከግጭቱ በኋላ v/2 ፍጥነት ካለው፣ የሁለተኛው ፍጥነት ስንት ነው?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>በelastic ግጭት የኪነቲክ ኃይል ይጠበቃል።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>የመጀመሪያ ኪነቲክ ኃይል ½Mv² ነው።</li><li>የመጨረሻ ኃይል ½M(v/2)² + ½Mu² ነው።</li><li>እኩል በማድረግ v² = v²/4 + u² እናገኛለን።</li><li>u² = 3v²/4 ስለሆነ u = (√3/2)v ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>The second block's speed is (√3/2)v.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) (√3/4)v is half the correct speed.</li><li>B) v/2 does not satisfy energy conservation.</li><li>D) (√5/4)v does not satisfy the energy equation.</li><li>E) This is not obtained from energy conservation and incorrectly depends on θ.</li></ul>"
+    },
+    {
+      "id": 3,
+      "q": "A 4 kg block moving at 8 m/s collides elastically with a stationary block of mass m. After collision, the 4 kg block moves at speed v and the other block moves at 6 m/s, both to the right. Find the system's momentum and kinetic energy after collision.<svg viewBox=\"0 0 340 125\" width=\"100%\" role=\"img\" aria-label=\"A 4 kilogram block moving at 8 metres per second collides with a stationary mass m; after collision both move right\"><rect x=\"25\" y=\"55\" width=\"55\" height=\"38\" stroke=\"currentColor\" fill=\"none\"/><rect x=\"105\" y=\"55\" width=\"55\" height=\"38\" stroke=\"currentColor\" fill=\"none\"/><text x=\"42\" y=\"79\" fill=\"currentColor\">4 kg</text><text x=\"126\" y=\"79\" fill=\"currentColor\">m</text><path d=\"M20 35 L80 35 M72 29 L80 35 L72 41\" stroke=\"currentColor\" fill=\"none\"/><text x=\"25\" y=\"20\" fill=\"currentColor\">8 m/s</text><text x=\"185\" y=\"20\" fill=\"currentColor\">After collision</text><rect x=\"190\" y=\"55\" width=\"55\" height=\"38\" stroke=\"currentColor\" fill=\"none\"/><rect x=\"260\" y=\"55\" width=\"55\" height=\"38\" stroke=\"currentColor\" fill=\"none\"/><text x=\"205\" y=\"79\" fill=\"currentColor\">4 kg</text><text x=\"281\" y=\"79\" fill=\"currentColor\">m</text><text x=\"190\" y=\"112\" fill=\"currentColor\">v</text><text x=\"260\" y=\"112\" fill=\"currentColor\">6 m/s</text></svg>",
+      "o": [
+        "12 kg·m/s, 16 J",
+        "16 kg·m/s, 32 J",
+        "18 kg·m/s, 64 J",
+        "24 kg·m/s, 128 J",
+        "32 kg·m/s, 128 J"
+      ],
+      "options": [
+        "12 kg·m/s, 16 J",
+        "16 kg·m/s, 32 J",
+        "18 kg·m/s, 64 J",
+        "24 kg·m/s, 128 J",
+        "32 kg·m/s, 128 J"
+      ],
+      "a": 4,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find total momentum and kinetic energy after an elastic collision.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>For an isolated system, momentum is conserved. In an elastic collision, kinetic energy is also conserved.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Initial momentum = 4×8 = 32 kg·m/s.</li><li>Initial kinetic energy = ½×4×8² = 128 J.</li><li>Both quantities remain unchanged after an elastic collision.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Momentum = 32 kg·m/s and kinetic energy = 128 J.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Both values are too small.</li><li>B) Both values are too small.</li><li>C) Both values are too small.</li><li>D) Momentum is incorrect although kinetic energy is correct.</li></ul>",
+      "q_am": "4 kg የሆነ እቃ በ 8 m/s ሲንቀሳቀስ በእረፍት ካለ የ m ክብደት ካለው እቃ ጋር elastic ግጭት ይፈጽማል። ከግጭቱ በኋላ ሁለቱም ወደ ቀኝ ይንቀሳቀሳሉ። የስርዓቱን ሞመንተምና ኪነቲክ ኃይል ያግኙ።<svg viewBox=\"0 0 340 125\" width=\"100%\" role=\"img\" aria-label=\"A 4 kilogram block moving at 8 metres per second collides with a stationary mass m; after collision both move right\"><rect x=\"25\" y=\"55\" width=\"55\" height=\"38\" stroke=\"currentColor\" fill=\"none\"/><rect x=\"105\" y=\"55\" width=\"55\" height=\"38\" stroke=\"currentColor\" fill=\"none\"/><text x=\"42\" y=\"79\" fill=\"currentColor\">4 kg</text><text x=\"126\" y=\"79\" fill=\"currentColor\">m</text><path d=\"M20 35 L80 35 M72 29 L80 35 L72 41\" stroke=\"currentColor\" fill=\"none\"/><text x=\"25\" y=\"20\" fill=\"currentColor\">8 m/s</text><text x=\"185\" y=\"20\" fill=\"currentColor\">After collision</text><rect x=\"190\" y=\"55\" width=\"55\" height=\"38\" stroke=\"currentColor\" fill=\"none\"/><rect x=\"260\" y=\"55\" width=\"55\" height=\"38\" stroke=\"currentColor\" fill=\"none\"/><text x=\"205\" y=\"79\" fill=\"currentColor\">4 kg</text><text x=\"281\" y=\"79\" fill=\"currentColor\">m</text><text x=\"190\" y=\"112\" fill=\"currentColor\">v</text><text x=\"260\" y=\"112\" fill=\"currentColor\">6 m/s</text></svg>",
+      "options_am": [
+        "ምርጫ A: 12 kg·m/s, 16 J",
+        "ምርጫ B: 16 kg·m/s, 32 J",
+        "ምርጫ C: 18 kg·m/s, 64 J",
+        "ምርጫ D: 24 kg·m/s, 128 J",
+        "ምርጫ E: 32 kg·m/s, 128 J"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>4 kg የሆነ እቃ በ 8 m/s ሲንቀሳቀስ በእረፍት ካለ የ m ክብደት ካለው እቃ ጋር elastic ግጭት ይፈጽማል። ከግጭቱ በኋላ ሁለቱም ወደ ቀኝ ይንቀሳቀሳሉ። የስርዓቱን ሞመንተምና ኪነቲክ ኃይል ያግኙ።<svg viewBox=\"0 0 340 125\" width=\"100%\" role=\"img\" aria-label=\"A 4 kilogram block moving at 8 metres per second collides with a stationary mass m; after collision both move right\"><rect x=\"25\" y=\"55\" width=\"55\" height=\"38\" stroke=\"currentColor\" fill=\"none\"/><rect x=\"105\" y=\"55\" width=\"55\" height=\"38\" stroke=\"currentColor\" fill=\"none\"/><text x=\"42\" y=\"79\" fill=\"currentColor\">4 kg</text><text x=\"126\" y=\"79\" fill=\"currentColor\">m</text><path d=\"M20 35 L80 35 M72 29 L80 35 L72 41\" stroke=\"currentColor\" fill=\"none\"/><text x=\"25\" y=\"20\" fill=\"currentColor\">8 m/s</text><text x=\"185\" y=\"20\" fill=\"currentColor\">After collision</text><rect x=\"190\" y=\"55\" width=\"55\" height=\"38\" stroke=\"currentColor\" fill=\"none\"/><rect x=\"260\" y=\"55\" width=\"55\" height=\"38\" stroke=\"currentColor\" fill=\"none\"/><text x=\"205\" y=\"79\" fill=\"currentColor\">4 kg</text><text x=\"281\" y=\"79\" fill=\"currentColor\">m</text><text x=\"190\" y=\"112\" fill=\"currentColor\">v</text><text x=\"260\" y=\"112\" fill=\"currentColor\">6 m/s</text></svg></p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>በተገለለ ስርዓት ሞመንተም ይጠበቃል፤ elastic ግጭት ውስጥ ኪነቲክ ኃይልም ይጠበቃል።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>የመጀመሪያ ሞመንተም = 4×8 = 32 kg·m/s ነው።</li><li>የመጀመሪያ ኪነቲክ ኃይል = ½×4×8² = 128 J ነው።</li><li>ሁለቱም መጠኖች ከግጭቱ በኋላ አይቀየሩም።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>Momentum = 32 kg·m/s and kinetic energy = 128 J.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) Both values are too small.</li><li>B) Both values are too small.</li><li>C) Both values are too small.</li><li>D) Momentum is incorrect although kinetic energy is correct.</li></ul>"
+    },
+    {
+      "id": 4,
+      "q": "An object of mass m moves at constant speed v in a circular path of radius r. How much work is done by the centripetal force during half a revolution?",
+      "o": [
+        "Zero",
+        "2πmv²",
+        "πmv²",
+        "πmv²r",
+        "2πmv²r"
+      ],
+      "options": [
+        "Zero",
+        "2πmv²",
+        "πmv²",
+        "πmv²r",
+        "2πmv²r"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Determine the work done by the centripetal force over half a circular revolution.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Work is W = Fd cosφ. Centripetal force is always perpendicular to the instantaneous displacement.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>At every instant, the centripetal force points toward the centre.</li><li>The object's instantaneous displacement is tangent to the circle.</li><li>The angle between force and displacement is 90°.</li><li>W = Fd cos90° = 0.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The centripetal force does zero work.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) This incorrectly treats the force as parallel to the path.</li><li>C) This is not the work done by a perpendicular force.</li><li>D) Work cannot acquire an extra factor r here.</li><li>E) Work cannot acquire an extra factor r here.</li></ul>",
+      "q_am": "በ r ራዲየስ ክብ መንገድ በቋሚ ፍጥነት v የሚንቀሳቀስ የ m ክብደት ያለው እቃ በግማሽ ዙር ውስጥ በማዕከላዊ ኃይል ምን ያህል ሥራ ይሠራል?",
+      "options_am": [
+        "ምርጫ A: Zero",
+        "ምርጫ B: 2πmv²",
+        "ምርጫ C: πmv²",
+        "ምርጫ D: πmv²r",
+        "ምርጫ E: 2πmv²r"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በ r ራዲየስ ክብ መንገድ በቋሚ ፍጥነት v የሚንቀሳቀስ የ m ክብደት ያለው እቃ በግማሽ ዙር ውስጥ በማዕከላዊ ኃይል ምን ያህል ሥራ ይሠራል?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>ሥራ W = Fd cosφ ነው። ማዕከላዊ ኃይል ሁልጊዜ ከአፍታዊ እንቅስቃሴ አቅጣጫ ጋር ቀጥ ያለ ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>ኃይሉ ወደ ክቡ ማዕከል ይመራል።</li><li>አፍታዊ መፈናቀል በክቡ ታንጀንት አቅጣጫ ነው።</li><li>በኃይሉና በመፈናቀሉ መካከል 90° አለ።</li><li>W = Fd cos90° = 0 ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>The centripetal force does zero work.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>B) This incorrectly treats the force as parallel to the path.</li><li>C) This is not the work done by a perpendicular force.</li><li>D) Work cannot acquire an extra factor r here.</li><li>E) Work cannot acquire an extra factor r here.</li></ul>"
+    },
+    {
+      "id": 5,
+      "q": "A ball of mass m travels horizontally at speed v, strikes a massive vertical wall, and rebounds along its original line with the same speed. What is the magnitude of the impulse delivered by the wall?",
+      "o": [
+        "0",
+        "mv",
+        "½mv",
+        "2mv",
+        "4mv"
+      ],
+      "options": [
+        "0",
+        "mv",
+        "½mv",
+        "2mv",
+        "4mv"
+      ],
+      "a": 3,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the magnitude of the impulse when the ball reverses direction without changing speed.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Impulse equals change in momentum. Reversing direction changes the velocity from +v to −v.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Initial momentum = +mv.</li><li>Final momentum = −mv.</li><li>Change in momentum = −mv − (+mv) = −2mv.</li><li>Magnitude of impulse = 2mv.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The impulse magnitude is 2mv.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Momentum does change, so zero is wrong.</li><li>B) This misses the reversal of direction.</li><li>C) This is too small by a factor of four.</li><li>E) This is twice the correct magnitude.</li></ul>",
+      "q_am": "የ m ክብደት ያለው ኳስ በ v ፍጥነት ወደ ግድግዳ ተመትቶ በተመሳሳይ ፍጥነት በተቃራኒ አቅጣጫ ይመለሳል። ግድግዳው የሰጠው ኢምፐልስ መጠን ስንት ነው?",
+      "options_am": [
+        "ምርጫ A: 0",
+        "ምርጫ B: mv",
+        "ምርጫ C: ½mv",
+        "ምርጫ D: 2mv",
+        "ምርጫ E: 4mv"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የ m ክብደት ያለው ኳስ በ v ፍጥነት ወደ ግድግዳ ተመትቶ በተመሳሳይ ፍጥነት በተቃራኒ አቅጣጫ ይመለሳል። ግድግዳው የሰጠው ኢምፐልስ መጠን ስንት ነው?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>ኢምፐልስ የሞመንተም ለውጥ ነው። አቅጣጫ ሲቀየር ፍጥነቱ +v ከ +v ወደ -v ይሆናል።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>የመጀመሪያ ሞመንተም +mv ነው።</li><li>የመጨረሻ ሞመንተም -mv ነው።</li><li>ለውጡ -mv-(+mv) = -2mv ነው።</li><li>የኢምፐልስ መጠን 2mv ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>The impulse magnitude is 2mv.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) Momentum does change, so zero is wrong.</li><li>B) This misses the reversal of direction.</li><li>C) This is too small by a factor of four.</li><li>E) This is twice the correct magnitude.</li></ul>"
+    },
+    {
+      "id": 6,
+      "q": "Two pieces of clay collide and stick together. During the collision, which statement is true for the clay system?",
+      "o": [
+        "Only momentum is conserved",
+        "Only mechanical energy is conserved",
+        "Both momentum and mechanical energy are conserved",
+        "Kinetic energy is conserved"
+      ],
+      "options": [
+        "Only momentum is conserved",
+        "Only mechanical energy is conserved",
+        "Both momentum and mechanical energy are conserved",
+        "Kinetic energy is conserved"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Identify the conserved quantity in a perfectly inelastic collision of two pieces of clay.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>When objects stick together, the collision is perfectly inelastic. Total momentum is conserved for an isolated system, but kinetic energy is not.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>The clay pieces stick, so kinetic energy is transformed into heat, sound and deformation.</li><li>Total system momentum remains conserved if external impulse is negligible.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Only momentum is conserved.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Mechanical energy is not conserved as mechanical energy in this collision.</li><li>C) Mechanical energy is not conserved.</li><li>D) Kinetic energy decreases when the clay sticks together.</li></ul>",
+      "q_am": "ሁለት የሸክላ ቁርጥራጮች ተጋጭተው አንድ ላይ ይጣበቃሉ። በግጭቱ ወቅት የትኛው መጠን ይጠበቃል?",
+      "options_am": [
+        "ምርጫ A: Only momentum is conserved",
+        "ምርጫ B: Only mechanical energy is conserved",
+        "ምርጫ C: Both momentum and mechanical energy are conserved",
+        "ምርጫ D: Kinetic energy is conserved"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ሁለት የሸክላ ቁርጥራጮች ተጋጭተው አንድ ላይ ይጣበቃሉ። በግጭቱ ወቅት የትኛው መጠን ይጠበቃል?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>እቃዎች አንድ ላይ ሲጣበቁ ፍጹም የማይለጠጥ ግጭት ነው። ሞመንተም ይጠበቃል፣ ኪነቲክ ኃይል ግን አይጠበቅም።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>እቃዎቹ ስለሚጣበቁ የኪነቲክ ኃይል ወደ ሙቀት፣ ድምፅና ቅርጽ ለውጥ ይቀየራል።</li><li>ውጫዊ ኢምፐልስ ከሌለ የስርዓቱ ጠቅላላ ሞመንተም ይጠበቃል።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>Only momentum is conserved.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>B) Mechanical energy is not conserved as mechanical energy in this collision.</li><li>C) Mechanical energy is not conserved.</li><li>D) Kinetic energy decreases when the clay sticks together.</li></ul>"
+    },
+    {
+      "id": 7,
+      "q": "The magnitudes of two vectors A and B are 2 units and 4 units. What are the largest and smallest possible magnitudes of R = A + B, respectively?",
+      "o": [
+        "6 and −2",
+        "−2 and 6",
+        "2 and 6",
+        "6 and 2"
+      ],
+      "options": [
+        "6 and −2",
+        "−2 and 6",
+        "2 and 6",
+        "6 and 2"
+      ],
+      "a": 3,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the maximum and minimum possible magnitudes of the sum of two vectors.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>The largest sum occurs when vectors point in the same direction: A+B. The smallest occurs when they point in opposite directions: |B−A|.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Maximum = 2 + 4 = 6.</li><li>Minimum = |4 − 2| = 2.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The largest and smallest magnitudes are 6 and 2.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) A magnitude cannot be negative.</li><li>B) A magnitude cannot be negative and the order is reversed.</li><li>C) The values are reversed.</li></ul>",
+      "q_am": "የሁለት ቬክተሮች A እና B መጠኖች 2 እና 4 ናቸው። R = A + B የውጤት ቬክተር ከፍተኛና ዝቅተኛ መጠኖች በቅደም ተከተል ስንት ናቸው?",
+      "options_am": [
+        "ምርጫ A: 6 and −2",
+        "ምርጫ B: −2 and 6",
+        "ምርጫ C: 2 and 6",
+        "ምርጫ D: 6 and 2"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የሁለት ቬክተሮች A እና B መጠኖች 2 እና 4 ናቸው። R = A + B የውጤት ቬክተር ከፍተኛና ዝቅተኛ መጠኖች በቅደም ተከተል ስንት ናቸው?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>ቬክተሮች በአንድ አቅጣጫ ሲሆኑ ድምሩ ከፍተኛ ነው፤ በተቃራኒ ሲሆኑ ልዩነቱ ዝቅተኛ ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>ከፍተኛው 2+4 = 6 ነው።</li><li>ዝቅተኛው |4-2| = 2 ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>The largest and smallest magnitudes are 6 and 2.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) A magnitude cannot be negative.</li><li>B) A magnitude cannot be negative and the order is reversed.</li><li>C) The values are reversed.</li></ul>"
+    },
+    {
+      "id": 8,
+      "q": "Which is a unit vector along A = 3i − 4j?",
+      "o": [
+        "0.8i − 0.6j",
+        "0.8i + 0.6j",
+        "0.6i − 0.8j",
+        "0.6i + 0.8j"
+      ],
+      "options": [
+        "0.8i − 0.6j",
+        "0.8i + 0.6j",
+        "0.6i − 0.8j",
+        "0.6i + 0.8j"
+      ],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the unit vector in the direction of 3i − 4j.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>A unit vector is the original vector divided by its magnitude.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Magnitude = √(3² + (−4)²) = √25 = 5.</li><li>Divide each component by 5: (3/5)i − (4/5)j.</li><li>This equals 0.6i − 0.8j.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>0.6i − 0.8j.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) The component magnitudes are swapped.</li><li>B) The j component has the wrong sign.</li><li>D) The j component has the wrong sign.</li></ul>",
+      "q_am": "በ A = 3i − 4j አቅጣጫ ያለው አሃዳዊ ቬክተር የትኛው ነው?",
+      "options_am": [
+        "ምርጫ A: 0.8i − 0.6j",
+        "ምርጫ B: 0.8i + 0.6j",
+        "ምርጫ C: 0.6i − 0.8j",
+        "ምርጫ D: 0.6i + 0.8j"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በ A = 3i − 4j አቅጣጫ ያለው አሃዳዊ ቬክተር የትኛው ነው?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>አሃዳዊ ቬክተር የመጀመሪያውን ቬክተር በመጠኑ በመክፈል ይገኛል።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>መጠን = √(3²+(-4)²) = 5 ነው።</li><li>እያንዳንዱን ክፍል በ 5 እንካፈላለን።</li><li>ውጤቱ 0.6i − 0.8j ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>0.6i − 0.8j.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) The component magnitudes are swapped.</li><li>B) The j component has the wrong sign.</li><li>D) The j component has the wrong sign.</li></ul>"
+    },
+    {
+      "id": 9,
+      "q": "According to Newton's third law of motion, which statement is correct?",
+      "o": [
+        "Action and reaction forces always exist in pairs",
+        "A single isolated force can exist",
+        "Action and reaction forces act on the same object",
+        "A and C are correct"
+      ],
+      "options": [
+        "Action and reaction forces always exist in pairs",
+        "A single isolated force can exist",
+        "Action and reaction forces act on the same object",
+        "A and C are correct"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Choose the correct statement of Newton's third law.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>For every force exerted by object 1 on object 2, object 2 exerts an equal-magnitude, opposite-direction force on object 1. The pair acts on different objects.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>The forces are equal and opposite and occur as a pair.</li><li>They do not cancel on one object because they act on different objects.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Action and reaction forces always exist in pairs.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) This contradicts the paired-force principle.</li><li>C) They act on different objects, not the same object.</li><li>D) C is false, so D is false.</li></ul>",
+      "q_am": "በኒውተን ሶስተኛ የእንቅስቃሴ ሕግ መሠረት ትክክለኛው አረፍተ ነገር የትኛው ነው?",
+      "options_am": [
+        "ምርጫ A: Action and reaction forces always exist in pairs",
+        "ምርጫ B: A single isolated force can exist",
+        "ምርጫ C: Action and reaction forces act on the same object",
+        "ምርጫ D: A and C are correct"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በኒውተን ሶስተኛ የእንቅስቃሴ ሕግ መሠረት ትክክለኛው አረፍተ ነገር የትኛው ነው?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>ለእያንዳንዱ ኃይል እኩል መጠንና ተቃራኒ አቅጣጫ ያለው ምላሽ ኃይል አለ። ሁለቱ ኃይሎች በተለያዩ እቃዎች ላይ ይሠራሉ።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>ኃይሎቹ እኩልና ተቃራኒ ናቸው፣ ጥንድም ሆነው ይኖራሉ።</li><li>በተለያዩ እቃዎች ላይ ስለሚሠሩ በአንድ እቃ ላይ አይሰረዙም።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>Action and reaction forces always exist in pairs.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>B) This contradicts the paired-force principle.</li><li>C) They act on different objects, not the same object.</li><li>D) C is false, so D is false.</li></ul>"
+    },
+    {
+      "id": 10,
+      "q": "How many significant figures are in 101.01, 67.000, 12.0311, and 0.0000342, respectively?",
+      "o": [
+        "5, 5, 6, and 3",
+        "5, 2, 6, and 3",
+        "5, 2, 6, and 8",
+        "5, 5, 6, and 8"
+      ],
+      "options": [
+        "5, 5, 6, and 3",
+        "5, 2, 6, and 3",
+        "5, 2, 6, and 8",
+        "5, 5, 6, and 8"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Count significant figures in the four given numbers.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Zeros between non-zero digits and trailing zeros after a decimal point are significant. Leading zeros are not significant.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>101.01 has five significant digits; the middle zero counts.</li><li>67.000 has five; trailing decimal zeros count.</li><li>12.0311 has six; the zero between non-zero digits counts.</li><li>0.0000342 has three; leading zeros do not count.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The counts are 5, 5, 6, and 3.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) 67.000 has five, not two.</li><li>C) Leading zeros in 0.0000342 are not significant.</li><li>D) The last number has three, not eight, significant figures.</li></ul>",
+      "q_am": "101.01፣ 67.000፣ 12.0311 እና 0.0000342 ውስጥ ያሉ ጉልህ አሃዞች ብዛት በቅደም ተከተል ስንት ነው?",
+      "options_am": [
+        "ምርጫ A: 5, 5, 6, and 3",
+        "ምርጫ B: 5, 2, 6, and 3",
+        "ምርጫ C: 5, 2, 6, and 8",
+        "ምርጫ D: 5, 5, 6, and 8"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>101.01፣ 67.000፣ 12.0311 እና 0.0000342 ውስጥ ያሉ ጉልህ አሃዞች ብዛት በቅደም ተከተል ስንት ነው?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>በዜሮ የተከበቡ ዜሮዎችና ከአስርዮሽ በኋላ ያሉ መጨረሻ ዜሮዎች ጉልህ ናቸው። ከመጀመሪያ ያሉ ዜሮዎች ግን አይቆጠሩም።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>101.01 አምስት ጉልህ አሃዞች አሉት።</li><li>67.000 አምስት አሉት።</li><li>12.0311 ስድስት አሉት።</li><li>0.0000342 ሶስት አሉት።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>The counts are 5, 5, 6, and 3.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>B) 67.000 has five, not two.</li><li>C) Leading zeros in 0.0000342 are not significant.</li><li>D) The last number has three, not eight, significant figures.</li></ul>"
+    },
+    {
+      "id": 11,
+      "q": "Vectors A and B have equal magnitudes of 5. If their sum is the vector 6.00j, what is the angle between A and B?",
+      "o": [
+        "106°",
+        "206°",
+        "306°",
+        "None of these"
+      ],
+      "options": [
+        "106°",
+        "206°",
+        "306°",
+        "None of these"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the angle between two vectors of magnitude 5 whose resultant has magnitude 6.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>For two vectors with angle θ, R² = A² + B² + 2AB cosθ.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>6² = 5² + 5² + 2(5)(5)cosθ.</li><li>36 = 50 + 50cosθ.</li><li>cosθ = −14/50 = −0.28.</li><li>θ = cos⁻¹(−0.28) ≈ 106.3°.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The angle is approximately 106°.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) This is not the principal angle between the vectors.</li><li>C) This is not the angle obtained from the cosine equation.</li><li>D) An answer is present in the choices.</li></ul>",
+      "q_am": "የ A እና B ቬክተሮች መጠን እያንዳንዳቸው 5 ነው። ድምራቸው 6.00j ከሆነ በመካከላቸው ያለው ማዕዘን ስንት ነው?",
+      "options_am": [
+        "ምርጫ A: 106°",
+        "ምርጫ B: 206°",
+        "ምርጫ C: 306°",
+        "ምርጫ D: None of these"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የ A እና B ቬክተሮች መጠን እያንዳንዳቸው 5 ነው። ድምራቸው 6.00j ከሆነ በመካከላቸው ያለው ማዕዘን ስንት ነው?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>ለሁለት ቬክተሮች R² = A²+B²+2ABcosθ የሚለው ሕግ ይሠራል።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>6² = 5²+5²+2(5)(5)cosθ እንጽፋለን።</li><li>36 = 50+50cosθ ነው።</li><li>cosθ = -14/50 = -0.28 ነው።</li><li>θ = cos⁻¹(-0.28) ≈ 106.3° ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>The angle is approximately 106°.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>B) This is not the principal angle between the vectors.</li><li>C) This is not the angle obtained from the cosine equation.</li><li>D) An answer is present in the choices.</li></ul>"
+    },
+    {
+      "id": 12,
+      "q": "A skater of mass 80 kg is initially at rest. Find the skater's momentum while at rest.",
+      "o": [
+        "0 kg·m/s",
+        "80 kg·m/s east",
+        "800 kg·m/s east",
+        "8,000 kg·m/s east"
+      ],
+      "options": [
+        "0 kg·m/s",
+        "80 kg·m/s east",
+        "800 kg·m/s east",
+        "8,000 kg·m/s east"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the initial momentum of a stationary skater.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Momentum is p = mv. An object at rest has velocity zero.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>m = 80 kg.</li><li>vᵢ = 0 m/s.</li><li>pᵢ = 80×0 = 0 kg·m/s.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The initial momentum is zero.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Mass is not momentum; velocity is zero.</li><li>C) This uses the final speed instead of the initial speed.</li><li>D) This incorrectly multiplies by an extra factor of ten.</li></ul>",
+      "q_am": "80 kg ክብደት ያለው ተንሸራታች መጀመሪያ በእረፍት ላይ ነው። በእረፍት ላይ ሳለ ሞመንተሙን ያግኙ።",
+      "options_am": [
+        "ምርጫ A: 0 kg·m/s",
+        "ምርጫ B: 80 kg·m/s east",
+        "ምርጫ C: 800 kg·m/s east",
+        "ምርጫ D: 8,000 kg·m/s east"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>80 kg ክብደት ያለው ተንሸራታች መጀመሪያ በእረፍት ላይ ነው። በእረፍት ላይ ሳለ ሞመንተሙን ያግኙ።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>ሞመንተም p = mv ነው። በእረፍት ላይ ያለ እቃ ፍጥነቱ ዜሮ ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>m = 80 kg ነው።</li><li>vᵢ = 0 m/s ነው።</li><li>pᵢ = 80×0 = 0 kg·m/s ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>The initial momentum is zero.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>B) Mass is not momentum; velocity is zero.</li><li>C) This uses the final speed instead of the initial speed.</li><li>D) This incorrectly multiplies by an extra factor of ten.</li></ul>"
+    },
+    {
+      "id": 13,
+      "q": "The 80 kg skater reaches a final speed of 10.0 m/s due East. Find the skater's final momentum.",
+      "o": [
+        "80 kg·m/s east",
+        "100 kg·m/s east",
+        "800 kg·m/s east",
+        "8,000 kg·m/s east"
+      ],
+      "options": [
+        "80 kg·m/s east",
+        "100 kg·m/s east",
+        "800 kg·m/s east",
+        "8,000 kg·m/s east"
+      ],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Calculate the skater's momentum at the final speed.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Momentum is a vector: p = mv, in the direction of velocity.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>m = 80 kg and v = 10.0 m/s east.</li><li>p = 80×10.0 = 800 kg·m/s.</li><li>The direction is east.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>800 kg·m/s due East.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) This is ten times too small.</li><li>B) This is not the product of 80 and 10.</li><li>D) This is ten times too large.</li></ul>",
+      "q_am": "80 kg ክብደት ያለው ተንሸራታች በመጨረሻ 10.0 m/s ወደ ምስራቅ ይንቀሳቀሳል። የመጨረሻ ሞመንተሙን ያግኙ።",
+      "options_am": [
+        "ምርጫ A: 80 kg·m/s east",
+        "ምርጫ B: 100 kg·m/s east",
+        "ምርጫ C: 800 kg·m/s east",
+        "ምርጫ D: 8,000 kg·m/s east"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>80 kg ክብደት ያለው ተንሸራታች በመጨረሻ 10.0 m/s ወደ ምስራቅ ይንቀሳቀሳል። የመጨረሻ ሞመንተሙን ያግኙ።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>ሞመንተም p = mv ነው፤ አቅጣጫውም ከፍጥነቱ አቅጣጫ ጋር አንድ ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>m = 80 kg እና v = 10.0 m/s ወደ ምስራቅ ናቸው።</li><li>p = 80×10.0 = 800 kg·m/s ነው።</li><li>አቅጣጫው ምስራቅ ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>800 kg·m/s due East.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) This is ten times too small.</li><li>B) This is not the product of 80 and 10.</li><li>D) This is ten times too large.</li></ul>"
+    },
+    {
+      "id": 14,
+      "q": "For the 80 kg skater, initially at rest and finally moving at 10.0 m/s due East, find the change in momentum.",
+      "o": [
+        "0 kg·m/s",
+        "80 kg·m/s east",
+        "800 kg·m/s east",
+        "800 kg·m/s west"
+      ],
+      "options": [
+        "0 kg·m/s",
+        "80 kg·m/s east",
+        "800 kg·m/s east",
+        "800 kg·m/s west"
+      ],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find final momentum minus initial momentum.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Change in momentum is Δp = p_f − p_i.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>pᵢ = 0 because the skater starts at rest.</li><li>p_f = 80×10 = 800 kg·m/s east.</li><li>Δp = 800 − 0 = 800 kg·m/s east.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The change in momentum is 800 kg·m/s east.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) The skater's momentum changes, so zero is wrong.</li><li>B) This is not the final momentum.</li><li>D) The direction is east, not west.</li></ul>",
+      "q_am": "80 kg ክብደት ያለው ተንሸራታች ከእረፍት ተነስቶ በ 10.0 m/s ወደ ምስራቅ ይሄዳል። የሞመንተም ለውጡን ያግኙ።",
+      "options_am": [
+        "ምርጫ A: 0 kg·m/s",
+        "ምርጫ B: 80 kg·m/s east",
+        "ምርጫ C: 800 kg·m/s east",
+        "ምርጫ D: 800 kg·m/s west"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>80 kg ክብደት ያለው ተንሸራታች ከእረፍት ተነስቶ በ 10.0 m/s ወደ ምስራቅ ይሄዳል። የሞመንተም ለውጡን ያግኙ።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>የሞመንተም ለውጥ Δp = p_f − p_i ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>መጀመሪያ በእረፍት ስለነበረ pᵢ = 0 ነው።</li><li>p_f = 80×10 = 800 kg·m/s ወደ ምስራቅ ነው።</li><li>Δp = 800−0 = 800 kg·m/s ወደ ምስራቅ ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>The change in momentum is 800 kg·m/s east.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) The skater's momentum changes, so zero is wrong.</li><li>B) This is not the final momentum.</li><li>D) The direction is east, not west.</li></ul>"
+    },
+    {
+      "id": 15,
+      "q": "Vector A has magnitude 8 units and makes an angle of 30° with the positive x-axis. Vector B also has magnitude 8 units and makes an angle of 30° with the negative x-axis, above the axis. Find the magnitude and direction of A + B.<svg viewBox=\"0 0 360 190\" width=\"100%\" role=\"img\" aria-label=\"Two vectors A and B at thirty degrees to positive and negative x axes\"><line x1=\"25\" y1=\"145\" x2=\"335\" y2=\"145\" stroke=\"currentColor\"/><line x1=\"180\" y1=\"175\" x2=\"180\" y2=\"15\" stroke=\"currentColor\"/><path d=\"M180 145 L260 7\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M180 145 L100 7\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"266\" y=\"18\" fill=\"currentColor\">A = 8</text><text x=\"28\" y=\"18\" fill=\"currentColor\">B = 8</text><text x=\"222\" y=\"132\" fill=\"currentColor\">30°</text><text x=\"115\" y=\"132\" fill=\"currentColor\">30°</text><text x=\"340\" y=\"150\" fill=\"currentColor\">x</text><text x=\"188\" y=\"18\" fill=\"currentColor\">y</text></svg>",
+      "o": [
+        "8 units, 90°",
+        "8√3 units, 30°",
+        "16 units, 0°",
+        "4 units, 90°"
+      ],
+      "options": [
+        "8 units, 90°",
+        "8√3 units, 30°",
+        "16 units, 0°",
+        "4 units, 90°"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the resultant of two equal vectors symmetrically placed 30° above the positive and negative x-axes.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Resolve each vector into x- and y-components. Opposite horizontal components cancel; vertical components add.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Aₓ = 8cos30° and Aᵧ = 8sin30° = 4.</li><li>Bₓ = −8cos30° and Bᵧ = 8sin30° = 4.</li><li>Rₓ = Aₓ+Bₓ = 0; Rᵧ = 4+4 = 8.</li><li>Magnitude R = 8 units and direction is +y, or 90° from +x.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The resultant is 8 units at 90° to the positive x-axis.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) The horizontal components cancel, so the resultant is not at 30°.</li><li>C) The vectors are not parallel, so their magnitudes do not add to 16.</li><li>D) The vertical components add to 8, not 4.</li></ul>",
+      "q_am": "ቬክተር A መጠኑ 8 ነው እና ከአዎንታዊ x ዘንግ 30° ይሠራል። B መጠኑም 8 ነው፣ ከአሉታዊ x ዘንግ በላይ 30° ይሠራል። A+B የመጠንና የአቅጣጫ ውጤት ያግኙ።<svg viewBox=\"0 0 360 190\" width=\"100%\" role=\"img\" aria-label=\"Two vectors A and B at thirty degrees to positive and negative x axes\"><line x1=\"25\" y1=\"145\" x2=\"335\" y2=\"145\" stroke=\"currentColor\"/><line x1=\"180\" y1=\"175\" x2=\"180\" y2=\"15\" stroke=\"currentColor\"/><path d=\"M180 145 L260 7\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M180 145 L100 7\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"266\" y=\"18\" fill=\"currentColor\">A = 8</text><text x=\"28\" y=\"18\" fill=\"currentColor\">B = 8</text><text x=\"222\" y=\"132\" fill=\"currentColor\">30°</text><text x=\"115\" y=\"132\" fill=\"currentColor\">30°</text><text x=\"340\" y=\"150\" fill=\"currentColor\">x</text><text x=\"188\" y=\"18\" fill=\"currentColor\">y</text></svg>",
+      "options_am": [
+        "ምርጫ A: 8 units, 90°",
+        "ምርጫ B: 8√3 units, 30°",
+        "ምርጫ C: 16 units, 0°",
+        "ምርጫ D: 4 units, 90°"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ቬክተር A መጠኑ 8 ነው እና ከአዎንታዊ x ዘንግ 30° ይሠራል። B መጠኑም 8 ነው፣ ከአሉታዊ x ዘንግ በላይ 30° ይሠራል። A+B የመጠንና የአቅጣጫ ውጤት ያግኙ።<svg viewBox=\"0 0 360 190\" width=\"100%\" role=\"img\" aria-label=\"Two vectors A and B at thirty degrees to positive and negative x axes\"><line x1=\"25\" y1=\"145\" x2=\"335\" y2=\"145\" stroke=\"currentColor\"/><line x1=\"180\" y1=\"175\" x2=\"180\" y2=\"15\" stroke=\"currentColor\"/><path d=\"M180 145 L260 7\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M180 145 L100 7\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"266\" y=\"18\" fill=\"currentColor\">A = 8</text><text x=\"28\" y=\"18\" fill=\"currentColor\">B = 8</text><text x=\"222\" y=\"132\" fill=\"currentColor\">30°</text><text x=\"115\" y=\"132\" fill=\"currentColor\">30°</text><text x=\"340\" y=\"150\" fill=\"currentColor\">x</text><text x=\"188\" y=\"18\" fill=\"currentColor\">y</text></svg></p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>እያንዳንዱን ቬክተር ወደ x እና y ክፍሎች እንከፍላለን። አግድም ክፍሎች ይሰረዛሉ፤ ቁመታዊ ክፍሎች ይደመራሉ።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>Aₓ = 8cos30° እና Aᵧ = 8sin30° = 4 ነው።</li><li>Bₓ = -8cos30° እና Bᵧ = 8sin30° = 4 ነው።</li><li>Rₓ = 0 እና Rᵧ = 4+4 = 8 ነው።</li><li>የውጤቱ መጠን 8 እና አቅጣጫው 90° ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>The resultant is 8 units at 90° to the positive x-axis.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>B) The horizontal components cancel, so the resultant is not at 30°.</li><li>C) The vectors are not parallel, so their magnitudes do not add to 16.</li><li>D) The vertical components add to 8, not 4.</li></ul>"
+    },
+    {
+      "id": 16,
+      "q": "A ball is dropped from a height of 1.5 m and bounces from the floor. At point A, the ball is at the initial release point. What are its vertical velocity and acceleration at A, just as it is released?",
+      "o": [
+        "vᵧ = 0, aᵧ = −9.8 m/s²",
+        "vᵧ = 0, aᵧ = +9.8 m/s²",
+        "vᵧ = 0, aᵧ = 0",
+        "vᵧ = −9.8 m/s², aᵧ = 0"
+      ],
+      "options": [
+        "vᵧ = 0, aᵧ = −9.8 m/s²",
+        "vᵧ = 0, aᵧ = +9.8 m/s²",
+        "vᵧ = 0, aᵧ = 0",
+        "vᵧ = −9.8 m/s², aᵧ = 0"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Determine the vertical velocity and acceleration at the instant the ball is released from rest.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>At release, velocity is zero. Gravity immediately gives the ball a downward acceleration. Taking upward as positive makes this acceleration −g.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>At the release instant, vᵧ = 0.</li><li>Gravity acts downward throughout the flight.</li><li>With upward positive, aᵧ = −9.8 m/s².</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>vᵧ = 0 and aᵧ = −9.8 m/s².</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) The acceleration sign is wrong for upward-positive coordinates.</li><li>C) Gravity does not become zero at release.</li><li>D) The velocity is zero at the release instant, and acceleration is not zero.</li></ul>",
+      "q_am": "ኳስ ከ1.5 m ከፍታ ተለቆ ወለሉን ይመታል። በ A ነጥብ ሲለቀቅ ቁመታዊ ፍጥነቱና አክሰሌሬሽኑ ስንት ናቸው?",
+      "options_am": [
+        "ምርጫ A: vᵧ = 0, aᵧ = −9.8 m/s²",
+        "ምርጫ B: vᵧ = 0, aᵧ = +9.8 m/s²",
+        "ምርጫ C: vᵧ = 0, aᵧ = 0",
+        "ምርጫ D: vᵧ = −9.8 m/s², aᵧ = 0"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ኳስ ከ1.5 m ከፍታ ተለቆ ወለሉን ይመታል። በ A ነጥብ ሲለቀቅ ቁመታዊ ፍጥነቱና አክሰሌሬሽኑ ስንት ናቸው?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>በሚለቀቅበት ቅጽበት ፍጥነት ዜሮ ነው። ስበት ግን ወደ ታች አክሰሌሬሽን ይሰጣል። ላይን አዎንታዊ ካደረግን አክሰሌሬሽኑ -g ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>በመለቀቂያው ቅጽበት vᵧ = 0 ነው።</li><li>ስበት በእንቅስቃሴው ሁሉ ወደ ታች ይሠራል።</li><li>ላይን አዎንታዊ ስንወስድ aᵧ = -9.8 m/s² ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>vᵧ = 0 and aᵧ = −9.8 m/s².</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>B) The acceleration sign is wrong for upward-positive coordinates.</li><li>C) Gravity does not become zero at release.</li><li>D) The velocity is zero at the release instant, and acceleration is not zero.</li></ul>"
+    },
+    {
+      "id": 17,
+      "q": "For the bouncing ball shown, what are the vertical velocity and acceleration at the highest points A, C and E?<svg viewBox=\"0 0 360 170\" width=\"100%\" role=\"img\" aria-label=\"Ball dropped and bouncing with points A, B, C, D and E\"><line x1=\"20\" y1=\"145\" x2=\"340\" y2=\"145\" stroke=\"currentColor\"/><path d=\"M45 20 Q80 95 110 145 Q145 50 185 60 Q220 70 240 145 Q270 80 300 95 Q320 105 330 145\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"20\" r=\"4\" fill=\"currentColor\"/><circle cx=\"110\" cy=\"145\" r=\"4\" fill=\"currentColor\"/><circle cx=\"185\" cy=\"60\" r=\"4\" fill=\"currentColor\"/><circle cx=\"240\" cy=\"145\" r=\"4\" fill=\"currentColor\"/><circle cx=\"300\" cy=\"95\" r=\"4\" fill=\"currentColor\"/><text x=\"34\" y=\"13\" fill=\"currentColor\">A</text><text x=\"102\" y=\"163\" fill=\"currentColor\">B</text><text x=\"178\" y=\"50\" fill=\"currentColor\">C</text><text x=\"235\" y=\"163\" fill=\"currentColor\">D</text><text x=\"296\" y=\"85\" fill=\"currentColor\">E</text></svg>",
+      "o": [
+        "vᵧ = 0, aᵧ = −9.8 m/s²",
+        "vᵧ = 0, aᵧ = +9.8 m/s²",
+        "vᵧ = 0, aᵧ = 0",
+        "vᵧ = −9.8 m/s², aᵧ = 0"
+      ],
+      "options": [
+        "vᵧ = 0, aᵧ = −9.8 m/s²",
+        "vᵧ = 0, aᵧ = +9.8 m/s²",
+        "vᵧ = 0, aᵧ = 0",
+        "vᵧ = −9.8 m/s², aᵧ = 0"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Identify velocity and acceleration at the top of each upward/downward arc.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>At the highest point of a vertical arc, instantaneous vertical velocity is zero, but gravity still acts downward.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>At each peak, vᵧ = 0 momentarily.</li><li>Acceleration remains downward: aᵧ = −g = −9.8 m/s².</li><li>This applies at A, C and E.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>At A, C and E: vᵧ = 0 and aᵧ = −9.8 m/s².</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Wrong sign if upward is positive.</li><li>C) Acceleration is not zero at the peak.</li><li>D) Velocity is zero at the peak.</li></ul>",
+      "q_am": "በምስሉ ያለው ኳስ በ A፣ C እና E ከፍተኛ ነጥቦች ላይ ሲደርስ ቁመታዊ ፍጥነቱና አክሰሌሬሽኑ ስንት ናቸው?<svg viewBox=\"0 0 360 170\" width=\"100%\" role=\"img\" aria-label=\"Ball dropped and bouncing with points A, B, C, D and E\"><line x1=\"20\" y1=\"145\" x2=\"340\" y2=\"145\" stroke=\"currentColor\"/><path d=\"M45 20 Q80 95 110 145 Q145 50 185 60 Q220 70 240 145 Q270 80 300 95 Q320 105 330 145\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"20\" r=\"4\" fill=\"currentColor\"/><circle cx=\"110\" cy=\"145\" r=\"4\" fill=\"currentColor\"/><circle cx=\"185\" cy=\"60\" r=\"4\" fill=\"currentColor\"/><circle cx=\"240\" cy=\"145\" r=\"4\" fill=\"currentColor\"/><circle cx=\"300\" cy=\"95\" r=\"4\" fill=\"currentColor\"/><text x=\"34\" y=\"13\" fill=\"currentColor\">A</text><text x=\"102\" y=\"163\" fill=\"currentColor\">B</text><text x=\"178\" y=\"50\" fill=\"currentColor\">C</text><text x=\"235\" y=\"163\" fill=\"currentColor\">D</text><text x=\"296\" y=\"85\" fill=\"currentColor\">E</text></svg>",
+      "options_am": [
+        "ምርጫ A: vᵧ = 0, aᵧ = −9.8 m/s²",
+        "ምርጫ B: vᵧ = 0, aᵧ = +9.8 m/s²",
+        "ምርጫ C: vᵧ = 0, aᵧ = 0",
+        "ምርጫ D: vᵧ = −9.8 m/s², aᵧ = 0"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በምስሉ ያለው ኳስ በ A፣ C እና E ከፍተኛ ነጥቦች ላይ ሲደርስ ቁመታዊ ፍጥነቱና አክሰሌሬሽኑ ስንት ናቸው?<svg viewBox=\"0 0 360 170\" width=\"100%\" role=\"img\" aria-label=\"Ball dropped and bouncing with points A, B, C, D and E\"><line x1=\"20\" y1=\"145\" x2=\"340\" y2=\"145\" stroke=\"currentColor\"/><path d=\"M45 20 Q80 95 110 145 Q145 50 185 60 Q220 70 240 145 Q270 80 300 95 Q320 105 330 145\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"20\" r=\"4\" fill=\"currentColor\"/><circle cx=\"110\" cy=\"145\" r=\"4\" fill=\"currentColor\"/><circle cx=\"185\" cy=\"60\" r=\"4\" fill=\"currentColor\"/><circle cx=\"240\" cy=\"145\" r=\"4\" fill=\"currentColor\"/><circle cx=\"300\" cy=\"95\" r=\"4\" fill=\"currentColor\"/><text x=\"34\" y=\"13\" fill=\"currentColor\">A</text><text x=\"102\" y=\"163\" fill=\"currentColor\">B</text><text x=\"178\" y=\"50\" fill=\"currentColor\">C</text><text x=\"235\" y=\"163\" fill=\"currentColor\">D</text><text x=\"296\" y=\"85\" fill=\"currentColor\">E</text></svg></p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>በእያንዳንዱ የእንቅስቃሴ ከፍተኛ ነጥብ ላይ ቁመታዊ ፍጥነት ለአፍታ ዜሮ ይሆናል፤ ስበት ግን ወደ ታች መሥራቱን ይቀጥላል።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>በከፍተኛው ነጥብ vᵧ = 0 ነው።</li><li>አክሰሌሬሽኑ aᵧ = -g = -9.8 m/s² ነው።</li><li>ይህ በ A፣ C እና E ላይ ይሠራል።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>At A, C and E: vᵧ = 0 and aᵧ = −9.8 m/s².</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>B) Wrong sign if upward is positive.</li><li>C) Acceleration is not zero at the peak.</li><li>D) Velocity is zero at the peak.</li></ul>"
+    },
+    {
+      "id": 18,
+      "q": "Which of the following is a non-contact force?",
+      "o": [
+        "Gravitational force",
+        "Muscular force",
+        "Air-resisting force",
+        "Applied force"
+      ],
+      "options": [
+        "Gravitational force",
+        "Muscular force",
+        "Air-resisting force",
+        "Applied force"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Identify the force that can act without physical contact.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Gravity acts at a distance. Muscular, air resistance and ordinary applied forces require contact.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Earth attracts objects gravitationally without touching them.</li><li>The other listed forces involve physical interaction with an object or fluid.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Gravitational force.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Muscular force requires contact.</li><li>C) Air resistance requires contact with air.</li><li>D) Applied force is ordinarily a contact force.</li></ul>",
+      "q_am": "ከሚከተሉት ውስጥ የግንኙነት ንክኪ የማያስፈልገው ኃይል የትኛው ነው?",
+      "options_am": [
+        "ምርጫ A: Gravitational force",
+        "ምርጫ B: Muscular force",
+        "ምርጫ C: Air-resisting force",
+        "ምርጫ D: Applied force"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ከሚከተሉት ውስጥ የግንኙነት ንክኪ የማያስፈልገው ኃይል የትኛው ነው?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>ስበት እቃዎችን ሳይነካ ከርቀት ሊስብ ይችላል። ጡንቻዊ፣ የአየር መቋቋምና የተግባር ኃይሎች ንክኪ ይፈልጋሉ።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>ምድር እቃዎችን ሳትነካ በስበት ትስባለች።</li><li>ሌሎቹ ኃይሎች አካላዊ ንክኪ ይፈልጋሉ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>Gravitational force.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>B) Muscular force requires contact.</li><li>C) Air resistance requires contact with air.</li><li>D) Applied force is ordinarily a contact force.</li></ul>"
+    },
+    {
+      "id": 19,
+      "q": "Which statement about projectile motion is true?",
+      "o": [
+        "The initial velocity is zero",
+        "The horizontal velocity is zero at maximum height",
+        "The vertical acceleration is non-zero at the topmost point",
+        "The horizontal acceleration at the highest point is non-zero"
+      ],
+      "options": [
+        "The initial velocity is zero",
+        "The horizontal velocity is zero at maximum height",
+        "The vertical acceleration is non-zero at the topmost point",
+        "The horizontal acceleration at the highest point is non-zero"
+      ],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Choose the true statement about ideal projectile motion (neglecting air resistance).</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Horizontal velocity is constant; vertical acceleration is always downward due to gravity, including at the highest point.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>A projectile is launched with a non-zero initial velocity.</li><li>At maximum height, vertical velocity is zero, not horizontal velocity.</li><li>Vertical acceleration remains −g at the top.</li><li>Horizontal acceleration is zero when air resistance is neglected.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Vertical acceleration is non-zero at the topmost point.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) The projectile has a non-zero launch velocity.</li><li>B) Horizontal velocity remains constant and generally non-zero.</li><li>D) Horizontal acceleration is zero in ideal projectile motion.</li></ul>",
+      "q_am": "ስለ projectile motion ከሚከተሉት ውስጥ እውነት የሆነው የትኛው ነው?",
+      "options_am": [
+        "ምርጫ A: The initial velocity is zero",
+        "ምርጫ B: The horizontal velocity is zero at maximum height",
+        "ምርጫ C: The vertical acceleration is non-zero at the topmost point",
+        "ምርጫ D: The horizontal acceleration at the highest point is non-zero"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ስለ projectile motion ከሚከተሉት ውስጥ እውነት የሆነው የትኛው ነው?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>የአየር መቋቋምን ካልቆጠርን አግድም ፍጥነት ቋሚ ነው፤ ቁመታዊ አክሰሌሬሽን ግን ሁልጊዜ ወደ ታች g ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>ፕሮጀክታይሉ በዜሮ ያልሆነ የመጀመሪያ ፍጥነት ይወረወራል።</li><li>ከፍተኛ ነጥብ ላይ ቁመታዊ ፍጥነት ዜሮ ነው፣ አግድም ግን አይደለም።</li><li>ስበት በከፍተኛ ነጥብም ወደ ታች ያፋጥናል።</li><li>በተለመደው projectile ሞዴል አግድም አክሰሌሬሽን ዜሮ ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>Vertical acceleration is non-zero at the topmost point.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) The projectile has a non-zero launch velocity.</li><li>B) Horizontal velocity remains constant and generally non-zero.</li><li>D) Horizontal acceleration is zero in ideal projectile motion.</li></ul>"
+    },
+    {
+      "id": 20,
+      "q": "Which order lists the four fundamental forces from weakest to strongest?",
+      "o": [
+        "Electromagnetic → Gravitational → Strong nuclear → Weak nuclear",
+        "Weak nuclear → Electromagnetic → Gravitational → Strong nuclear",
+        "Gravitational → Weak nuclear → Electromagnetic → Strong nuclear",
+        "Weak nuclear → Gravitational → Electromagnetic → Strong nuclear"
+      ],
+      "options": [
+        "Electromagnetic → Gravitational → Strong nuclear → Weak nuclear",
+        "Weak nuclear → Electromagnetic → Gravitational → Strong nuclear",
+        "Gravitational → Weak nuclear → Electromagnetic → Strong nuclear",
+        "Weak nuclear → Gravitational → Electromagnetic → Strong nuclear"
+      ],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Arrange the four fundamental interactions from weakest to strongest.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>The gravitational interaction is weakest; the weak nuclear interaction is stronger than gravity; electromagnetic is stronger than weak; strong nuclear is strongest.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Gravitational force is the weakest.</li><li>Weak nuclear force comes next.</li><li>Electromagnetic force is stronger than weak nuclear.</li><li>Strong nuclear force is strongest.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Gravitational → Weak nuclear → Electromagnetic → Strong nuclear.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) The first and last positions are wrong.</li><li>B) It places gravity after electromagnetic.</li><li>D) Weak nuclear force is not weaker than gravity.</li></ul>",
+      "q_am": "አራቱን መሠረታዊ ኃይሎች ከደካማው ወደ ጠንካራው በቅደም ተከተል የሚያስቀምጠው የትኛው ነው?",
+      "options_am": [
+        "ምርጫ A: Electromagnetic → Gravitational → Strong nuclear → Weak nuclear",
+        "ምርጫ B: Weak nuclear → Electromagnetic → Gravitational → Strong nuclear",
+        "ምርጫ C: Gravitational → Weak nuclear → Electromagnetic → Strong nuclear",
+        "ምርጫ D: Weak nuclear → Gravitational → Electromagnetic → Strong nuclear"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>አራቱን መሠረታዊ ኃይሎች ከደካማው ወደ ጠንካራው በቅደም ተከተል የሚያስቀምጠው የትኛው ነው?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>የስበት ኃይል ከሁሉ ደካማ ነው፤ ጠንካራው የኑክሌር ኃይል ከሁሉ ጠንካራ ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>የስበት ኃይል በጣም ደካማ ነው።</li><li>ከዚያ ደካማ ኑክሌር ኃይል ይመጣል።</li><li>ኤሌክትሮማግኔቲክ ኃይል ከደካማ ኑክሌር ይበልጣል።</li><li>ጠንካራ ኑክሌር ኃይል ከሁሉ ጠንካራ ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>Gravitational → Weak nuclear → Electromagnetic → Strong nuclear.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) The first and last positions are wrong.</li><li>B) It places gravity after electromagnetic.</li><li>D) Weak nuclear force is not weaker than gravity.</li></ul>"
+    },
+    {
+      "id": 21,
+      "q": "A block of mass m slides down an inclined plane at angle θ. If the plane is frictionless, find the block's acceleration down the plane.<svg viewBox=\"0 0 320 180\" width=\"100%\" role=\"img\" aria-label=\"Block of mass m sliding down an inclined plane at angle theta\"><path d=\"M25 150 L280 45 L280 150 Z\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><rect x=\"128\" y=\"88\" width=\"42\" height=\"30\" transform=\"rotate(-22 149 103)\" stroke=\"currentColor\" fill=\"none\"/><text x=\"143\" y=\"108\" fill=\"currentColor\">m</text><path d=\"M25 150 L65 150 A40 40 0 0 0 62 134\" stroke=\"currentColor\" fill=\"none\"/><text x=\"65\" y=\"145\" fill=\"currentColor\">θ</text></svg>",
+      "o": [
+        "g cosθ",
+        "g sinθ",
+        "μₖg cosθ",
+        "g(sinθ + cosθ)"
+      ],
+      "options": [
+        "g cosθ",
+        "g sinθ",
+        "μₖg cosθ",
+        "g(sinθ + cosθ)"
+      ],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the acceleration of a block sliding down a frictionless incline.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Resolve gravity into components parallel and perpendicular to the plane. The parallel component is mg sinθ.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Net force down the plane = mg sinθ.</li><li>Newton's second law: ma = mg sinθ.</li><li>Cancel m to obtain a = g sinθ.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>a = g sinθ down the incline.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) This is the perpendicular component divided by mass.</li><li>C) There is no friction on a frictionless plane.</li><li>D) The components should not be added.</li></ul>",
+      "q_am": "የ m ክብደት ያለው እቃ በ θ ማዕዘን ባለ ዘንበል ወለል ላይ ወደ ታች ይንሸራተታል። ግጭት ከሌለ አክሰሌሬሽኑን ያግኙ።<svg viewBox=\"0 0 320 180\" width=\"100%\" role=\"img\" aria-label=\"Block of mass m sliding down an inclined plane at angle theta\"><path d=\"M25 150 L280 45 L280 150 Z\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><rect x=\"128\" y=\"88\" width=\"42\" height=\"30\" transform=\"rotate(-22 149 103)\" stroke=\"currentColor\" fill=\"none\"/><text x=\"143\" y=\"108\" fill=\"currentColor\">m</text><path d=\"M25 150 L65 150 A40 40 0 0 0 62 134\" stroke=\"currentColor\" fill=\"none\"/><text x=\"65\" y=\"145\" fill=\"currentColor\">θ</text></svg>",
+      "options_am": [
+        "ምርጫ A: g cosθ",
+        "ምርጫ B: g sinθ",
+        "ምርጫ C: μₖg cosθ",
+        "ምርጫ D: g(sinθ + cosθ)"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የ m ክብደት ያለው እቃ በ θ ማዕዘን ባለ ዘንበል ወለል ላይ ወደ ታች ይንሸራተታል። ግጭት ከሌለ አክሰሌሬሽኑን ያግኙ።<svg viewBox=\"0 0 320 180\" width=\"100%\" role=\"img\" aria-label=\"Block of mass m sliding down an inclined plane at angle theta\"><path d=\"M25 150 L280 45 L280 150 Z\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><rect x=\"128\" y=\"88\" width=\"42\" height=\"30\" transform=\"rotate(-22 149 103)\" stroke=\"currentColor\" fill=\"none\"/><text x=\"143\" y=\"108\" fill=\"currentColor\">m</text><path d=\"M25 150 L65 150 A40 40 0 0 0 62 134\" stroke=\"currentColor\" fill=\"none\"/><text x=\"65\" y=\"145\" fill=\"currentColor\">θ</text></svg></p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>የስበት ኃይልን ወደ ወለሉ ትይዩና ቀጥ ያሉ ክፍሎች እንከፍላለን። ትይዩው mg sinθ ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>በወለሉ ትይዩ የሚሠራው ጠቅላላ ኃይል mg sinθ ነው።</li><li>የኒውተን ሁለተኛ ሕግ ma = mg sinθ ነው።</li><li>m በመሰረዝ a = g sinθ እናገኛለን።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>a = g sinθ down the incline.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) This is the perpendicular component divided by mass.</li><li>C) There is no friction on a frictionless plane.</li><li>D) The components should not be added.</li></ul>"
+    },
+    {
+      "id": 22,
+      "q": "A block slides down an inclined plane at angle θ with coefficient of kinetic friction μₖ. Find its acceleration down the plane.",
+      "o": [
+        "g(sinθ − μₖcosθ)",
+        "g(sinθ + μₖcosθ)",
+        "g cosθ − μₖsinθ",
+        "μₖg sinθ"
+      ],
+      "options": [
+        "g(sinθ − μₖcosθ)",
+        "g(sinθ + μₖcosθ)",
+        "g cosθ − μₖsinθ",
+        "μₖg sinθ"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the acceleration when kinetic friction opposes the downward motion.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>The component of gravity down the plane is mg sinθ. Kinetic friction acts up the plane and has magnitude μₖN = μₖmg cosθ.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Net force down the plane = mg sinθ − μₖmg cosθ.</li><li>Set this equal to ma.</li><li>Divide by m: a = g(sinθ − μₖcosθ).</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>a = g(sinθ − μₖcosθ).</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Friction is incorrectly added in the direction of motion.</li><li>C) This uses incorrect components.</li><li>D) Friction alone is not the net force.</li></ul>",
+      "q_am": "እቃ በ θ ማዕዘን ያለ ዘንበል ወለል ላይ በ μₖ የkinetic friction ቋሚ ይንሸራተታል። ወደ ታች ያለውን አክሰሌሬሽን ያግኙ።",
+      "options_am": [
+        "ምርጫ A: g(sinθ − μₖcosθ)",
+        "ምርጫ B: g(sinθ + μₖcosθ)",
+        "ምርጫ C: g cosθ − μₖsinθ",
+        "ምርጫ D: μₖg sinθ"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>እቃ በ θ ማዕዘን ያለ ዘንበል ወለል ላይ በ μₖ የkinetic friction ቋሚ ይንሸራተታል። ወደ ታች ያለውን አክሰሌሬሽን ያግኙ።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>የስበት ክፍል mg sinθ ወደ ታች ነው። የግጭት ኃይል μₖmg cosθ ወደ ላይ ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>የተጣራ ኃይል mg sinθ − μₖmg cosθ ነው።</li><li>ይህንን ከ ma ጋር እኩል እናደርጋለን።</li><li>በ m ስንካፈል a = g(sinθ − μₖcosθ) እናገኛለን።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>a = g(sinθ − μₖcosθ).</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>B) Friction is incorrectly added in the direction of motion.</li><li>C) This uses incorrect components.</li><li>D) Friction alone is not the net force.</li></ul>"
+    },
+    {
+      "id": 23,
+      "q": "An object is launched at 20 m/s at 30° above the horizontal. Take g = 10 m/s². Find its maximum height.<svg viewBox=\"0 0 340 170\" width=\"100%\" role=\"img\" aria-label=\"Projectile launched at 30 degrees with initial speed 20 metres per second\"><line x1=\"25\" y1=\"145\" x2=\"320\" y2=\"145\" stroke=\"currentColor\"/><line x1=\"25\" y1=\"145\" x2=\"25\" y2=\"15\" stroke=\"currentColor\"/><path d=\"M25 145 Q155 -10 300 145\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><path d=\"M25 145 L85 110\" stroke=\"currentColor\" fill=\"none\"/><text x=\"86\" y=\"108\" fill=\"currentColor\">20 m/s</text><text x=\"55\" y=\"139\" fill=\"currentColor\">30°</text></svg>",
+      "o": [
+        "2.5 m",
+        "5.0 m",
+        "10 m",
+        "20 m"
+      ],
+      "options": [
+        "2.5 m",
+        "5.0 m",
+        "10 m",
+        "20 m"
+      ],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Calculate the maximum vertical height of a projectile.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>The initial vertical component is uᵧ = u sinθ. At maximum height, vertical velocity is zero. Use H = uᵧ²/(2g).</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>uᵧ = 20 sin30° = 20×0.5 = 10 m/s.</li><li>H = uᵧ²/(2g).</li><li>H = 10²/(2×10) = 100/20 = 5 m.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Maximum height = 5.0 m.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) This is half the correct height.</li><li>C) This doubles the correct result.</li><li>D) This incorrectly uses the launch speed without resolving vertically.</li></ul>",
+      "q_am": "አንድ እቃ በ 20 m/s ፍጥነት ከአግድም 30° ከፍ ብሎ ይወረወራል። g = 10 m/s² ይውሰዱ። ከፍተኛ ከፍታውን ያግኙ።<svg viewBox=\"0 0 340 170\" width=\"100%\" role=\"img\" aria-label=\"Projectile launched at 30 degrees with initial speed 20 metres per second\"><line x1=\"25\" y1=\"145\" x2=\"320\" y2=\"145\" stroke=\"currentColor\"/><line x1=\"25\" y1=\"145\" x2=\"25\" y2=\"15\" stroke=\"currentColor\"/><path d=\"M25 145 Q155 -10 300 145\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><path d=\"M25 145 L85 110\" stroke=\"currentColor\" fill=\"none\"/><text x=\"86\" y=\"108\" fill=\"currentColor\">20 m/s</text><text x=\"55\" y=\"139\" fill=\"currentColor\">30°</text></svg>",
+      "options_am": [
+        "ምርጫ A: 2.5 m",
+        "ምርጫ B: 5.0 m",
+        "ምርጫ C: 10 m",
+        "ምርጫ D: 20 m"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>አንድ እቃ በ 20 m/s ፍጥነት ከአግድም 30° ከፍ ብሎ ይወረወራል። g = 10 m/s² ይውሰዱ። ከፍተኛ ከፍታውን ያግኙ።<svg viewBox=\"0 0 340 170\" width=\"100%\" role=\"img\" aria-label=\"Projectile launched at 30 degrees with initial speed 20 metres per second\"><line x1=\"25\" y1=\"145\" x2=\"320\" y2=\"145\" stroke=\"currentColor\"/><line x1=\"25\" y1=\"145\" x2=\"25\" y2=\"15\" stroke=\"currentColor\"/><path d=\"M25 145 Q155 -10 300 145\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><path d=\"M25 145 L85 110\" stroke=\"currentColor\" fill=\"none\"/><text x=\"86\" y=\"108\" fill=\"currentColor\">20 m/s</text><text x=\"55\" y=\"139\" fill=\"currentColor\">30°</text></svg></p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>የመጀመሪያ ቁመታዊ ፍጥነት uᵧ = u sinθ ነው። ከፍተኛ ነጥብ ላይ ቁመታዊ ፍጥነት ዜሮ ይሆናል። H = uᵧ²/(2g) እንጠቀማለን።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>uᵧ = 20 sin30° = 20×0.5 = 10 m/s ነው።</li><li>H = uᵧ²/(2g) ነው።</li><li>H = 10²/(2×10) = 5 m ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>Maximum height = 5.0 m.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) This is half the correct height.</li><li>C) This doubles the correct result.</li><li>D) This incorrectly uses the launch speed without resolving vertically.</li></ul>"
+    },
+    {
+      "id": 24,
+      "q": "An object is launched at 20 m/s at 30° above the horizontal. Take g = 10 m/s². Find the total time of flight, assuming it lands at its launch height.",
+      "o": [
+        "1 s",
+        "2 s",
+        "3 s",
+        "4 s"
+      ],
+      "options": [
+        "1 s",
+        "2 s",
+        "3 s",
+        "4 s"
+      ],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the total time from launch until the projectile returns to its original height.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>For same-height landing, T = 2u sinθ/g.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>T = 2×20×sin30°/10.</li><li>sin30° = 0.5.</li><li>T = 20/10 = 2 s.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Total time of flight = 2 s.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) This is half the correct time.</li><li>C) This is too large.</li><li>D) This is twice the correct time.</li></ul>",
+      "q_am": "እቃ በ 20 m/s ፍጥነት ከአግድም 30° ከፍ ብሎ ይወረወራል። g = 10 m/s² ከሆነ ወደ መነሻ ከፍታው ሲመለስ የሚወስደውን ጠቅላላ ጊዜ ያግኙ።",
+      "options_am": [
+        "ምርጫ A: 1 s",
+        "ምርጫ B: 2 s",
+        "ምርጫ C: 3 s",
+        "ምርጫ D: 4 s"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>እቃ በ 20 m/s ፍጥነት ከአግድም 30° ከፍ ብሎ ይወረወራል። g = 10 m/s² ከሆነ ወደ መነሻ ከፍታው ሲመለስ የሚወስደውን ጠቅላላ ጊዜ ያግኙ።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>በተመሳሳይ ከፍታ ሲወርድ T = 2u sinθ/g ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>T = 2×20×sin30°/10 ነው።</li><li>sin30° = 0.5 ነው።</li><li>T = 20/10 = 2 s ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>Total time of flight = 2 s.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) This is half the correct time.</li><li>C) This is too large.</li><li>D) This is twice the correct time.</li></ul>"
+    },
+    {
+      "id": 25,
+      "q": "An object is launched at 20 m/s at 30° above the horizontal. Take g = 10 m/s². Find its horizontal range, using sin60° = 0.87.",
+      "o": [
+        "17.4 m",
+        "20.0 m",
+        "34.8 m",
+        "40.0 m"
+      ],
+      "options": [
+        "17.4 m",
+        "20.0 m",
+        "34.8 m",
+        "40.0 m"
+      ],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Calculate the horizontal range of the projectile.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>For launch and landing at the same height, R = u²sin(2θ)/g.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>R = 20² sin60°/10.</li><li>20² = 400 and sin60° = 0.87.</li><li>R = 400×0.87/10 = 34.8 m.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The horizontal range is 34.8 m.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) This is half the computed range.</li><li>B) This uses an incorrect trigonometric value.</li><li>D) This is larger than the computed range.</li></ul>",
+      "q_am": "እቃ በ 20 m/s ፍጥነት ከአግድም 30° ከፍ ብሎ ይወረወራል። g = 10 m/s² እና sin60° = 0.87 በመጠቀም አግድም ርቀቱን ያግኙ።",
+      "options_am": [
+        "ምርጫ A: 17.4 m",
+        "ምርጫ B: 20.0 m",
+        "ምርጫ C: 34.8 m",
+        "ምርጫ D: 40.0 m"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>እቃ በ 20 m/s ፍጥነት ከአግድም 30° ከፍ ብሎ ይወረወራል። g = 10 m/s² እና sin60° = 0.87 በመጠቀም አግድም ርቀቱን ያግኙ።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>በመነሻና በመድረሻ ከፍታ እኩል ሲሆን R = u²sin(2θ)/g ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>R = 20² sin60°/10 ነው።</li><li>20² = 400 እና sin60° = 0.87 ነው።</li><li>R = 400×0.87/10 = 34.8 m ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>The horizontal range is 34.8 m.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) This is half the computed range.</li><li>B) This uses an incorrect trigonometric value.</li><li>D) This is larger than the computed range.</li></ul>"
+    },
+    {
+      "id": 26,
+      "q": "An object's velocity-time graph rises linearly from zero to a positive maximum and then curves back to zero. Which pair of graphs best represents its momentum and kinetic energy versus time?<svg viewBox=\"0 0 320 165\" width=\"100%\" role=\"img\" aria-label=\"Velocity time graph rises linearly to a peak then curves down to zero\"><line x1=\"35\" y1=\"135\" x2=\"300\" y2=\"135\" stroke=\"currentColor\"/><line x1=\"35\" y1=\"135\" x2=\"35\" y2=\"15\" stroke=\"currentColor\"/><path d=\"M35 135 L125 40 Q145 110 235 135\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"20\" y=\"20\" fill=\"currentColor\">v</text><text x=\"305\" y=\"140\" fill=\"currentColor\">t</text></svg>",
+      "o": [
+        "I and II",
+        "I and III",
+        "II and III",
+        "IV and V",
+        "II and IV"
+      ],
+      "options": [
+        "I and II",
+        "I and III",
+        "II and III",
+        "IV and V",
+        "II and IV"
+      ],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Identify the graph shapes for momentum and kinetic energy when mass is constant.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Momentum p = mv is directly proportional to velocity. Kinetic energy K = ½mv² is proportional to the square of velocity.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>The velocity is positive and first increases, then decreases to zero.</li><li>Momentum follows the same shape as velocity: graph I.</li><li>Kinetic energy follows v²: it remains non-negative and has a sharper peak, graph III.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Graphs I and III.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Graph II becomes negative, but momentum stays positive in this motion.</li><li>C) Momentum is not graph II.</li><li>D) These do not match p ∝ v and K ∝ v².</li><li>E) Graph II does not represent the positive momentum.</li></ul>",
+      "q_am": "የእቃው የvelocity-time ግራፍ ከዜሮ ተነስቶ ወደ አዎንታዊ ከፍተኛ እሴት በቀጥታ ይጨምራል፣ ከዚያም ወደ ዜሮ ይመለሳል። የሞመንተምና የኪነቲክ ኃይል ግራፎች የትኞቹ ናቸው?<svg viewBox=\"0 0 320 165\" width=\"100%\" role=\"img\" aria-label=\"Velocity time graph rises linearly to a peak then curves down to zero\"><line x1=\"35\" y1=\"135\" x2=\"300\" y2=\"135\" stroke=\"currentColor\"/><line x1=\"35\" y1=\"135\" x2=\"35\" y2=\"15\" stroke=\"currentColor\"/><path d=\"M35 135 L125 40 Q145 110 235 135\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"20\" y=\"20\" fill=\"currentColor\">v</text><text x=\"305\" y=\"140\" fill=\"currentColor\">t</text></svg>",
+      "options_am": [
+        "ምርጫ A: I and II",
+        "ምርጫ B: I and III",
+        "ምርጫ C: II and III",
+        "ምርጫ D: IV and V",
+        "ምርጫ E: II and IV"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የእቃው የvelocity-time ግራፍ ከዜሮ ተነስቶ ወደ አዎንታዊ ከፍተኛ እሴት በቀጥታ ይጨምራል፣ ከዚያም ወደ ዜሮ ይመለሳል። የሞመንተምና የኪነቲክ ኃይል ግራፎች የትኞቹ ናቸው?<svg viewBox=\"0 0 320 165\" width=\"100%\" role=\"img\" aria-label=\"Velocity time graph rises linearly to a peak then curves down to zero\"><line x1=\"35\" y1=\"135\" x2=\"300\" y2=\"135\" stroke=\"currentColor\"/><line x1=\"35\" y1=\"135\" x2=\"35\" y2=\"15\" stroke=\"currentColor\"/><path d=\"M35 135 L125 40 Q145 110 235 135\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2\"/><text x=\"20\" y=\"20\" fill=\"currentColor\">v</text><text x=\"305\" y=\"140\" fill=\"currentColor\">t</text></svg></p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>m ቋሚ ሲሆን p = mv ስለሆነ ሞመንተም ከፍጥነት ጋር በቀጥታ ይመጣጠናል። K = ½mv² ስለሆነ ኪነቲክ ኃይል ከ v² ጋር ይመጣጠናል።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>ፍጥነቱ አዎንታዊ ነው፣ መጀመሪያ ይጨምራል ከዚያ ይቀንሳል።</li><li>ሞመንተም ከፍጥነት ጋር አንድ ቅርጽ አለው፤ ግራፍ I ነው።</li><li>ኪነቲክ ኃይል ከ v² ጋር ስለሚመጣጠን ግራፍ III ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>Graphs I and III.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) Graph II becomes negative, but momentum stays positive in this motion.</li><li>C) Momentum is not graph II.</li><li>D) These do not match p ∝ v and K ∝ v².</li><li>E) Graph II does not represent the positive momentum.</li></ul>"
+    },
+    {
+      "id": 27,
+      "q": "A bullet of mass m moving at speed u embeds itself in a stationary wooden block of mass M. What initial bullet speed is needed if the combined block and bullet move at speed V immediately after collision?<svg viewBox=\"0 0 320 120\" width=\"100%\" role=\"img\" aria-label=\"Bullet of mass m moving at speed u enters stationary block of mass M\"><path d=\"M20 52 L90 52 M82 45 L90 52 L82 59\" stroke=\"currentColor\" fill=\"none\"/><text x=\"22\" y=\"38\" fill=\"currentColor\">m, u</text><rect x=\"120\" y=\"35\" width=\"100\" height=\"55\" stroke=\"currentColor\" fill=\"none\"/><text x=\"160\" y=\"68\" fill=\"currentColor\">M</text><text x=\"10\" y=\"108\" fill=\"currentColor\">Before collision</text></svg>",
+      "o": [
+        "mV/(m+M)",
+        "MV/m",
+        "mV/M",
+        "MV/(m+M)",
+        "(m+M)V/m"
+      ],
+      "options": [
+        "mV/(m+M)",
+        "MV/m",
+        "mV/M",
+        "MV/(m+M)",
+        "(m+M)V/m"
+      ],
+      "a": 4,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Use momentum conservation to relate the bullet's initial speed to the common speed after embedding.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>The bullet embeds in the block, so they move together after a perfectly inelastic collision. Momentum before equals momentum after.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Initial momentum = mu because the block is at rest.</li><li>Final momentum = (m+M)V.</li><li>Set mu = (m+M)V.</li><li>Solve for u = (m+M)V/m.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The required bullet speed is (m+M)V/m.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) This is the reciprocal relationship and is incorrect.</li><li>B) It omits the bullet's mass in the total moving mass.</li><li>C) It uses the wrong mass ratio.</li><li>D) It omits the bullet's mass from the combined mass.</li></ul>",
+      "q_am": "m ክብደት ያለው ጥይት በ u ፍጥነት በእረፍት ያለ የ M ክብደት ያለው የእንጨት ብሎክ ውስጥ ገብቶ ይቀራል። ከግጭቱ በኋላ ሁለቱም በ V ፍጥነት ከተንቀሳቀሱ የመጀመሪያ ጥይት ፍጥነትን ያግኙ።<svg viewBox=\"0 0 320 120\" width=\"100%\" role=\"img\" aria-label=\"Bullet of mass m moving at speed u enters stationary block of mass M\"><path d=\"M20 52 L90 52 M82 45 L90 52 L82 59\" stroke=\"currentColor\" fill=\"none\"/><text x=\"22\" y=\"38\" fill=\"currentColor\">m, u</text><rect x=\"120\" y=\"35\" width=\"100\" height=\"55\" stroke=\"currentColor\" fill=\"none\"/><text x=\"160\" y=\"68\" fill=\"currentColor\">M</text><text x=\"10\" y=\"108\" fill=\"currentColor\">Before collision</text></svg>",
+      "options_am": [
+        "ምርጫ A: mV/(m+M)",
+        "ምርጫ B: MV/m",
+        "ምርጫ C: mV/M",
+        "ምርጫ D: MV/(m+M)",
+        "ምርጫ E: (m+M)V/m"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>m ክብደት ያለው ጥይት በ u ፍጥነት በእረፍት ያለ የ M ክብደት ያለው የእንጨት ብሎክ ውስጥ ገብቶ ይቀራል። ከግጭቱ በኋላ ሁለቱም በ V ፍጥነት ከተንቀሳቀሱ የመጀመሪያ ጥይት ፍጥነትን ያግኙ።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>ጥይቱ በብሎኩ ውስጥ ስለሚቀር ከግጭቱ በኋላ አንድ ላይ ይንቀሳቀሳሉ። ሞመንተም ይጠበቃል።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>የመጀመሪያ ሞመንተም mu ነው።</li><li>የመጨረሻ ሞመንተም (m+M)V ነው።</li><li>mu = (m+M)V እናደርጋለን።</li><li>u = (m+M)V/m ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>The required bullet speed is (m+M)V/m.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) This is the reciprocal relationship and is incorrect.</li><li>B) It omits the bullet's mass in the total moving mass.</li><li>C) It uses the wrong mass ratio.</li><li>D) It omits the bullet's mass from the combined mass.</li></ul>"
+    },
+    {
+      "id": 28,
+      "q": "An elevator of mass m₁ rises at steady speed v while counterbalanced by a hanging mass m₂ moving downward at the same speed. What is the motor power supplied to the system (taking upward elevator motion as positive)?<svg viewBox=\"0 0 320 160\" width=\"100%\" role=\"img\" aria-label=\"Elevator mass m1 rises while counterweight m2 descends over a pulley\"><circle cx=\"160\" cy=\"35\" r=\"18\" stroke=\"currentColor\" fill=\"none\"/><path d=\"M142 35 L85 35 L85 70 M178 35 L235 35 L235 70\" stroke=\"currentColor\" fill=\"none\"/><rect x=\"55\" y=\"70\" width=\"60\" height=\"55\" stroke=\"currentColor\" fill=\"none\"/><rect x=\"205\" y=\"70\" width=\"60\" height=\"55\" stroke=\"currentColor\" fill=\"none\"/><text x=\"72\" y=\"102\" fill=\"currentColor\">m₁</text><text x=\"222\" y=\"102\" fill=\"currentColor\">m₂</text><path d=\"M85 68 L85 50 M79 57 L85 50 L91 57 M235 50 L235 68 M229 61 L235 68 L241 61\" stroke=\"currentColor\" fill=\"none\"/><text x=\"65\" y=\"145\" fill=\"currentColor\">Elevator ↑</text><text x=\"205\" y=\"145\" fill=\"currentColor\">↓</text></svg>",
+      "o": [
+        "½m₁v²",
+        "½(m₁−m₂)v²",
+        "m₁gv",
+        "(m₁−m₂)gv",
+        "½(m₁+m₂)v²"
+      ],
+      "options": [
+        "½m₁v²",
+        "½(m₁−m₂)v²",
+        "m₁gv",
+        "(m₁−m₂)gv",
+        "½(m₁+m₂)v²"
+      ],
+      "a": 3,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the power associated with the difference in gravitational potential energy per unit time.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Power is the rate of change of energy. As the elevator rises, its potential energy increases at m₁gv per second; the counterweight descends, losing m₂gv per second.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Elevator potential-energy rate = +m₁gv.</li><li>Counterweight potential-energy rate = −m₂gv.</li><li>Net rate supplied = (m₁−m₂)gv.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>P = (m₁−m₂)gv.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) This is an energy term, not power.</li><li>B) This is not the gravitational energy rate.</li><li>C) It ignores the counterweight.</li><li>E) This is a kinetic-energy expression, not power.</li></ul>",
+      "q_am": "m₁ ክብደት ያለው ሊፍት በ v ቋሚ ፍጥነት ወደ ላይ ይወጣል፤ m₂ የሆነ ተቃራኒ ክብደት በተመሳሳይ ፍጥነት ወደ ታች ይወርዳል። ሞተሩ የሚያቀርበውን ኃይል (power) ያግኙ።<svg viewBox=\"0 0 320 160\" width=\"100%\" role=\"img\" aria-label=\"Elevator mass m1 rises while counterweight m2 descends over a pulley\"><circle cx=\"160\" cy=\"35\" r=\"18\" stroke=\"currentColor\" fill=\"none\"/><path d=\"M142 35 L85 35 L85 70 M178 35 L235 35 L235 70\" stroke=\"currentColor\" fill=\"none\"/><rect x=\"55\" y=\"70\" width=\"60\" height=\"55\" stroke=\"currentColor\" fill=\"none\"/><rect x=\"205\" y=\"70\" width=\"60\" height=\"55\" stroke=\"currentColor\" fill=\"none\"/><text x=\"72\" y=\"102\" fill=\"currentColor\">m₁</text><text x=\"222\" y=\"102\" fill=\"currentColor\">m₂</text><path d=\"M85 68 L85 50 M79 57 L85 50 L91 57 M235 50 L235 68 M229 61 L235 68 L241 61\" stroke=\"currentColor\" fill=\"none\"/><text x=\"65\" y=\"145\" fill=\"currentColor\">Elevator ↑</text><text x=\"205\" y=\"145\" fill=\"currentColor\">↓</text></svg>",
+      "options_am": [
+        "ምርጫ A: ½m₁v²",
+        "ምርጫ B: ½(m₁−m₂)v²",
+        "ምርጫ C: m₁gv",
+        "ምርጫ D: (m₁−m₂)gv",
+        "ምርጫ E: ½(m₁+m₂)v²"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>m₁ ክብደት ያለው ሊፍት በ v ቋሚ ፍጥነት ወደ ላይ ይወጣል፤ m₂ የሆነ ተቃራኒ ክብደት በተመሳሳይ ፍጥነት ወደ ታች ይወርዳል። ሞተሩ የሚያቀርበውን ኃይል (power) ያግኙ።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>Power የኃይል ለውጥ በጊዜ የሚካፈል ነው። ሊፍቱ ሲወጣ ኃይሉ m₁gv በሰከንድ ይጨምራል፤ ተቃራኒው ሲወርድ m₂gv ይቀንሳል።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>የሊፍቱ የpotential energy ለውጥ ፍጥነት +m₁gv ነው።</li><li>የተቃራኒው ለውጥ -m₂gv ነው።</li><li>ጠቅላላ power = (m₁−m₂)gv ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>P = (m₁−m₂)gv.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) This is an energy term, not power.</li><li>B) This is not the gravitational energy rate.</li><li>C) It ignores the counterweight.</li><li>E) This is a kinetic-energy expression, not power.</li></ul>"
+    },
+    {
+      "id": 29,
+      "q": "A truck starts from rest, accelerates at 2.00 m/s² until it reaches 20.0 m/s, travels at constant speed for 20.0 s, and then stops uniformly in an additional 5.00 s. How long is the truck in motion in total?",
+      "o": [
+        "30.0 s",
+        "35.0 s",
+        "40.0 s",
+        "45.0 s"
+      ],
+      "options": [
+        "30.0 s",
+        "35.0 s",
+        "40.0 s",
+        "45.0 s"
+      ],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the total time for all three stages: acceleration, constant speed and braking.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Total time is the sum of the times for each stage. For constant acceleration, v = u + at.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Acceleration time: t₁ = (20−0)/2 = 10 s.</li><li>Constant-speed time: t₂ = 20 s.</li><li>Braking time: t₃ = 5 s.</li><li>Total time = 10+20+5 = 35 s.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>35.0 s.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 30 s omits 5 s of the motion.</li><li>C) 40 s adds 5 s too many.</li><li>D) 45 s adds 10 s too many.</li></ul>",
+      "q_am": "መኪና ከእረፍት ተነስቶ በ 2.00 m/s² እስከ 20.0 m/s ይፋጠናል፤ በቋሚ ፍጥነት 20.0 s ይጓዛል፤ ከዚያም በ 5.00 s ውስጥ ይቆማል። መኪናው በጠቅላላ ለምን ያህል ጊዜ ተንቀሳቀሰ?",
+      "options_am": [
+        "30.0 s",
+        "35.0 s",
+        "40.0 s",
+        "45.0 s"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የማፋጠን፣ የቋሚ ፍጥነትና የመቆም ሶስቱንም ጊዜያት ደምረን ጠቅላላ ጊዜውን ማግኘት ነው።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልገው መርህ</strong></p><p>ጠቅላላ ጊዜ የእያንዳንዱ ደረጃ ጊዜ ድምር ነው። v = u+at እንጠቀማለን።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>የማፋጠን ጊዜ፦ t₁ = (20−0)/2 = 10 s ነው።</li><li>የቋሚ ፍጥነት ጊዜ፦ t₂ = 20 s ነው።</li><li>የመቆም ጊዜ፦ t₃ = 5 s ነው።</li><li>ጠቅላላ ጊዜ = 10+20+5 = 35 s ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>35.0 s.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) 30 s የመቆም 5 s አልጨመረም።</li><li>C) 40 s 5 s በብዛት ጨምሯል።</li><li>D) 45 s 10 s በብዛት ጨምሯል።</li></ul>"
+    },
+    {
+      "id": 30,
+      "q": "A truck accelerates from rest at 2.00 m/s² to 20.0 m/s, travels for 20.0 s at constant speed, then stops uniformly in 5.00 s. What total distance does it travel?",
+      "o": [
+        "450 m",
+        "500 m",
+        "550 m",
+        "600 m"
+      ],
+      "options": [
+        "450 m",
+        "500 m",
+        "550 m",
+        "600 m"
+      ],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Add the distances covered during acceleration, constant-speed travel and braking.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Use s = (u+v)t/2 for uniform acceleration or deceleration, and s = vt for constant speed.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Acceleration: t₁ = 20/2 = 10 s; s₁ = (0+20)×10/2 = 100 m.</li><li>Constant speed: s₂ = 20×20 = 400 m.</li><li>Braking: s₃ = (20+0)×5/2 = 50 m.</li><li>Total distance = 100+400+50 = 550 m.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Total distance = 550 m.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) This omits part of the motion.</li><li>B) This is 50 m too small.</li><li>D) This is 50 m too large.</li></ul>",
+      "q_am": "መኪናው ከእረፍት በ 2.00 m/s² እስከ 20.0 m/s ይፋጠናል፤ በዚያ ፍጥነት 20.0 s ይጓዛል፤ ከዚያም በ 5.00 s በቀጥታ ይቆማል። ጠቅላላ ርቀቱ ስንት ነው?",
+      "options_am": [
+        "ምርጫ A: 450 m",
+        "ምርጫ B: 500 m",
+        "ምርጫ C: 550 m",
+        "ምርጫ D: 600 m"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>መኪናው ከእረፍት በ 2.00 m/s² እስከ 20.0 m/s ይፋጠናል፤ በዚያ ፍጥነት 20.0 s ይጓዛል፤ ከዚያም በ 5.00 s በቀጥታ ይቆማል። ጠቅላላ ርቀቱ ስንት ነው?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>በማፋጠንና በመቀነስ ጊዜ s = (u+v)t/2 እንጠቀማለን፤ በቋሚ ፍጥነት s = vt ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>ማፋጠን፦ t₁ = 20/2 = 10 s፤ s₁ = (0+20)×10/2 = 100 m ነው።</li><li>ቋሚ ፍጥነት፦ s₂ = 20×20 = 400 m ነው።</li><li>መቆም፦ s₃ = (20+0)×5/2 = 50 m ነው።</li><li>ጠቅላላ = 100+400+50 = 550 m ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>Total distance = 550 m.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) This omits part of the motion.</li><li>B) This is 50 m too small.</li><li>D) This is 50 m too large.</li></ul>"
+    },
+    {
+      "id": 31,
+      "q": "Kepler's ______ law states that a planet moves fastest when it is closest to the Sun and slowest when it is farthest from the Sun.",
+      "o": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+      ],
+      "options": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+      ],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Identify the Kepler law describing changing orbital speed.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Kepler's second law says the line joining a planet and the Sun sweeps out equal areas in equal times. This means the planet moves faster near the Sun.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>The statement about fastest near the Sun describes the equal-areas law.</li><li>That is Kepler's second law.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Kepler's second law.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) The first law describes elliptical orbits.</li><li>C) The third law relates orbital period and orbital size.</li><li>D) There is no standard fourth Kepler law.</li></ul>",
+      "q_am": "ፕላኔት ከፀሐይ በጣም ቅርብ ሲሆን በፍጥነት፣ በጣም ሩቅ ሲሆን በዝግታ እንደሚንቀሳቀስ የሚገልጸው የኬፕለር ______ ሕግ ነው።",
+      "options_am": [
+        "ምርጫ A: First",
+        "ምርጫ B: Second",
+        "ምርጫ C: Third",
+        "ምርጫ D: Fourth"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ፕላኔት ከፀሐይ በጣም ቅርብ ሲሆን በፍጥነት፣ በጣም ሩቅ ሲሆን በዝግታ እንደሚንቀሳቀስ የሚገልጸው የኬፕለር ______ ሕግ ነው።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>የኬፕለር ሁለተኛ ሕግ ፕላኔትና ፀሐይን የሚያገናኘው መስመር በእኩል ጊዜ እኩል ስፋት እንደሚጠርግ ይናገራል።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>ፕላኔት በፀሐይ አቅራቢያ ፈጣን መሆኑ የእኩል ስፋት ሕግ ነው።</li><li>ይህ የኬፕለር ሁለተኛ ሕግ ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>Kepler's second law.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) The first law describes elliptical orbits.</li><li>C) The third law relates orbital period and orbital size.</li><li>D) There is no standard fourth Kepler law.</li></ul>"
+    },
+    {
+      "id": 32,
+      "q": "The quantity that measures an object's ability to resist a change in its motion and is defined as mass times velocity is called ______.",
+      "o": [
+        "Force",
+        "Momentum",
+        "Acceleration",
+        "Displacement"
+      ],
+      "options": [
+        "Force",
+        "Momentum",
+        "Acceleration",
+        "Displacement"
+      ],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Identify the quantity defined as mass multiplied by velocity.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Linear momentum is p = mv. It measures the motion carried by an object.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Mass multiplied by velocity is momentum.</li><li>Force is the rate of change of momentum, not mv itself.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Momentum.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Force is not defined as mv.</li><li>C) Acceleration is change in velocity per time.</li><li>D) Displacement is change in position.</li></ul>",
+      "q_am": "የእቃን እንቅስቃሴ ለመቀየር የሚቃወም መጠን እና በ mass × velocity የሚገለጸው ______ ይባላል።",
+      "options_am": [
+        "ምርጫ A: Force",
+        "ምርጫ B: Momentum",
+        "ምርጫ C: Acceleration",
+        "ምርጫ D: Displacement"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የእቃን እንቅስቃሴ ለመቀየር የሚቃወም መጠን እና በ mass × velocity የሚገለጸው ______ ይባላል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>መስመራዊ ሞመንተም p = mv ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>mass በ velocity ሲባዛ ሞመንተም ይሆናል።</li><li>Force የሞመንተም ለውጥ ፍጥነት ነው፣ mv አይደለም።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>Momentum.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) Force is not defined as mv.</li><li>C) Acceleration is change in velocity per time.</li><li>D) Displacement is change in position.</li></ul>"
+    },
+    {
+      "id": 33,
+      "q": "The path described by a projectile from its point of projection to the point where it reaches the horizontal plane is called its ______.",
+      "o": [
+        "Displacement",
+        "Trajectory",
+        "Range",
+        "Acceleration"
+      ],
+      "options": [
+        "Displacement",
+        "Trajectory",
+        "Range",
+        "Acceleration"
+      ],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Identify the name of the path followed by a projectile.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Trajectory is the actual path followed by a projectile. Range is the horizontal distance from launch to landing.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>The curve/path is called the trajectory.</li><li>Range is a distance, not the path itself.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Trajectory.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Displacement is a vector from start to end.</li><li>C) Range is the horizontal distance.</li><li>D) Acceleration describes the rate of velocity change.</li></ul>",
+      "q_am": "ፕሮጀክታይል ከተወረወረበት ነጥብ እስከ አግድም ወለሉ የሚደርስበት ነጥብ የሚከተለው መንገድ ______ ይባላል።",
+      "options_am": [
+        "ምርጫ A: Displacement",
+        "ምርጫ B: Trajectory",
+        "ምርጫ C: Range",
+        "ምርጫ D: Acceleration"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ፕሮጀክታይል ከተወረወረበት ነጥብ እስከ አግድም ወለሉ የሚደርስበት ነጥብ የሚከተለው መንገድ ______ ይባላል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>Trajectory የፕሮጀክታይሉ ትክክለኛ የሚከተለው መንገድ ነው። Range ግን አግድም ርቀት ነው።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>የተከተለው ጥምዝ መንገድ trajectory ይባላል።</li><li>Range መንገዱ ሳይሆን አግድም ርቀቱ ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>Trajectory.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>A) Displacement is a vector from start to end.</li><li>C) Range is the horizontal distance.</li><li>D) Acceleration describes the rate of velocity change.</li></ul>"
+    },
+    {
+      "id": 34,
+      "q": "Given A = −6i − 8j, B = −8i + 3j and C = 26i + 19j, find a and b if aA + bB + C = 0.",
+      "o": [
+        "a = 115/41, b = 47/41",
+        "a = 47/41, b = 115/41",
+        "a = 3, b = 2",
+        "a = 1/4, b = 13/3"
+      ],
+      "options": [
+        "a = 115/41, b = 47/41",
+        "a = 47/41, b = 115/41",
+        "a = 3, b = 2",
+        "a = 1/4, b = 13/3"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Solve for the scalar coefficients by equating the i- and j-components.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Two vectors are equal only when their corresponding components are equal. Set each component of aA+bB+C to zero.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>i-component: −6a−8b+26=0, so 6a+8b=26.</li><li>j-component: −8a+3b+19=0, so 8a−3b=19.</li><li>Solving the simultaneous equations gives a=115/41 and b=47/41.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>a = 115/41 and b = 47/41.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) The coefficients are swapped.</li><li>C) These values do not satisfy both component equations.</li><li>D) These values do not satisfy both component equations.</li></ul>",
+      "q_am": "A = −6i − 8j፣ B = −8i + 3j እና C = 26i + 19j ከሆኑ፣ aA + bB + C = 0 እንዲሆን a እና b ያግኙ።",
+      "options_am": [
+        "ምርጫ A: a = 115/41, b = 47/41",
+        "ምርጫ B: a = 47/41, b = 115/41",
+        "ምርጫ C: a = 3, b = 2",
+        "ምርጫ D: a = 1/4, b = 13/3"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>A = −6i − 8j፣ B = −8i + 3j እና C = 26i + 19j ከሆኑ፣ aA + bB + C = 0 እንዲሆን a እና b ያግኙ።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>ሁለት ቬክተሮች እኩል የሚሆኑት ተመሳሳይ ክፍሎቻቸው እኩል ሲሆኑ ነው። i እና j ክፍሎችን ለይተን ዜሮ እናደርጋለን።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>i ክፍል፦ −6a−8b+26=0፣ ስለዚህ 6a+8b=26 ነው።</li><li>j ክፍል፦ −8a+3b+19=0፣ ስለዚህ 8a−3b=19 ነው።</li><li>ሁለቱን በመፍታት a=115/41 እና b=47/41 እናገኛለን።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>a = 115/41 and b = 47/41.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>B) The coefficients are swapped.</li><li>C) These values do not satisfy both component equations.</li><li>D) These values do not satisfy both component equations.</li></ul>"
+    },
+    {
+      "id": 35,
+      "q": "For work to be done on an object, which two conditions must be satisfied?",
+      "o": [
+        "A force acts and the object is displaced",
+        "The object has mass and acceleration",
+        "The object is at rest and has energy",
+        "The force is perpendicular to displacement"
+      ],
+      "options": [
+        "A force acts and the object is displaced",
+        "The object has mass and acceleration",
+        "The object is at rest and has energy",
+        "The force is perpendicular to displacement"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Identify the basic requirements for mechanical work by a force.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Work is W = Fd cosθ. A force must act and there must be displacement with a component along the force.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>A force must act.</li><li>There must be displacement; if displacement is zero, work is zero.</li><li>The force need not be parallel, but it must have a component along displacement for non-zero work.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A force acts and the object is displaced.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Mass and acceleration alone are not the definition of work.</li><li>C) An object at rest with no displacement has zero work.</li><li>D) A perpendicular force does zero work.</li></ul>",
+      "q_am": "በአንድ እቃ ላይ ሥራ እንዲሠራ ሁለት ምን ሁኔታዎች መኖር አለባቸው?",
+      "options_am": [
+        "ምርጫ A: A force acts and the object is displaced",
+        "ምርጫ B: The object has mass and acceleration",
+        "ምርጫ C: The object is at rest and has energy",
+        "ምርጫ D: The force is perpendicular to displacement"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በአንድ እቃ ላይ ሥራ እንዲሠራ ሁለት ምን ሁኔታዎች መኖር አለባቸው?</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት መርህ</strong></p><p>ሥራ W = Fd cosθ ነው። ኃይል መኖርና መፈናቀል መኖር ያስፈልጋል፤ ኃይሉ በመፈናቀሉ አቅጣጫ ክፍል ሊኖረው ይገባል።</p><p><strong>🔢 ደረጃ 3 – መፍትሄው በደረጃ</strong></p><ol><li>ኃይል መሥራት አለበት።</li><li>መፈናቀል መኖር አለበት፤ መፈናቀል ከሌለ ሥራ ዜሮ ነው።</li><li>ኃይሉ ከመፈናቀል ጋር ትይዩ መሆን አያስፈልግም፣ ግን በአቅጣጫው ክፍል ሊኖረው ይገባል።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A force acts and the object is displaced.</p><p><strong>❌ ደረጃ 5 – ሌሎቹ ምርጫዎች ለምን ተሳስተዋል?</strong></p><ul><li>B) Mass and acceleration alone are not the definition of work.</li><li>C) An object at rest with no displacement has zero work.</li><li>D) A perpendicular force does zero work.</li></ul>"
+    }
+  ]
+}
