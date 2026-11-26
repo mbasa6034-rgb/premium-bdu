@@ -24,7 +24,7 @@ serve(async (req) => {
   const qt = Array.isArray(raw) ? raw[0] : raw;
   const subtotal = Number(qt?.subtotal ?? qt?.sub ?? 0);
   const pct = Number(qt?.discount_pct ?? qt?.discount_percent ?? qt?.percent ?? 0);
-  const total = Number(qt?.total ?? 0);
+  const total = Math.round(Number(qt?.total ?? 0));
   if (!(total > 0)) throw new HttpErr(500, "quote");
 
   const bytes = Uint8Array.from(atob(b.image), (c) => c.charCodeAt(0));
