@@ -95,19 +95,33 @@ async function fcmToken(sa: any) {
   return cached.t;
 }
 export type Msg = { en: { title: string; body: string }; am?: { title: string; body: string } };
+export const pushDiag: { why: string[]; tokens: number } = { why: [], tokens: 0 };
 export async function pushTo(userIds: string[], m: Msg) {
-  const raw = env("FCM_SERVICE_ACCOUNT"); if (!raw || !userIds.length) return 0;
-  const sa = JSON.parse(raw), tok = await fcmToken(sa); let sent = 0;
+  pushDiag.why = []; pushDiag.tokens = 0;
+  const raw = env("FCM_SERVICE_ACCOUNT");
+  if (!raw) { pushDiag.why.push("FCM_SERVICE_ACCOUNT secret missing"); return 0; }
+  if (!userIds.length) { pushDiag.why.push("audience matched 0 users"); return 0; }
+  let sa: any, tok: string;
+  try { sa = JSON.parse(raw); } catch { pushDiag.why.push("FCM_SERVICE_ACCOUNT is not valid JSON"); return 0; }
+  try { tok = await fcmToken(sa); } catch (e) { pushDiag.why.push("Google auth failed: " + String((e as Error).message || e)); return 0; }
+  let sent = 0;
   for (let i = 0; i < userIds.length; i += 200) {
-    const { data } = await sb.from("device_tokens").select("token,language").in("user_id", userIds.slice(i, i + 200));
+    const { data, error } = await sb.from("device_tokens").select("token,language").in("user_id", userIds.slice(i, i + 200));
+    if (error) pushDiag.why.push("device_tokens query: " + error.message);
+    pushDiag.tokens += (data || []).length;
     for (let j = 0; j < (data || []).length; j += 40) {
       await Promise.all((data || []).slice(j, j + 40).map(async (d: any) => {
         const t = d.language === "am" && m.am ? m.am : m.en;
         const r = await fetch(`https://fcm.googleapis.com/v1/projects/${sa.project_id}/messages:send`, { method: "POST", headers: { Authorization: `Bearer ${tok}`, "Content-Type": "application/json" }, body: JSON.stringify({ message: { token: d.token, notification: { title: t.title, body: t.body.slice(0, 200) }, data: { open: "notices" }, android: { priority: "HIGH" } } }) });
-        if (r.ok) sent++; else if (r.status === 404 || r.status === 400) await sb.from("device_tokens").delete().eq("token", d.token);
+        if (r.ok) { sent++; return; }
+        const txt = (await r.text().catch(() => "")).slice(0, 200);
+        console.error("FCM send failed", r.status, txt);
+        if (pushDiag.why.length < 3) pushDiag.why.push(`FCM ${r.status}: ${txt}`);
+        if (r.status === 404 || /UNREGISTERED|registration-token-not-registered/.test(txt)) await sb.from("device_tokens").delete().eq("token", d.token);
       }));
     }
   }
+  if (!pushDiag.tokens) pushDiag.why.push("no rows in device_tokens for these users (app never registered)");
   return sent;
 }
 
@@ -132,7 +146,7 @@ export async function publish(a: Ann) {
   if (error) throw new Error("announcement: " + error.message);
   const ids = await audienceUsers(aud);
   const pushed = await pushTo(ids, { en: { title: a.title, body: a.body || "" }, am: a.title_am || a.body_am ? { title: a.title_am || a.title, body: a.body_am || a.body || "" } : undefined });
-  return { recipients: ids.length, pushed };
+  return { recipients: ids.length, pushed, tokens: pushDiag.tokens, why: pushDiag.why };
 }
 export async function notifyPayment(paymentId: string) {
   const { data: p } = await sb.from("payments").select("user_id,status,total").eq("id", paymentId).maybeSingle();
