@@ -20,7 +20,7 @@ function rest(q,retry){return fetch(U+'/rest/v1/'+q,{headers:{apikey:K,Authoriza
 function persist(){try{localStorage.setItem('bdu_s',JSON.stringify(S))}catch(e){}}
 function save(j,p){S={a:j.access_token,r:j.refresh_token,p:p,adm:S&&S.adm,n:S&&S.n};SB.t=j.access_token;SB.phone=p;persist()}
 function er(m){var e=$('au-er');if(e)e.textContent=m||''}
-function setAdmin(b){window.BDU_ADMIN=b;SB.admin=b;secure(!b);
+function setAdmin(b){window.BDU_ADMIN=b;SB.admin=b;
  if(b&&!window._adm){window._adm=1;['contextmenu','copy','cut','dragstart','selectstart'].forEach(function(e){document.addEventListener(e,function(x){if(window.BDU_ADMIN)x.stopImmediatePropagation()},true)})}
  var s=$('au-adm');if(b&&!s){s=document.createElement('style');s.id='au-adm';s.textContent='*{-webkit-user-select:text!important;user-select:text!important}';document.head.appendChild(s)}if(!b&&s)s.remove()}
 function logout(m,quiet){if(!quiet&&S)api('/rest/v1/rpc/log_event',{p_type:'logout'},S.a).catch(function(){});
