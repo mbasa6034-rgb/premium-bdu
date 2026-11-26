@@ -36,4 +36,26 @@ R.report=function(){return att().then(function(rows){var s=summary(rows),ex=rows
  h+='<div class="st" style="margin-top:14px">'+esc(L('score_history','Score history'))+'</div>';
  h+=ex.length?ex.slice(0,100).map(function(a){return'<div class="li"><div class="avt">'+ic('star')+'</div><div class="b"><b>'+esc(subj(a))+' · '+(a.kind=='mid'?'Mid':'Final')+'</b><small>'+esc(B.date(a.created_at))+'</small></div><b>'+a.score+'/'+a.total+' · '+pct(a)+'%</b></div>'}).join(''):'<div class="sm">'+esc(L('no_exam_hist','No exams taken yet.'))+'</div>';
  return{t:L('report_card','Report card'),h:h}})};
+
+R.me=wrap(R.me,function(r){if(!r||r.h==null)return r;var d=document.createElement('div');d.innerHTML=r.h;var K=[].slice.call(d.children);
+ var fl=L('field_study','Field of study'),X={head:[],prof:[],mini:[],notif:[],refresh:[],tail:[]},mode=null;
+ K.forEach(function(e){var da=function(v){return e.getAttribute('data-a')==v||!!e.querySelector('[data-a="'+v+'"]')};
+  if(/\bmehd\b/.test(e.className)){X.head.push(e);mode=null;return}
+  if(e.querySelector('#bio')||da('avpick')){X.prof.push(e);mode=null;return}
+  if(da('open_stats')||da('open_bm')){e.classList.add('mini');X.mini.push(e);mode=null;return}
+  if(e.tagName=='DIV'&&e.className=='sec'){mode='skip';return}
+  if(e.tagName=='H3'){X.prof.push(e);mode='pref';return}
+  if(mode=='pref'&&(e.className=='chips'||e.className=='pal')){X.prof.push(e);mode=null;return}
+  if(e.tagName=='DIV'&&e.querySelector('h3')&&e.querySelector('h3').textContent.trim()==fl){X.prof.push(e);mode=null;return}
+  if(e.querySelector('input[data-a=wifi],input[data-a=rem]')||da('perm')){e.classList.add('sm-li');X.notif.push(e);mode=null;return}
+  if(da('refresh')){X.refresh.push(e);mode=null;return}
+  mode=null;X.tail.push(e)});
+ var o=document.createElement('div');
+ X.head.forEach(function(e){o.appendChild(e)});
+ if(X.prof.length){o.insertAdjacentHTML('beforeend','<div class="pset"><div class="st">'+esc(L('profile_settings','Profile settings'))+'</div></div>');var p=o.lastChild;X.prof.forEach(function(e){p.appendChild(e)})}
+ if(X.mini.length){o.insertAdjacentHTML('beforeend','<div class="minis"></div>');var m=o.lastChild;X.mini.forEach(function(e){m.appendChild(e)})}
+ if(X.notif.length){o.insertAdjacentHTML('beforeend','<div class="st">'+esc(L('notifications','Notifications'))+'</div>');var n=document.createElement('div');n.className='notif';X.notif.forEach(function(e){n.appendChild(e)});o.appendChild(n)}
+ X.refresh.forEach(function(e){e.className='bt gh sm';o.appendChild(e)});
+ X.tail.forEach(function(e){o.appendChild(e)});
+ r.h=o.innerHTML;return r});
 })();

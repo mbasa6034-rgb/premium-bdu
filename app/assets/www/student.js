@@ -169,7 +169,7 @@ R.settings=function(){var th=lsget('bdu_theme',null)||(function(){try{return loc
  var h='<h3>'+esc(T('language'))+'</h3><div class="chips"><button class="chip'+(I18N.lang=='en'?' on':'')+'" data-a="lang" data-v="en">English</button><button class="chip'+(I18N.lang=='am'?' on':'')+'" data-a="lang" data-v="am">አማርኛ</button></div>';
  h+='<h3>'+esc(T('theme'))+'</h3><div class="chips">'+['auto','light','dark'].map(function(x){return'<button class="chip'+(th==x?' on':'')+'" data-a="theme" data-v="'+x+'">'+esc(T('theme_'+x))+'</button>'}).join('')+'</div>';
  h+='<h3>'+esc(T('colour'))+'</h3><div class="pal">'+B.PAL.map(function(p,i){return'<button class="dt'+(B.palIdx==i?' on':'')+'" data-a="pal" data-v="'+i+'" style="background:'+p.l+'" aria-label="'+esc(T('c_'+p.k))+'" title="'+esc(T('c_'+p.k))+'"></button>'}).join('')+'</div>';
- h+=sw('wifi',wifi(),'wifi_only')+sw('rem',lsget('bdu_rem',false),'daily_reminder');
+ h+=sw('rem',lsget('bdu_rem',false),'daily_reminder');
  if(!S.U.info.notif)h+='<button class="bt gh" style="margin-top:8px" data-a="perm">'+ic('bell',20)+esc(T('enable_notif'))+'</button>';
  h+='<button class="bt gh" style="margin-top:8px" data-a="refresh">'+ic('refresh',20)+esc(T('check_updates'))+'</button>';return{t:T('settings'),h:h}};
 A.lang=function(a){I18N.set(a.getAttribute('data-v'));touch();remind()};
