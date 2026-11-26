@@ -1,9 +1,9 @@
 {
   "exam": "final",
-  "course": "Physics",
-  "year": "201-",
-  "title": "Final Exam 201- – Physics (Bahir Dar University)",
-  "title_am": "የፊዚክስ የመጨረሻ ፈተና 201- – ባህር ዳር ዩኒቨርሲቲ",
+  "course": "General Physics",
+  "year": "Unknown",
+  "title": "Final Exam (Year Unknown) – General Physics (Bahir Dar University)",
+  "title_am": "የመጨረሻ ፈተና (ዓመት ያልታወቀ) – አጠቃላይ ፊዚክስ – ባህር ዳር ዩኒቨርሲቲ",
   "items": [
     {
       "id": 1,
