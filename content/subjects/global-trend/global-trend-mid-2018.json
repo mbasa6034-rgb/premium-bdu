@@ -1,0 +1,479 @@
+{
+  "exam": "mid",
+  "course": "Global Trend",
+  "year": 2018,
+  "title": "Mid 2018 E.C. – Global Trend (Bahir Dar University)",
+  "title_am": "የ2018 ዓ.ም. የመካከለኛ ፈተና – ዓለም አቀፍ አዝማሚያዎች (ባህር ዳር ዩኒቨርሲቲ)",
+  "items": [
+    {
+      "id": 1,
+      "q": "<p><strong>I. True/False – Question 2.</strong> Constructivist international relations differs from earlier approaches mainly because it rejects diplomacy in favour of peaceful social movements.</p>",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>It asks whether constructivism rejects diplomacy in favour of peaceful social movements.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Constructivism explains international relations through ideas, identities, norms, and shared meanings. It does not define itself as rejecting diplomacy.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify the claim about constructivism.</li><li>Recall that constructivism studies how ideas and norms shape state behaviour.</li><li>Notice that rejecting diplomacy is not its defining feature.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>False.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) True is incorrect because constructivism does not reject diplomacy in favour of social movements.</li></ul>",
+      "q_am": "<p><strong>I. እውነት/ሐሰት – ጥያቄ 2።</strong> ኮንስትራክቲቪስት የዓለም አቀፍ ግንኙነት ከቀደሙት አቀራረቦች የሚለየው ዲፕሎማሲን በመተው ሰላማዊ ማህበራዊ እንቅስቃሴዎችን ስለሚመርጥ ነው።</p>",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ኮንስትራክቲቪዝም ዲፕሎማሲን ትቶ ሰላማዊ ማህበራዊ እንቅስቃሴዎችን ይመርጣል ወይ ብሎ ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ኮንስትራክቲቪዝም ዓለም አቀፍ ግንኙነቶችን በሀሳቦች፣ ማንነቶች፣ ደንቦችና የጋራ ትርጉሞች ያብራራል። ዲፕሎማሲን መቃወም የቲዎሪው መለያ አይደለም።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>ስለ ኮንስትራክቲቪዝም የቀረበውን አባባል ይለዩ።</li><li>ሀሳቦችና ደንቦች የመንግሥታትን ባህሪ እንደሚቀርጹ ያስታውሱ።</li><li>ዲፕሎማሲን መተው የቲዎሪው ዋና መለያ እንዳልሆነ ይመልከቱ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ሐሰት።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) እውነት አይሆንም፤ ኮንስትራክቲቪዝም ዲፕሎማሲን በማህበራዊ እንቅስቃሴ እንዲተካ አይጠይቅም።</li></ul>"
+    },
+    {
+      "id": 2,
+      "q": "<p><strong>I. True/False – Question 3.</strong> Constructivism rejects materialist approaches to politics, focusing instead on social norms, values, and ideas that shape international relations.</p>",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question tests the central focus of constructivism.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Constructivism explains international politics through shared ideas, norms, identities, and values, not only material power.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify the theory: constructivism.</li><li>Recall its key concepts: norms, ideas, identity, and values.</li><li>Compare these with the statement.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The statement correctly describes constructivism.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>False is incorrect because the statement matches the theory's central emphasis.</li></ul>",
+      "q_am": "<p><strong>I. True/False – ጥያቄ 3።</strong> ኮንስትራክቲቪዝም በፖለቲካ ውስጥ ቁሳዊ አቀራረቦችን በመተው ዓለም አቀፍ ግንኙነቶችን በሚቀርጹ ማህበራዊ ደንቦች፣ እሴቶችና ሀሳቦች ላይ ያተኩራል።</p>",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው የኮንስትራክቲቪዝምን ዋና ትኩረት እየፈተነ ነው።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ኮንስትራክቲቪዝም ዓለም አቀፍ ፖለቲካን በጋራ ሀሳቦች፣ ደንቦች፣ ማንነቶችና እሴቶች ያብራራል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>ቲዎሪውን ለዩ፦ ኮንስትራክቲቪዝም።</li><li>ዋና ጽንሰ ሀሳቦቹን ያስታውሱ፦ ደንቦች፣ ሀሳቦች፣ ማንነትና እሴቶች።</li><li>እነዚህን ከአረፍተ ነገሩ ጋር ያነጻጽሩ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>አረፍተ ነገሩ ኮንስትራክቲቪዝምን በትክክል ይገልጻል።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>ሐሰት የሚለው አይሆንም፤ ምክንያቱም አረፍተ ነገሩ የቲዎሪውን ዋና ሀሳብ ይዟል።</li></ul>"
+    },
+    {
+      "id": 3,
+      "q": "<p><strong>I. True/False – Question 4.</strong> According to Hans Morgenthau, morality should be a primary consideration in international politics and policymaking.</p>",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks whether Morgenthau puts morality above national interest.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Morgenthau is a classical realist. He argues that political leaders should understand politics through national interest defined in terms of power. Moral principles cannot simply be applied to state action without considering consequences.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Recognize Morgenthau as a classical realist.</li><li>Recall the central guide: national interest and power.</li><li>Compare this with the claim that morality is the primary consideration.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>False. The statement overstates the priority Morgenthau gives to morality.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>True is incorrect because classical realism does not make morality the primary guide to foreign policy.</li></ul>",
+      "q_am": "<p><strong>I. True/False – ጥያቄ 4።</strong> እንደ ሃንስ ሞርገንታው አመለካከት፣ ሥነ ምግባር በዓለም አቀፍ ፖለቲካና በፖሊሲ አወጣጥ ውስጥ ቀዳሚ ግምት መሆን አለበት።</p>",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው ሞርገንታው ሥነ ምግባርን ከብሔራዊ ጥቅም በላይ እንደሚያስቀድም እየጠየቀ ነው።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ሞርገንታው የክላሲካል ሪያሊስት ነው። ፖለቲካን በሥልጣን እና በብሔራዊ ጥቅም መሠረት ማየት እንዳለበት ያስተምራል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>ሞርገንታው ክላሲካል ሪያሊስት መሆኑን ይለዩ።</li><li>ዋናውን መርህ ያስታውሱ፦ ብሔራዊ ጥቅምና ሥልጣን።</li><li>ይህንን ሥነ ምግባር ቀዳሚ ነው ከሚለው አባባል ጋር ያነጻጽሩ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ሐሰት ነው። አረፍተ ነገሩ ለሥነ ምግባር የሰጠውን ቅድሚያ ከመጠን በላይ ያቀርባል።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>እውነት አይሆንም፤ ክላሲካል ሪያሊዝም ሥነ ምግባርን የውጭ ፖሊሲ ዋና መመሪያ አያደርገውም።</li></ul>"
+    },
+    {
+      "id": 4,
+      "q": "<p><strong>I. True/False – Question 5.</strong> Niccolò Machiavelli emphasized the importance of national interest in political affairs.</p>",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question checks Machiavelli's practical view of politics.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Machiavelli is associated with political realism and the practical pursuit of the state's interests and security.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify the thinker: Niccolò Machiavelli.</li><li>Recall his practical, power-conscious approach to politics.</li><li>Check whether the statement fits that approach.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>True. The statement is consistent with Machiavelli's political thought.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>False is incorrect because Machiavelli's political writing stresses practical state interests and power.</li></ul>",
+      "q_am": "<p><strong>I. True/False – ጥያቄ 5።</strong> ኒኮሎ ማኪያቬሊ በፖለቲካዊ ጉዳዮች ውስጥ የብሔራዊ ጥቅምን አስፈላጊነት አጉልቶ አሳይቷል።</p>",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው የማኪያቬሊን ተግባራዊ የፖለቲካ አመለካከት ይፈትሻል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ማኪያቬሊ ከፖለቲካዊ ሪያሊዝም ጋር ይያያዛል፤ የመንግሥትን ጥቅምና ደህንነት በተግባር ማስጠበቅን ያጎላል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>አሳቢውን ይለዩ፦ ኒኮሎ ማኪያቬሊ።</li><li>ተግባራዊና ሥልጣንን የሚመለከት የፖለቲካ አቀራረቡን ያስታውሱ።</li><li>አረፍተ ነገሩ ከዚህ አቀራረብ ጋር ይስማማ እንደሆነ ይመርምሩ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>እውነት ነው። አረፍተ ነገሩ ከማኪያቬሊ የፖለቲካ አስተሳሰብ ጋር ይስማማል።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>ሐሰት አይሆንም፤ የማኪያቬሊ ጽሑፎች የመንግሥትን ተግባራዊ ጥቅምና ሥልጣን ያጎላሉ።</li></ul>"
+    },
+    {
+      "id": 5,
+      "q": "<p><strong>II. Multiple Choice – Question 1.</strong> International organizations, including the United Nations, work to promote the interests of the global business class. This view is associated with which theory of International Relations (IR)?</p>",
+      "o": [
+        "Realism",
+        "Structuralism",
+        "Liberalism",
+        "Idealism"
+      ],
+      "options": [
+        "Realism",
+        "Structuralism",
+        "Liberalism",
+        "Idealism"
+      ],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks which theory sees international institutions as serving dominant global economic interests.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Structuralist approaches examine global capitalism, economic structures, and class interests in international relations.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Focus on the phrase “global business class.”</li><li>Connect class and global economic structures with structuralism.</li><li>Eliminate theories that focus mainly on state power or cooperation.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Structuralism is the best answer.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Realism focuses mainly on states, power, and security.</li><li>C) Liberalism emphasizes cooperation and institutions, not necessarily class domination.</li><li>D) Idealism emphasizes moral principles and peaceful cooperation.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 1።</strong> የተባበሩት መንግሥታትን ጨምሮ ዓለም አቀፍ ድርጅቶች የዓለም ንግድ መደብን ጥቅም ለማስጠበቅ ይሠራሉ የሚለው አመለካከት ከየትኛው የዓለም አቀፍ ግንኙነት ቲዎሪ ጋር ይያያዛል?</p>",
+      "options_am": [
+        "ሪያሊዝም",
+        "ስትራክቸራሊዝም",
+        "ሊበራሊዝም",
+        "አይዲያሊዝም"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው ዓለም አቀፍ ተቋማትን የዓለም ኢኮኖሚ ኃያላን ጥቅም እንደሚያገለግሉ የሚመለከተውን ቲዎሪ ይፈልጋል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ስትራክቸራሊዝም ዓለም አቀፍ ካፒታሊዝምን፣ የኢኮኖሚ መዋቅሮችንና የመደብ ጥቅሞችን ይመረምራል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>“ዓለም አቀፍ የንግድ መደብ” በሚለው ሐረግ ላይ ያተኩሩ።</li><li>የመደብንና የኢኮኖሚ መዋቅርን ከስትራክቸራሊዝም ጋር ያገናኙ።</li><li>በዋናነት በመንግሥት ሥልጣን ወይም ትብብር ላይ የሚያተኩሩትን ያስወግዱ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ትክክለኛው መልስ ስትራክቸራሊዝም ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) ሪያሊዝም በመንግሥታት፣ በሥልጣንና በደህንነት ላይ ያተኩራል።</li><li>C) ሊበራሊዝም ትብብርንና ተቋማትን ያጎላል፤ የመደብ የበላይነትን አይደለም።</li><li>D) አይዲያሊዝም የሥነ ምግባር መርሆችንና ሰላማዊ ትብብርን ያጎላል።</li></ul>"
+    },
+    {
+      "id": 6,
+      "q": "<p><strong>II. Multiple Choice – Question 2.</strong> What do you think is the main source of anarchy in the international system?</p>",
+      "o": [
+        "The five permanent members of the UN Security Council",
+        "The Cold War and USSR–USA rivalry",
+        "Sovereignty and formal equality of states",
+        "The collapse of the League of Nations"
+      ],
+      "options": [
+        "The five permanent members of the UN Security Council",
+        "The Cold War and USSR–USA rivalry",
+        "Sovereignty and formal equality of states",
+        "The collapse of the League of Nations"
+      ],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks why the international system is described as anarchic.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>In IR, anarchy means there is no world government with supreme authority over sovereign states.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Recall the definition of international anarchy.</li><li>Look for the option describing sovereign states without a higher central ruler.</li><li>Distinguish the system's structure from particular historical conflicts.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Sovereignty and the formal equality of states best explain the decentralized structure.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) The five permanent members are a feature of the UN, not the source of anarchy.</li><li>B) The Cold War was a rivalry within the system, not the basic source of anarchy.</li><li>D) The League's collapse was a historical event, not the defining structural cause.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 2።</strong> በዓለም አቀፍ ሥርዓት ውስጥ የአናርኪ ዋና ምንጭ ምንድን ነው?</p>",
+      "options_am": [
+        "አምስቱ ቋሚ የተባበሩት መንግሥታት የደህንነት ምክር ቤት አባላት",
+        "የቀዝቃዛው ጦርነትና የUSSR–USA ፉክክር",
+        "የመንግሥታት ሉዓላዊነትና መደበኛ እኩልነት",
+        "የመንግሥታት ሊግ መፍረስ"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው ዓለም አቀፍ ሥርዓቱ ለምን አናርኪ ተብሎ እንደሚጠራ ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>በIR ውስጥ አናርኪ ማለት በሉዓላዊ መንግሥታት ላይ ከሁሉ በላይ ሥልጣን ያለው የዓለም መንግሥት አለመኖሩ ነው።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>የዓለም አቀፍ አናርኪን ትርጉም ያስታውሱ።</li><li>ከፍተኛ ማዕከላዊ ገዢ ሳይኖር ሉዓላዊ መንግሥታት መኖራቸውን የሚገልጸውን አማራጭ ይፈልጉ።</li><li>የሥርዓቱን መዋቅር ከታሪካዊ ግጭቶች ይለዩ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>የመንግሥታት ሉዓላዊነትና መደበኛ እኩልነት የተበታተነውን መዋቅር በተሻለ ሁኔታ ያብራራሉ።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) አምስቱ ቋሚ አባላት የተባበሩት መንግሥታት መዋቅር ናቸው፤ የአናርኪ ምንጭ አይደሉም።</li><li>B) የቀዝቃዛው ጦርነት በሥርዓቱ ውስጥ የነበረ ፉክክር ነው።</li><li>D) የመንግሥታት ሊግ መፍረስ ታሪካዊ ክስተት ነው፤ የአናርኪ መሠረታዊ መዋቅራዊ ምክንያት አይደለም።</li></ul>"
+    },
+    {
+      "id": 7,
+      "q": "<p><strong>II. Multiple Choice – Question 3.</strong> The theory of IR which argues that a state partakes in international organizations only when it is in its own self-interest to do so is:</p>",
+      "o": [
+        "Post-colonialism",
+        "Idealism",
+        "Liberalism",
+        "Realism"
+      ],
+      "options": [
+        "Post-colonialism",
+        "Idealism",
+        "Liberalism",
+        "Realism"
+      ],
+      "a": 3,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks which theory treats state participation as driven by national self-interest.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Realism views states as the main actors and assumes they pursue survival, security, and national interest.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Find the key phrase: “its own self-interest.”</li><li>Recall that realism emphasizes state interests and power.</li><li>Select the theory matching that assumption.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Realism is correct.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Post-colonialism examines the continuing effects of colonialism.</li><li>B) Idealism gives greater emphasis to moral principles and peaceful cooperation.</li><li>C) Liberalism emphasizes cooperation and the possible benefits of institutions.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 3።</strong> አንድ መንግሥት በራሱ ጥቅም ሲሆን ብቻ በዓለም አቀፍ ድርጅቶች ይሳተፋል የሚለው የIR ቲዎሪ የትኛው ነው?</p>",
+      "options_am": [
+        "ድህረ ቅኝ ግዛትነት",
+        "አይዲያሊዝም",
+        "ሊበራሊዝም",
+        "ሪያሊዝም"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>የመንግሥት ተሳትፎ በራሱ ብሔራዊ ጥቅም የሚመራ ነው የሚለውን ቲዎሪ ይፈልጋል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ሪያሊዝም መንግሥታትን ዋና ተዋናዮች አድርጎ ይመለከታል፤ መንግሥታትም ሕልውናቸውን፣ ደህንነታቸውንና ብሔራዊ ጥቅማቸውን ይከታተላሉ ብሎ ያስባል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>“የራሱ ጥቅም” በሚለው ቁልፍ ሐረግ ላይ ያተኩሩ።</li><li>ሪያሊዝም የመንግሥትን ጥቅምና ሥልጣን እንደሚያጎላ ያስታውሱ።</li><li>ከዚህ ግምት ጋር የሚስማማውን ቲዎሪ ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ሪያሊዝም ትክክለኛው መልስ ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) ድህረ ቅኝ ግዛትነት የቅኝ ግዛት ተፅዕኖዎችን ይመረምራል።</li><li>B) አይዲያሊዝም የሥነ ምግባር መርሆችንና ሰላማዊ ትብብርን ያጎላል።</li><li>C) ሊበራሊዝም ትብብርንና የተቋማትን ጥቅም ያጎላል።</li></ul>"
+    },
+    {
+      "id": 8,
+      "q": "<p><strong>II. Multiple Choice – Question 4.</strong> The primary purpose of multinational corporations (MNCs) is to:</p>",
+      "o": [
+        "Make profit",
+        "Promote global human rights",
+        "Achieve global economic stability",
+        "Develop the economies of least developed countries"
+      ],
+      "options": [
+        "Make profit",
+        "Promote global human rights",
+        "Achieve global economic stability",
+        "Develop the economies of least developed countries"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks for the main business objective of multinational corporations.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>A corporation is a business organization. Its central purpose is generally to earn returns for its owners or shareholders.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify MNCs as business firms operating in more than one country.</li><li>Recall the basic objective of a business firm.</li><li>Choose the option that states that objective directly.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Making profit is the primary purpose.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Human rights promotion may occur, but it is not the primary business purpose.</li><li>C) Global stability may be an outcome, not the central objective.</li><li>D) Development assistance is not the basic purpose of an MNC.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 4።</strong> የብዙ አገር ኩባንያዎች (MNCs) ዋና ዓላማ ምንድን ነው?</p>",
+      "options_am": [
+        "ትርፍ ማግኘት",
+        "ዓለም አቀፍ የሰብዓዊ መብቶችን ማስተዋወቅ",
+        "ዓለም አቀፍ የኢኮኖሚ መረጋጋትን ማሳካት",
+        "ያላደጉ አገሮችን ኢኮኖሚ ማሳደግ"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው የብዙ አገር ኩባንያዎችን ዋና የንግድ ዓላማ ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ኩባንያ የንግድ ድርጅት ነው። ዋና ዓላማው በአጠቃላይ ለባለቤቶቹ ወይም ለባለአክሲዮኖቹ ትርፍ ማስገኘት ነው።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>MNC በአንድ በላይ አገር የሚሠራ ኩባንያ መሆኑን ይለዩ።</li><li>የንግድ ድርጅትን መሠረታዊ ዓላማ ያስታውሱ።</li><li>ያንን ዓላማ በቀጥታ የሚገልጸውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ትርፍ ማግኘት ዋናው ዓላማ ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>B) የሰብዓዊ መብቶችን ማስተዋወቅ ሊኖር ይችላል፤ ግን ዋና የንግድ ዓላማ አይደለም።</li><li>C) የዓለም ኢኮኖሚ መረጋጋት ውጤት ሊሆን ይችላል፤ ዋና ዓላማ አይደለም።</li><li>D) የያላደጉ አገሮችን ማሳደግ የMNC መሠረታዊ ዓላማ አይደለም።</li></ul>"
+    },
+    {
+      "id": 9,
+      "q": "<p><strong>II. Multiple Choice – Question 5.</strong> From a “state-level analysis,” Eritrea’s invasion of Ethiopia in 1998 was due to:</p>",
+      "o": [
+        "The superiority complex of the leaders of Eritrea’s ruling elite",
+        "The international community’s reluctance to denounce Eritrea’s aggression",
+        "Issayas Afeworki’s aggressive persona",
+        "Eritrea’s national political and economic drawbacks"
+      ],
+      "options": [
+        "The superiority complex of the leaders of Eritrea’s ruling elite",
+        "The international community’s reluctance to denounce Eritrea’s aggression",
+        "Issayas Afeworki’s aggressive persona",
+        "Eritrea’s national political and economic drawbacks"
+      ],
+      "a": 3,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks for an explanation at the state level, not the individual or international-system level.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Levels of analysis separate explanations: individual level focuses on leaders; state level focuses on domestic political and economic conditions; system level focuses on the international environment.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Notice the phrase “state-level analysis.”</li><li>Exclude explanations about a leader's personality, which are individual-level.</li><li>Choose the option about Eritrea's internal national political and economic conditions.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Eritrea’s national political and economic drawbacks is the state-level explanation among the listed choices.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) The ruling elite's personal superiority complex is closer to an elite or individual-focused explanation.</li><li>B) The international community's response is an international-system explanation.</li><li>C) Issayas Afeworki's personality is an individual-level explanation.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 5።</strong> ከ“የመንግሥት ደረጃ ትንተና” አንጻር፣ ኤርትራ በ1998 ኢትዮጵያን የወረረችበት ምክንያት ምን ነበር?</p>",
+      "options_am": [
+        "የኤርትራ ገዢ ልሂቃን የበላይነት ስሜት",
+        "ዓለም አቀፉ ማህበረሰብ ጥቃቱን ለመኮነን ያሳየው እምቢተኝነት",
+        "የኢሳያስ አፈወርቂ ጠበኛ ባህሪ",
+        "የኤርትራ ብሔራዊ የፖለቲካና የኢኮኖሚ ድክመቶች"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው በመንግሥት ደረጃ የሚሰጥ ማብራሪያን ይፈልጋል፤ የግለሰብ ወይም የዓለም ሥርዓት ማብራሪያ አይደለም።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>የትንተና ደረጃዎች ማብራሪያዎችን ይለያሉ፦ የግለሰብ ደረጃ መሪዎችን፣ የመንግሥት ደረጃ የውስጥ ፖለቲካዊና ኢኮኖሚያዊ ሁኔታዎችን፣ የሥርዓት ደረጃ ደግሞ ዓለም አቀፍ አካባቢን ይመለከታል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>“የመንግሥት ደረጃ ትንተና” የሚለውን ይመልከቱ።</li><li>የመሪ ባህሪን የሚጠቅሱ ማብራሪያዎች የግለሰብ ደረጃ መሆናቸውን ያስታውሱ።</li><li>የኤርትራን ውስጣዊ ፖለቲካዊና ኢኮኖሚያዊ ሁኔታ የሚጠቅሰውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ከተሰጡት አማራጮች የኤርትራ ብሔራዊ የፖለቲካና የኢኮኖሚ ድክመቶች የመንግሥት ደረጃ ማብራሪያ ናቸው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) የገዢ ልሂቃኑ የግል የበላይነት ስሜት ከግለሰብ ወይም ከልሂቃን ማብራሪያ ጋር ይቀራረባል።</li><li>B) የዓለም አቀፉ ማህበረሰብ ምላሽ የዓለም ሥርዓት ማብራሪያ ነው።</li><li>C) የኢሳያስ አፈወርቂ ባህሪ የግለሰብ ደረጃ ማብራሪያ ነው።</li></ul>"
+    },
+    {
+      "id": 10,
+      "q": "<p><strong>II. Multiple Choice – Question 6.</strong> Nationalism is best understood as:</p>",
+      "o": [
+        "Emotional attachment to national symbols and traditions",
+        "The belief that a nation should control its own political destiny",
+        "Loyalty to the state regardless of cultural identity",
+        "Cultural pride without political implications"
+      ],
+      "options": [
+        "Emotional attachment to national symbols and traditions",
+        "The belief that a nation should control its own political destiny",
+        "Loyalty to the state regardless of cultural identity",
+        "Cultural pride without political implications"
+      ],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks for the political meaning of nationalism.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Nationalism is the belief that a nation should have the right to govern itself and determine its political future.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Look for the option linking a nation with political self-determination.</li><li>Distinguish nationalism from simple cultural pride or loyalty to an existing state.</li><li>Select the definition that includes political destiny.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The belief that a nation should control its own political destiny.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Emotional attachment to symbols is closer to national sentiment or patriotism.</li><li>C) Loyalty to an existing state describes state loyalty, not necessarily nationalism.</li><li>D) Cultural pride without politics leaves out nationalism's political dimension.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 6።</strong> ብሔርተኝነት በተሻለ ሁኔታ እንዴት ይገለጻል?</p>",
+      "options_am": [
+        "ከብሔራዊ ምልክቶችና ባህሎች ጋር ያለ ስሜታዊ ቁርኝት",
+        "አንድ ብሔር የራሱን የፖለቲካ እጣ ፈንታ መቆጣጠር አለበት የሚል እምነት",
+        "ባህላዊ ማንነትን ሳይመለከት ለመንግሥት ታማኝ መሆን",
+        "የፖለቲካ ትርጉም የሌለው ባህላዊ ኩራት"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው የብሔርተኝነትን ፖለቲካዊ ትርጉም ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ብሔርተኝነት አንድ ብሔር ራሱን የማስተዳደርና የፖለቲካ ወደፊት አቅጣጫውን የመወሰን መብት ሊኖረው ይገባል የሚል እምነት ነው።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>ብሔርን ከፖለቲካዊ ራስን መወሰን ጋር የሚያገናኘውን አማራጭ ይፈልጉ።</li><li>ብሔርተኝነትን ከባህላዊ ኩራት ወይም ከነባር መንግሥት ታማኝነት ይለዩ።</li><li>የፖለቲካ እጣ ፈንታን የሚጠቅሰውን ትርጉም ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>አንድ ብሔር የራሱን የፖለቲካ እጣ ፈንታ መቆጣጠር አለበት የሚለው እምነት ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) ከምልክቶች ጋር ያለ ስሜታዊ ቁርኝት ከብሔራዊ ስሜት ወይም ከአገር ፍቅር ጋር ይቀራረባል።</li><li>C) ለነባር መንግሥት ታማኝነት ነው፤ የብሔርተኝነትን ሙሉ ትርጉም አይይዝም።</li><li>D) ፖለቲካን ስለሚተው የብሔርተኝነትን ዋና ገጽታ ያጎድላል።</li></ul>"
+    },
+    {
+      "id": 11,
+      "q": "<p><strong>II. Multiple Choice – Question 7.</strong> The historical importance of the Treaty of Westphalia lies less in ending a war than in:</p>",
+      "o": [
+        "Institutionalizing the idea that political authority is territorially bounded",
+        "Establishing democratic governance",
+        "Promoting religious tolerance",
+        "Creating international organizations"
+      ],
+      "options": [
+        "Institutionalizing the idea that political authority is territorially bounded",
+        "Establishing democratic governance",
+        "Promoting religious tolerance",
+        "Creating international organizations"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks about the lasting political significance of Westphalia.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Westphalian sovereignty is associated with territorial states exercising authority within defined borders.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Focus on the idea of territorial sovereignty.</li><li>Recognize that the treaty is important in the development of the modern state system.</li><li>Choose the option about authority being bounded by territory.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Institutionalizing territorially bounded political authority.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) The treaty did not establish democratic governance.</li><li>C) Religious settlement was part of the historical context, but this is not the central state-system significance asked here.</li><li>D) It did not create modern international organizations.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 7።</strong> የዌስትፋሊያ ስምምነት ታሪካዊ አስፈላጊነት ጦርነትን ከማቆም ይልቅ በምን ላይ ይበልጥ ይመሠረታል?</p>",
+      "options_am": [
+        "የፖለቲካ ሥልጣን በግዛት ወሰን ውስጥ እንደሚገደብ ሀሳብን ማጠናከር",
+        "ዴሞክራሲያዊ አስተዳደርን ማቋቋም",
+        "የሃይማኖት መቻቻልን ማበረታታት",
+        "ዓለም አቀፍ ድርጅቶችን መፍጠር"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው የዌስትፋሊያን ዘላቂ ፖለቲካዊ አስፈላጊነት ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>የዌስትፋሊያ ሉዓላዊነት በተወሰኑ ድንበሮች ውስጥ የግዛት መንግሥታት ሥልጣን እንዲኖራቸው ከሚለው ሀሳብ ጋር ይያያዛል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>በግዛታዊ ሉዓላዊነት ሀሳብ ላይ ያተኩሩ።</li><li>ስምምነቱ በዘመናዊ የመንግሥታት ሥርዓት እድገት ውስጥ አስፈላጊ መሆኑን ያስታውሱ።</li><li>ሥልጣን በግዛት ወሰን እንደሚገደብ የሚገልጸውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>በግዛት ወሰን ውስጥ የሚገደብ የፖለቲካ ሥልጣንን ማጠናከር ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>B) ስምምነቱ ዴሞክራሲያዊ አስተዳደርን አላቋቋመም።</li><li>C) የሃይማኖት ሰፈራ በታሪካዊ አውዱ ውስጥ ቢኖርም እዚህ የተጠየቀው ዋና የመንግሥታት ሥርዓት አስፈላጊነት አይደለም።</li><li>D) ዘመናዊ ዓለም አቀፍ ድርጅቶችን አልፈጠረም።</li></ul>"
+    },
+    {
+      "id": 12,
+      "q": "<p><strong>II. Multiple Choice – Question 8.</strong> The creation of institutions such as the League of Nations and the United Nations reflects an attempt to:</p>",
+      "o": [
+        "Abolish war entirely",
+        "Replace states with global government",
+        "Manage conflict and cooperation",
+        "Enforce cultural conformity"
+      ],
+      "options": [
+        "Abolish war entirely",
+        "Replace states with global government",
+        "Manage conflict and cooperation",
+        "Enforce cultural conformity"
+      ],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks what international institutions are intended to do.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>The League of Nations and the UN provide forums and rules for diplomacy, collective action, conflict management, and cooperation.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify the examples: the League of Nations and the UN.</li><li>Recall their role in providing platforms for states to address shared problems.</li><li>Choose the option that includes both conflict management and cooperation.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Manage conflict and cooperation.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) These institutions aim to reduce war, but they cannot guarantee that war will disappear entirely.</li><li>B) They do not replace sovereign states with a world government.</li><li>D) Enforcing one culture is not their purpose.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 8።</strong> እንደ መንግሥታት ሊግና የተባበሩት መንግሥታት ያሉ ተቋማት መፈጠር ምንን ለማድረግ የተደረገ ሙከራ ነው?</p>",
+      "options_am": [
+        "ጦርነትን ሙሉ በሙሉ ማጥፋት",
+        "መንግሥታትን በዓለም መንግሥት መተካት",
+        "ግጭትንና ትብብርን ማስተዳደር",
+        "ባህላዊ አንድነትን በግድ ማስፈጸም"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው ዓለም አቀፍ ተቋማት ምን ለማድረግ እንደተፈጠሩ ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>የመንግሥታት ሊግና የተባበሩት መንግሥታት ለዲፕሎማሲ፣ ለጋራ እርምጃ፣ ለግጭት አስተዳደርና ለትብብር መድረክና ሕጎች ይሰጣሉ።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>ምሳሌዎቹን ይለዩ፦ የመንግሥታት ሊግና የተባበሩት መንግሥታት።</li><li>ግዛቶች የጋራ ችግሮችን እንዲወያዩ መድረክ እንደሚሰጡ ያስታውሱ።</li><li>ግጭትን ማስተዳደርንና ትብብርን ሁለቱንም የሚያካትተውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ግጭትንና ትብብርን ማስተዳደር ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) ተቋማቱ ጦርነትን ለመቀነስ ይሠራሉ፤ ግን ጦርነት ፈጽሞ እንደማይኖር ዋስትና አይሰጡም።</li><li>B) ሉዓላዊ መንግሥታትን በዓለም መንግሥት አይተኩም።</li><li>D) አንድ ባህል በግድ ማስፈጸም ዓላማቸው አይደለም።</li></ul>"
+    },
+    {
+      "id": 13,
+      "q": "<p><strong>II. Multiple Choice – Question 9.</strong> An explanation of the 2008 global financial crisis that focuses on transnational actors, banking networks, and lobbying groups is best categorized as:</p>",
+      "o": [
+        "Group-level analysis",
+        "Individual-level analysis",
+        "State-centric analysis",
+        "System-level structural realism"
+      ],
+      "options": [
+        "Group-level analysis",
+        "Individual-level analysis",
+        "State-centric analysis",
+        "System-level structural realism"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks which level focuses on organized actors such as banks and lobbying groups.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Group-level analysis examines organizations, interest groups, networks, and collective actors rather than one leader or the whole international system.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify the actors named: transnational actors, banks, and lobby groups.</li><li>These are organized groups and networks.</li><li>Match them with the group level of analysis.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Group-level analysis.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Individual-level analysis focuses on particular people or leaders.</li><li>C) State-centric analysis focuses on states and domestic state characteristics.</li><li>D) System-level structural realism focuses on the structure of the international system.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 9።</strong> በ2008 ዓ.ም. የዓለም የፋይናንስ ቀውስን በድንበር ተሻጋሪ ተዋናዮች፣ በባንክ ኔትወርኮችና በሎቢ ቡድኖች ላይ በማተኮር የሚያብራራ አቀራረብ በየትኛው ደረጃ ይመደባል?</p>",
+      "options_am": [
+        "የቡድን ደረጃ ትንተና",
+        "የግለሰብ ደረጃ ትንተና",
+        "በመንግሥት ላይ ያተኮረ ትንተና",
+        "የሥርዓት ደረጃ መዋቅራዊ ሪያሊዝም"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው እንደ ባንኮችና የሎቢ ቡድኖች ባሉ የተደራጁ ተዋናዮች ላይ የሚያተኩረውን የትንተና ደረጃ ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>የቡድን ደረጃ ትንተና ድርጅቶችን፣ የጥቅም ቡድኖችን፣ ኔትወርኮችንና የጋራ ተዋናዮችን ይመረምራል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>የተጠቀሱትን ተዋናዮች ይለዩ፦ ድንበር ተሻጋሪ ተዋናዮች፣ ባንኮችና የሎቢ ቡድኖች።</li><li>እነዚህ የተደራጁ ቡድኖችና ኔትወርኮች ናቸው።</li><li>ከቡድን ደረጃ ትንተና ጋር ያዛምዱ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>የቡድን ደረጃ ትንተና ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>B) የግለሰብ ደረጃ ትንተና በተወሰኑ ሰዎች ወይም መሪዎች ላይ ያተኩራል።</li><li>C) በመንግሥት ላይ ያተኮረ ትንተና መንግሥታትንና የውስጥ ባህሪያቸውን ይመለከታል።</li><li>D) የሥርዓት ደረጃ መዋቅራዊ ሪያሊዝም የዓለም አቀፍ ሥርዓቱን መዋቅር ይመረምራል።</li></ul>"
+    },
+    {
+      "id": 14,
+      "q": "<p><strong>II. Multiple Choice – Question 10.</strong> Liberal internationalism differs from realism most fundamentally in its assumptions about:</p>",
+      "o": [
+        "The distribution of power",
+        "The nature of human beings",
+        "The role of ideology",
+        "The importance of territory"
+      ],
+      "options": [
+        "The distribution of power",
+        "The nature of human beings",
+        "The role of ideology",
+        "The importance of territory"
+      ],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks for a fundamental difference in the assumptions of liberalism and realism.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Liberal traditions are generally more optimistic about human reason and the possibility of cooperation. Realists are more skeptical and emphasize conflict, competition, and insecurity.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Compare the basic view of human nature in the two traditions.</li><li>Remember liberal optimism about reason and cooperation.</li><li>Choose the option that expresses this underlying assumption.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The nature of human beings.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Both theories discuss power distribution, even if they interpret it differently.</li><li>C) Ideology matters in some contexts, but it is not the fundamental contrast asked here.</li><li>D) Territory is important to realism, but it is not the core difference in assumptions.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 10።</strong> ሊበራል ዓለም አቀፍነት ከሪያሊዝም በመሠረታዊነት የሚለየው በምን ላይ ባለው ግምት ነው?</p>",
+      "options_am": [
+        "የሥልጣን ስርጭት",
+        "የሰው ልጅ ተፈጥሮ",
+        "የርዕዮተ ዓለም ሚና",
+        "የግዛት አስፈላጊነት"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው በሊበራሊዝምና በሪያሊዝም መካከል ያለውን መሠረታዊ የግምት ልዩነት ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ሊበራሊዝም በሰው ልጅ አስተሳሰብና በትብብር እድል ላይ የበለጠ ተስፋ ያደርጋል። ሪያሊዝም ግን ግጭትን፣ ውድድርንና ደህንነት እጥረትን ያጎላል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>በሁለቱ ቲዎሪዎች የሰው ተፈጥሮ አመለካከትን ያነጻጽሩ።</li><li>ሊበራሊዝም በምክንያታዊነትና በትብብር ላይ ተስፋ እንዳለው ያስታውሱ።</li><li>ይህንን መሠረታዊ ግምት የሚገልጸውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>የሰው ልጅ ተፈጥሮ ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) ሁለቱም ቲዎሪዎች የሥልጣን ስርጭትን ይመለከታሉ።</li><li>C) ርዕዮተ ዓለም በአንዳንድ ሁኔታዎች አስፈላጊ ቢሆንም እዚህ የተጠየቀው መሠረታዊ ልዩነት አይደለም።</li><li>D) ግዛት ለሪያሊዝም አስፈላጊ ቢሆንም የግምት ዋና ልዩነት አይደለም።</li></ul>"
+    },
+    {
+      "id": 15,
+      "q": "<p><strong>II. Multiple Choice – Question 11.</strong> The constructivist claim that “anarchy is what states make of it” suggests that:</p>",
+      "o": [
+        "Anarchy is a fixed material condition",
+        "Power determines all international outcomes",
+        "Sovereignty has become irrelevant",
+        "Shared ideas and norms shape how states experience anarchy"
+      ],
+      "options": [
+        "Anarchy is a fixed material condition",
+        "Power determines all international outcomes",
+        "Sovereignty has become irrelevant",
+        "Shared ideas and norms shape how states experience anarchy"
+      ],
+      "a": 3,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks what constructivists mean by the famous statement about anarchy.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Constructivists argue that anarchy has no single unavoidable meaning. State identities, shared ideas, expectations, and norms shape relations under anarchy.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Recognize the statement as constructivist.</li><li>Recall that meanings are socially constructed, not determined only by material conditions.</li><li>Select the option about shared ideas and norms shaping state behavior.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Shared ideas and norms shape how states experience anarchy.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) This treats anarchy as fixed and purely material, which constructivism rejects.</li><li>B) This is a power-only explanation, not the constructivist argument.</li><li>C) Constructivism does not say sovereignty is irrelevant.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 11።</strong> “አናርኪ ማለት መንግሥታት እንደሚያደርጉት ነው” የሚለው የኮንስትራክቲቪስት አባባል ምንን ያመለክታል?</p>",
+      "options_am": [
+        "አናርኪ ቋሚ ቁሳዊ ሁኔታ ነው",
+        "ሥልጣን ሁሉንም ዓለም አቀፍ ውጤቶች ይወስናል",
+        "ሉዓላዊነት አሁን ትርጉም የለውም",
+        "የጋራ ሀሳቦችና ደንቦች መንግሥታት አናርኪን እንዴት እንደሚለማመዱ ይቀርጻሉ"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው ኮንስትራክቲቪስቶች በአናርኪ ላይ በሚነገረው ታዋቂ አባባል ምን ማለታቸውን ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ኮንስትራክቲቪስቶች አናርኪ አንድ ብቻ የሆነ የማይቀየር ትርጉም የለውም ይላሉ። የመንግሥታት ማንነት፣ የጋራ ሀሳቦች፣ ግምቶችና ደንቦች ግንኙነታቸውን ይቀርጻሉ።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>አባባሉ የኮንስትራክቲቪዝም መሆኑን ይለዩ።</li><li>ትርጉሞች በማህበራዊ ሁኔታ እንደሚገነቡ ያስታውሱ።</li><li>የጋራ ሀሳቦችና ደንቦች ባህሪን እንደሚቀርጹ የሚገልጸውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>የጋራ ሀሳቦችና ደንቦች መንግሥታት አናርኪን እንዴት እንደሚለማመዱ ይቀርጻሉ።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) አናርኪን ቋሚና ቁሳዊ ሁኔታ አድርጎ ይወስዳል፤ ይህ ኮንስትራክቲቪዝም የሚቃወመው ነው።</li><li>B) ይህ በሥልጣን ብቻ የሚያብራራ አቀራረብ ነው።</li><li>C) ኮንስትራክቲቪዝም ሉዓላዊነት ትርጉም የለውም አይልም።</li></ul>"
+    },
+    {
+      "id": 16,
+      "q": "<p><strong>II. Multiple Choice – Question 12.</strong> According to realism, which of the following is considered the principal actor in IR?</p>",
+      "o": [
+        "NGOs",
+        "The United Nations",
+        "The state",
+        "Multinational corporations"
+      ],
+      "options": [
+        "NGOs",
+        "The United Nations",
+        "The state",
+        "Multinational corporations"
+      ],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks which actor realism places at the center of international relations.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Realism treats sovereign states as the primary actors because they control territory, security policy, and major instruments of power.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify the theory: realism.</li><li>Recall its state-centered view of international politics.</li><li>Choose the state rather than non-state organizations.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The state.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) NGOs are non-state actors.</li><li>B) The UN is an international organization, not a sovereign state.</li><li>D) Multinational corporations are economic non-state actors.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 12።</strong> እንደ ሪያሊዝም አመለካከት በዓለም አቀፍ ግንኙነት ዋና ተዋናይ የሚባለው የትኛው ነው?</p>",
+      "options_am": [
+        "መንግሥታዊ ያልሆኑ ድርጅቶች",
+        "የተባበሩት መንግሥታት",
+        "መንግሥት",
+        "ብዙ አገር ኩባንያዎች"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው ሪያሊዝም በዓለም አቀፍ ግንኙነት ማዕከል የሚያደርገውን ተዋናይ ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ሪያሊዝም ሉዓላዊ መንግሥታትን ዋና ተዋናዮች አድርጎ ይመለከታል፤ ምክንያቱም ግዛትን፣ ደህንነትንና ዋና የሥልጣን መሣሪያዎችን ይቆጣጠራሉ።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>ቲዎሪውን ይለዩ፦ ሪያሊዝም።</li><li>በመንግሥት ላይ ያተኮረ አመለካከቱን ያስታውሱ።</li><li>ከመንግሥታዊ ያልሆኑ ድርጅቶች ይልቅ መንግሥትን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>መንግሥት ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) NGOዎች መንግሥታዊ ያልሆኑ ተዋናዮች ናቸው።</li><li>B) UN ዓለም አቀፍ ድርጅት ነው፤ ሉዓላዊ መንግሥት አይደለም።</li><li>D) ብዙ አገር ኩባንያዎች ኢኮኖሚያዊ መንግሥታዊ ያልሆኑ ተዋናዮች ናቸው።</li></ul>"
+    },
+    {
+      "id": 17,
+      "q": "<p><strong>II. Multiple Choice – Question 13.</strong> How do critical theories in international relations primarily differ from mainstream theories?</p>",
+      "o": [
+        "They focus on military strategies",
+        "They emphasize social justice and the voices of marginalized groups",
+        "They advocate for maintaining the current powers",
+        "They dismiss the importance of economic factors"
+      ],
+      "options": [
+        "They focus on military strategies",
+        "They emphasize social justice and the voices of marginalized groups",
+        "They advocate for maintaining the current powers",
+        "They dismiss the importance of economic factors"
+      ],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks for the distinctive concern of critical theories.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Critical theories question unequal power relations and examine how social, economic, and political structures disadvantage some groups.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Look for the words “critical theories.”</li><li>Recall their concern with inequality, domination, and emancipation.</li><li>Choose the option that highlights justice and marginalized voices.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>They emphasize social justice and the voices of marginalized groups.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Military strategy is more characteristic of strategic or security-focused approaches.</li><li>C) Critical theories question existing power structures rather than simply preserving them.</li><li>D) Many critical theories closely examine economic factors.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 13።</strong> በዓለም አቀፍ ግንኙነት ውስጥ ወሳኝ ቲዎሪዎች ከዋና ቲዎሪዎች በዋናነት እንዴት ይለያሉ?</p>",
+      "options_am": [
+        "በወታደራዊ ስትራቴጂዎች ላይ ያተኩራሉ",
+        "ማህበራዊ ፍትህንና የተገለሉ ቡድኖችን ድምፅ ያጎላሉ",
+        "ነባሩን የሥልጣን ሁኔታ እንዲጠበቅ ይደግፋሉ",
+        "የኢኮኖሚ ሁኔታዎችን አስፈላጊነት ይክዳሉ"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው የወሳኝ ቲዎሪዎችን ልዩ ትኩረት ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ወሳኝ ቲዎሪዎች ያልተመጣጠነ የሥልጣን ግንኙነትን ይጠይቃሉ፤ ማህበራዊ፣ ኢኮኖሚያዊና ፖለቲካዊ መዋቅሮች አንዳንድ ቡድኖችን እንዴት እንደሚጎዱ ይመረምራሉ።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>“ወሳኝ ቲዎሪዎች” የሚለውን ቃል ይመልከቱ።</li><li>ከእኩልነት እጦት፣ ከበላይነትና ከነፃነት ጥያቄ ጋር እንደሚያያዙ ያስታውሱ።</li><li>ፍትህንና የተገለሉ ሰዎችን ድምፅ የሚያጎላውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ማህበራዊ ፍትህንና የተገለሉ ቡድኖችን ድምፅ ያጎላሉ።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) ወታደራዊ ስትራቴጂ የደህንነት ወይም የወታደራዊ አቀራረቦች ባህሪ ነው።</li><li>C) ወሳኝ ቲዎሪዎች ነባሩን የሥልጣን መዋቅር ይጠይቃሉ፤ በቀላሉ አይደግፉትም።</li><li>D) ብዙ ወሳኝ ቲዎሪዎች የኢኮኖሚ ሁኔታዎችን በጥልቀት ይመረምራሉ።</li></ul>"
+    },
+    {
+      "id": 18,
+      "q": "<p><strong>II. Multiple Choice – Question 14.</strong> Which characteristic most clearly distinguishes patriotism from nationalism?</p>",
+      "o": [
+        "Patriotism focuses on loyalty and affection toward an existing state",
+        "Patriotism emphasizes cultural homogeneity",
+        "Patriotism seeks political independence",
+        "Patriotism rejects emotional commitment"
+      ],
+      "options": [
+        "Patriotism focuses on loyalty and affection toward an existing state",
+        "Patriotism emphasizes cultural homogeneity",
+        "Patriotism seeks political independence",
+        "Patriotism rejects emotional commitment"
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks how patriotism differs from nationalism.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Patriotism usually means affection, loyalty, and attachment to one's existing country or state. Nationalism more directly concerns the political claims of a nation.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify the concept: patriotism.</li><li>Recall its emphasis on affection and loyalty to one's country.</li><li>Choose the option describing loyalty to an existing state.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Patriotism focuses on loyalty and affection toward an existing state.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Cultural homogeneity is not the defining feature of patriotism.</li><li>C) Political independence is more closely associated with some forms of nationalism.</li><li>D) Patriotism includes emotional commitment; it does not reject it.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 14።</strong> አገር ፍቅርን ከብሔርተኝነት በግልጽ ሁኔታ የሚለየው ባህሪ የትኛው ነው?</p>",
+      "options_am": [
+        "አገር ፍቅር ለነባር መንግሥት ታማኝነትንና ፍቅርን ያተኩራል",
+        "አገር ፍቅር ባህላዊ አንድነትን ያጎላል",
+        "አገር ፍቅር ፖለቲካዊ ነፃነትን ይፈልጋል",
+        "አገር ፍቅር ስሜታዊ ቁርኝትን ይክዳል"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው አገር ፍቅር ከብሔርተኝነት የሚለይበትን ሁኔታ ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>አገር ፍቅር ብዙውን ጊዜ ለአገር ወይም ለነባር መንግሥት ፍቅር፣ ታማኝነትና ቁርኝት ማለት ነው። ብሔርተኝነት ግን የብሔርን ፖለቲካዊ ጥያቄዎች ይመለከታል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>ጽንሰ ሀሳቡን ይለዩ፦ አገር ፍቅር።</li><li>ለአገር ያለውን ፍቅርና ታማኝነት እንደሚያጎላ ያስታውሱ።</li><li>ለነባር መንግሥት ታማኝነትን የሚገልጸውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>አገር ፍቅር ለነባር መንግሥት ታማኝነትንና ፍቅርን ያተኩራል።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>B) ባህላዊ አንድነት የአገር ፍቅር መለያ ባህሪ አይደለም።</li><li>C) ፖለቲካዊ ነፃነት ከአንዳንድ የብሔርተኝነት ቅርጾች ጋር ይበልጥ ይያያዛል።</li><li>D) አገር ፍቅር ስሜታዊ ቁርኝትን ያካትታል፤ አይክደውም።</li></ul>"
+    },
+    {
+      "id": 19,
+      "q": "<p><strong>II. Multiple Choice – Question 15.</strong> Studying global trends helps us to:</p>",
+      "o": [
+        "Bear social responsibilities both globally and locally",
+        "Make informed decisions",
+        "Be problem solvers and patriotic citizens",
+        "All of the above"
+      ],
+      "options": [
+        "Bear social responsibilities both globally and locally",
+        "Make informed decisions",
+        "Be problem solvers and patriotic citizens",
+        "All of the above"
+      ],
+      "a": 3,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks for the overall benefits of studying global trends.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Understanding global trends helps people understand interconnected issues, make informed choices, and act responsibly in their communities and the wider world.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Read each of the first three options.</li><li>Check whether each is a genuine benefit of global awareness.</li><li>Because all three are valid, select “All of the above.”</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>All of the above.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A), B), and C) are each valid benefits, so none is individually wrong; option D includes all of them.</li></ul>",
+      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 15።</strong> ዓለም አቀፍ አዝማሚያዎችን ማጥናት ምን ይረዳናል?</p>",
+      "options_am": [
+        "በዓለም አቀፍና በአካባቢያዊ ደረጃ ማህበራዊ ኃላፊነቶችን መወጣት",
+        "በመረጃ የተደገፉ ውሳኔዎችን መወሰን",
+        "ችግር ፈቺዎችና አገር ወዳድ ዜጎች መሆን",
+        "ከላይ ያሉት ሁሉ"
+      ],
+      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው ዓለም አቀፍ አዝማሚያዎችን ማጥናት የሚያስገኛቸውን አጠቃላይ ጥቅሞች ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ዓለም አቀፍ አዝማሚያዎችን መረዳት የተያያዙ ጉዳዮችን እንድንረዳ፣ በመረጃ የተደገፈ ውሳኔ እንድንወስንና በአካባቢያችንም ሆነ በዓለም ላይ ኃላፊነት እንድንወጣ ይረዳል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>የመጀመሪያዎቹን ሦስት አማራጮች ያንብቡ።</li><li>እያንዳንዱ የዓለም አቀፍ ግንዛቤ ጥቅም መሆኑን ይመርምሩ።</li><li>ሦስቱም ትክክል ስለሆኑ “ከላይ ያሉት ሁሉ” የሚለውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ከላይ ያሉት ሁሉ።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A)፣ B) እና C) ሁሉም ትክክለኛ ጥቅሞች ናቸው፤ D) ሁሉንም ያካትታል።</li></ul>"
+    }
+  ]
+}
