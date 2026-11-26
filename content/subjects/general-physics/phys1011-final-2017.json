@@ -1,0 +1,819 @@
+{
+ "exam": "final",
+ "course": "General Physics",
+ "year": 2017,
+ "title": "Final Exam 2017 E.C. – General Physics (Bahir Dar University)",
+ "title_am": "የመጨረሻ ፈተና 2017 ዓ.ም. – አጠቃላይ ፊዚክስ (ባሕር ዳር ዩኒቨርሲቲ)",
+ "items": [
+  {
+   "id": 1,
+   "q": "What is the absolute pressure at a depth of 3.00 m in a swimming pool?",
+   "o": [
+    "131 kPa",
+    "30 kPa",
+    "71 kPa",
+    "101 kPa"
+   ],
+   "options": [
+    "131 kPa",
+    "30 kPa",
+    "71 kPa",
+    "101 kPa"
+   ],
+   "a": 0,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the absolute pressure at depth h = 3.00 m.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Absolute pressure = atmospheric pressure + ρgh.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>ρgh = 1000 × 10 × 3 = 30 000 Pa = 30 kPa</li><li>P = 101 + 30 = 131 kPa</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A) 131 kPa.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) 30 kPa: only the gauge part; atmospheric pressure is missing.</li><li>C) 71 kPa: arithmetic error.</li><li>D) 101 kPa: only atmospheric pressure; the water depth is ignored.</li></ul>",
+   "q_am": "በመዋኛ ገንዳ ውስጥ በ3.00 m ጥልቀት ያለው ፍጹም ግፊት ስንት ነው?",
+   "options_am": [
+    "131 kPa",
+    "30 kPa",
+    "71 kPa",
+    "101 kPa"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በጥልቀት h = 3.00 m ያለውን ፍጹም ግፊት ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>ፍጹም ግፊት = የከባቢ አየር ግፊት + ρgh።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ρgh = 1000 × 10 × 3 = 30 000 Pa = 30 kPa</li><li>P = 101 + 30 = 131 kPa</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A) 131 kPa።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>B) 30 kPa፦ የከባቢ አየር ግፊቱ ጎድሏል።</li><li>C) 71 kPa፦ የስሌት ስህተት።</li><li>D) 101 kPa፦ የውሃውን ጥልቀት ችላ ብሏል።</li></ul>"
+  },
+  {
+   "id": 2,
+   "q": "A 200 kg load is hung on a wire of length 4.00 m, cross-sectional area 0.20 × 10⁻⁵ m², and Young’s modulus 10 × 10¹⁰ N/m². What is the increase in length of the wire?",
+   "o": [
+    "0.04 cm",
+    "40.0 cm",
+    "0.40 cm",
+    "4.0 cm"
+   ],
+   "options": [
+    "0.04 cm",
+    "40.0 cm",
+    "0.40 cm",
+    "4.0 cm"
+   ],
+   "a": 3,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the extension ΔL from Young’s modulus.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Y = stress / strain, where stress = F / A and strain = ΔL / L.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>F = 200 × 10 = 2000 N</li><li>Stress = 2000 / (0.20 × 10⁻⁵) = 1 × 10⁹ N/m²</li><li>Strain = stress / Y = 1 × 10⁹ / 1 × 10¹¹ = 0.01</li><li>ΔL = strain × L = 0.01 × 4.00 = 0.04 m = 4.0 cm</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>D) 4.0 cm.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 0.04 cm: this is 0.04 m written as cm, which is off by 100.</li><li>B) 40.0 cm: off by a factor of 10.</li><li>C) 0.40 cm: arithmetic error.</li></ul>",
+   "q_am": "የ200 kg ጭነት ርዝመቱ 4.00 m፣ የመስቀለኛ ስፋቱ 0.20 × 10⁻⁵ m² እና የያንግ ሞዱለስ 10 × 10¹⁰ N/m² በሆነ ሽቦ ላይ ይሰቀላል። የሽቦው የርዝመት ጭማሪ ስንት ነው?",
+   "options_am": [
+    "0.04 cm",
+    "40.0 cm",
+    "0.40 cm",
+    "4.0 cm"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ከያንግ ሞዱለስ ΔL (የርዝመት ጭማሪ) ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>Y = ጭንቀት / መለጠጥ፤ ጭንቀት = F / A እና መለጠጥ = ΔL / L።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>F = 200 × 10 = 2000 N</li><li>ጭንቀት = 2000 / (0.20 × 10⁻⁵) = 1 × 10⁹ N/m²</li><li>መለጠጥ = ጭንቀት / Y = 1 × 10⁹ / 1 × 10¹¹ = 0.01</li><li>ΔL = መለጠጥ × L = 0.01 × 4.00 = 0.04 m = 4.0 cm</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>D) 4.0 cm።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 0.04 cm፦ 0.04 m ን በሴንቲሜትር ጽፏል፤ በ100 ስህተት።</li><li>B) 40.0 cm፦ በ10 እጥፍ ስህተት።</li><li>C) 0.40 cm፦ የስሌት ስህተት።</li></ul>"
+  },
+  {
+   "id": 3,
+   "q": "The ratio of load or force divided by the cross-sectional area of the material being tested is",
+   "o": [
+    "Elongation",
+    "Strain",
+    "Stress",
+    "Fracture"
+   ],
+   "options": [
+    "Elongation",
+    "Strain",
+    "Stress",
+    "Fracture"
+   ],
+   "a": 2,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Name the quantity F / A.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Force per unit area is stress.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Stress = F / A</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>C) Stress.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Elongation is the change in length.</li><li>B) Strain is ΔL / L, which has no units.</li><li>D) Fracture is the point where the material breaks.</li></ul>",
+   "q_am": "በሙከራ ላይ ያለ ቁሳቁስ ኃይል (ጭነት) በመስቀለኛ ስፋቱ ሲካፈል የሚገኘው ጥምርታ፦",
+   "options_am": [
+    "መለጠጥ (ማራዘም)",
+    "ስትሬን (መለጠጥ ጥምርታ)",
+    "ጭንቀት (ስትረስ)",
+    "መሰበር"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>F / A የሚባለውን ብዛት መጥቀስ።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>በአንድ ስፋት ላይ ያለ ኃይል ጭንቀት ይባላል።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ጭንቀት = F / A</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>C) ጭንቀት።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) መለጠጥ (ማራዘም) የርዝመት ለውጥ ነው።</li><li>B) ስትሬን ΔL / L ነው፤ ክፍል የለውም።</li><li>D) መሰበር ቁሳቁሱ የሚሰበርበት ነጥብ ነው።</li></ul>"
+  },
+  {
+   "id": 4,
+   "q": "Two pistons of a hydraulic press have diameters 2.0 cm and 8.0 cm. What force must be applied to the smaller piston to obtain a force of 1600 N at the larger piston?",
+   "o": [
+    "25.6 kN",
+    "6.4 kN",
+    "100 N",
+    "400 N",
+    "1600 N"
+   ],
+   "options": [
+    "25.6 kN",
+    "6.4 kN",
+    "100 N",
+    "400 N",
+    "1600 N"
+   ],
+   "a": 2,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Use Pascal’s principle with the area ratio.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>F₁ / A₁ = F₂ / A₂, and area ∝ diameter², so A₁ / A₂ = (2/8)² = 1/16.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>F₁ = F₂ × (A₁ / A₂) = 1600 × (1/16)</li><li>F₁ = 100 N</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>C) 100 N.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 25.6 kN and B) 6.4 kN: wrong units and magnitudes from the wrong area ratio.</li><li>D) 400 N: uses the diameter ratio 1/4 without squaring it.</li><li>E) 1600 N: this is the output force, not the input.</li></ul>",
+   "q_am": "የሃይድሮሊክ ፕሬስ ፒስተኖች ዲያሜትር 2.0 cm እና 8.0 cm ነው። በትልቁ ፒስተን 1600 N ኃይል ለማግኘት በትንሹ ፒስተን ላይ ምን ኃይል መደረግ አለበት?",
+   "options_am": [
+    "25.6 kN",
+    "6.4 kN",
+    "100 N",
+    "400 N",
+    "1600 N"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የፓስካልን መርህ ከስፋት ጥምርታ ጋር መጠቀም።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>F₁ / A₁ = F₂ / A₂፤ ስፋት ∝ ዲያሜትር² ነው፤ A₁ / A₂ = (2/8)² = 1/16።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>F₁ = F₂ × (A₁ / A₂) = 1600 × (1/16)</li><li>F₁ = 100 N</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>C) 100 N።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 25.6 kN እና B) 6.4 kN፦ ከተሳሳተ የስፋት ጥምርታ የመጡ።</li><li>D) 400 N፦ የዲያሜትር ጥምርታውን 1/4 ካሬ ሳያደርግ ወስዷል።</li><li>E) 1600 N፦ ይህ የውጤት ኃይል ነው፤ የግቤት አይደለም።</li></ul>"
+  },
+  {
+   "id": 5,
+   "q": "Water flows through a horizontal pipe where the velocity at a narrow section is 6 m/s. If the pressure there is 86.5 kPa and at a wider section the velocity is 3 m/s, what is the pressure at the wider section?",
+   "o": [
+    "73 kPa",
+    "113.5 kPa",
+    "88 kPa",
+    "100 kPa",
+    "146 kPa"
+   ],
+   "options": [
+    "73 kPa",
+    "113.5 kPa",
+    "88 kPa",
+    "100 kPa",
+    "146 kPa"
+   ],
+   "a": 3,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Use Bernoulli’s equation for a horizontal pipe.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>P₁ + ½ρv₁² = P₂ + ½ρv₂²</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>P₂ = P₁ + ½ρ(v₁² − v₂²)</li><li>P₂ = 86.5 × 10³ + ½ × 1000 × (36 − 9)</li><li>P₂ = 86.5 × 10³ + 13.5 × 10³ = 100 × 10³ Pa = 100 kPa</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>D) 100 kPa.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 73 kPa: subtracts the wrong way.</li><li>B) 113.5 kPa: adds 27 kPa instead of 13.5 kPa.</li><li>C) 88 kPa: uses the wrong energy term.</li><li>E) 146 kPa: uses the wrong energy term.</li></ul>",
+   "q_am": "ውሃ በአግድም ቧንቧ ውስጥ ይፈስሳል። በጠባቡ ክፍል ፍጥነቱ 6 m/s እና ግፊቱ 86.5 kPa ነው። በሰፊው ክፍል ፍጥነቱ 3 m/s ቢሆን፣ በሰፊው ክፍል ያለው ግፊት ስንት ነው?",
+   "options_am": [
+    "73 kPa",
+    "113.5 kPa",
+    "88 kPa",
+    "100 kPa",
+    "146 kPa"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ለአግድም ቧንቧ የበርኑሊ እኩልታን መጠቀም።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>P₁ + ½ρv₁² = P₂ + ½ρv₂²</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>P₂ = P₁ + ½ρ(v₁² − v₂²)</li><li>P₂ = 86.5 × 10³ + ½ × 1000 × (36 − 9)</li><li>P₂ = 86.5 × 10³ + 13.5 × 10³ = 100 × 10³ Pa = 100 kPa</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>D) 100 kPa።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 73 kPa፦ ወደ ተሳሳተ አቅጣጫ ቀነሰ።</li><li>B) 113.5 kPa፦ 13.5 ፈንታ 27 ጨመረ።</li><li>C) 88 kPa፦ የተሳሳተ የኃይል ቃል ተጠቀመ።</li><li>E) 146 kPa፦ የተሳሳተ የኃይል ቃል ተጠቀመ።</li></ul>"
+  },
+  {
+   "id": 6,
+   "q": "If the ice-point and the steam-point temperatures on an unknown scale X are 80°X and 180°X, respectively, what is the reading in °X for a temperature of 40°C?",
+   "o": [
+    "160",
+    "120",
+    "40",
+    "60",
+    "100"
+   ],
+   "options": [
+    "160",
+    "120",
+    "40",
+    "60",
+    "100"
+   ],
+   "a": 1,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Scale X is linear with Celsius. Use the two fixed points.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>X = 80 + (180 − 80) × (C / 100)</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>X = 80 + 100 × (40 / 100)</li><li>X = 80 + 40 = 120 °X</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>B) 120 °X.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 160: wrong scale factor.</li><li>C) 40: reads the Celsius value without the scale shift.</li><li>D) 60: wrong scale factor.</li><li>E) 100: wrong scale factor.</li></ul>",
+   "q_am": "ያልታወቀ ስኬል X ላይ የበረዶ ነጥብ 80°X እና የእንፋሎት ነጥብ 180°X ቢሆኑ፣ በ40°C የሚነበበው በ°X ስንት ነው?",
+   "options_am": [
+    "160",
+    "120",
+    "40",
+    "60",
+    "100"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ስኬል X ከሴልሲየስ ጋር መስመራዊ ነው፤ ሁለቱን ቋሚ ነጥቦች ተጠቀም።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>X = 80 + (180 − 80) × (C / 100)</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>X = 80 + 100 × (40 / 100)</li><li>X = 80 + 40 = 120 °X</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>B) 120 °X።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 160፦ ስህተት የስኬል ምክንያት።</li><li>C) 40፦ የስኬል ለውጡን ሳይጨምር የሴልሲየስ ዋጋን ወሰደ።</li><li>D) 60፦ ስህተት የስኬል ምክንያት።</li><li>E) 100፦ ስህተት የስኬል ምክንያት።</li></ul>"
+  },
+  {
+   "id": 7,
+   "q": "A 210.0 g object apparently loses 30.0 g when suspended in a liquid of density 2.0 g/cm³. The density of the object is",
+   "o": [
+    "3.50 g/cm³",
+    "7.0 g/cm³",
+    "1.4 g/cm³",
+    "14 g/cm³"
+   ],
+   "options": [
+    "3.50 g/cm³",
+    "7.0 g/cm³",
+    "1.4 g/cm³",
+    "14 g/cm³"
+   ],
+   "a": 3,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Use Archimedes’ principle: the apparent loss equals the buoyant force.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Buoyant force = ρ_liquid × V × g; in mass units, the loss 30 g = ρ_liquid × V.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>V = 30.0 g / 2.0 g/cm³ = 15.0 cm³</li><li>ρ_object = 210.0 g / 15.0 cm³ = 14 g/cm³</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>D) 14 g/cm³.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 3.50 g/cm³: used 210 / 60.</li><li>B) 7.0 g/cm³: used the wrong volume (30 cm³).</li><li>C) 1.4 g/cm³: divided by 150 instead of 15.</li></ul>",
+   "q_am": "የ210.0 g ነገር በጥግግቱ 2.0 g/cm³ በሆነ ፈሳሽ ውስጥ ሲሰቀል 30.0 g ክብደት የጠፋ ይመስላል። የነገሩ ጥግግት ስንት ነው?",
+   "options_am": [
+    "3.50 g/cm³",
+    "7.0 g/cm³",
+    "1.4 g/cm³",
+    "14 g/cm³"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የአርኪሜደስ መርህን ተጠቀም፤ የሚጠፋው ክብደት ተንሳፋፊ ኃይሉ ነው።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>ተንሳፋፊ ኃይል = ρ_ፈሳሽ × V × g፤ በጅምላ አሃድ፦ የጠፋው 30 g = ρ_ፈሳሽ × V።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>V = 30.0 g / 2.0 g/cm³ = 15.0 cm³</li><li>ρ_ነገር = 210.0 g / 15.0 cm³ = 14 g/cm³</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>D) 14 g/cm³።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 3.50 g/cm³፦ 210 / 60 ተጠቀመ።</li><li>B) 7.0 g/cm³፦ የተሳሳተ መጠን (30 cm³) ተጠቀመ።</li><li>C) 1.4 g/cm³፦ በ15 ፈንታ በ150 ከፈለ።</li></ul>"
+  },
+  {
+   "id": 8,
+   "q": "The temperature of a silver bar rises by 10.0 °C when it absorbs 1.50 kJ of heat. The mass of the bar is 500 g. What is the specific heat capacity of silver?",
+   "o": [
+    "0.60 J/g°C",
+    "0.40 J/g°C",
+    "0.30 J/g°C",
+    "0.15 J/g°C"
+   ],
+   "options": [
+    "0.60 J/g°C",
+    "0.40 J/g°C",
+    "0.30 J/g°C",
+    "0.15 J/g°C"
+   ],
+   "a": 2,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Use Q = m c ΔT.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>c = Q / (m ΔT)</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>c = 1500 J / (500 g × 10.0 °C)</li><li>c = 1500 / 5000 = 0.30 J/g°C</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>C) 0.30 J/g°C.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 0.60: halved the mass.</li><li>B) 0.40: arithmetic error.</li><li>D) 0.15: doubled the mass.</li></ul>",
+   "q_am": "የብር ዘንግ 1.50 kJ ሙቀት ሲወስድ ሙቀቱ በ10.0 °C ይጨምራል። የዘንጉ ክብደት 500 g ነው። የብር የተወሰነ ሙቀት አቅም ስንት ነው?",
+   "options_am": [
+    "0.60 J/g°C",
+    "0.40 J/g°C",
+    "0.30 J/g°C",
+    "0.15 J/g°C"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>Q = m c ΔT ተጠቀም።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>c = Q / (m ΔT)</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>c = 1500 J / (500 g × 10.0 °C)</li><li>c = 1500 / 5000 = 0.30 J/g°C</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>C) 0.30 J/g°C።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 0.60፦ ክብደቱን በግማሽ ቀነሰ።</li><li>B) 0.40፦ የስሌት ስህተት።</li><li>D) 0.15፦ ክብደቱን በእጥፍ ጨመረ።</li></ul>"
+  },
+  {
+   "id": 9,
+   "q": "A fluid is flowing through a horizontal pipe with varying cross-sectional area. According to Bernoulli’s principle, which of the following is true?",
+   "o": [
+    "The pressure is higher where the velocity is higher.",
+    "The velocity is higher where the pressure is lower.",
+    "The kinetic energy is higher where the pressure is higher.",
+    "The pressure is constant throughout the pipe."
+   ],
+   "options": [
+    "The pressure is higher where the velocity is higher.",
+    "The velocity is higher where the pressure is lower.",
+    "The kinetic energy is higher where the pressure is higher.",
+    "The pressure is constant throughout the pipe."
+   ],
+   "a": 1,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Relate pressure and speed in a horizontal flow.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Bernoulli: P + ½ρv² = constant along a streamline. Higher speed means lower pressure.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Where the pipe narrows, v increases and P decreases.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>B) The velocity is higher where the pressure is lower.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Reversed: higher velocity means lower pressure.</li><li>C) Kinetic energy and pressure move in opposite directions.</li><li>D) Pressure changes with speed, so it is not constant.</li></ul>",
+   "q_am": "ፈሳሽ በአግድም ቧንቧ ውስጥ በተለያየ የመስቀለኛ ስፋት ይፈሳል። በበርኑሊ መርህ መሠረት ከሚከተሉት ትክክለኛው የቱ ነው?",
+   "options_am": [
+    "ፍጥነቱ ከፍ ባለበት ቦታ ግፊቱ ከፍ ያለ ነው።",
+    "ግፊቱ ዝቅ ባለበት ቦታ ፍጥነቱ ከፍ ያለ ነው።",
+    "ግፊቱ ከፍ ባለበት ቦታ የእንቅስቃሴ ኃይሉ ከፍ ያለ ነው።",
+    "ግፊቱ በቧንቧው ሁሉ ቋሚ ነው።"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በአግድም ፍሰት ውስጥ ግፊትና ፍጥነት ያላቸውን ዝምድና ማገናዘብ።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>በበርኑሊ፦ P + ½ρv² = ቋሚ በአንድ መስመር። ፍጥነት ሲጨምር ግፊት ይቀንሳል።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ቧንቧው ሲጠብ v ይጨምራል እና P ይቀንሳል።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>B) ግፊቱ ዝቅ ባለበት ፍጥነቱ ከፍ ያለ ነው።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) ተገልብጧል፦ ፍጥነት ሲጨምር ግፊት ይቀንሳል።</li><li>C) የእንቅስቃሴ ኃይልና ግፊት ተቃራኒ አቅጣጫ ይሄዳሉ።</li><li>D) ግፊቱ ከፍጥነት ጋር ይለወጣል፤ ስለዚህ ቋሚ አይደለም።</li></ul>"
+  },
+  {
+   "id": 10,
+   "q": "Water flows at the rate of 500.0 cm³/s through a small cross-section of 5 cm². The larger cross-section is 25 cm². What is the ratio of the speed of the water at A₁ and A₂ (v₁ / v₂)?",
+   "o": [
+    "0.2",
+    "2.5",
+    "5",
+    "20",
+    "50"
+   ],
+   "options": [
+    "0.2",
+    "2.5",
+    "5",
+    "20",
+    "50"
+   ],
+   "a": 2,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Use the continuity equation A₁v₁ = A₂v₂.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Flow rate Q = Av is the same at both sections, so v₁ / v₂ = A₂ / A₁.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>v₁ / v₂ = 25 / 5 = 5</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>C) 5.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 0.2: inverted the ratio.</li><li>B) 2.5: arithmetic error.</li><li>D) 20: multiplied instead of dividing.</li><li>E) 50: multiplied the areas.</li></ul>",
+   "q_am": "ውሃ በ500.0 cm³/s ፍጥነት በትንሽ የመስቀለኛ ስፋት 5 cm² ይፈሳል። ትልቁ የመስቀለኛ ስፋት 25 cm² ነው። የውሃው ፍጥነት ጥምርታ v₁ / v₂ ስንት ነው?",
+   "options_am": [
+    "0.2",
+    "2.5",
+    "5",
+    "20",
+    "50"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የቀጣይነት እኩልታን A₁v₁ = A₂v₂ ተጠቀም።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የፍሰት መጠን Q = Av በሁለቱም ክፍሎች እኩል ነው፤ ስለዚህ v₁ / v₂ = A₂ / A₁።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>v₁ / v₂ = 25 / 5 = 5</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>C) 5።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 0.2፦ ጥምርታውን ገልብጧል።</li><li>B) 2.5፦ የስሌት ስህተት።</li><li>D) 20፦ በመከፋፈል ፈንታ ባለበት።</li><li>E) 50፦ ስፋቶቹን አባዝቷል።</li></ul>"
+  },
+  {
+   "id": 11,
+   "q": "In a cyclic process, which of the following is true?",
+   "o": [
+    "ΔU = ΔQ",
+    "ΔQ + ΔW ≠ 0",
+    "ΔU = ΔW",
+    "ΔU = 0"
+   ],
+   "options": [
+    "ΔU = ΔQ",
+    "ΔQ + ΔW ≠ 0",
+    "ΔU = ΔW",
+    "ΔU = 0"
+   ],
+   "a": 3,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>A cyclic process returns the system to its starting state.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Internal energy is a state function, so over a full cycle it returns to its original value.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>After a full cycle, the final state equals the initial state.</li><li>So ΔU = 0 over the cycle.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>D) ΔU = 0.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) ΔU = ΔQ holds only in special cases, not for every cycle.</li><li>B) For a cycle, ΔQ = ΔW, so the sum is not necessarily non-zero.</li><li>C) ΔU = ΔW is wrong; the first law gives ΔU = ΔQ − ΔW, which is 0 over a cycle.</li></ul>",
+   "q_am": "በሳይክል ሂደት ከሚከተሉት ትክክለኛው የቱ ነው?",
+   "options_am": [
+    "ΔU = ΔQ",
+    "ΔQ + ΔW ≠ 0",
+    "ΔU = ΔW",
+    "ΔU = 0"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ሳይክል ሂደት ስርዓቱን ወደ መጀመሪያው ሁኔታ ይመልሰዋል።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>ውስጣዊ ኃይል የሁኔታ ተግባር ነው፤ በአንድ ሙሉ ሳይክል ወደ መጀመሪያው ዋጋ ይመለሳል።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ከሙሉ ሳይክል በኋላ የመጨረሻው ሁኔታ ከመጀመሪያው ጋር እኩል ነው።</li><li>ስለዚህ በሳይክሉ ΔU = 0 ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>D) ΔU = 0።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) ΔU = ΔQ የሚሆነው በልዩ ሁኔታ ብቻ ነው።</li><li>B) ለሳይክል ΔQ = ΔW ነው፤ ድምራቸው ሁልጊዜ ዜሮ አይደለም ማለት አይደለም።</li><li>C) ΔU = ΔW ስህተት ነው፤ የመጀመሪያው ህግ ΔU = ΔQ − ΔW ይላል፤ በሳይክል 0 ይሆናል።</li></ul>"
+  },
+  {
+   "id": 12,
+   "q": "Two negative charges −Q are placed on the x-axis at (1, 0) cm and (−1, 0) cm. The direction of the electric field at point P = (0, 1) cm is",
+   "o": [
+    "towards the positive y-axis",
+    "towards the negative y-axis",
+    "towards the negative x-axis",
+    "towards the positive x-axis"
+   ],
+   "options": [
+    "towards the positive y-axis",
+    "towards the negative y-axis",
+    "towards the negative x-axis",
+    "towards the positive x-axis"
+   ],
+   "a": 1,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the total field at P from both negative charges.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>The field of a negative charge points toward that charge.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>From (1,0), the field at P points toward that charge, along (1, −1): right and down.</li><li>From (−1,0) the field at P points toward that charge, along (−1, −1): left and down.</li><li>The x-components cancel; the y-components add to −2, which points down.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>B) Towards the negative y-axis.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Wrong sign: the y-components point down, not up.</li><li>C) and D) The x-components cancel, so there is no net x-direction.</li></ul>",
+   "q_am": "−Q የሆኑ ሁለት አሉታዊ ቻርጆች በx-ዘንግ ላይ በ(1, 0) cm እና (−1, 0) cm ተቀምጠዋል። በነጥብ P = (0, 1) cm ላይ የኤሌክትሪክ መስኩ አቅጣጫ፦",
+   "options_am": [
+    "ወደ አዎንታዊ y-ዘንግ",
+    "ወደ አሉታዊ y-ዘንግ",
+    "ወደ አሉታዊ x-ዘንግ",
+    "ወደ አዎንታዊ x-ዘንግ"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ከሁለቱም አሉታዊ ቻርጆች በP ላይ ያለውን አጠቃላይ መስክ ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የአሉታዊ ቻርጅ መስክ ወደ ቻርጁ ያመለክታል።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ከ(1,0) በP ያለው መስክ ወደ ቻርጁ በ(1, −1) አቅጣጫ ነው፦ ወደ ቀኝ እና ወደ ታች።</li><li>ከ(−1,0) በP ያለው መስክ ወደ ቻርጁ በ(−1, −1) አቅጣጫ ነው፦ ወደ ግራ እና ወደ ታች።</li><li>የx-አካላቱ ይሰረዛሉ፤ የy-አካላቱ ተደምረው −2 ይሆናሉ፤ ይህም ወደ ታች ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>B) ወደ አሉታዊ y-ዘንግ።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) የተሳሳተ ምልክት፦ y-አካላቱ ወደ ታች ናቸው።</li><li>C) እና D) የx-አካላቱ ይሰረዛሉ፤ ስለዚህ የተጣራ x-አቅጣጫ የለም።</li></ul>"
+  },
+  {
+   "id": 13,
+   "q": "Which of the following statements is true during a phase change?",
+   "o": [
+    "The temperature does not change.",
+    "The internal energy remains the same.",
+    "A chemical reaction occurs.",
+    "Both A and B are true."
+   ],
+   "options": [
+    "The temperature does not change.",
+    "The internal energy remains the same.",
+    "A chemical reaction occurs.",
+    "Both A and B are true."
+   ],
+   "a": 0,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>What happens during melting or boiling?</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>During a phase change, the temperature stays constant while latent heat is absorbed or released.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Energy goes into breaking bonds, so the internal energy changes.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A) The temperature does not change.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Internal energy does change, because latent heat changes it.</li><li>C) A phase change is a physical change, not a chemical reaction.</li><li>D) B is false, so “both” is false.</li></ul>",
+   "q_am": "በደረጃ ለውጥ ጊዜ ከሚከተሉት ትክክለኛው መግለጫ የቱ ነው?",
+   "options_am": [
+    "ሙቀቱ አይለወጥም።",
+    "ውስጣዊ ኃይሉ አይለወጥም።",
+    "የኬሚካል ምላሽ ይከሰታል።",
+    "ሁለቱም A እና B እውነት ናቸው።"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በመቅለጥ ወይም በመፍላት ጊዜ ምን ይከሰታል?</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>በደረጃ ለውጥ ጊዜ ድብቅ ሙቀት ሲወሰድ ወይም ሲለቀቅ ሙቀቱ ቋሚ ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ኃይሉ ትስስሮችን ለመስበር ይሄዳል፤ ስለዚህ ውስጣዊ ኃይሉ ይለወጣል።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A) ሙቀቱ አይለወጥም።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>B) ውስጣዊ ኃይሉ ይለወጣል፤ ድብቅ ሙቀት ይለውጠዋል።</li><li>C) የደረጃ ለውጥ ፊዚካዊ ለውጥ ነው፤ ኬሚካዊ ምላሽ አይደለም።</li><li>D) B ስህተት ስለሆነ “ሁለቱም” ስህተት ነው።</li></ul>"
+  },
+  {
+   "id": 14,
+   "q": "Four identical positive charges are arranged at the corners of a square of side 2d. What is the electric potential V at the center of the square?",
+   "o": [
+    "4kQ/d",
+    "2kQ/d",
+    "4kQ/(√2·d)",
+    "4kQ/d²"
+   ],
+   "options": [
+    "4kQ/d",
+    "2kQ/d",
+    "4kQ/(√2·d)",
+    "4kQ/d²"
+   ],
+   "a": 2,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Potential is a scalar: add the four equal contributions.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Distance from the centre to each corner = half the diagonal = √2·d. Potential of one charge at distance r = kQ/r.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>V = 4 × kQ / (√2·d)</li><li>V = 4kQ / (√2·d)</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>C) V = 4kQ / (√2·d).</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 4kQ/d: uses the side length instead of the corner distance.</li><li>B) 2kQ/d: uses only two charges.</li><li>D) 4kQ/d²: uses the wrong power of distance (potential goes as 1/r).</li></ul>",
+   "q_am": "እኩል የሆኑ አራት አዎንታዊ ቻርጆች በጎን 2d ባለ ካሬ ጥግ ላይ ተቀምጠዋል። በካሬው መሃል ያለው የኤሌክትሪክ ፖተንሻል V ስንት ነው?",
+   "options_am": [
+    "4kQ/d",
+    "2kQ/d",
+    "4kQ/(√2·d)",
+    "4kQ/d²"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ፖተንሻል ስካላር ነው፤ አራቱን እኩል አስተዋጽዖዎች መደመር።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>ከመሃል እስከ ማዕዘን ያለው ርቀት = ግማሽ ሰያፍ = √2·d። የአንድ ቻርጅ ፖተንሻል በርቀት r = kQ/r።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>V = 4 × kQ / (√2·d)</li><li>V = 4kQ / (√2·d)</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>C) V = 4kQ / (√2·d)።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 4kQ/d፦ ከማዕዘን ርቀት ፈንታ የጎኑን ርዝመት ተጠቀመ።</li><li>B) 2kQ/d፦ ሁለት ቻርጆችን ብቻ ተጠቀመ።</li><li>D) 4kQ/d²፦ የርቀቱ ተገቢ ያልሆነ ሃይል ተጠቀመ (ፖተንሻል በ1/r ነው)።</li></ul>"
+  },
+  {
+   "id": 15,
+   "q": "A 0.5 kg piece of ice at 0 °C is added to 2 kg of water at 40 °C. What is the final temperature of the mixture? (Latent heat of fusion of ice = 334 kJ/kg; specific heat of water = 4.2 kJ/kg·K.)",
+   "o": [
+    "40 °C",
+    "8 °C",
+    "16 °C",
+    "32 °C",
+    "0 °C"
+   ],
+   "options": [
+    "40 °C",
+    "8 °C",
+    "16 °C",
+    "32 °C",
+    "0 °C"
+   ],
+   "a": 2,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Energy balance: heat lost by the warm water = heat needed to melt the ice + heat to warm the melted ice.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Q = mL for melting; Q = mcΔT for warming.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Melting: 0.5 × 334 = 167 kJ</li><li>Warm water cools from 40 to T: 2 × 4.2 × (40 − T) = 8.4(40 − T)</li><li>Melted ice warms from 0 to T: 0.5 × 4.2 × T = 2.1T</li><li>8.4(40 − T) = 167 + 2.1T ⇒ 336 − 8.4T = 167 + 2.1T ⇒ 169 = 10.5T ⇒ T ≈ 16.1 °C</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>C) 16 °C.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 40 °C: no heat exchange, which is wrong.</li><li>B) 8 °C: forgot the heat to melt the ice.</li><li>D) 32 °C: the warm water does not lose enough heat for that.</li><li>E) 0 °C: the ice does not melt fully, which is wrong.</li></ul>",
+   "q_am": "በ0 °C ያለ 0.5 kg በረዶ ወደ 2 kg ውሃ በ40 °C ይጨመራል። የድብልቁ የመጨረሻ ሙቀት ስንት ነው? (የበረዶ የመቅለጥ ድብቅ ሙቀት = 334 kJ/kg፤ የውሃ ልዩ ሙቀት አቅም = 4.2 kJ/kg·K)",
+   "options_am": [
+    "40 °C",
+    "8 °C",
+    "16 °C",
+    "32 °C",
+    "0 °C"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የኃይል ሚዛን፦ ሞቃቱ ውሃ ያጣው ሙቀት = በረዶውን ለመቅለጥ + የቀለጠውን ውሃ ለማሞቅ።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>ለመቅለጥ Q = mL፤ ለማሞቅ Q = mcΔT።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>መቅለጥ፦ 0.5 × 334 = 167 kJ</li><li>ሞቃቱ ውሃ ከ40 ወደ T፦ 2 × 4.2 × (40 − T) = 8.4(40 − T)</li><li>የቀለጠው ውሃ ከ0 ወደ T፦ 0.5 × 4.2 × T = 2.1T</li><li>8.4(40 − T) = 167 + 2.1T ⇒ 169 = 10.5T ⇒ T ≈ 16.1 °C</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>C) 16 °C።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 40 °C፦ ሙቀት አይለዋወጥም የሚለው ስህተት ነው።</li><li>B) 8 °C፦ በረዶውን ለመቅለጥ የሚያስፈልገውን ሙቀት ረሳ።</li><li>D) 32 °C፦ ሞቃቱ ውሃ ያን ያህል ሙቀት አያጣም።</li><li>E) 0 °C፦ በረዶው ሙሉ በሙሉ አይቀልጥም፤ ስህተት ነው።</li></ul>"
+  },
+  {
+   "id": 16,
+   "q": "When two unknown resistors are connected in series, their equivalent resistance is 45 Ω. When the same resistors are connected in parallel, their equivalent resistance is 10 Ω. What are the values of the resistors?",
+   "o": [
+    "25 Ω & 20 Ω",
+    "30 Ω & 15 Ω",
+    "40 Ω & 5 Ω",
+    "35 Ω & 10 Ω"
+   ],
+   "options": [
+    "25 Ω & 20 Ω",
+    "30 Ω & 15 Ω",
+    "40 Ω & 5 Ω",
+    "35 Ω & 10 Ω"
+   ],
+   "a": 1,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find R₁ and R₂ from the series and parallel values.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Series: R₁ + R₂ = 45. Parallel: R₁R₂ / (R₁ + R₂) = 10.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>R₁R₂ = 10 × 45 = 450</li><li>R₁ and R₂ are roots of x² − 45x + 450 = 0</li><li>x = (45 ± 15) / 2 = 30 or 15</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>B) 30 Ω and 15 Ω.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 25 + 20 = 45, but 25·20 / 45 ≈ 11.1, not 10.</li><li>C) 40 + 5 = 45, but 40·5 / 45 ≈ 4.4, not 10.</li><li>D) 35 + 10 = 45, but 35·10 / 45 ≈ 7.8, not 10.</li></ul>",
+   "q_am": "ሁለት ያልታወቁ ተቃዋሚዎች በተከታታይ ሲገናኙ ተመጣጣኝ ተቃውሞ 45 Ω ነው። በትይዩ ሲገናኙ 10 Ω ነው። የተቃዋሚዎቹ ዋጋ ስንት ነው?",
+   "options_am": [
+    "25 Ω እና 20 Ω",
+    "30 Ω እና 15 Ω",
+    "40 Ω እና 5 Ω",
+    "35 Ω እና 10 Ω"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ከተከታታይና ከትይዩ ዋጋዎች R₁ እና R₂ ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>ተከታታይ፦ R₁ + R₂ = 45። ትይዩ፦ R₁R₂ / (R₁ + R₂) = 10።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>R₁R₂ = 10 × 45 = 450</li><li>R₁ እና R₂ የ x² − 45x + 450 = 0 ሥሮች ናቸው</li><li>x = (45 ± 15) / 2 = 30 ወይም 15</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>B) 30 Ω እና 15 Ω።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 25 + 20 = 45 ነው፤ ነገር ግን 25·20 / 45 ≈ 11.1 ነው፤ 10 አይደለም።</li><li>C) 40 + 5 = 45 ነው፤ ነገር ግን 40·5 / 45 ≈ 4.4 ነው፤ 10 አይደለም።</li><li>D) 35 + 10 = 45 ነው፤ ነገር ግን 35·10 / 45 ≈ 7.8 ነው፤ 10 አይደለም።</li></ul>"
+  },
+  {
+   "id": 17,
+   "q": "When 200.0 J of heat is added to a thermodynamic system, its volume changes from 0.3 m³ to 0.8 m³ at a constant pressure of 1.0 kPa. What is the change in internal energy of the system?",
+   "o": [
+    "−300 J",
+    "700 J",
+    "300 J",
+    "−700 J",
+    "500 J"
+   ],
+   "options": [
+    "−300 J",
+    "700 J",
+    "300 J",
+    "−700 J",
+    "500 J"
+   ],
+   "a": 0,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Use the first law: ΔU = Q − W.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>At constant pressure, W = PΔV.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>W = 1.0 × 10³ × (0.8 − 0.3) = 500 J</li><li>ΔU = 200 − 500 = −300 J</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A) −300 J.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) 700 J: adds the work instead of subtracting.</li><li>C) 300 J: forgot the sign of the work.</li><li>D) −700 J: arithmetic error.</li><li>E) 500 J: this is the work, not the change in internal energy.</li></ul>",
+   "q_am": "ለቴርሞዳይናሚክ ስርዓት 200.0 J ሙቀት ሲጨመር፣ በቋሚ ግፊት 1.0 kPa መጠኑ ከ0.3 m³ ወደ 0.8 m³ ይለወጣል። የስርዓቱ ውስጣዊ ኃይል ለውጥ ስንት ነው?",
+   "options_am": [
+    "−300 J",
+    "700 J",
+    "300 J",
+    "−700 J",
+    "500 J"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የመጀመሪያውን ህግ ተጠቀም፦ ΔU = Q − W።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>በቋሚ ግፊት W = PΔV ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>W = 1.0 × 10³ × (0.8 − 0.3) = 500 J</li><li>ΔU = 200 − 500 = −300 J</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A) −300 J።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>B) 700 J፦ ሥራውን ከመቀነስ ፈንታ ጨመረ።</li><li>C) 300 J፦ የሥራውን ምልክት ረሳ።</li><li>D) −700 J፦ የስሌት ስህተት።</li><li>E) 500 J፦ ይህ ሥራው ነው፤ የውስጣዊ ኃይል ለውጡ አይደለም።</li></ul>"
+  },
+  {
+   "id": 18,
+   "q": "If J, σ, ρ and E denote current density, conductivity, resistivity and electric field respectively, which one of the following relations describes Ohm’s law?",
+   "o": [
+    "σ = E·J",
+    "E = J/ρ",
+    "E = σJ",
+    "J = σE"
+   ],
+   "options": [
+    "σ = E·J",
+    "E = J/ρ",
+    "E = σJ",
+    "J = σE"
+   ],
+   "a": 3,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Which relation is Ohm’s law in the current-density form?</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Ohm’s law: J = σE, equivalently E = ρJ with ρ = 1/σ.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Match J = σE to the given symbols.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>D) J = σE.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) σ = E·J is not a law of this form.</li><li>B) E = J/ρ is wrong: E = ρJ.</li><li>C) E = σJ is wrong: conductivity multiplies E, not J.</li></ul>",
+   "q_am": "J፣ σ፣ ρ እና E በቅደም ተከተል የአሁን ጥግግት፣ ኮንዳክቲቪቲ፣ ሬዚስቲቪቲ እና የኤሌክትሪክ መስክ ቢሆኑ፣ ከሚከተሉት የኦም ህግን የሚገልጸው የቱ ነው?",
+   "options_am": [
+    "σ = E·J",
+    "E = J/ρ",
+    "E = σJ",
+    "J = σE"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የኦም ህግ በአሁን ጥግግት መልክ የትኛው ነው?</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የኦም ህግ፦ J = σE፤ ወይም E = ρJ በρ = 1/σ።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>J = σE ከተሰጡት ምልክቶች ጋር አዛምድ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>D) J = σE።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) σ = E·J የዚህ አይነት ህግ አይደለም።</li><li>B) E = J/ρ ስህተት ነው፤ E = ρJ ነው።</li><li>C) E = σJ ስህተት ነው፤ ኮንዳክቲቪቲ በE ይባዛል።</li></ul>"
+  },
+  {
+   "id": 19,
+   "q": "Three point charges \\(4q\\), \\(Q\\) and \\(q\\) are placed in a straight line of length \\(L\\) at a distance of \\(0\\), \\(\\frac{L}{2}\\) and \\(L\\), respectively. The net force on charge \\(q\\) is zero. The value of \\(Q\\) is",
+   "o": [
+    "−q",
+    "−2q",
+    "−q/2",
+    "4q"
+   ],
+   "options": [
+    "−q",
+    "−2q",
+    "−q/2",
+    "4q"
+   ],
+   "a": 0,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the charge Q that makes the net force on q zero.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Each charge pushes or pulls q along the line with force kQ₁q/r². Like charges repel, unlike charges attract. The two forces must cancel.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Force from 4q (distance L): F₁ = k(4q)(q)/L² = 4kq²/L², pushing q towards +x.</li><li>Force from Q (distance L/2): F₂ = kQq/(L/2)² = 4kQq/L².</li><li>Net force = 0: 4kq²/L² + 4kQq/L² = 0 ⇒ 4kq(q + Q)/L² = 0 ⇒ Q = −q.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A) −q.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) −2q: net force = 4kq²/L² − 8kq²/L² ≠ 0, so it does not balance.</li><li>C) −q/2: net force = 4kq²/L² − 2kq²/L² ≠ 0.</li><li>D) 4q: both forces push the same way, so they cannot cancel.</li></ul>",
+   "q_am": "ርዝመቱ \\(L\\) በሆነ ቀጥተኛ መስመር ላይ በርቀቶች \\(0\\)፣ \\(\\frac{L}{2}\\) እና \\(L\\) በቅደም ተከተል ሦስት ነጥብ ቻርጆች \\(4q\\)፣ \\(Q\\) እና \\(q\\) ተቀምጠዋል። በቻርጅ \\(q\\) ላይ ያለው የተጣራ ኃይል ዜሮ ነው። የ\\(Q\\) ዋጋ ስንት ነው?",
+   "options_am": [
+    "−q",
+    "−2q",
+    "−q/2",
+    "4q"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የተጣራ ኃይሉ በቻርጅ q ላይ ዜሮ እንዲሆን የሚያደርገውን ቻርጅ Q ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>እያንዳንዱ ቻርጅ በመስመሩ ላይ ያለውን q በኃይል kQ₁q/r² ይገፋል ወይም ይስበዋል። እኩል ቻርጆች ይገፋፋሉ፤ ተቃራኒ ቻርጆች ይሳባሉ። ሁለቱ ኃይሎች መሰረዝ አለባቸው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ከ4q (ርቀት L) የሚመጣ ኃይል፦ F₁ = k(4q)(q)/L² = 4kq²/L²፤ q ን ወደ +x ይገፋል።</li><li>ከQ (ርቀት L/2) የሚመጣ ኃይል፦ F₂ = kQq/(L/2)² = 4kQq/L²።</li><li>የተጣራ ኃይል = 0፦ 4kq²/L² + 4kQq/L² = 0 ⇒ 4kq(q + Q)/L² = 0 ⇒ Q = −q።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A) −q።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>B) −2q፦ የተጣራ ኃይል = 4kq²/L² − 8kq²/L² ≠ 0፤ አይሰረዝም።</li><li>C) −q/2፦ የተጣራ ኃይል = 4kq²/L² − 2kq²/L² ≠ 0።</li><li>D) 4q፦ ሁለቱም ኃይሎች ወደ አንድ አቅጣጫ ይገፋሉ፤ ስለዚህ ሊሰረዙ አይችሉም።</li></ul>"
+  },
+  {
+   "id": 20,
+   "q": "How many resistors, each with 176 Ω and connected in parallel, are required to carry 10 A from a 220 V power source?",
+   "o": [
+    "8",
+    "4",
+    "7",
+    "6",
+    "10"
+   ],
+   "options": [
+    "8",
+    "4",
+    "7",
+    "6",
+    "10"
+   ],
+   "a": 0,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the number of identical 176 Ω resistors in parallel that draw 10 A from 220 V.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Ohm’s law gives the total resistance R = V / I. For n identical resistors in parallel, R_total = 176 / n.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>R_total = 220 V / 10 A = 22 Ω</li><li>n = 176 / 22 = 8</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>A) 8.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) 4: R_total = 176 / 4 = 44 Ω, not 22 Ω.</li><li>C) 7: R_total ≈ 25.1 Ω, not 22 Ω.</li><li>D) 6: R_total ≈ 29.3 Ω, not 22 Ω.</li><li>E) 10: R_total = 17.6 Ω, not 22 Ω.</li></ul>",
+   "q_am": "እያንዳንዳቸው 176 Ω የሆኑ ተቃዋሚዎች በትይዩ ተገናኝተው ከ220 V ምንጭ 10 A እንዲያልፍ ለማድረግ ስንት ተቃዋሚዎች ያስፈልጋሉ?",
+   "options_am": [
+    "8",
+    "4",
+    "7",
+    "6",
+    "10"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በትይዩ የተገናኙ እኩል 176 Ω ተቃዋሚዎች ከ220 V 10 A የሚስቡበትን ቁጥር ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የኦም ህግ ጠቅላላ ተቃውሞ R = V / I ይሰጣል። n እኩል ተቃዋሚዎች በትይዩ ከሆኑ R_ጠቅላላ = 176 / n ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>R_ጠቅላላ = 220 V / 10 A = 22 Ω</li><li>n = 176 / 22 = 8</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>A) 8።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>B) 4፦ R_ጠቅላላ = 176 / 4 = 44 Ω ነው፤ 22 Ω አይደለም።</li><li>C) 7፦ R_ጠቅላላ ≈ 25.1 Ω ነው፤ 22 Ω አይደለም።</li><li>D) 6፦ R_ጠቅላላ ≈ 29.3 Ω ነው፤ 22 Ω አይደለም።</li><li>E) 10፦ R_ጠቅላላ = 17.6 Ω ነው፤ 22 Ω አይደለም።</li></ul>"
+  },
+  {
+   "id": 21,
+   "q": "A gas expands from \\(1\\,m^3\\) to \\(4\\,m^3\\) against a constant pressure of \\(100\\,kPa\\). What is the work done on the gas?",
+   "o": [
+    "300 kJ",
+    "−300 kJ",
+    "−400 kJ",
+    "400 kJ",
+    "600 kJ"
+   ],
+   "options": [
+    "300 kJ",
+    "−300 kJ",
+    "−400 kJ",
+    "400 kJ",
+    "600 kJ"
+   ],
+   "a": 1,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the work done on the gas during a constant-pressure expansion.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>At constant pressure, the work done by the gas is P·ΔV. Work done on the gas is the negative of this.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>ΔV = 4 − 1 = 3 m³</li><li>Work by gas = P·ΔV = 100 × 10³ × 3 = 300 kJ</li><li>Work on gas = −300 kJ</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>B) −300 kJ.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 300 kJ: this is the work done by the gas; the sign is wrong.</li><li>C) −400 kJ: uses the final volume 4 m³ instead of ΔV.</li><li>D) 400 kJ: uses the final volume and the wrong sign.</li><li>E) 600 kJ: not P times any volume change in this problem.</li></ul>",
+   "q_am": "ጋዝ በቋሚ ግፊት \\(100\\,kPa\\) ላይ ከ\\(1\\,m^3\\) ወደ \\(4\\,m^3\\) ይስፋፋል። በጋዙ ላይ የተሰራው ሥራ ስንት ነው?",
+   "options_am": [
+    "300 kJ",
+    "−300 kJ",
+    "−400 kJ",
+    "400 kJ",
+    "600 kJ"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በቋሚ ግፊት መስፋፋት ጊዜ በጋዙ ላይ የተሰራውን ሥራ ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>በቋሚ ግፊት በጋዙ የተሰራው ሥራ P·ΔV ነው። በጋዙ ላይ የተሰራው ሥራ የዚህ አሉታዊ ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ΔV = 4 − 1 = 3 m³</li><li>በጋዙ የተሰራ ሥራ = P·ΔV = 100 × 10³ × 3 = 300 kJ</li><li>በጋዙ ላይ የተሰራ ሥራ = −300 kJ</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>B) −300 kJ።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 300 kJ፦ ይህ በጋዙ የተሰራ ሥራ ነው፤ ምልክቱ ተሳስቷል።</li><li>C) −400 kJ፦ ከΔV ፈንታ የመጨረሻውን መጠን 4 m³ ወስዷል።</li><li>D) 400 kJ፦ የመጨረሻውን መጠንና የተሳሳተ ምልክት ተጠቅሟል።</li><li>E) 600 kJ፦ በዚህ ጥያቄ ከማንኛውም የመጠን ለውጥ ጋር P ጊዜ አይደለም።</li></ul>"
+  },
+  {
+   "id": 22,
+   "q": "A coil of wire with 100 turns has an area of \\(0.01\\,m^2\\). The magnetic field passing through the coil is increasing at a rate of \\(0.5\\,T/s\\). What is the magnitude of the induced emf (\\(\\varepsilon\\))?",
+   "o": [
+    "0.25 V",
+    "2.5 V",
+    "0.5 V",
+    "5 V"
+   ],
+   "options": [
+    "0.25 V",
+    "2.5 V",
+    "0.5 V",
+    "5 V"
+   ],
+   "a": 2,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the induced emf from the rate of change of the magnetic field.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Faraday’s law: ε = N·A·(dB/dt) when the field is perpendicular to the coil.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>ε = 100 × 0.01 × 0.5</li><li>ε = 0.5 V</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>C) 0.5 V.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 0.25 V: halved the correct result.</li><li>B) 2.5 V: arithmetic error.</li><li>D) 5 V: ten times too large (arithmetic error).</li></ul>",
+   "q_am": "ብዛቱ 100 ተራዎች ያሉት ሽቦ ጥቅል ስፋቱ \\(0.01\\,m^2\\) ነው። በጥቅሉ ውስጥ የሚያልፈው መግነጢሳዊ መስክ በ\\(0.5\\,T/s\\) ፍጥነት እየጨመረ ነው። የተፈጠረው emf (\\(\\varepsilon\\)) መጠን ስንት ነው?",
+   "options_am": [
+    "0.25 V",
+    "2.5 V",
+    "0.5 V",
+    "5 V"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ከመግነጢሳዊ መስክ ለውጥ መጠን የተፈጠረውን emf ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የፋራዴይ ህግ፦ ε = N·A·(dB/dt) መስኩ ከጥቅሉ ጋር ቀጥ ብሎ ሲሆን።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ε = 100 × 0.01 × 0.5</li><li>ε = 0.5 V</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>C) 0.5 V።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 0.25 V፦ ትክክለኛውን ውጤት በግማሽ ቀነሰ።</li><li>B) 2.5 V፦ የስሌት ስህተት።</li><li>D) 5 V፦ ከትክክለኛው አሥር እጥፍ ይበልጣል (የስሌት ስህተት)።</li></ul>"
+  },
+  {
+   "id": 23,
+   "q": "A gas undergoes the cyclic process shown in the figure below. The work done on the gas per cycle is<svg viewBox=\"0 0 310 225\" width=\"100%\" role=\"img\" aria-label=\"P–V diagram of a cycle through points A (2, 30), B (8, 10) and C (2, 10)\"><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"><line x1=\"50\" y1=\"190\" x2=\"293\" y2=\"190\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"30\"/><polygon points=\"104,55 104,145 266,145\"/><polyline points=\"100.0,96.0 104.0,105.0 108.0,96.0\"/><polyline points=\"181.0,149.0 190.0,145.0 181.0,141.0\"/><polyline points=\"190.4,98.4 180.6,97.6 186.6,105.4\"/><polyline points=\"289.0,194.0 298.0,190.0 289.0,186.0\"/><polyline points=\"54.0,34.0 50.0,25.0 46.0,34.0\"/></g><g fill=\"currentColor\" font-size=\"11\"><text x=\"56\" y=\"22\">P (N/m²)</text><text x=\"262\" y=\"180\">V (m³)</text><text x=\"40\" y=\"149\" text-anchor=\"end\">10</text><text x=\"40\" y=\"104\" text-anchor=\"end\">20</text><text x=\"40\" y=\"59\" text-anchor=\"end\">30</text><text x=\"104\" y=\"206\" text-anchor=\"middle\">2</text><text x=\"158\" y=\"206\" text-anchor=\"middle\">4</text><text x=\"212\" y=\"206\" text-anchor=\"middle\">6</text><text x=\"266\" y=\"206\" text-anchor=\"middle\">8</text><text x=\"92\" y=\"50\">A</text><text x=\"92\" y=\"162\">C</text><text x=\"272\" y=\"140\">B</text><text x=\"40\" y=\"206\" text-anchor=\"end\">0</text></g></svg>",
+   "o": [
+    "480 J",
+    "160 J",
+    "240 J",
+    "120 J",
+    "60 J"
+   ],
+   "options": [
+    "480 J",
+    "160 J",
+    "240 J",
+    "120 J",
+    "60 J"
+   ],
+   "a": 4,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The work done on the gas in one full cycle equals minus the area enclosed by the loop on the P–V graph.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>For a P–V cycle, work done by the gas = area enclosed. Clockwise loops give positive work by the gas; counter-clockwise loops give negative work by the gas.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>A → C: V is constant (2 m³), so no work.</li><li>C → B: P is constant (10 N/m²), ΔV = +6 m³, so work by gas = 10 × 6 = +60 J.</li><li>B → A: straight line, average P = (30 + 10)/2 = 20 N/m², ΔV = −6 m³, so work by gas = 20 × (−6) = −120 J.</li><li>Net work by gas = 60 − 120 = −60 J, so work done on the gas = +60 J.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>E) 60 J.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 480 J: uses the wrong pressure values.</li><li>B) 160 J: arithmetic error.</li><li>C) 240 J: wrong area; the enclosed triangle is ½ × 6 × 20 = 60 J.</li><li>D) 120 J: forgot the ½ in the triangle area (6 × 20 = 120).</li></ul>",
+   "q_am": "ጋዝ ከታች በሥዕሉ የሚታየውን ሳይክላዊ ሂደት ያልፋል። በአንድ ሳይክል በጋዙ ላይ የተሰራው ሥራ ስንት ነው?<svg viewBox=\"0 0 310 225\" width=\"100%\" role=\"img\" aria-label=\"P–V diagram of a cycle through points A (2, 30), B (8, 10) and C (2, 10)\"><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.5\"><line x1=\"50\" y1=\"190\" x2=\"293\" y2=\"190\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"30\"/><polygon points=\"104,55 104,145 266,145\"/><polyline points=\"100.0,96.0 104.0,105.0 108.0,96.0\"/><polyline points=\"181.0,149.0 190.0,145.0 181.0,141.0\"/><polyline points=\"190.4,98.4 180.6,97.6 186.6,105.4\"/><polyline points=\"289.0,194.0 298.0,190.0 289.0,186.0\"/><polyline points=\"54.0,34.0 50.0,25.0 46.0,34.0\"/></g><g fill=\"currentColor\" font-size=\"11\"><text x=\"56\" y=\"22\">P (N/m²)</text><text x=\"262\" y=\"180\">V (m³)</text><text x=\"40\" y=\"149\" text-anchor=\"end\">10</text><text x=\"40\" y=\"104\" text-anchor=\"end\">20</text><text x=\"40\" y=\"59\" text-anchor=\"end\">30</text><text x=\"104\" y=\"206\" text-anchor=\"middle\">2</text><text x=\"158\" y=\"206\" text-anchor=\"middle\">4</text><text x=\"212\" y=\"206\" text-anchor=\"middle\">6</text><text x=\"266\" y=\"206\" text-anchor=\"middle\">8</text><text x=\"92\" y=\"50\">A</text><text x=\"92\" y=\"162\">C</text><text x=\"272\" y=\"140\">B</text><text x=\"40\" y=\"206\" text-anchor=\"end\">0</text></g></svg>",
+   "options_am": [
+    "480 J",
+    "160 J",
+    "240 J",
+    "120 J",
+    "60 J"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በአንድ ሙሉ ሳይክል በጋዙ ላይ የተሰራው ሥራ በP–V ግራፍ ላይ ካለው የሉፕ ስፋት ተቃራኒ ነው።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>በP–V ሳይክል በጋዙ የተሰራው ሥራ = የተዘጋው ስፋት ነው። ሉፑ በሰዓት አቅጣጫ ከሆነ ሥራው አዎንታዊ ነው፤ ተቃራኒ ከሆነ አሉታዊ ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>A → C፦ V ቋሚ (2 m³) ስለሆነ ሥራ የለም።</li><li>C → B፦ P ቋሚ (10 N/m²)፣ ΔV = +6 m³፤ በጋዙ የተሰራ ሥራ = 10 × 6 = +60 J።</li><li>B → A፦ ቀጥተኛ መስመር፤ አማካይ P = (30 + 10)/2 = 20 N/m²፣ ΔV = −6 m³፤ በጋዙ የተሰራ ሥራ = 20 × (−6) = −120 J።</li><li>ጠቅላላ በጋዙ የተሰራ ሥራ = 60 − 120 = −60 J፤ ስለዚህ በጋዙ ላይ የተሰራው ሥራ = +60 J።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>E) 60 J።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 480 J፦ የተሳሳተ የግፊት ዋጋ ተጠቀመ።</li><li>B) 160 J፦ የስሌት ስህተት።</li><li>C) 240 J፦ የተሳሳተ ስፋት፤ ትሪያንግሉ ½ × 6 × 20 = 60 J ነው።</li><li>D) 120 J፦ በትሪያንግሉ ስፋት ውስጥ ½ን ረሳ (6 × 20 = 120)።</li></ul>"
+  },
+  {
+   "id": 24,
+   "q": "Kirchhoff’s loop rule is a direct consequence of conservation of",
+   "o": [
+    "mass",
+    "energy",
+    "momentum",
+    "charge"
+   ],
+   "options": [
+    "mass",
+    "energy",
+    "momentum",
+    "charge"
+   ],
+   "a": 1,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Which conservation law gives the loop rule?</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Around any closed loop, the energy gained per charge from the sources equals the energy lost per charge in the resistors. So the potential changes around the loop sum to zero.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Σ emf = Σ IR around any closed loop.</li><li>Energy per charge returns to its starting value after one loop.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>B) Energy.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Mass: mass is not changed or moved in a circuit.</li><li>C) Momentum: not involved in the loop rule.</li><li>D) Charge: this is the junction rule (current law), not the loop rule.</li></ul>",
+   "q_am": "የኪርኮፍ የሉፕ ህግ የየትኛው ጥበቃ ቀጥተኛ ውጤት ነው?",
+   "options_am": [
+    "ብዛት (mass)",
+    "ኃይል (energy)",
+    "ሞመንተም (momentum)",
+    "ቻርጅ (charge)"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>የትኛው የጥበቃ ህግ የሉፕ ህግን ይሰጣል?</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>በማንኛውም የተዘጋ ሉፕ ከምንጮች ለእያንዳንዱ ቻርጅ የተገኘው ኃይል በተቃዋሚዎች ለእያንዳንዱ ቻርጅ ከጠፋው ኃይል ጋር እኩል ነው። ስለዚህ በሉፑ ዙሪያ ያሉ የፖተንሻል ለውጦች ድምር ዜሮ ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>በማንኛውም የተዘጋ ሉፕ Σ emf = Σ IR ነው።</li><li>ከአንድ ሉፕ በኋላ ለእያንዳንዱ ቻርጅ ኃይሉ ወደ መጀመሪያው ዋጋ ይመለሳል።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>B) ኃይል።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) ብዛት፦ በወረዳ ውስጥ ብዛት አይለወጥም ወይም አይንቀሳቀስም።</li><li>C) ሞመንተም፦ በሉፕ ህግ ውስጥ አይሳተፍም።</li><li>D) ቻርጅ፦ ይህ የመገናኛ ነጥብ ህግ (የአሁን ህግ) ነው፤ የሉፕ ህግ አይደለም።</li></ul>"
+  },
+  {
+   "id": 25,
+   "q": "If \\(P\\) is a pressure and \\(\\rho\\) is a density, then \\(\\frac{P}{\\rho}\\) has units of",
+   "o": [
+    "m²",
+    "N/m²",
+    "m²/s²",
+    "kg/m²",
+    "m³/kg"
+   ],
+   "options": [
+    "m²",
+    "N/m²",
+    "m²/s²",
+    "kg/m²",
+    "m³/kg"
+   ],
+   "a": 2,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the unit of P divided by ρ.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Pressure unit: N/m². Density unit: kg/m³. Divide them, and use N = kg·m/s².</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>P/ρ = (N/m²) ÷ (kg/m³) = N·m/kg</li><li>N·m/kg = (kg·m/s²)·m/kg = m²/s²</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>C) m²/s².</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) m²: missing the time unit (s).</li><li>B) N/m²: this is pressure itself, not P/ρ.</li><li>D) kg/m²: not the unit of P/ρ.</li><li>E) m³/kg: this is 1/ρ (specific volume), not P/ρ.</li></ul>",
+   "q_am": "\\(P\\) ግፊት እና \\(\\rho\\) ጥግግት ከሆኑ፣ \\(\\frac{P}{\\rho}\\) ምን አሃድ አለው?",
+   "options_am": [
+    "m²",
+    "N/m²",
+    "m²/s²",
+    "kg/m²",
+    "m³/kg"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>P በ ρ የተካፈለ አሃድ ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የግፊት አሃድ፦ N/m²። የጥግግት አሃድ፦ kg/m³። አንዱን በሌላው ክፈል፤ N = kg·m/s² ተጠቀም።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>P/ρ = (N/m²) ÷ (kg/m³) = N·m/kg</li><li>N·m/kg = (kg·m/s²)·m/kg = m²/s²</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>C) m²/s²።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) m²፦ የጊዜ አሃድ (s) ጎድሏል።</li><li>B) N/m²፦ ይህ ግፊቱ ራሱ ነው፤ P/ρ አይደለም።</li><li>D) kg/m²፦ የP/ρ አሃድ አይደለም።</li><li>E) m³/kg፦ ይህ 1/ρ (የተወሰነ መጠን) ነው፤ P/ρ አይደለም።</li></ul>"
+  },
+  {
+   "id": 26,
+   "q": "An electron is moving at \\(3\\times10^5\\,m/s\\) in the positive x-direction. A magnetic field of \\(0.8\\,T\\) is in the positive z-direction. The magnetic force on the electron is",
+   "o": [
+    "4×10⁻¹⁴ N in the positive z-direction",
+    "4×10⁻¹⁴ N in the negative z-direction",
+    "4×10⁻¹⁴ N in the negative y-direction",
+    "4×10⁻¹⁴ N in the positive y-direction"
+   ],
+   "options": [
+    "4×10⁻¹⁴ N in the positive z-direction",
+    "4×10⁻¹⁴ N in the negative z-direction",
+    "4×10⁻¹⁴ N in the negative y-direction",
+    "4×10⁻¹⁴ N in the positive y-direction"
+   ],
+   "a": 3,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Find the direction and size of the magnetic force on the electron.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>F = q(v × B). The electron charge is negative, so the force points opposite to v × B. Magnitude: F = |q| v B.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>|F| = 1.6×10⁻¹⁹ × 3×10⁵ × 0.8 ≈ 4×10⁻¹⁴ N</li><li>v × B: x̂ × ẑ = −ŷ</li><li>Because q is negative, F points along −(−ŷ) = +ŷ.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>D) 4×10⁻¹⁴ N in the positive y-direction.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Positive z: the force is perpendicular to B, so it cannot be along B.</li><li>B) Negative z: again along B, which is impossible for a magnetic force.</li><li>C) Negative y: the right magnitude, but the wrong sign, since the electron charge is negative.</li></ul>",
+   "q_am": "ኤሌክትሮን በ\\(3\\times10^5\\,m/s\\) ፍጥነት በአዎንታዊ x-አቅጣጫ እየተንቀሳቀሰ ነው። መግነጢሳዊ መስክ \\(0.8\\,T\\) ሲሆን በአዎንታዊ z-አቅጣጫ ነው። በኤሌክትሮኑ ላይ ያለው መግነጢሳዊ ኃይል፦",
+   "options_am": [
+    "4×10⁻¹⁴ N በአዎንታዊ z-አቅጣጫ",
+    "4×10⁻¹⁴ N በአሉታዊ z-አቅጣጫ",
+    "4×10⁻¹⁴ N በአሉታዊ y-አቅጣጫ",
+    "4×10⁻¹⁴ N በአዎንታዊ y-አቅጣጫ"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>በኤሌክትሮኑ ላይ ያለውን መግነጢሳዊ ኃይል አቅጣጫና መጠን ማግኘት።</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>F = q(v × B)። የኤሌክትሮን ቻርጅ አሉታዊ ነው፤ ስለዚህ ኃይሉ ከv × B ተቃራኒ ነው። መጠን፦ F = |q| v B።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>|F| = 1.6×10⁻¹⁹ × 3×10⁵ × 0.8 ≈ 4×10⁻¹⁴ N</li><li>v × B፦ x̂ × ẑ = −ŷ</li><li>q አሉታዊ ስለሆነ F = −(−ŷ) = +ŷ ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>D) 4×10⁻¹⁴ N በአዎንታዊ y-አቅጣጫ።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) አዎንታዊ z፦ ኃይሉ ከB ቀጥ ያለ ነው፤ ስለዚህ ከB ጋር ሊሆን አይችልም።</li><li>B) አሉታዊ z፦ ኃይሉ በB አቅጣጫ ነው፤ ይህ ለመግነጢሳዊ ኃይል የማይቻል ነው።</li><li>C) አሉታዊ y፦ መጠኑ ትክክል ነው፤ ነገር ግን ኤሌክትሮኑ አሉታዊ ስለሆነ ምልክቱ ተሳስቷል።</li></ul>"
+  },
+  {
+   "id": 27,
+   "q": "Which of the following is the basis of temperature measurement?",
+   "o": [
+    "1st law of Thermodynamics",
+    "0th law of Thermodynamics",
+    "Conservation of Mass",
+    "Conservation of Mechanical Energy"
+   ],
+   "options": [
+    "1st law of Thermodynamics",
+    "0th law of Thermodynamics",
+    "Conservation of Mass",
+    "Conservation of Mechanical Energy"
+   ],
+   "a": 1,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Which law justifies using a thermometer?</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Zeroth law: if A is in thermal equilibrium with C, and B is also in equilibrium with C, then A and B are in equilibrium with each other. This lets a thermometer serve as a common reference for temperature.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Two bodies at the same temperature as a third body are at the same temperature.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>B) 0th law of Thermodynamics.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) 1st law: energy conservation, not the definition of temperature.</li><li>C) Conservation of mass: unrelated to temperature.</li><li>D) Conservation of mechanical energy: unrelated to temperature.</li></ul>",
+   "q_am": "ከሚከተሉት የቱ ነው የሙቀት መለኪያ መሠረት?",
+   "options_am": [
+    "የ1ኛው የቴርሞዳይናሚክስ ህግ",
+    "የ0ኛው የቴርሞዳይናሚክስ ህግ",
+    "የብዛት ጥበቃ",
+    "የሜካኒካል ኃይል ጥበቃ"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ቴርሞሜትር ለመጠቀም የሚያስችለው የትኛው ህግ ነው?</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>የ0ኛው ህግ፦ A ከC ጋር የሙቀት ሚዛን ላይ ከሆነ፣ እና B ደግሞ ከC ጋር ሚዛን ላይ ከሆነ፣ A እና B እርስ በርሳቸው ሚዛን ላይ ናቸው። ይህ ቴርሞሜትር የሙቀት የጋራ መለኪያ እንዲሆን ያስችላል።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ከሦስተኛ አካል ጋር በተመሳሳይ ሙቀት ያሉ ሁለት አካላት በሙቀት እኩል ናቸው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>B) የ0ኛው የቴርሞዳይናሚክስ ህግ።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) 1ኛው ህግ፦ የኃይል ጥበቃ ነው፤ የሙቀት ትርጉም አይደለም።</li><li>C) የብዛት ጥበቃ፦ ከሙቀት ጋር አይገናኝም።</li><li>D) የሜካኒካል ኃይል ጥበቃ፦ ከሙቀት ጋር አይገናኝም።</li></ul>"
+  },
+  {
+   "id": 28,
+   "q": "Which of the following is correct about magnetic flux?",
+   "o": [
+    "Magnetic flux is independent of the area through which the field lines pass.",
+    "The SI unit of magnetic flux is Tm².",
+    "The unit of magnetic flux is Tesla (T).",
+    "The SI unit of magnetic flux is T/m²."
+   ],
+   "options": [
+    "Magnetic flux is independent of the area through which the field lines pass.",
+    "The SI unit of magnetic flux is Tm².",
+    "The unit of magnetic flux is Tesla (T).",
+    "The SI unit of magnetic flux is T/m²."
+   ],
+   "a": 1,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Which statement about magnetic flux is correct?</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Magnetic flux Φ = B·A (for a perpendicular field). Its SI unit is the weber, Wb = T·m².</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Units: B in T, A in m², so Φ in T·m².</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>B) The SI unit of magnetic flux is Tm².</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Wrong: flux depends on the area, Φ = BA.</li><li>C) Wrong: Tesla is the unit of the magnetic field B, not of flux.</li><li>D) Wrong: T/m² is not a unit of flux.</li></ul>",
+   "q_am": "ከሚከተሉት ስለ መግነጢሳዊ ፍሉክስ ትክክለኛው የቱ ነው?",
+   "options_am": [
+    "መግነጢሳዊ ፍሉክስ መስኩ የሚያልፍበት ስፋት ላይ የማይመረኮዝ ነው።",
+    "የመግነጢሳዊ ፍሉክስ SI አሃድ Tm² ነው።",
+    "የመግነጢሳዊ ፍሉክስ አሃድ ቴስላ (T) ነው።",
+    "የመግነጢሳዊ ፍሉክስ SI አሃድ T/m² ነው።"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ስለ መግነጢሳዊ ፍሉክስ ትክክለኛው መግለጫ የቱ ነው?</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>መግነጢሳዊ ፍሉክስ Φ = B·A ነው (መስኩ ቀጥ ሲሆን)። የ SI አሃዱ ዌበር ነው፤ Wb = T·m²።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>አሃዶች፦ B በ T፣ A በ m² ስለሆነ Φ በ T·m² ነው።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>B) የመግነጢሳዊ ፍሉክስ SI አሃድ Tm² ነው።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) ስህተት፦ ፍሉክስ በስፋቱ ይመረኮዛል፤ Φ = BA ነው።</li><li>C) ስህተት፦ ቴስላ የመግነጢሳዊ መስክ B አሃድ ነው፤ የፍሉክስ አይደለም።</li><li>D) ስህተት፦ T/m² የፍሉክስ አሃድ አይደለም።</li></ul>"
+  },
+  {
+   "id": 29,
+   "q": "In the ________ process, no work is done by or on the system, and any heat added changes the internal energy.",
+   "o": [
+    "Isobaric",
+    "Isothermal",
+    "Isochoric",
+    "Adiabatic"
+   ],
+   "options": [
+    "Isobaric",
+    "Isothermal",
+    "Isochoric",
+    "Adiabatic"
+   ],
+   "a": 2,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Which process has no work done, so heat goes entirely into internal energy?</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Work W = P·ΔV. If volume does not change, no work is done, so ΔU = Q.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Constant volume: ΔV = 0, so W = 0.</li><li>Then ΔU = Q − W = Q, so any heat added changes the internal energy.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>C) Isochoric (constant volume).</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Isobaric: constant pressure, but volume changes, so work is done.</li><li>B) Isothermal: constant temperature, but volume changes, so work is done.</li><li>D) Adiabatic: no heat is exchanged, so the statement about adding heat does not apply.</li></ul>",
+   "q_am": "በ________ ሂደት ስርዓቱ ላይ ወይም በስርዓቱ የሚሰራ ሥራ የለም፤ የተጨመረ ማንኛውም ሙቀት ውስጣዊ ኃይሉን ይለውጣል።",
+   "options_am": [
+    "ኢሶባሪክ (ቋሚ ግፊት)",
+    "ኢሶተርማል (ቋሚ ሙቀት)",
+    "ኢሾኮሪክ (ቋሚ መጠን)",
+    "አዲያባቲክ"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>ምንም ሥራ የማይሰራበት፣ ሙቀቱ ሙሉ በሙሉ ወደ ውስጣዊ ኃይል የሚሄድበት ሂደት የቱ ነው?</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>ሥራ W = P·ΔV ነው። መጠኑ ካልተለወጠ ሥራ የለም፤ ስለዚህ ΔU = Q ነው።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ቋሚ መጠን፦ ΔV = 0 ስለዚህ W = 0 ነው።</li><li>ከዚያ ΔU = Q − W = Q ነው፤ ስለዚህ የተጨመረ ማንኛውም ሙቀት ውስጣዊ ኃይሉን ይለውጣል።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>C) ኢሾኮሪክ (ቋሚ መጠን)።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) ኢሶባሪክ፦ ቋሚ ግፊት ነው፤ ነገር ግን መጠኑ ይለወጣል፤ ስለዚህ ሥራ ይሰራል።</li><li>B) ኢሶተርማል፦ ቋሚ ሙቀት ነው፤ ነገር ግን መጠኑ ይለወጣል፤ ስለዚህ ሥራ ይሰራል።</li><li>D) አዲያባቲክ፦ ሙቀት አይለዋወጥም፤ ስለዚህ ስለ ሙቀት መጨመር ያለው መግለጫ አይመለከተውም።</li></ul>"
+  },
+  {
+   "id": 30,
+   "q": "An object with a density lower than the fluid it is placed in will float due to ________ principle.",
+   "o": [
+    "Pascal’s",
+    "Archimedes’",
+    "Bernoulli’s",
+    "Boyle’s"
+   ],
+   "options": [
+    "Pascal’s",
+    "Archimedes’",
+    "Bernoulli’s",
+    "Boyle’s"
+   ],
+   "a": 1,
+   "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>Which principle explains floating?</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>A body in a fluid feels an upward buoyant force equal to the weight of fluid it displaces.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>If the object is less dense than the fluid, the buoyant force is greater than its weight, so it rises and floats.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>B) Archimedes’ principle.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Pascal’s principle: pressure spreads through a fluid; it does not explain floating.</li><li>C) Bernoulli’s principle: relates pressure and speed in flowing fluids.</li><li>D) Boyle’s law: relates pressure and volume of a gas at constant temperature.</li></ul>",
+   "q_am": "ጥግግቱ ከተቀመጠበት ፈሳሽ ያነሰ ነገር በ________ መርህ ምክንያት ይንሳፈፋል።",
+   "options_am": [
+    "የፓስካል",
+    "የአርኪሜደስ",
+    "የበርኑሊ",
+    "የቦይል"
+   ],
+   "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን ይጠይቃል?</strong></p><p>መንሳፈፍን የሚያብራራ የትኛው መርህ ነው?</p><p><strong>🧠 ደረጃ 2 – የሚያስፈልግ ሃሳብ (ከመሠረቱ)</strong></p><p>በፈሳሽ ውስጥ ያለ አካል ካፈናቀለው ፈሳሽ ክብደት ጋር እኩል የሆነ ወደ ላይ የሚገፋ ተንሳፋፊ ኃይል ይሰማዋል።</p><p><strong>🔢 ደረጃ 3 – ስሌት ደረጃ በደረጃ</strong></p><ol><li>ነገሩ ከፈሳሹ ጥግግት ያነሰ ከሆነ ተንሳፋፊ ኃይሉ ከክብደቱ ይበልጣል፤ ስለዚህ ወደ ላይ ይወጣል እና ይንሳፈፋል።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>B) የአርኪሜደስ መርህ።</p><p><strong>❌ ደረጃ 5 – ለእያንዳንዱ የተሳሳተ አማራጭ ለምን ተሳሳተ</strong></p><ul><li>A) የፓስካል መርህ፦ ግፊት በፈሳሽ ውስጥ ይዛመታል፤ መንሳፈፍን አያብራራም።</li><li>C) የበርኑሊ መርህ፦ በሚፈሱ ፈሳሾች ግፊትንና ፍጥነትን ያዛምዳል።</li><li>D) የቦይል ህግ፦ በቋሚ ሙቀት የጋዝ ግፊትና መጠንን ያዛምዳል።</li></ul>"
+  }
+ ]
+}
