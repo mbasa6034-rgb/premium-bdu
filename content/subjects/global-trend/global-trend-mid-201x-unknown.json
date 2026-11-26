@@ -1,0 +1,273 @@
+{
+  "exam": "mid",
+  "course": "Global Trend",
+  "year": 0,
+  "title": "Mid Exam 201- E.C. – Global Trend (Bahir Dar University)",
+  "title_am": "የመካከለኛ ፈተና 201- ዓ.ም - ዓለም አቀፍ አዝማሚያዎች (ባህር ዳር ዩኒቨርሲቲ)",
+  "items": [
+    {
+      "id": 1,
+      "q": "Domestic political events can influence the relationship between states.",
+      "o": ["True", "False"],
+      "options": ["True", "False"],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Determine if domestic political events within a country affect its international relations.</p><p>🇪🇹 በአንድ ሀገር ውስጥ የሚከሰቱ የፖለቲካ ክስተቶች የውጭ ግንኙነቷን እንደሚነኩ ይወስኑ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: In international relations, the 'level of analysis' problem highlights how events inside a state (like elections, policy changes) can spill over into foreign policy.</p><p>🇪🇹 በዓለም አቀፍ ግንኙነት ውስጥ 'የመተንተን ደረጃ' ችግር በአንድ መንግስት ውስጥ ያሉ ክስተቶች (እንደ ምርጫዎች፣ የፖሊሲ ለውጦች) እንዴት ወደ የውጭ ፖሊሲ ሊዘርጉ እንደሚችሉ ያሳያል።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: Domestic politics shape a state's foreign policy.<br>🇪🇹 የአገር ውስጥ ፖለቲካ የሀገሪቱን የውጭ ፖሊሲ ይቀርፃል።</li><li>EN: Foreign policy determines how a state interacts with others.<br>🇪🇹 የውጭ ፖሊሲ አንድ መንግስት ከሌሎች ጋር የሚኖረውን ግንኙነት ይወስናል።</li><li>EN: Therefore, domestic events influence inter-state relationships.<br>🇪🇹 ስለዚህ የአገር ውስጥ ክስተቶች በመንግስታት መካከል ያለውን ግንኙነት ይነካሉ።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: True.</p><p>🇪🇹 እውነት።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) EN: Incorrect, as domestic and international politics are linked. 🇪🇹 የአገር ውስጥ እና ዓለም አቀፍ ፖለቲካ ስለሚገናኙ ስህተት ነው።</li></ul>"
+    },
+    {
+      "id": 2,
+      "q": "Realists focus on the power of ideas, culture, and language.",
+      "o": ["True", "False"],
+      "options": ["True", "False"],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the core focus of Realism in international relations.</p><p>🇪🇹 በዓለም አቀፍ ግንኙነት ውስጥ የሪያሊዝምን ዋና ትኩረት ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: Realism is a major theory in IR that emphasizes state survival, power, and self-interest in an anarchic system. Ideas, culture, and language are central to Constructivism, not Realism.</p><p>🇪🇹 ሪያሊዝም በ IR ውስጥ ዋና ንድፈ ሃሳብ ሲሆን በስቴት ህልውና፣ በኃይል እና በራስ ወዳድነት ላይ ያተኩራል። ሃሳቦች፣ ባህል እና ቋንቋ ለኮንስትራክቲቪዝም ማዕከላዊ ናቸው፣ ለሪያሊዝም አይደለም።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: Recall Realism's core concepts: power, security, and national interest.<br>🇪🇹 የሪያሊዝምን ዋና ፅንሰ-ሀሳቦች ያስታውሱ፡ ኃይል፣ ደህንነት እና ብሔራዊ ጥቅም።</li><li>EN: Recall Constructivism's core concepts: ideas, norms, and identity.<br>🇪🇹 የኮንስትራክቲቪዝምን ዋና ፅንሰ-ሀሳቦች ያስታውሱ፡ ሃሳቦች፣ መደበኛ ደንቦች እና ማንነት።</li><li>EN: The statement incorrectly attributes Constructivist focus to Realists.<br>🇪🇹 መግለጫው የኮንስትራክቲቪስት ትኩረትን ለሪያሊስቶች በስህተት ይገልጻል።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: False.</p><p>🇪🇹 ሐሰት።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: Incorrect, as this describes Constructivism or Liberalism, not Realism. 🇪🇹 ይህ ኮንስትራክቲቪዝም ወይም ሊበራሊዝምን ስለሚገልጽ እንጂ ሪያሊዝምን አይደለም።</li></ul>"
+    },
+    {
+      "id": 3,
+      "q": "Multi-polarity in international system expresses the existence of two major powers",
+      "o": ["True", "False"],
+      "options": ["True", "False"],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Define multi-polarity and check if it matches the statement.</p><p>🇪🇹 ብዝሃ-ዋልታን (multi-polarity) ይግለጹ እና ከመግለጫው ጋር እንደሚመሳሰል ያረጋግጡ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: Polarity refers to the distribution of power in the international system. Unipolarity = one power, Bipolarity = two powers, Multipolarity = three or more powers.</p><p>🇪🇹 ዋልታ (Polarity) በዓለም አቀፍ ስርዓት ውስጥ የኃይል ስርጭትን ያመለክታል። አንድ-ዋልታ = አንድ ኃያል፣ ሁለት-ዋልታ = ሁለት ኃያላን፣ ብዝሃ-ዋልታ = ሶስት ወይም ከዚያ በላይ ኃያላን።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: The statement defines 'multi-polarity' as having 'two major powers'.<br>🇪🇹 መግለጫው 'ብዝሃ-ዋልታ' ሁለት ዋና ኃያላን እንዳሉት ይገልጻል።</li><li>EN: The correct definition of two major powers is 'bipolarity'.<br>🇪🇹 ሁለት ዋና ኃያላን መኖር ትክክለኛው ትርጓሜ 'ሁለት-ዋልታ' (bipolarity) ነው።</li><li>EN: Multi-polarity means multiple (more than two) powers exist.<br>🇪🇹 ብዝሃ-ዋልታ ማለት ብዙ (ከሁለት በላይ) ኃያላን መኖርን ያመለክታል።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: False.</p><p>🇪🇹 ሐሰት።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: Incorrect, as the statement describes bipolarity. 🇪🇹 መግለጫው ሁለት-ዋልታን ስለሚገልጽ ስህተት ነው።</li></ul>"
+    },
+    {
+      "id": 4,
+      "q": "In system level analysis, the anarchic international system determines state behavior.",
+      "o": ["True", "False"],
+      "options": ["True", "False"],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Evaluate the role of system-level analysis in IR regarding state behavior.</p><p>🇪🇹 በ IR ውስጥ የስርዓት ደረጃ ትንተና ሚናን በተመለከተ የመንግስትን ባህሪ ይገምግሙ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: System-level analysis (or structural level) focuses on the international system as a whole. A key feature is anarchy (absence of a central world government), which forces states to prioritize survival and act in certain ways.</p><p>🇪🇹 የስርዓት ደረጃ ትንተና በአጠቃላይ ዓለም አቀፍ ስርዓቱ ላይ ያተኩራል። ቁልፍ ገጽታ ሰላም-አልባነት (የዓለም ማዕከላዊ መንግስት አለመኖር) ነው፣ ይህም መንግስታት ለህልውና ቅድሚያ እንዲሰጡ እና በተወሰነ መንገድ እንዲሰሩ ያስገድዳል።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: Identify the level of analysis: System level.<br>🇪🇹 የትንተናውን ደረጃ ይለዩ፡ የስርዓት ደረጃ።</li><li>EN: Identify the key characteristic: Anarchy.<br>🇪🇹 ቁልፍ ባህሪውን ይለዩ፡ ሰላም-አልባነት (Anarchy)።</li><li>EN: Recall the effect: Anarchy conditions state behavior, making them self-interested.<br>🇪🇹 ውጤቱን ያስታውሱ፡ ሰላም-አልባነት የመንግስትን ባህሪ ያስተካክላል፣ ራስን ወዳድ ያደርጋል።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: True.</p><p>🇪🇹 እውነት።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) EN: Incorrect, as this is a core tenet of structural realism/system-level analysis. 🇪🇹 ይህ የመዋቅራዊ ሪያሊዝም/የስርዓት ደረጃ ትንተና ዋና መርህ ስለሆነ ስህተት ነው።</li></ul>"
+    },
+    {
+      "id": 5,
+      "q": "Marxism as a theory of IR explains the unequal relations between core states and peripheries.",
+      "o": ["True", "False"],
+      "options": ["True", "False"],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Determine if Marxism in IR explains core-periphery inequality.</p><p>🇪🇹 በ IR ውስጥ ማርክሲዝም የዋና እና የጠርዝ አለመመጣጠንን እንደሚያብራራ ይወስኑ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: Marxism in IR focuses on class struggle and economic exploitation. It highlights how capitalist core states exploit peripheral states, creating and maintaining inequality.</p><p>🇪🇹 በ IR ውስጥ ማርክሲዝም በመደብ ትግል እና በኢኮኖሚያዊ ብዝበዛ ላይ ያተኩራል። የካፒታሊስት ዋና መንግስታት የጠርዝ መንግስታትን እንዴት እንደሚበዘብዙ እና አለመመጣጠንን እንደሚፈጥሩ ያሳያል።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: Recall the core of Marxist IR theory: economic determinism and exploitation.<br>🇪🇹 የማርክሲስት IR ንድፈ ሃሳብ ዋና ነገር ያስታውሱ፡ ኢኮኖሚያዊ ውሳኔ እና ብዝበዛ።</li><li>EN: Connect this to global structures: core (capitalist) vs. periphery (exploited).<br>🇪🇹 ይህንን ከዓለም አቀፍ መዋቅሮች ጋር ያገናኙ፡ ዋና (ካፒታሊስት) vs. ጠርዝ (የተበዘበዘ)።</li><li>EN: The statement accurately reflects this core-periphery dynamic.<br>🇪🇹 መግለጫው ይህንን የዋና-ጠርዝ ተለዋዋጭ በትክክል ያንፀባርቃል።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: True.</p><p>🇪🇹 እውነት።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) EN: Incorrect, as this is a fundamental concept in Marxist IR theory. 🇪🇹 ይህ በማርክሲስት IR ንድፈ ሃሳብ ውስጥ መሰረታዊ ፅንሰ-ሀሳብ ስለሆነ ስህተት ነው።</li></ul>"
+    },
+    {
+      "id": 6,
+      "q": "All of the following are true about Liberalism theory of international relation, except?",
+      "o": [
+        "International liberalization",
+        "Morality determine interests",
+        "International organization and international law effectively govern international relations",
+        "Liberalists are pessimist regarding the nature of international relation"
+      ],
+      "options": [
+        "International liberalization",
+        "Morality determine interests",
+        "International organization and international law effectively govern international relations",
+        "Liberalists are pessimist regarding the nature of international relation"
+      ],
+      "a": 3,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the statement that is NOT true about Liberalism.</p><p>🇪🇹 ስለ ሊበራሊዝም እውነት ያልሆነውን መግለጫ ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: Liberalism is an optimistic theory. It believes in progress, cooperation, international law, and organizations. Realism is typically the pessimistic theory.</p><p>🇪🇹 ሊበራሊዝም ብሩህ ተስፋ ያለው ንድፈ ሃሳብ ነው። በእድገት፣ በትብብር፣ በዓለም አቀፍ ህግ እና በድርጅቶች ያምናል። ሪያሊዝም በተለምዶ ተስፋ አስቆራጭ ንድፈ ሃሳብ ነው።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: Analyze option A: Liberalism promotes international liberalization (free trade, etc.) - True.<br>🇪🇹 አማራጭ ሀን ይተንትኑ፡ ሊበራሊዝም ዓለም አቀፍ ሊበራላይዜሽንን ያበረታታል (ነፃ ንግድ, ወዘተ) - እውነት።</li><li>EN: Analyze option B: Liberalism incorporates morality into state interests - True.<br>🇪🇹 አማራጭ ለን ይተንትኑ፡ ሊበራሊዝም ሞራልን በመንግስት ፍላጎቶች ውስጥ ያካትታል - እውነት።</li><li>EN: Analyze option C: Liberalism emphasizes international organizations and law - True.<br>🇪🇹 አማራጭ ሐን ይተንትኑ፡ ሊበራሊዝም ዓለም አቀፍ ድርጅቶችን እና ህግን ያጎላል - እውነት።</li><li>EN: Analyze option D: Liberalism is pessimistic - False. It is optimistic.<br>🇪🇹 አማራጭ መን ይተንትኑ፡ ሊበራሊዝም ተስፋ አስቆራጭ ነው - ሐሰት። ብሩህ ተስፋ ነው።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: Liberalists are pessimist regarding the nature of international relation.</p><p>🇪🇹 ሊበራሊስቶች ስለ ዓለም አቀፍ ግንኙነት ተፈጥሮ ተስፋ አስቆራጭ ናቸው።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: True about Liberalism. 🇪🇹 ስለ ሊበራሊዝም እውነት።</li><li>B) EN: True about Liberalism. 🇪🇹 ስለ ሊበራሊዝም እውነት።</li><li>C) EN: True about Liberalism. 🇪🇹 ስለ ሊበራሊዝም እውነት።</li></ul>"
+    },
+    {
+      "id": 7,
+      "q": "Which statement is correct about Marxism/ structuralism theory of international relation?",
+      "o": [
+        "Capitalism is the cause for international conflict",
+        "International relations is the mechanisms of the dominant to exploit the poor",
+        "State for Marxism is the agent of the bourgeois class",
+        "All"
+      ],
+      "options": [
+        "Capitalism is the cause for international conflict",
+        "International relations is the mechanisms of the dominant to exploit the poor",
+        "State for Marxism is the agent of the bourgeois class",
+        "All"
+      ],
+      "a": 3,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the correct statement(s) about Marxism in IR.</p><p>🇪🇹 በ IR ውስጥ ስለ ማርክሲዝም ትክክለኛውን መግለጫ(ዎች) ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: Marxist IR theory is critical of capitalism. It sees states as tools of the ruling class (bourgeoisie), international relations as a system of exploitation, and capitalism as a driver of conflict.</p><p>🇪🇹 የማርክሲስት IR ንድፈ ሃሳብ ካፒታሊዝምን ይተቻል። መንግስታትን የገዥው መደብ (ቡርዥዋ) መሳሪያዎች፣ ዓለም አቀፍ ግንኙነቶችን የብዝበዛ ስርዓት፣ እና ካፒታሊዝምን የግጭት አሽከርካሪ አድርጎ ይመለከታል።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: Check A: Capitalism causes conflict due to imperialist expansion - True.<br>🇪🇹 ሀን ያረጋግጡ፡ ካፒታሊዝም በኢምፔሪያሊስት መስፋፋት ምክንያት ግጭትን ያመጣል - እውነት።</li><li>EN: Check B: IR mechanisms serve the dominant class - True.<br>🇪🇹 ለን ያረጋግጡ፡ የ IR ዘዴዎች ለገዥው መደብ ያገለግላሉ - እውነት።</li><li>EN: Check C: State is an agent of the bourgeoisie - True.<br>🇪🇹 ሐን ያረጋግጡ፡ መንግስት የቡርዥዋ ወኪል ነው - እውነት።</li><li>EN: Since A, B, and C are true, D is the correct choice.<br>🇪🇹 ሀ, ለ እና ሐ እውነት ስለሆኑ, መ ትክክለኛው ምርጫ ነው።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: All.</p><p>🇪🇹 ሁሉም።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: True, but not the only correct one. 🇪🇹 እውነት ነው, ግን ብቸኛው ትክክለኛው አይደለም።</li><li>B) EN: True, but not the only correct one. 🇪🇹 እውነት ነው, ግን ብቸኛው ትክክለኛው አይደለም።</li><li>C) EN: True, but not the only correct one. 🇪🇹 እውነት ነው, ግን ብቸኛው ትክክለኛው አይደለም።</li></ul>"
+    },
+    {
+      "id": 8,
+      "q": "When one single state acts as a police agent in world politics, the system is___",
+      "o": ["Bi-polar", "Unipolar", "Multi-polar", "All"],
+      "options": ["Bi-polar", "Unipolar", "Multi-polar", "All"],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the term for a system where one state is dominant.</p><p>🇪🇹 አንድ መንግስት ገዥ የሆነበትን ስርዓት የሚገልጸውን ቃል ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: Polarity types: Bi-polar has two dominant states; Multi-polar has several; Unipolar has exactly one dominant superpower acting as a global police.</p><p>🇪🇹 የዋልታ ዓይነቶች፡ ሁለት-ዋልታ ሁለት ገዥ መንግስታት አሉት፤ ብዝሃ-ዋልታ በርካታ አሉት፤ አንድ-ዋልታ አንድ ገዥ ልዕለ ኃያል እንደ ዓለም አቀፍ ፖሊስ ሆኖ ይሰራል።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: The question describes a situation with 'one single state' acting as a 'police agent'.<br>🇪🇹 ጥያቄው 'አንድ ነጠላ መንግስት' እንደ 'ፖሊስ ወኪል' ሆኖ የሚሰራበትን ሁኔታ ይገልጻል።</li><li>EN: This implies one dominant power.<br>🇪🇹 ይህ አንድ ገዥ ኃይል መኖሩን ያሳያል።</li><li>EN: One dominant power defines a unipolar system.<br>🇪🇹 አንድ ገዥ ኃይል አንድ-ዋልታ (unipolar) ስርዓትን ይገልጻል።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: Unipolar.</p><p>🇪🇹 አንድ-ዋልታ።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: Bi-polar implies two powers. 🇪🇹 ሁለት-ዋልታ ማለት ሁለት ኃያላን ማለት ነው።</li><li>C) EN: Multi-polar implies several powers. 🇪🇹 ብዝሃ-ዋልታ ማለት ብዙ ኃያላን ማለት ነው።</li><li>D) EN: All is incorrect. 🇪🇹 ሁሉም ስህተት ነው።</li></ul>"
+    },
+    {
+      "id": 9,
+      "q": "Which one of the following is a state actor in international relation?",
+      "o": ["a president on power", "MNCs", "UN", "human right groups"],
+      "options": ["a president on power", "MNCs", "UN", "human right groups"],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the state actor among the options.</p><p>🇪🇹 ከአማራጮቹ መካከል የመንግስት ተዋናይን ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: State actors represent a sovereign government. Non-state actors include international organizations (like UN), multinational corporations (MNCs), and NGOs (human rights groups).</p><p>🇪🇹 የመንግስት ተዋናዮች ሉዓላዊ መንግስትን ይወክላሉ። መንግስታዊ ያልሆኑ ተዋናዮች ዓለም አቀፍ ድርጅቶችን (እንደ ተባበሩት መንግስታት)፣ ሁለገብ ኮርፖሬሽኖችን (MNCs) እና መንግስታዊ ያልሆኑ ድርጅቶችን (የሰብዓዊ መብት ቡድኖች) ያካትታሉ።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: Analyze A: A president in power represents a state's government - State actor.<br>🇪🇹 ሀን ይተንትኑ፡ በስልጣን ላይ ያለ ፕሬዚዳንት የመንግስትን መንግስት ይወክላል - የመንግስት ተዋናይ።</li><li>EN: Analyze B: MNCs are businesses - Non-state actor.<br>🇪🇹 ለን ይተንትኑ፡ MNCs ንግዶች ናቸው - መንግስታዊ ያልሆኑ ተዋናዮች።</li><li>EN: Analyze C: UN is an intergovernmental organization - Non-state actor.<br>🇪🇹 ሐን ይተንትኑ፡ ተባበሩት መንግስታት የመንግስታት ህብረት ድርጅት ነው - መንግስታዊ ያልሆነ ተዋናይ።</li><li>EN: Analyze D: Human rights groups are NGOs - Non-state actor.<br>🇪🇹 መን ይተንትኑ፡ የሰብዓዊ መብት ቡድኖች መንግስታዊ ያልሆኑ ድርጅቶች ናቸው - መንግስታዊ ያልሆኑ ተዋናዮች።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: a president on power.</p><p>🇪🇹 በስልጣን ላይ ያለ ፕሬዚዳንት።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) EN: MNCs are non-state actors. 🇪🇹 MNCs መንግስታዊ ያልሆኑ ተዋናዮች ናቸው።</li><li>C) EN: The UN is an IGO, a non-state actor. 🇪🇹 ተባበሩት መንግስታት መንግስታዊ ያልሆኑ ተዋናዮች ናቸው።</li><li>D) EN: Human rights groups are NGOs, non-state actors. 🇪🇹 የሰብዓዊ መብት ቡድኖች መንግስታዊ ያልሆኑ ተዋናዮች ናቸው።</li></ul>"
+    },
+    {
+      "id": 10,
+      "q": "International relations as a field of study focuses on all of the following except,",
+      "o": [
+        "Study the factors that affect the interactions among states",
+        "Explain why international events occur.",
+        "Primarily focuses on domestic political process.",
+        "All of the above"
+      ],
+      "options": [
+        "Study the factors that affect the interactions among states",
+        "Explain why international events occur.",
+        "Primarily focuses on domestic political process.",
+        "All of the above"
+      ],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify what International Relations (IR) as a field does NOT focus on.</p><p>🇪🇹 ዓለም አቀፍ ግንኙነት (IR) እንደ መስክ ያልተኩርበትን ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: IR focuses on interactions *between* states, international organizations, and other global actors. It is not primarily about domestic politics, which is the focus of political science.</p><p>🇪🇹 IR በመንግስታት መካከል ባሉ ግንኙነቶች፣ በዓለም አቀፍ ድርጅቶች እና በሌሎች ዓለም አቀፍ ተዋናዮች ላይ ያተኩራል። በዋናነት ስለ አገር ውስጥ ፖለቲካ አይደለም፣ ይህም የፖለቲካ ሳይንስ ትኩረት ነው።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: A is true: IR studies inter-state interactions.<br>🇪🇹 ሀ እውነት ነው፡ IR በመንግስታት መካከል ያሉ ግንኙነቶችን ያጠናል።</li><li>EN: B is true: IR explains international events.<br>🇪🇹 ለ እውነት ነው፡ IR ዓለም አቀፍ ክስተቶችን ያብራራል።</li><li>EN: C is false: IR does not primarily focus on domestic political processes.<br>🇪🇹 ሐ ሐሰት ነው፡ IR በዋናነት በአገር ውስጥ የፖለቲካ ሂደቶች ላይ አያተኩርም።</li><li>EN: D is incorrect as C is not true.<br>🇪🇹 መ ሐ እውነት ስላልሆነ መ ስህተት ነው።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: Primarily focuses on domestic political process.</p><p>🇪🇹 በዋናነት በአገር ውስጥ የፖለቲካ ሂደት ላይ ያተኩራል።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: This is a core focus of IR. 🇪🇹 ይህ የ IR ዋና ትኩረት ነው።</li><li>B) EN: This is a core focus of IR. 🇪🇹 ይህ የ IR ዋና ትኩረት ነው።</li><li>D) EN: Incorrect because C is false. 🇪🇹 ሐ ሐሰት ስለሆነ ስህተት ነው።</li></ul>"
+    },
+    {
+      "id": 11,
+      "q": "States differ from nations in that states are primarily",
+      "o": [
+        "Political, not cultural, entities.",
+        "Geographic, not political, entities.",
+        "Cultural, not geographic, entities.",
+        "None of the above."
+      ],
+      "options": [
+        "Political, not cultural, entities.",
+        "Geographic, not political, entities.",
+        "Cultural, not geographic, entities.",
+        "None of the above."
+      ],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Differentiate between a 'state' and a 'nation'.</p><p>🇪🇹 በ'መንግስት' (state) እና 'ብሔረሰብ' (nation) መካከል ያለውን ልዩነት ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: A state is a political and legal entity with defined borders and sovereignty. A nation is a cultural and historical community of people with shared identity.</p><p>🇪🇹 መንግስት የተወሰነ ድንበር እና ሉዓላዊነት ያለው ፖለቲካዊ እና ህጋዊ አካል ነው። ብሔረሰብ ደግሞ የጋራ ማንነት ያላቸው ሰዎች ባህላዊ እና ታሪካዊ ማህበረሰብ ነው።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: Define State: Political entity.<br>🇪🇹 መንግስትን ይግለጹ፡ ፖለቲካዊ አካል።</li><li>EN: Define Nation: Cultural entity.<br>🇪🇹 ብሔረሰብን ይግለጹ፡ ባህላዊ አካል።</li><li>EN: The difference: States are primarily political, while nations are cultural.<br>🇪🇹 ልዩነቱ፡ መንግስታት በዋናነት ፖለቲካዊ ናቸው፣ ብሔረሰቦች ደግሞ ባህላዊ ናቸው።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: Political, not cultural, entities.</p><p>🇪🇹 ፖለቲካዊ፣ ባህላዊ ያልሆኑ አካላት።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) EN: States are political entities, not just geographic. 🇪🇹 መንግስታት ፖለቲካዊ አካላት ናቸው፣ ጂዮግራፊያዊ ብቻ አይደሉም።</li><li>C) EN: States are political, not cultural. Nations are cultural. 🇪🇹 መንግስታት ፖለቲካዊ ናቸው፣ ባህላዊ አይደሉም። ብሔረሰቦች ባህላዊ ናቸው።</li><li>D) EN: Incorrect as A is correct. 🇪🇹 ሀ ትክክል ስለሆነ ስህተት ነው።</li></ul>"
+    },
+    {
+      "id": 12,
+      "q": "___ Level of analysis explain international politics with reference to the political, economic, and other attributes of particular states.",
+      "o": ["Individual", "State", "International", "System"],
+      "options": ["Individual", "State", "International", "System"],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the level of analysis focusing on state attributes.</p><p>🇪🇹 በመንግስት ባህሪያት ላይ ያተኮረውን የትንተና ደረጃ ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: Levels of analysis: Individual (leaders), State (domestic factors like economy, regime type), System (global anarchy, polarity).</p><p>🇪🇹 የትንተና ደረጃዎች፡ ግለሰብ (መሪዎች)፣ መንግስት (የአገር ውስጥ ምክንያቶች እንደ ኢኮኖሚ፣ የመንግስት አይነት)፣ ስርዓት (ዓለም አቀፍ ሰላም-አልባነት፣ ዋልታ)።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: The question mentions 'political, economic... attributes of particular states'.<br>🇪🇹 ጥያቄው 'የተወሰኑ መንግስታት ፖለቲካዊ፣ ኢኮኖሚያዊ... ባህሪያት' ይጠቅሳል።</li><li>EN: This refers to factors internal to the state.<br>🇪🇹 ይህ በመንግስት ውስጥ ያሉ ምክንያቶችን ያመለክታል።</li><li>EN: Thus, it's the state level of analysis.<br>🇪🇹 ይህ የመንግስት ደረጃ ትንተና ነው።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: State.</p><p>🇪🇹 መንግስት።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: Individual focuses on leaders. 🇪🇹 ግለሰብ በመሪዎች ላይ ያተኩራል።</li><li>C) EN: International is another term often used, but State is more precise for internal attributes. 🇪🇹 ዓለም አቀፍ ሌላ ቃል ነው፣ ግን መንግስት ለውስጣዊ ባህሪያት የበለጠ ትክክለኛ ነው።</li><li>D) EN: System focuses on global structures. 🇪🇹 ስርዓት በዓለም አቀፍ መዋቅሮች ላይ ያተኩራል።</li></ul>"
+    },
+    {
+      "id": 13,
+      "q": "Which of the following is the idea matched with liberal theory of IR?",
+      "o": [
+        "Human nature is good, not evil.",
+        "International institutions reduce conflict among states",
+        "Morality determine interest",
+        "All of the above."
+      ],
+      "options": [
+        "Human nature is good, not evil.",
+        "International institutions reduce conflict among states",
+        "Morality determine interest",
+        "All of the above."
+      ],
+      "a": 3,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify which ideas align with Liberal IR theory.</p><p>🇪🇹 ከሊበራል የ IR ንድፈ ሃሳብ ጋር የሚጣጣሙ ሃሳቦችን ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: Liberalism is optimistic. It believes human nature can be good, institutions can foster cooperation, and morality has a place in international politics.</p><p>🇪🇹 ሊበራሊዝም ብሩህ ተስፋ ያለው ነው። የሰው ተፈጥሮ መልካም ሊሆን ይችላል፣ ተቋማት ትብብርን ማጎልበት ይችላሉ፣ እና ሞራል በዓለም አቀፍ ፖለቲካ ውስጥ ቦታ አለው ብሎ ያምናል።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: A: Optimism about human nature - True for Liberalism.<br>🇪🇹 ሀ፡ ስለ ሰው ተፈጥሮ ብሩህ ተስፋ - ለሊበራሊዝም እውነት።</li><li>EN: B: Institutions reduce conflict - Core Liberal belief.<br>🇪🇹 ለ፡ ተቋማት ግጭትን ይቀንሳሉ - የሊበራል እምነት ዋና ነገር።</li><li>EN: C: Morality matters - Liberal ideal.<br>🇪🇹 ሐ፡ ሞራል ያስፈልጋል - የሊበራል ሃሳብ።</li><li>EN: Since A, B, and C are correct, D is the answer.<br>🇪🇹 ሀ, ለ እና ሐ ትክክል ስለሆኑ, መ መልሱ ነው።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: All of the above.</p><p>🇪🇹 ከላይ ያሉት ሁሉም።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A, B, C) EN: All are true, so choosing only one is incomplete. 🇪🇹 ሁሉም እውነት ናቸው, ስለዚህ አንዱን ብቻ መምረጥ ያልተሟላ ነው።</li></ul>"
+    },
+    {
+      "id": 14,
+      "q": "According to realist theory which of the following is the most important feature of international relations:",
+      "o": ["International law", "morality", "power", "Cooperation"],
+      "options": ["International law", "morality", "power", "Cooperation"],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the most important feature of IR according to Realism.</p><p>🇪🇹 በሪያሊዝም መሰረት የ IR በጣም አስፈላጊውን ገጽታ ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: Realism focuses on power, security, and national interest. It is skeptical of international law, morality, and cooperation as primary factors.</p><p>🇪🇹 ሪያሊዝም በኃይል፣ በደህንነት እና በብሔራዊ ጥቅም ላይ ያተኩራል። ዓለም አቀፍ ህግን፣ ሞራልን እና ትብብርን እንደ ዋና ምክንያቶች በተመለከተ ጥርጣሬ አለው።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: A: International law - Important to Liberals, not Realists.<br>🇪🇹 ሀ፡ ዓለም አቀፍ ህግ - ለሊበራሎች አስፈላጊ ነው, ለሪያሊስቶች አይደለም።</li><li>EN: B: Morality - Not a primary concern for Realists.<br>🇪🇹 ለ፡ ሞራል - ለሪያሊስቶች ዋና ጉዳይ አይደለም።</li><li>EN: C: Power - Central concept in Realism.<br>🇪🇹 ሐ፡ ኃይል - በሪያሊዝም ውስጥ ማዕከላዊ ፅንሰ-ሀሳብ።</li><li>EN: D: Cooperation - More emphasized by Liberals.<br>🇪🇹 መ፡ ትብብር - በሊበራሎች የበለጠ ይጎላል።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: power.</p><p>🇪🇹 ኃይል።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: International law is secondary to power in Realism. 🇪🇹 በሪያሊዝም ውስጥ ዓለም አቀፍ ህግ ከኃይል ወደ ኋላ ነው።</li><li>B) EN: Morality is not the primary feature. 🇪🇹 ሞራል ዋናው ገጽታ አይደለም።</li><li>D) EN: Cooperation is not the central focus. 🇪🇹 ትብብር ዋና ትኩረት አይደለም።</li></ul>"
+    },
+    {
+      "id": 15,
+      "q": "Which of the following is not the preferred tool of liberal internationalism?",
+      "o": ["International organizations", "Military force", "International law", "Democracy"],
+      "options": ["International organizations", "Military force", "International law", "Democracy"],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the tool NOT preferred by liberal internationalism.</p><p>🇪🇹 በሊበራል ኢንተርናሽናሊዝም የማይመረጥ መሳሪያ ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: Liberal internationalism prefers diplomacy, international law, organizations, and spreading democracy. It generally opposes military force as a primary tool.</p><p>🇪🇹 ሊበራል ኢንተርናሽናሊዝም ዲፕሎማሲን፣ ዓለም አቀፍ ህግን፣ ድርጅቶችን እና ዲሞክራሲን ማስፋፋትን ይመርጣል። በአጠቃላይ ወታደራዊ ኃይልን እንደ ዋና መሳሪያ ይቃወማል።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: A: International organizations - Preferred tool.<br>🇪🇹 ሀ፡ ዓለም አቀፍ ድርጅቶች - ተመራጭ መሳሪያ።</li><li>EN: B: Military force - Not preferred; Realists emphasize this.<br>🇪🇹 ለ፡ ወታደራዊ ኃይል - ተመራጭ አይደለም፤ ሪያሊስቶች ይህንን ያጎላሉ።</li><li>EN: C: International law - Preferred tool.<br>🇪🇹 ሐ፡ ዓለም አቀፍ ህግ - ተመራጭ መሳሪያ።</li><li>EN: D: Democracy - Preferred (democratic peace theory).<br>🇪🇹 መ፡ ዲሞክራሲ - ተመራጭ (የዲሞክራሲያዊ ሰላም ንድፈ ሃሳብ)።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: Military force.</p><p>🇪🇹 ወታደራዊ ኃይል።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: IOs are a key liberal tool. 🇪🇹 IOs የሊበራል ቁልፍ መሳሪያ ናቸው።</li><li>C) EN: International law is a liberal tool. 🇪🇹 ዓለም አቀፍ ህግ የሊበራል መሳሪያ ነው።</li><li>D) EN: Democracy promotion is a liberal goal. 🇪🇹 ዲሞክራሲን ማስፋፋት የሊበራል ግብ ነው።</li></ul>"
+    },
+    {
+      "id": 16,
+      "q": "Which one of the following is wrong about state actors?",
+      "o": [
+        "includes diplomats, militaries, bureaucrats and elected leaders",
+        "Considered the primary actor",
+        "Includes inter-governmental organizations",
+        "Influence the international process through domestic and foreign policy"
+      ],
+      "options": [
+        "includes diplomats, militaries, bureaucrats and elected leaders",
+        "Considered the primary actor",
+        "Includes inter-governmental organizations",
+        "Influence the international process through domestic and foreign policy"
+      ],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the statement that is NOT true about state actors.</p><p>🇪🇹 ስለ መንግስት ተዋናዮች እውነት ያልሆነውን መግለጫ ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: State actors are representatives of the state. IGOs (like the UN) are composed of states but are distinct entities (non-state actors).</p><p>🇪🇹 የመንግስት ተዋናዮች የመንግስት ተወካዮች ናቸው። IGOs (እንደ ተባበሩት መንግስታት) ከመንግስታት የተዋቀሩ ግን የተለያዩ አካላት (መንግስታዊ ያልሆኑ ተዋናዮች) ናቸው።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: A: True - these are state representatives.<br>🇪🇹 ሀ፡ እውነት - እነዚህ የመንግስት ተወካዮች ናቸው።</li><li>EN: B: True - states are primary actors in IR.<br>🇪🇹 ለ፡ እውነት - መንግስታት በ IR ውስጥ ዋና ተዋናዮች ናቸው።</li><li>EN: C: False - IGOs are non-state actors.<br>🇪🇹 ሐ፡ ሐሰት - IGOs መንግስታዊ ያልሆኑ ተዋናዮች ናቸው።</li><li>EN: D: True - states influence IR via policy.<br>🇪🇹 መ፡ እውነት - መንግስታት በፖሊሲ አማካኝነት IR ን ይነካሉ።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: Includes inter-governmental organizations.</p><p>🇪🇹 መንግስታዊ ዓለም አቀፍ ድርጅቶችን ያካትታል።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: True statement. 🇪🇹 እውነተኛ መግለጫ።</li><li>B) EN: True statement. 🇪🇹 እውነተኛ መግለጫ።</li><li>D) EN: True statement. 🇪🇹 እውነተኛ መግለጫ።</li></ul>"
+    },
+    {
+      "id": 17,
+      "q": "All of the following are intergovernmental organizations except",
+      "o": [
+        "The International Monetary Fund",
+        "The World Trade Organization",
+        "Amnesty International",
+        "North Atlantic Treaty Organization"
+      ],
+      "options": [
+        "The International Monetary Fund",
+        "The World Trade Organization",
+        "Amnesty International",
+        "North Atlantic Treaty Organization"
+      ],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the organization that is NOT an intergovernmental organization (IGO).</p><p>🇪🇹 መንግስታዊ ዓለም አቀፍ ድርጅት (IGO) ያልሆነውን ድርጅት ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: IGOs are formed by treaties between states (e.g., UN, IMF, WTO). NGOs are private, non-profit organizations (e.g., Amnesty International).</p><p>🇪🇹 IGOs በመንግስታት መካከል በስምምነት የተመሰረቱ ናቸው (ለምሳሌ ተባበሩት መንግስታት፣ IMF፣ WTO)። NGOs የግል፣ ለትርፍ ያልተቋቋሙ ድርጅቶች ናቸው (ለምሳሌ አምነስቲ ኢንተርናሽናል)።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: A: IMF - IGO.<br>🇪🇹 ሀ፡ IMF - IGO።</li><li>EN: B: WTO - IGO.<br>🇪🇹 ለ፡ WTO - IGO።</li><li>EN: C: Amnesty International - NGO (not IGO).<br>🇪🇹 ሐ፡ አምነስቲ ኢንተርናሽናል - NGO (IGO አይደለም)።</li><li>EN: D: NATO - IGO.<br>🇪🇹 መ፡ ኔቶ - IGO።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: Amnesty International.</p><p>🇪🇹 አምነስቲ ኢንተርናሽናል።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: IMF is an IGO. 🇪🇹 IMF IGO ነው።</li><li>B) EN: WTO is an IGO. 🇪🇹 WTO IGO ነው።</li><li>D) EN: NATO is an IGO. 🇪🇹 ኔቶ IGO ነው።</li></ul>"
+    },
+    {
+      "id": 18,
+      "q": "Putin's military and leadership experiences as a president of Russia differently shape and influences today's international relation system; this statement best explains",
+      "o": [
+        "Group level of analysis",
+        "State level of analysis",
+        "System level of analysis",
+        "Individual level of analysis"
+      ],
+      "options": [
+        "Group level of analysis",
+        "State level of analysis",
+        "System level of analysis",
+        "Individual level of analysis"
+      ],
+      "a": 3,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the level of analysis focusing on a leader's personal experiences.</p><p>🇪🇹 በመሪ የግል ልምዶች ላይ ያተኮረውን የትንተና ደረጃ ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: Individual level of analysis focuses on the decisions, personalities, and experiences of specific leaders.</p><p>🇪🇹 የግለሰብ ደረጃ ትንተና በተወሰኑ መሪዎች ውሳኔዎች፣ ስብዕናዎች እና ልምዶች ላይ ያተኩራል።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: The statement is about 'Putin's military and leadership experiences'.<br>🇪🇹 መግለጫው ስለ 'የፑቲን ወታደራዊ እና የአመራር ልምዶች' ነው።</li><li>EN: This focuses on one individual leader.<br>🇪🇹 ይህ በአንድ ግለሰብ መሪ ላይ ያተኩራል።</li><li>EN: Thus, it's the individual level of analysis.<br>🇪🇹 ስለዚህ, የግለሰብ ደረጃ ትንተና ነው።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: Individual level of analysis.</p><p>🇪🇹 የግለሰብ ደረጃ ትንተና።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: Group level is not a standard main level in IR. 🇪🇹 የቡድን ደረጃ በ IR ውስጥ ዋና መደበኛ ደረጃ አይደለም።</li><li>B) EN: State level focuses on the state as a whole. 🇪🇹 የመንግስት ደረጃ በአጠቃላይ መንግስት ላይ ያተኩራል።</li><li>C) EN: System level focuses on global structures. 🇪🇹 የስርዓት ደረጃ በዓለም አቀፍ መዋቅሮች ላይ ያተኩራል።</li></ul>"
+    },
+    {
+      "id": 19,
+      "q": "Before the first world war(WWI), the structure of world politics was:",
+      "o": ["Bipolar", "Multipolar", "Unipolar", "All"],
+      "options": ["Bipolar", "Multipolar", "Unipolar", "All"],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the polarity of the international system before WWI.</p><p>🇪🇹 ከአንደኛው የዓለም ጦርነት በፊት የነበረውን የዓለም አቀፍ ስርዓት ዋልታ ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: Before WWI, the world was dominated by several major European powers (Britain, France, Germany, Russia, etc.), which is a multipolar system.</p><p>🇪🇹 ከአንደኛው የዓለም ጦርነት በፊት ዓለም በበርካታ ዋና የአውሮፓ ኃያላን (ብሪታንያ፣ ፈረንሳይ፣ ጀርመን፣ ሩሲያ፣ ወዘተ) ይቆጣጠር ነበር፣ ይህም ብዝሃ-ዋልታ ስርዓት ነው።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: Recall the historical context: Several empires competed globally.<br>🇪🇹 የታሪክ ዐውዱን ያስታውሱ፡ በርካታ ኢምፓየሮች በዓለም አቀፍ ደረጃ ይወዳደሩ ነበር።</li><li>EN: This is a multipolar distribution of power.<br>🇪🇹 ይህ ብዝሃ-ዋልታ የኃይል ስርጭት ነው።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: Multipolar.</p><p>🇪🇹 ብዝሃ-ዋልታ።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: Bipolar emerged after WWII (Cold War). 🇪🇹 ሁለት-ዋልታ ከሁለተኛው የዓለም ጦርነት በኋላ (ቀዝቃዛው ጦርነት) ተፈጠረ።</li><li>C) EN: Unipolar emerged after the Cold War. 🇪🇹 አንድ-ዋልታ ከቀዝቃዛው ጦርነት በኋላ ተፈጠረ።</li><li>D) EN: All is incorrect. 🇪🇹 ሁሉም ስህተት ነው።</li></ul>"
+    },
+    {
+      "id": 20,
+      "q": "_________ is a compulsory political organization with a centralized government.",
+      "o": ["State", "Nation", "Anarchy", "Sovereignty"],
+      "options": ["State", "Nation", "Anarchy", "Sovereignty"],
+      "a": 0,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the term for a compulsory political organization with centralized government.</p><p>🇪🇹 ማዕከላዊ መንግስት ያለው የግዴታ የፖለቲካ ድርጅት የሚለውን ቃል ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: A state is defined as a compulsory political organization with a centralized government that maintains a monopoly on the legitimate use of force within a certain territory.</p><p>🇪🇹 መንግስት በተወሰነ ግዛት ውስጥ ህጋዊ የኃይል አጠቃቀምን ሞኖፖሊ የሚይዝ ማዕከላዊ መንግስት ያለው የግዴታ የፖለቲካ ድርጅት ተብሎ ይገለጻል።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: The definition points to a compulsory political entity.<br>🇪🇹 ትርጓሜው የግዴታ የፖለቲካ አካልን ያመለክታል።</li><li>EN: This matches the definition of a 'state'.<br>🇪🇹 ይህ ከ'መንግስት' (State) ትርጓሜ ጋር ይጣጣማል።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: State.</p><p>🇪🇹 መንግስት።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) EN: Nation is a cultural community, not a compulsory organization. 🇪🇹 ብሔረሰብ ባህላዊ ማህበረሰብ ነው, የግዴታ ድርጅት አይደለም።</li><li>C) EN: Anarchy is the absence of government. 🇪🇹 ሰላም-አልባነት መንግስት አለመኖር ነው።</li><li>D) EN: Sovereignty is a characteristic, not the organization itself. 🇪🇹 ሉዓላዊነት ባህሪ ነው, ድርጅቱ ራሱ አይደለም።</li></ul>"
+    },
+    {
+      "id": 21,
+      "q": "_________ refers to the fact that in the international system there is no hierarchically superior, coercive authority.",
+      "o": ["State", "Nation", "Anarchy", "Sovereignty"],
+      "options": ["State", "Nation", "Anarchy", "Sovereignty"],
+      "a": 2,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the term for the absence of a superior authority in the international system.</p><p>🇪🇹 በዓለም አቀፍ ስርዓት ውስጥ የበላይ ስልጣን አለመኖርን የሚያመለክተውን ቃል ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: Anarchy in IR does not mean chaos; it means the absence of a central world government or higher authority above states.</p><p>🇪🇹 በ IR ውስጥ ሰላም-አልባነት ማለት ትርምስ ማለት አይደለም፤ ማዕከላዊ የዓለም መንግስት ወይም ከመንግስታት በላይ ያለ ከፍተኛ ስልጣን አለመኖርን ማለት ነው።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: The key phrase is 'no hierarchically superior, coercive authority'.<br>🇪🇹 ቁልፍ ሐረግ 'በላይ የላቀ የበላይ ስልጣን ያለው አስገዳጅ አካል አለመኖር' ነው።</li><li>EN: This defines international anarchy.<br>🇪🇹 ይህ ዓለም አቀፍ ሰላም-አልባነትን ይገልጻል።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: Anarchy.</p><p>🇪🇹 ሰላም-አልባነት።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: State is an actor. 🇪🇹 መንግስት ተዋናይ ነው።</li><li>B) EN: Nation is a cultural group. 🇪🇹 ብሔረሰብ ባህላዊ ቡድን ነው።</li><li>D) EN: Sovereignty is the authority of a state, not the absence of global authority. 🇪🇹 ሉዓላዊነት የመንግስት ስልጣን ነው, ዓለም አቀፍ ስልጣን አለመኖር አይደለም።</li></ul>"
+    },
+    {
+      "id": 22,
+      "q": "_________ is the peace treaty signed during 1648 and ends the bloodiest warfare between Europeans.",
+      "o": ["Treaty of Versailles", "Treaty of Westphalia", "Treaty of Paris", "Treaty of Utrecht"],
+      "options": ["Treaty of Versailles", "Treaty of Westphalia", "Treaty of Paris", "Treaty of Utrecht"],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the treaty signed in 1648 that ended major European wars.</p><p>🇪🇹 በ1648 የተፈረመውን እና ዋና የአውሮፓ ጦርነቶችን ያቆመውን ስምምነት ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: The Peace of Westphalia (1648) ended the Thirty Years' War and established the principle of state sovereignty.</p><p>🇪🇹 የዌስትፋሊያ ሰላም (1648) የሰላሳ ዓመት ጦርነትን አቆመ እና የመንግስት ሉዓላዊነት መርህን አቋቋመ።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: Recall the year 1648.<br>🇪🇹 ዓመት 1648 ን ያስታውሱ።</li><li>EN: Associate it with the Treaty of Westphalia.<br>🇪🇹 ከዌስትፋሊያ ስምምነት ጋር ያገናኙት።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: Treaty of Westphalia.</p><p>🇪🇹 የዌስትፋሊያ ስምምነት።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: Versailles was 1919. 🇪🇹 ቬርሳይ 1919 ነበር።</li><li>C) EN: Paris was 1783 or 1856. 🇪🇹 ፓሪስ 1783 ወይም 1856 ነበር።</li><li>D) EN: Utrecht was 1713. 🇪🇹 ኡትሬክት 1713 ነበር።</li></ul>"
+    },
+    {
+      "id": 23,
+      "q": "_________ is intergovernmental organization established after the end of WWI to prevent all future inter-state wars.",
+      "o": ["United Nations", "League of Nations", "European Union", "Warsaw Pact"],
+      "options": ["United Nations", "League of Nations", "European Union", "Warsaw Pact"],
+      "a": 1,
+      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>EN: Identify the IGO established after WWI to prevent future wars.</p><p>🇪🇹 ከአንደኛው የዓለም ጦርነት በኋላ ወደፊት ጦርነቶችን ለመከላከል የተቋቋመውን IGO ይለዩ።</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>EN: The League of Nations was formed after WWI (1919). It failed to prevent WWII, leading to the creation of the UN.</p><p>🇪🇹 የመንግስታት ማህበር (League of Nations) ከአንደኛው የዓለም ጦርነት በኋላ (1919) ተመሰረተ። ሁለተኛውን የዓለም ጦርነት ማስቆም ተስኖት ወደ ተባበሩት መንግስታት መፈጠር መራ።</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>EN: Recall post-WWI organizations.<br>🇪🇹 ከአንደኛው የዓለም ጦርነት በኋላ ድርጅቶችን ያስታውሱ።</li><li>EN: The League of Nations was the first major attempt.<br>🇪🇹 የመንግስታት ማህበር የመጀመሪያው ትልቅ ሙከራ ነበር።</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>EN: League of Nations.</p><p>🇪🇹 የመንግስታት ማህበር።</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) EN: UN was after WWII. 🇪🇹 ተባበሩት መንግስታት ከሁለተኛው የዓለም ጦርነት በኋላ ነበር።</li><li>C) EN: EU formed later. 🇪🇹 የአውሮፓ ህብረት በኋላ ተመሰረተ።</li><li>D) EN: Warsaw Pact was a Cold War military alliance. 🇪🇹 የዋርሶ ስምምነት የቀዝቃዛው ጦርነት ወታደራዊ ጥምረት ነበር።</li></ul>"
+    }
+  ]
+}
