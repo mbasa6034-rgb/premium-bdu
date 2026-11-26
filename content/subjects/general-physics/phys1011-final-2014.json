@@ -605,7 +605,7 @@
   },
   {
    "id": 24,
-   "q": "Water and oil in a U-tube are in equilibrium as shown. The height difference h, as a function of H, density of water ρ_w and density of oil ρ_o, is h = ______. (Both ends of the tube are open and the air pressure is the same at both ends.)",
+   "q": "Water and oil in a U-tube are in equilibrium as shown. The height difference h, as a function of H, density of water ρ_w and density of oil ρ_o, is h = ______. (Both ends of the tube are open and the air pressure is the same at both ends.) <svg viewBox=\"0 0 200 200\" width=\"100%\" role=\"img\" aria-label=\"U-tube with oil in the left arm and water in the right arm\"><path d=\"M60 30 V170 H140 V30\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"6\"/><rect x=\"54\" y=\"60\" width=\"12\" height=\"70\" fill=\"currentColor\" fill-opacity=\".25\"/><rect x=\"54\" y=\"130\" width=\"92\" height=\"40\" fill=\"currentColor\" fill-opacity=\".15\"/><rect x=\"134\" y=\"100\" width=\"12\" height=\"30\" fill=\"currentColor\" fill-opacity=\".25\"/><line x1=\"40\" y1=\"60\" x2=\"40\" y2=\"130\" stroke=\"currentColor\"/><line x1=\"160\" y1=\"100\" x2=\"160\" y2=\"130\" stroke=\"currentColor\"/><line x1=\"54\" y1=\"130\" x2=\"146\" y2=\"130\" stroke=\"currentColor\" stroke-dasharray=\"4 3\"/><text x=\"22\" y=\"100\" fill=\"currentColor\">H</text><text x=\"168\" y=\"120\" fill=\"currentColor\">h</text><text x=\"74\" y=\"100\" fill=\"currentColor\" font-size=\"11\">oil</text><text x=\"80\" y=\"155\" fill=\"currentColor\" font-size=\"11\">water</text></svg>",
    "o": [
     "ρ_w H / ρ_o",
     "ρ_o H / ρ_w",
