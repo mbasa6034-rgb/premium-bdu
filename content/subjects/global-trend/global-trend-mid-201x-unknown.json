@@ -1,0 +1,395 @@
+{
+  "exam": "mid",
+  "course": "global-trend",
+  "year": 0,
+  "title": "Global Trend Mid Exam (Year Unknown)",
+  "title_am": "የግሎባል ትሬንድ የማጋማሽ ፈተና (ዓመቱ ያልታወቀ)",
+  "items": [
+    {
+      "id": 1,
+      "q": "Domestic political events can influence the relationship between states.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "explain": "<b>1. What is the question asking?</b><br>It asks whether events inside a country can affect how that country relates to other countries.<br><b>2. Idea from zero:</b><br>Domestic politics includes elections, protests, leadership changes, conflicts, and government decisions. These can change a country's foreign policy.<br><b>3. Reasoning:</b><br>For example, a new government may change its allies, trade policy, or position toward a neighboring state. Therefore, events inside a state can influence relations between states.<br><b>4. Correct answer:</b><br><b>True.</b><br><b>5. Why the other option is wrong:</b><br>False is incorrect because domestic events can affect foreign policy and international relationships.",
+      "q_am": "በአንድ ሀገር ውስጥ የሚፈጠሩ የፖለቲካ ክስተቶች በሀገራት መካከል ባለው ግንኙነት ላይ ተፅዕኖ ሊያሳድሩ ይችላሉ።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>በሀገር ውስጥ የሚፈጠሩ ክስተቶች ከሌሎች ሀገራት ጋር ያለውን ግንኙነት ሊቀይሩ ይችላሉን ብሎ ይጠይቃል።<br><b>2. መሠረታዊ ሀሳብ:</b><br>የውስጥ ፖለቲካ ማለት ምርጫ፣ ተቃውሞ፣ የመሪ ለውጥ፣ ግጭትና የመንግሥት ውሳኔዎች ናቸው። እነዚህ የውጭ ፖሊሲን ሊቀይሩ ይችላሉ።<br><b>3. ምክንያታዊ ማብራሪያ:</b><br>ለምሳሌ አዲስ መንግሥት ከሌሎች ሀገራት ጋር ያለውን ወዳጅነት ወይም የንግድ ፖሊሲ ሊቀይር ይችላል።<br><b>4. ትክክለኛ መልስ:</b><br><b>እውነት።</b><br><b>5. ሌላው ለምን ስህተት ነው?</b><br>“ሐሰት” ስህተት ነው፤ የውስጥ ክስተቶች የውጭ ግንኙነትን ሊነኩ ይችላሉ።",
+      "options": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "id": 2,
+      "q": "Realists focus on the power of ideas, culture, and language.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<b>1. What is the question asking?</b><br>It asks whether realism mainly focuses on ideas, culture, and language.<br><b>2. Idea from zero:</b><br>Realism is an international-relations theory that gives major importance to state power, national interest, security, and competition. Ideas and culture are not its main focus.<br><b>3. Reasoning:</b><br>The statement describes themes more closely associated with some other approaches, not the central focus of realism. Realists mainly examine how states seek power and protect themselves.<br><b>4. Correct answer:</b><br><b>False.</b><br><b>5. Why the other option is wrong:</b><br>True is wrong because it says ideas, culture, and language are the main focus of realists.",
+      "q_am": "ሪያሊስቶች በሀሳቦች፣ በባህልና በቋንቋ ኃይል ላይ ያተኩራሉ።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>የሪያሊዝም ንድፈ ሐሳብ በዋናነት በሀሳብ፣ በባህልና በቋንቋ ላይ ያተኩራልን ብሎ ይጠይቃል።<br><b>2. መሠረታዊ ሀሳብ:</b><br>ሪያሊዝም በዓለም አቀፍ ግንኙነት ውስጥ የሀገርን ኃይል፣ ብሔራዊ ጥቅም፣ ደህንነትና ውድድር አስፈላጊ እንደሆኑ ያያል።<br><b>3. ምክንያታዊ ማብራሪያ:</b><br>ሪያሊስቶች በዋናነት ሀገራት ኃይል እንዴት እንደሚፈልጉና ደህንነታቸውን እንዴት እንደሚጠብቁ ያጠናሉ።<br><b>4. ትክክለኛ መልስ:</b><br><b>ሐሰት።</b><br><b>5. ሌላው ለምን ስህተት ነው?</b><br>“እውነት” ስህተት ነው፤ የሪያሊዝም ዋና ትኩረት ኃይልና ብሔራዊ ጥቅም ነው።",
+      "options": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "id": 3,
+      "q": "Multi-polarity in the international system expresses the existence of two major powers.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<b>1. What is the question asking?</b><br>It asks whether a multipolar system means that there are exactly two major powers.<br><b>2. Idea from zero:</b><br>Bipolarity means two major powers. Multipolarity means three or more important powers share influence in the international system.<br><b>3. Reasoning:</b><br>The statement uses the definition of bipolarity, not multipolarity. Therefore, it mixes up two different terms.<br><b>4. Correct answer:</b><br><b>False.</b><br><b>5. Why the other option is wrong:</b><br>True is wrong because two major powers describe a bipolar system.",
+      "q_am": "በዓለም አቀፍ ሥርዓት ውስጥ ባለብዙ ዋልታነት ሁለት ዋና ኃይላት መኖራቸውን ያመለክታል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>ባለብዙ ዋልታነት ማለት በትክክል ሁለት ዋና ኃይላት መኖር ነውን ብሎ ይጠይቃል።<br><b>2. መሠረታዊ ሀሳብ:</b><br>ባለሁለት ዋልታነት (Bipolarity) ማለት ሁለት ዋና ኃይላት መኖር ነው። ባለብዙ ዋልታነት (Multipolarity) ማለት ሦስት ወይም ከዚያ በላይ ኃይላት ተፅዕኖ መኖር ነው።<br><b>3. ምክንያታዊ ማብራሪያ:</b><br>ጥያቄው የባለሁለት ዋልታነትን ትርጉም ለባለብዙ ዋልታነት ተጠቅሟል። ስለዚህ ቃላቱን ቀላቅሏል።<br><b>4. ትክክለኛ መልስ:</b><br><b>ሐሰት።</b><br><b>5. ሌላው ለምን ስህተት ነው?</b><br>“እውነት” ስህተት ነው፤ ሁለት ኃይላት ማለት Bipolarity ነው።",
+      "options": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "id": 4,
+      "q": "In system-level analysis, the anarchic international system determines state behavior.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "explain": "<b>1. What is the question asking?</b><br>It asks whether the structure of the international system, which has no world government above states, influences how states behave.<br><b>2. Idea from zero:</b><br>Anarchy in international relations does not mean total chaos. It means there is no single world government with authority over all states.<br><b>3. Reasoning:</b><br>Because there is no higher global authority guaranteeing every state's safety, states pay attention to security, power, and the actions of other states. System-level analysis studies how this international structure shapes state behavior.<br><b>4. Correct answer:</b><br><b>True.</b><br><b>5. Why the other option is wrong:</b><br>False is wrong because system-level analysis specifically considers the international system's structure and its effects on states.",
+      "q_am": "በሥርዓት-ደረጃ ትንተና፣ ሥርዓት አልባው ዓለም አቀፍ ሥርዓት የሀገራትን ባህሪ ይወስናል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>ከሀገራት በላይ የሆነ የዓለም መንግሥት የሌለበት ዓለም አቀፍ ሥርዓት የሀገራትን ባህሪ ይነካልን ብሎ ይጠይቃል።<br><b>2. መሠረታዊ ሀሳብ:</b><br>በዓለም አቀፍ ግንኙነት “Anarchy” ማለት ሙሉ ትርምስ ማለት አይደለም። ከሁሉም ሀገራት በላይ የሚገዛ አንድ የዓለም መንግሥት አለመኖሩን ያመለክታል።<br><b>3. ምክንያታዊ ማብራሪያ:</b><br>ከሁሉም በላይ የሚጠብቅ አካል ስለሌለ፣ ሀገራት ደህንነታቸውን፣ ኃይላቸውንና የሌሎችን እርምጃ ያስባሉ። የሥርዓት-ደረጃ ትንተና ይህን መዋቅር ያጠናል።<br><b>4. ትክክለኛ መልስ:</b><br><b>እውነት።</b><br><b>5. ሌላው ለምን ስህተት ነው?</b><br>“ሐሰት” ስህተት ነው፤ የሥርዓት-ደረጃ ትንተና የዓለም አቀፍ ሥርዓቱ ተፅዕኖን ይመለከታል።",
+      "options": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "id": 5,
+      "q": "Marxism as a theory of international relations explains the unequal relations between core states and peripheries.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "explain": "<b>1. What is the question asking?</b><br>It asks whether Marxist approaches explain inequality between powerful core countries and less powerful peripheral countries.<br><b>2. Idea from zero:</b><br>Marxist and dependency-related approaches examine capitalism, economic power, exploitation, and unequal relationships between richer and poorer parts of the world economy.<br><b>3. Reasoning:</b><br>Core states generally have stronger economic and political positions, while peripheral states may depend on them and receive fewer benefits from the global economic system. This unequal relationship is an important subject of these approaches.<br><b>4. Correct answer:</b><br><b>True.</b><br><b>5. Why the other option is wrong:</b><br>False is wrong because explaining unequal core-periphery relations is a central concern of Marxist and related structural approaches.",
+      "q_am": "ማርክሲዝም እንደ ዓለም አቀፍ ግንኙነት ንድፈ ሐሳብ በዋና ሀገራትና በዳርቻ ሀገራት መካከል ያለውን እኩል ያልሆነ ግንኙነት ያብራራል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>ማርክሲዝም በኃያላን ዋና ሀገራትና በደካማ ዳርቻ ሀገራት መካከል ያለውን እኩል ያልሆነ ግንኙነት ያብራራልን ብሎ ይጠይቃል።<br><b>2. መሠረታዊ ሀሳብ:</b><br>ማርክሲዝምና ከእሱ ጋር የተያያዙ አቀራረቦች ካፒታሊዝምን፣ የኢኮኖሚ ኃይልን፣ ብዝበዛንና የሀብት እኩል ያልሆነ ክፍፍልን ያጠናሉ።<br><b>3. ምክንያታዊ ማብራሪያ:</b><br>ዋና ሀገራት ብዙ ጊዜ ጠንካራ የኢኮኖሚና የፖለቲካ አቋም አላቸው። ዳርቻ ሀገራት ግን በእነሱ ላይ ሊደገፉ እና ከዓለም ኢኮኖሚ ያነሰ ጥቅም ሊያገኙ ይችላሉ።<br><b>4. ትክክለኛ መልስ:</b><br><b>እውነት።</b><br><b>5. ሌላው ለምን ስህተት ነው?</b><br>“ሐሰት” ስህተት ነው፤ ይህን ያልተመጣጠነ ግንኙነት ማብራራት የእነዚህ ንድፈ ሐሳቦች ዋና ጉዳይ ነው።",
+      "options": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "id": 6,
+      "q": "All of the following are true about Liberalism theory of international relations, except?",
+      "o": [
+        "International liberalization",
+        "Morality determines interest",
+        "International organization and international law effectively govern international relations",
+        "Liberalists are pessimistic regarding the nature of international relations"
+      ],
+      "options": [
+        "International liberalization",
+        "Morality determines interest",
+        "International organization and international law effectively govern international relations",
+        "Liberalists are pessimistic regarding the nature of international relations"
+      ],
+      "a": 3,
+      "explain": "<b>1. What is the question asking?</b><br>It asks you to find the statement that is NOT true about liberalism.<br><b>2. Idea from zero:</b><br>Liberalism generally has an optimistic view of cooperation and believes that institutions, law, and moral principles can help manage relations between states. The pessimistic view in option D is not a typical liberal idea.<br><b>3. Step-by-step reasoning:</b><br>Read the key words in the question, connect them to the concept explained above, and compare each option. The option that matches the concept (or is the exception, when the question says 'except' or 'wrong') is selected.<br><b>4. Correct answer:</b><br><b>D. Liberalists are pessimistic regarding the nature of international relations</b><br><b>5. Why the other options are wrong:</b><br><b>A. International liberalization:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>B. Morality determines interest:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>C. International organization and international law effectively govern international relations:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.",
+      "q_am": "All of the following are true about Liberalism theory of international relations, except?",
+      "options_am": [
+        "International liberalization",
+        "Morality determines interest",
+        "International organization and international law effectively govern international relations",
+        "Liberalists are pessimistic regarding the nature of international relations"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>It asks you to find the statement that is NOT true about liberalism.<br><b>2. መሠረታዊ ሀሳብ:</b><br>የሊበራሊዝም ንድፈ ሐሳብ በትብብር ላይ ተስፋ ያለው አመለካከት አለው። ዓለም አቀፍ ድርጅቶች፣ ሕጎችና ሥነ ምግባር ሀገራት እንዲተባበሩ ሊረዱ እንደሚችሉ ያምናል። ስለዚህ ሊበራሊስቶች ስለ ዓለም አቀፍ ግንኙነት ተስፋ ቢስ ናቸው የሚለው አማራጭ D የተሳሳተ ነው።<br><b>3. ደረጃ በደረጃ ማስተዋል:</b><br>በጥያቄው ውስጥ ያሉትን ቁልፍ ቃላት አንብብ። ከላይ ከተብራራው ጽንሰ ሐሳብ ጋር አያይዝ፣ ከዚያም አማራጮቹን አነጻጽር። “Except” ወይም “wrong” ካለ የተለየውን/ስህተቱን ምረጥ።<br><b>4. ትክክለኛ መልስ:</b><br><b>D. Liberalists are pessimistic regarding the nature of international relations</b><br><b>5. ሌሎች አማራጮች ለምን ስህተት ናቸው?</b><br><b>A. International liberalization:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>B. Morality determines interest:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>C. International organization and international law effectively govern international relations:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።"
+    },
+    {
+      "id": 7,
+      "q": "Which statement is correct about Marxism/structuralism theory of international relations?",
+      "o": [
+        "Capitalism is the cause of international conflict",
+        "International relations is the mechanism of the dominant to exploit the poor",
+        "The state for Marxism is the agent of the bourgeois class",
+        "All"
+      ],
+      "options": [
+        "Capitalism is the cause of international conflict",
+        "International relations is the mechanism of the dominant to exploit the poor",
+        "The state for Marxism is the agent of the bourgeois class",
+        "All"
+      ],
+      "a": 3,
+      "explain": "<b>1. What is the question asking?</b><br>It asks which statements match the Marxist/structuralist view of international relations.<br><b>2. Idea from zero:</b><br>Marxist and structuralist approaches criticize capitalism and unequal global economic relations. They argue that powerful groups and states can benefit by exploiting poorer groups and countries, and that the state often protects the interests of the dominant capitalist class. In the exam's framing, all three statements are treated as correct.<br><b>3. Step-by-step reasoning:</b><br>Read the key words in the question, connect them to the concept explained above, and compare each option. The option that matches the concept (or is the exception, when the question says 'except' or 'wrong') is selected.<br><b>4. Correct answer:</b><br><b>D. All</b><br><b>5. Why the other options are wrong:</b><br><b>A. Capitalism is the cause of international conflict:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>B. International relations is the mechanism of the dominant to exploit the poor:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>C. The state for Marxism is the agent of the bourgeois class:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.",
+      "q_am": "Which statement is correct about Marxism/structuralism theory of international relations?",
+      "options_am": [
+        "Capitalism is the cause of international conflict",
+        "International relations is the mechanism of the dominant to exploit the poor",
+        "The state for Marxism is the agent of the bourgeois class",
+        "All"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>It asks which statements match the Marxist/structuralist view of international relations.<br><b>2. መሠረታዊ ሀሳብ:</b><br>ማርክሲዝምና ስትራክቸራሊዝም ካፒታሊዝምንና እኩል ያልሆነውን የዓለም ኢኮኖሚ ግንኙነት ይተቻሉ። ኃያላን ቡድኖችና ሀገራት ድሆችን ሊጠቀሙ እንደሚችሉ ያብራራሉ። መንግሥትም የካፒታሊስት መደብን ጥቅም ሊያስጠብቅ ይችላል። ስለዚህ በዚህ ፈተና አቀራረብ ሦስቱም አረፍተ ነገሮች ትክክል ናቸው።<br><b>3. ደረጃ በደረጃ ማስተዋል:</b><br>በጥያቄው ውስጥ ያሉትን ቁልፍ ቃላት አንብብ። ከላይ ከተብራራው ጽንሰ ሐሳብ ጋር አያይዝ፣ ከዚያም አማራጮቹን አነጻጽር። “Except” ወይም “wrong” ካለ የተለየውን/ስህተቱን ምረጥ።<br><b>4. ትክክለኛ መልስ:</b><br><b>D. All</b><br><b>5. ሌሎች አማራጮች ለምን ስህተት ናቸው?</b><br><b>A. Capitalism is the cause of international conflict:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>B. International relations is the mechanism of the dominant to exploit the poor:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>C. The state for Marxism is the agent of the bourgeois class:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።"
+    },
+    {
+      "id": 8,
+      "q": "When one single state acts as a police agent in world politics, the system is ____.",
+      "o": [
+        "Bi-polar",
+        "Unipolar",
+        "Multi-polar",
+        "All"
+      ],
+      "options": [
+        "Bi-polar",
+        "Unipolar",
+        "Multi-polar",
+        "All"
+      ],
+      "a": 1,
+      "explain": "<b>1. What is the question asking?</b><br>It asks what we call a system dominated by one major state.<br><b>2. Idea from zero:</b><br>Unipolarity means that one state is much more powerful than the others and has a leading role in the international system. The phrase 'police agent' in this question points to one dominant state.<br><b>3. Step-by-step reasoning:</b><br>Read the key words in the question, connect them to the concept explained above, and compare each option. The option that matches the concept (or is the exception, when the question says 'except' or 'wrong') is selected.<br><b>4. Correct answer:</b><br><b>B. Unipolar</b><br><b>5. Why the other options are wrong:</b><br><b>A. Bi-polar:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>C. Multi-polar:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>D. All:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.",
+      "q_am": "When one single state acts as a police agent in world politics, the system is ____.",
+      "options_am": [
+        "Bi-polar",
+        "Unipolar",
+        "Multi-polar",
+        "All"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>It asks what we call a system dominated by one major state.<br><b>2. መሠረታዊ ሀሳብ:</b><br>Unipolarity ማለት አንድ ሀገር ከሌሎቹ በጣም የበለጠ ኃይል ኖሮት በዓለም አቀፍ ሥርዓት ውስጥ ዋና ሚና ሲኖረው ነው። በጥያቄው ያለው “ፖሊስ ወኪል” የሚለው አንድ የበላይ ሀገርን ያመለክታል።<br><b>3. ደረጃ በደረጃ ማስተዋል:</b><br>በጥያቄው ውስጥ ያሉትን ቁልፍ ቃላት አንብብ። ከላይ ከተብራራው ጽንሰ ሐሳብ ጋር አያይዝ፣ ከዚያም አማራጮቹን አነጻጽር። “Except” ወይም “wrong” ካለ የተለየውን/ስህተቱን ምረጥ።<br><b>4. ትክክለኛ መልስ:</b><br><b>B. Unipolar</b><br><b>5. ሌሎች አማራጮች ለምን ስህተት ናቸው?</b><br><b>A. Bi-polar:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>C. Multi-polar:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>D. All:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።"
+    },
+    {
+      "id": 9,
+      "q": "Which one of the following is a state actor in international relations?",
+      "o": [
+        "A president in power",
+        "MNCs",
+        "UN",
+        "Human rights groups"
+      ],
+      "options": [
+        "A president in power",
+        "MNCs",
+        "UN",
+        "Human rights groups"
+      ],
+      "a": 0,
+      "explain": "<b>1. What is the question asking?</b><br>It asks you to identify an actor that represents a sovereign state.<br><b>2. Idea from zero:</b><br>A state actor is an official representative or institution of a sovereign state. A president serving in office acts on behalf of the state. Multinational corporations, the United Nations, and human-rights groups are not individual sovereign states.<br><b>3. Step-by-step reasoning:</b><br>Read the key words in the question, connect them to the concept explained above, and compare each option. The option that matches the concept (or is the exception, when the question says 'except' or 'wrong') is selected.<br><b>4. Correct answer:</b><br><b>A. A president in power</b><br><b>5. Why the other options are wrong:</b><br><b>B. MNCs:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>C. UN:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>D. Human rights groups:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.",
+      "q_am": "Which one of the following is a state actor in international relations?",
+      "options_am": [
+        "A president in power",
+        "MNCs",
+        "UN",
+        "Human rights groups"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>It asks you to identify an actor that represents a sovereign state.<br><b>2. መሠረታዊ ሀሳብ:</b><br>የመንግሥት ተዋናይ (State actor) ማለት የሉዓላዊ ሀገር ወኪል ወይም ተቋም ነው። በሥልጣን ላይ ያለ ፕሬዚዳንት ሀገሩን ይወክላል። MNCs፣ UN እና የሰብዓዊ መብት ቡድኖች ግን እንደ አንድ ሉዓላዊ ሀገር አይቆጠሩም።<br><b>3. ደረጃ በደረጃ ማስተዋል:</b><br>በጥያቄው ውስጥ ያሉትን ቁልፍ ቃላት አንብብ። ከላይ ከተብራራው ጽንሰ ሐሳብ ጋር አያይዝ፣ ከዚያም አማራጮቹን አነጻጽር። “Except” ወይም “wrong” ካለ የተለየውን/ስህተቱን ምረጥ።<br><b>4. ትክክለኛ መልስ:</b><br><b>A. A president in power</b><br><b>5. ሌሎች አማራጮች ለምን ስህተት ናቸው?</b><br><b>B. MNCs:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>C. UN:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>D. Human rights groups:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።"
+    },
+    {
+      "id": 10,
+      "q": "International relations as a field of study focuses on all of the following except:",
+      "o": [
+        "Study the factors that affect interactions among states",
+        "Explain why international events occur",
+        "Primarily focuses on domestic political process",
+        "All of the above"
+      ],
+      "options": [
+        "Study the factors that affect interactions among states",
+        "Explain why international events occur",
+        "Primarily focuses on domestic political process",
+        "All of the above"
+      ],
+      "a": 2,
+      "explain": "<b>1. What is the question asking?</b><br>It asks which topic is NOT the main focus of international relations as a field.<br><b>2. Idea from zero:</b><br>International relations mainly studies relationships and interactions across national borders, including states, international organizations, conflict, cooperation, and global events. Domestic politics can matter, but the field does not primarily focus on domestic political processes alone.<br><b>3. Step-by-step reasoning:</b><br>Read the key words in the question, connect them to the concept explained above, and compare each option. The option that matches the concept (or is the exception, when the question says 'except' or 'wrong') is selected.<br><b>4. Correct answer:</b><br><b>C. Primarily focuses on domestic political process</b><br><b>5. Why the other options are wrong:</b><br><b>A. Study the factors that affect interactions among states:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>B. Explain why international events occur:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>D. All of the above:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.",
+      "q_am": "International relations as a field of study focuses on all of the following except:",
+      "options_am": [
+        "Study the factors that affect interactions among states",
+        "Explain why international events occur",
+        "Primarily focuses on domestic political process",
+        "All of the above"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>It asks which topic is NOT the main focus of international relations as a field.<br><b>2. መሠረታዊ ሀሳብ:</b><br>ዓለም አቀፍ ግንኙነት በሀገራት መካከል ያለውን ግንኙነት፣ ትብብር፣ ግጭትና ዓለም አቀፍ ክስተቶችን ያጠናል። የውስጥ ፖለቲካ ተፅዕኖ ሊኖረው ቢችልም፣ ዘርፉ በዋናነት የውስጥ ፖለቲካን ብቻ አያጠናም።<br><b>3. ደረጃ በደረጃ ማስተዋል:</b><br>በጥያቄው ውስጥ ያሉትን ቁልፍ ቃላት አንብብ። ከላይ ከተብራራው ጽንሰ ሐሳብ ጋር አያይዝ፣ ከዚያም አማራጮቹን አነጻጽር። “Except” ወይም “wrong” ካለ የተለየውን/ስህተቱን ምረጥ።<br><b>4. ትክክለኛ መልስ:</b><br><b>C. Primarily focuses on domestic political process</b><br><b>5. ሌሎች አማራጮች ለምን ስህተት ናቸው?</b><br><b>A. Study the factors that affect interactions among states:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>B. Explain why international events occur:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>D. All of the above:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።"
+    },
+    {
+      "id": 11,
+      "q": "States differ from nations in that states are primarily ____.",
+      "o": [
+        "Political, not cultural, entities",
+        "Geographic, not political, entities",
+        "Cultural, not geographic, entities",
+        "None of the above"
+      ],
+      "options": [
+        "Political, not cultural, entities",
+        "Geographic, not political, entities",
+        "Cultural, not geographic, entities",
+        "None of the above"
+      ],
+      "a": 0,
+      "explain": "<b>1. What is the question asking?</b><br>It asks how a state is different from a nation.<br><b>2. Idea from zero:</b><br>A state is mainly a political and legal organization with a territory, population, government, and sovereignty. A nation is more closely connected to shared identity, culture, history, or language. Therefore, the best answer is A.<br><b>3. Step-by-step reasoning:</b><br>Read the key words in the question, connect them to the concept explained above, and compare each option. The option that matches the concept (or is the exception, when the question says 'except' or 'wrong') is selected.<br><b>4. Correct answer:</b><br><b>A. Political, not cultural, entities</b><br><b>5. Why the other options are wrong:</b><br><b>B. Geographic, not political, entities:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>C. Cultural, not geographic, entities:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>D. None of the above:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.",
+      "q_am": "States differ from nations in that states are primarily ____.",
+      "options_am": [
+        "Political, not cultural, entities",
+        "Geographic, not political, entities",
+        "Cultural, not geographic, entities",
+        "None of the above"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>It asks how a state is different from a nation.<br><b>2. መሠረታዊ ሀሳብ:</b><br>State ማለት ግዛት፣ ሕዝብ፣ መንግሥትና ሉዓላዊነት ያለው የፖለቲካና የሕግ አካል ነው። Nation ግን በጋራ ማንነት፣ ባህል፣ ታሪክ ወይም ቋንቋ የተያያዘ ሕዝብን ያመለክታል። ስለዚህ A ትክክል ነው።<br><b>3. ደረጃ በደረጃ ማስተዋል:</b><br>በጥያቄው ውስጥ ያሉትን ቁልፍ ቃላት አንብብ። ከላይ ከተብራራው ጽንሰ ሐሳብ ጋር አያይዝ፣ ከዚያም አማራጮቹን አነጻጽር። “Except” ወይም “wrong” ካለ የተለየውን/ስህተቱን ምረጥ።<br><b>4. ትክክለኛ መልስ:</b><br><b>A. Political, not cultural, entities</b><br><b>5. ሌሎች አማራጮች ለምን ስህተት ናቸው?</b><br><b>B. Geographic, not political, entities:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>C. Cultural, not geographic, entities:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>D. None of the above:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።"
+    },
+    {
+      "id": 12,
+      "q": "_____ level of analysis explains international politics with reference to the political, economic, and other attributes of particular states.",
+      "o": [
+        "Individual",
+        "State",
+        "International",
+        "System"
+      ],
+      "options": [
+        "Individual",
+        "State",
+        "International",
+        "System"
+      ],
+      "a": 1,
+      "explain": "<b>1. What is the question asking?</b><br>It asks which level studies the characteristics of particular states.<br><b>2. Idea from zero:</b><br>State-level analysis explains international events by examining the characteristics and decisions of particular countries. These include their political systems, economies, leaders, and national interests.<br><b>3. Step-by-step reasoning:</b><br>Read the key words in the question, connect them to the concept explained above, and compare each option. The option that matches the concept (or is the exception, when the question says 'except' or 'wrong') is selected.<br><b>4. Correct answer:</b><br><b>B. State</b><br><b>5. Why the other options are wrong:</b><br><b>A. Individual:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>C. International:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>D. System:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.",
+      "q_am": "_____ level of analysis explains international politics with reference to the political, economic, and other attributes of particular states.",
+      "options_am": [
+        "Individual",
+        "State",
+        "International",
+        "System"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>It asks which level studies the characteristics of particular states.<br><b>2. መሠረታዊ ሀሳብ:</b><br>የState-level analysis ዓለም አቀፍ ክስተቶችን በተወሰኑ ሀገራት ባህሪና ውሳኔ ያብራራል። የሀገሩን የፖለቲካ ሥርዓት፣ ኢኮኖሚ፣ መሪዎችና ብሔራዊ ጥቅም ይመለከታል።<br><b>3. ደረጃ በደረጃ ማስተዋል:</b><br>በጥያቄው ውስጥ ያሉትን ቁልፍ ቃላት አንብብ። ከላይ ከተብራራው ጽንሰ ሐሳብ ጋር አያይዝ፣ ከዚያም አማራጮቹን አነጻጽር። “Except” ወይም “wrong” ካለ የተለየውን/ስህተቱን ምረጥ።<br><b>4. ትክክለኛ መልስ:</b><br><b>B. State</b><br><b>5. ሌሎች አማራጮች ለምን ስህተት ናቸው?</b><br><b>A. Individual:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>C. International:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>D. System:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።"
+    },
+    {
+      "id": 13,
+      "q": "Which of the following idea is matched with liberal theory of IR?",
+      "o": [
+        "Human nature is good, not evil",
+        "International institutions reduce conflict among states",
+        "Morality determines interest",
+        "All of the above"
+      ],
+      "options": [
+        "Human nature is good, not evil",
+        "International institutions reduce conflict among states",
+        "Morality determines interest",
+        "All of the above"
+      ],
+      "a": 3,
+      "explain": "<b>1. What is the question asking?</b><br>It asks which ideas are associated with liberal theory.<br><b>2. Idea from zero:</b><br>Liberal theory is commonly associated with a more positive view of human nature, the value of international institutions, and the importance of moral principles. Each of the first three choices reflects a liberal idea in the way the question is framed, so 'All of the above' is the intended answer.<br><b>3. Step-by-step reasoning:</b><br>Read the key words in the question, connect them to the concept explained above, and compare each option. The option that matches the concept (or is the exception, when the question says 'except' or 'wrong') is selected.<br><b>4. Correct answer:</b><br><b>D. All of the above</b><br><b>5. Why the other options are wrong:</b><br><b>A. Human nature is good, not evil:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>B. International institutions reduce conflict among states:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>C. Morality determines interest:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.",
+      "q_am": "Which of the following idea is matched with liberal theory of IR?",
+      "options_am": [
+        "Human nature is good, not evil",
+        "International institutions reduce conflict among states",
+        "Morality determines interest",
+        "All of the above"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>It asks which ideas are associated with liberal theory.<br><b>2. መሠረታዊ ሀሳብ:</b><br>የሊበራሊዝም ንድፈ ሐሳብ ስለ ሰው ተፈጥሮ አዎንታዊ አመለካከት፣ ዓለም አቀፍ ተቋማት ግጭትን ሊቀንሱ እንደሚችሉና ሥነ ምግባር አስፈላጊ እንደሆነ ያበረታታል። ስለዚህ ከላይ ያሉት ሦስቱም ሀሳቦች በጥያቄው አቀራረብ የሊበራሊዝም ሀሳቦች ናቸው።<br><b>3. ደረጃ በደረጃ ማስተዋል:</b><br>በጥያቄው ውስጥ ያሉትን ቁልፍ ቃላት አንብብ። ከላይ ከተብራራው ጽንሰ ሐሳብ ጋር አያይዝ፣ ከዚያም አማራጮቹን አነጻጽር። “Except” ወይም “wrong” ካለ የተለየውን/ስህተቱን ምረጥ።<br><b>4. ትክክለኛ መልስ:</b><br><b>D. All of the above</b><br><b>5. ሌሎች አማራጮች ለምን ስህተት ናቸው?</b><br><b>A. Human nature is good, not evil:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>B. International institutions reduce conflict among states:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>C. Morality determines interest:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።"
+    },
+    {
+      "id": 14,
+      "q": "According to realist theory, which of the following is the most important feature of international relations?",
+      "o": [
+        "International law",
+        "Morality",
+        "Power",
+        "Cooperation"
+      ],
+      "options": [
+        "International law",
+        "Morality",
+        "Power",
+        "Cooperation"
+      ],
+      "a": 2,
+      "explain": "<b>1. What is the question asking?</b><br>It asks what realism considers the most important feature of international relations.<br><b>2. Idea from zero:</b><br>Realism sees power as central to international relations. States try to protect their security and national interests in a world where no higher authority can always protect them. Law, morality, and cooperation may matter, but power is the key feature in this question.<br><b>3. Step-by-step reasoning:</b><br>Read the key words in the question, connect them to the concept explained above, and compare each option. The option that matches the concept (or is the exception, when the question says 'except' or 'wrong') is selected.<br><b>4. Correct answer:</b><br><b>C. Power</b><br><b>5. Why the other options are wrong:</b><br><b>A. International law:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>B. Morality:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>D. Cooperation:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.",
+      "q_am": "According to realist theory, which of the following is the most important feature of international relations?",
+      "options_am": [
+        "International law",
+        "Morality",
+        "Power",
+        "Cooperation"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>It asks what realism considers the most important feature of international relations.<br><b>2. መሠረታዊ ሀሳብ:</b><br>በሪያሊዝም ንድፈ ሐሳብ ውስጥ ኃይል ዋና ጉዳይ ነው። ሀገራት በራሳቸው ደህንነትና ብሔራዊ ጥቅም ላይ ያተኩራሉ። ሕግ፣ ሥነ ምግባርና ትብብር አስፈላጊ ሊሆኑ ቢችሉም፣ በዚህ ጥያቄ ዋናው መልስ ኃይል ነው።<br><b>3. ደረጃ በደረጃ ማስተዋል:</b><br>በጥያቄው ውስጥ ያሉትን ቁልፍ ቃላት አንብብ። ከላይ ከተብራራው ጽንሰ ሐሳብ ጋር አያይዝ፣ ከዚያም አማራጮቹን አነጻጽር። “Except” ወይም “wrong” ካለ የተለየውን/ስህተቱን ምረጥ።<br><b>4. ትክክለኛ መልስ:</b><br><b>C. Power</b><br><b>5. ሌሎች አማራጮች ለምን ስህተት ናቸው?</b><br><b>A. International law:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>B. Morality:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>D. Cooperation:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።"
+    },
+    {
+      "id": 15,
+      "q": "Which of the following is not the preferred tool of liberal internationalism?",
+      "o": [
+        "International organizations",
+        "Military force",
+        "International law",
+        "Democracy"
+      ],
+      "options": [
+        "International organizations",
+        "Military force",
+        "International law",
+        "Democracy"
+      ],
+      "a": 1,
+      "explain": "<b>1. What is the question asking?</b><br>It asks which tool liberal internationalism does NOT prefer.<br><b>2. Idea from zero:</b><br>Liberal internationalism prefers peaceful cooperation through international organizations, international law, diplomacy, and democratic principles. Military force is not its preferred first tool for managing international relations.<br><b>3. Step-by-step reasoning:</b><br>Read the key words in the question, connect them to the concept explained above, and compare each option. The option that matches the concept (or is the exception, when the question says 'except' or 'wrong') is selected.<br><b>4. Correct answer:</b><br><b>B. Military force</b><br><b>5. Why the other options are wrong:</b><br><b>A. International organizations:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>C. International law:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>D. Democracy:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.",
+      "q_am": "Which of the following is not the preferred tool of liberal internationalism?",
+      "options_am": [
+        "International organizations",
+        "Military force",
+        "International law",
+        "Democracy"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>It asks which tool liberal internationalism does NOT prefer.<br><b>2. መሠረታዊ ሀሳብ:</b><br>ሊበራል ኢንተርናሽናሊዝም በዓለም አቀፍ ድርጅቶች፣ በሕግ፣ በዲፕሎማሲና በዴሞክራሲ መርሆዎች በሰላም መተባበርን ይመርጣል። ወታደራዊ ኃይል ግን የሚመርጠው ዋና መሣሪያ አይደለም።<br><b>3. ደረጃ በደረጃ ማስተዋል:</b><br>በጥያቄው ውስጥ ያሉትን ቁልፍ ቃላት አንብብ። ከላይ ከተብራራው ጽንሰ ሐሳብ ጋር አያይዝ፣ ከዚያም አማራጮቹን አነጻጽር። “Except” ወይም “wrong” ካለ የተለየውን/ስህተቱን ምረጥ።<br><b>4. ትክክለኛ መልስ:</b><br><b>B. Military force</b><br><b>5. ሌሎች አማራጮች ለምን ስህተት ናቸው?</b><br><b>A. International organizations:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>C. International law:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>D. Democracy:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።"
+    },
+    {
+      "id": 16,
+      "q": "Which one of the following is wrong about state actors?",
+      "o": [
+        "Includes diplomats, militaries, bureaucrats and elected leaders",
+        "Considered the primary actor",
+        "Includes inter-governmental organizations",
+        "Influence the international process through domestic and foreign policy"
+      ],
+      "options": [
+        "Includes diplomats, militaries, bureaucrats and elected leaders",
+        "Considered the primary actor",
+        "Includes inter-governmental organizations",
+        "Influence the international process through domestic and foreign policy"
+      ],
+      "a": 2,
+      "explain": "<b>1. What is the question asking?</b><br>It asks which statement about state actors is incorrect.<br><b>2. Idea from zero:</b><br>State actors are people and institutions acting for a state, such as diplomats, military officials, bureaucrats, and elected leaders. They are commonly treated as primary actors and influence international affairs through policy. Inter-governmental organizations, such as the UN, are separate international actors rather than state actors themselves.<br><b>3. Step-by-step reasoning:</b><br>Read the key words in the question, connect them to the concept explained above, and compare each option. The option that matches the concept (or is the exception, when the question says 'except' or 'wrong') is selected.<br><b>4. Correct answer:</b><br><b>C. Includes inter-governmental organizations</b><br><b>5. Why the other options are wrong:</b><br><b>A. Includes diplomats, militaries, bureaucrats and elected leaders:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>B. Considered the primary actor:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.<br><b>D. Influence the international process through domestic and foreign policy:</b> Not the best answer. This is the correct idea or a relevant concept, but it does not answer what the question asks.",
+      "q_am": "Which one of the following is wrong about state actors?",
+      "options_am": [
+        "Includes diplomats, militaries, bureaucrats and elected leaders",
+        "Considered the primary actor",
+        "Includes inter-governmental organizations",
+        "Influence the international process through domestic and foreign policy"
+      ],
+      "explain_am": "<b>1. ጥያቄው ምን ይጠይቃል?</b><br>It asks which statement about state actors is incorrect.<br><b>2. መሠረታዊ ሀሳብ:</b><br>የመንግሥት ተዋናዮች ማለት ለመንግሥት የሚሠሩ ዲፕሎማቶች፣ ወታደሮች፣ ባለሥልጣናትና በምርጫ የተመረጡ መሪዎች ናቸው። በውስጥና በውጭ ፖሊሲ ዓለም አቀፍ ሂደትን ይነካሉ። እንደ UN ያሉ የመንግሥታት መካከል ድርጅቶች ግን ራሳቸው የመንግሥት ተዋናዮች አይደሉም።<br><b>3. ደረጃ በደረጃ ማስተዋል:</b><br>በጥያቄው ውስጥ ያሉትን ቁልፍ ቃላት አንብብ። ከላይ ከተብራራው ጽንሰ ሐሳብ ጋር አያይዝ፣ ከዚያም አማራጮቹን አነጻጽር። “Except” ወይም “wrong” ካለ የተለየውን/ስህተቱን ምረጥ።<br><b>4. ትክክለኛ መልስ:</b><br><b>C. Includes inter-governmental organizations</b><br><b>5. ሌሎች አማራጮች ለምን ስህተት ናቸው?</b><br><b>A. Includes diplomats, militaries, bureaucrats and elected leaders:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>B. Considered the primary actor:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።<br><b>D. Influence the international process through domestic and foreign policy:</b> ይህ ለዚህ ጥያቄ የተሻለው መልስ አይደለም። ከጥያቄው ቁልፍ ሀሳብ ጋር አይዛመድም።"
+    }
+  ]
+}
