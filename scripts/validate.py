@@ -146,7 +146,7 @@ def check_am(items, where):
 
 
 def check_exam(c, where):
-    if not c.get("year"):
+        if c.get("year") is None:
         err(where + ": exam needs 'year'")
 
     qs = c.get("items") or c.get("questions")
