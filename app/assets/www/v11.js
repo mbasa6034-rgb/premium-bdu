@@ -14,9 +14,9 @@ A.exopen=function(a){var r=(S.exl||[])[+a.getAttribute('data-i')];if(!r)return;S
 A.exmode=function(a){var r=S.pendEx;B.close();if(!r)return;B.go('quiz',{ch:r.chapter_id,title:r.title||'',kind:r.kind,items:(r.data&&r.data.items)||[],m:a.getAttribute('data-m'),min:r.data&&r.data.minutes})};
 
 var PROT={quiz:1,note:1},lastS=null;
-B.hooks.push(function(){var t=B.top(),s=!!(t&&PROT[t.n])?'on':'off';if(s===lastS)return;lastS=s;try{W.Native&&Native.postMessage('secure:'+s)}catch(e){}});
+B.hooks.push(function(){var t=B.top(),s=!!(t&&PROT[t.n])&&!SB.admin?'on':'off';if(s===lastS)return;lastS=s;try{W.Native&&Native.postMessage('secure:'+s)}catch(e){}});
 
-function att(){return B.get('practice_attempts?select=chapter_id,kind,score,total,created_at&user_id=eq.'+SB.uid()+'&order=created_at.desc&limit=1000').catch(function(){return[]}).then(function(r){S.att=r||[];return S.att})}
+function att(){return B.cached('att','practice_attempts?select=chapter_id,kind,score,total,created_at&user_id=eq.'+SB.uid()+'&order=created_at.desc&limit=1000').then(function(r){S.att=r||[];return S.att})}
 function pct(a){return a.total?Math.round(a.score*100/a.total):0}
 function avg(x){return x.length?Math.round(x.reduce(function(s,v){return s+v},0)/x.length):null}
 function fp(x){return x==null?'—':x+'%'}
