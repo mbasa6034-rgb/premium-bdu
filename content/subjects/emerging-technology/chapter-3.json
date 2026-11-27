@@ -1,0 +1,321 @@
+{
+  "course": "Emerging Technology",
+  "year": 1,
+  "semester": 1,
+  "no": 3,
+  "title": "Chapter 3: Artificial Intelligence (AI)",
+  "title_am": "ምዕራፍ 3፡ አርቲፊሻል ኢንተለጀንስ (AI)",
+  "is_free": false,
+  "items": [
+    {
+      "kind": "notes",
+      "title": "🎓 Master Notes – Simple English + አማርኛ",
+      "title_am": "ሙሉ የጥናት ማስታወሻ",
+      "data": {
+        "html": "<div style='background:linear-gradient(135deg,var(--pr),#7c3aed 60%,#ec4899);color:#fff;border-radius:24px;padding:22px;margin:0 0 16px;box-shadow:0 10px 28px rgba(124,58,237,.35)'><h1 style='margin:0 0 6px'>🤖 Artificial Intelligence (AI)</h1><p style='margin:0 0 4px;font-size:18px;font-weight:700'>Emerging Technology – Chapter 3</p><p style='margin:0 0 8px'>ምዕራፍ 3፡ አርቲፊሻል ኢንተለጀንስ (AI)</p><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>📚 8 sections</span><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>⏱️ about 70 min</span><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>⭐ exam-focused</span><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>🌐 Simple English + አማርኛ</span><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:100%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div><p style='margin:12px 0 0'>You&rsquo;ve got this 😊 – one section at a time! 🚀</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🗺️ Study plan</strong><p>1) Read 📖 the simple explanation.</p><p>2) Cover it and recall 🧠 from memory.</p><p>3) Self-test 🎯 with the tap-to-open questions.</p><p>💡 Tip: study 25 minutes, then rest 5 minutes ☕.</p></div>
+
+<h2>✅ Checklist – what you must master</h2>
+<div style='overflow-x:auto'><table><thead><tr><th>#</th><th>Module heading</th><th>🔥 Exam importance</th><th>✔</th></tr></thead><tbody><tr><td>3.1</td><td>What is Artificial Intelligence (need, goals, what comprises it, advantages, disadvantages)</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>3.2</td><td>History of AI</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>3.3</td><td>Levels of AI</td><td>⭐⭐</td><td>⬜</td></tr><tr><td>3.4</td><td>Types of AI (how humans think, mapping to AI components)</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>3.5</td><td>Influencers of AI (big data, cloud/APIs, data science)</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>3.6</td><td>Applications of AI</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>3.7</td><td>AI tools and platforms</td><td>⭐⭐</td><td>⬜</td></tr><tr><td>3.8</td><td>Sample AI applications</td><td>⭐⭐</td><td>⬜</td></tr></tbody></table></div>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 1 OF 8 · 🟡 Medium · ⭐⭐⭐</p><h2 style='margin:4px 0'>3.1 What is Artificial Intelligence (AI)?</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:12.5%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>AI is when a machine does things that normally need a human brain. Things like understanding language, recognizing a face, or choosing the best move in a game. The machine is not alive. It just follows smart rules and learns from examples.</p>
+<p>Imagine a phone that tells you &ldquo;traffic is heavy, leave early.&rdquo; That is AI at work. It looked at data, found a pattern, and gave advice. 🚦</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>AI ማለት ማሽን የሰው አእምሮ የሚያስፈልገውን ስራ መስራት ሲችል ነው። ለምሳሌ ፊት መለየት፣ ቋንቋ መረዳት፣ ወይም ጨዋታ መጫወት። ማሽኑ ሕያው አይደለም፤ ግን ከምሳሌዎች ተምሮ ይሰራል።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #3b82f6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>📌 Definition</strong><p>Artificial Intelligence is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, and self-correction.</p></div>
+
+<h3>3.1.1 Need for Artificial Intelligence</h3>
+<p>Why do we need AI? Because humans are slow, tired, and make mistakes. AI can work 24 hours, handle huge data, and repeat tasks without complaining. 😴</p>
+<ul><li><strong>Speed:</strong> AI reads millions of records in seconds.</li><li><strong>Accuracy:</strong> No human fatigue.</li><li><strong>Dangerous jobs:</strong> AI robots can go where humans cannot.</li><li><strong>Repetitive work:</strong> AI never gets bored.</li></ul>
+
+<h3>3.1.2 Goals of Artificial Intelligence</h3>
+<p>The big goals of AI are simple: make machines smart, make life easier, and solve problems humans cannot solve alone.</p>
+<ul><li><strong>Reasoning:</strong> Think logically.</li><li><strong>Learning:</strong> Improve from experience.</li><li><strong>Problem solving:</strong> Find answers.</li><li><strong>Perception:</strong> Understand the world through senses (like vision).</li><li><strong>Language understanding:</strong> Communicate with humans.</li></ul>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>የAI ግቦች፦ ማሽኖች እንዲያስቡ (reasoning)፣ እንዲማሩ (learning)፣ ችግር እንዲፈቱ (problem solving)፣ አካባቢውን እንዲረዱ (perception) እና ቋንቋ እንዲረዱ ማድረግ ነው።</p></div>
+
+<h3>3.1.3 What Comprises to Artificial Intelligence?</h3>
+<p>AI is not one thing. It is a team of skills working together: learning, reasoning, problem solving, perception, and language understanding.</p>
+<p>Think of a football team. Each player has a role. Together they win. AI works the same way. ⚽</p>
+
+<svg viewBox='0 0 400 200' width='100%' role='img' aria-label='Components of AI diagram'><circle cx='200' cy='100' r='80' stroke='currentColor' fill='none' stroke-width='2'/><text x='200' y='50' text-anchor='middle' font-size='12' fill='currentColor'>Learning</text><text x='200' y='160' text-anchor='middle' font-size='12' fill='currentColor'>Reasoning</text><text x='110' y='100' text-anchor='middle' font-size='12' fill='currentColor'>Problem solving</text><text x='290' y='100' text-anchor='middle' font-size='12' fill='currentColor'>Perception</text><text x='200' y='100' text-anchor='middle' font-size='12' fill='currentColor'>AI</text></svg>
+
+<h3>3.1.4 Advantages of Artificial Intelligence</h3>
+<ul><li><strong>24/7 availability:</strong> AI never sleeps. 🌙</li><li><strong>Reduces human error:</strong> Machines follow rules exactly.</li><li><strong>Handles big data:</strong> AI can process more than any human.</li><li><strong>Automates boring work:</strong> Frees humans for creative tasks.</li><li><strong>Fast decisions:</strong> AI responds in milliseconds.</li></ul>
+
+<h3>3.1.5 Disadvantages of Artificial Intelligence</h3>
+<ul><li><strong>High cost:</strong> Building AI is expensive.</li><li><strong>Job loss:</strong> Some jobs disappear.</li><li><strong>No emotions:</strong> AI cannot feel or show empathy.</li><li><strong>Bias:</strong> If training data is biased, AI becomes biased.</li><li><strong>Security risk:</strong> AI systems can be hacked.</li></ul>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>ጥቅሞች፦ 24 ሰዓት መስራት፣ የሰው ስህተት መቀነስ፣ ብዙ ዳታ ማስተናገድ፣ አሰልቺ ስራን ማዘመን፣ ፈጣን ውሳኔ መስጠት። ጉዳቶች፦ ከፍተኛ ወጪ፣ የስራ እድል መጠፋት፣ ስሜት አለመኖር፣ አድልዎ፣ የደህንነት ስጋት።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>A phone app that detects plant disease from a photo. The farmer saves time and crops. That is AI helping. 🌱</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>A student asked an AI to do his homework. The AI said, &ldquo;I can help, but I can&rsquo;t feel the joy of learning for you!&rdquo; 😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>A</strong>lways <strong>I</strong>ntelligent = Learning + Reasoning + Problem solving + Perception + Language. 🧩</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> Is AI the same as a robot?</p><p><strong>A:</strong> No. AI is the brain (software). A robot is the body (hardware). A robot can have AI, but not all robots do.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking AI always equals a humanoid robot. Most AI is invisible software in apps and websites.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;List three advantages and three disadvantages of AI.&rdquo; Answer: Advantages – 24/7 work, less error, handles big data. Disadvantages – high cost, job loss, no emotions.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Artificial Intelligence</td><td>የሰው አእምሮ ስራን የሚሰራ ማሽን</td></tr><tr><td>Reasoning</td><td>ማመዛዘን</td></tr><tr><td>Learning</td><td>መማር</td></tr><tr><td>Perception</td><td>ማስተዋል</td></tr><tr><td>Automation</td><td>ራስ-ሰር ማድረግ</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Question 1 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> What are the five components of AI?</p><p><strong>A:</strong> Learning, reasoning, problem solving, perception, language understanding.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>AI ማሽን የሰውን አእምሮ ስራ እንዲሰራ የሚያደርግ ቴክኖሎጂ ነው። አምስት ክፍሎች አሉት፦ Learning, Reasoning, Problem solving, Perception, Language understanding። ጥቅሞቹ 24/7 መስራት፣ ስህተት መቀነስ፣ ብዙ ዳታ ማስተናገድ ናቸው። ጉዳቶቹ ወጪ፣ የስራ እድል መጠፋት፣ ስሜት አለመኖር ናቸው።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 2 OF 8 · 🟡 Medium · ⭐⭐⭐</p><h2 style='margin:4px 0'>3.2 History of AI</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:25%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>AI was not born yesterday. It has a long story with ups and downs. It started as an idea, went through &ldquo;winters&rdquo; (times when people lost hope), and then rose again with faster computers and more data. 🌡️</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>AI ታሪኩ ረጅም ነው። እንደ ሀሳብ ተጀምሮ፣ በ&ldquo;ክረምት&rdquo; ጊዜያት (ሰዎች ተስፋ በቆረጡበት) አልፎ፣ ከዚያ በፈጣን ኮምፒውተሮች እና በብዙ ዳታ እንደገና አደገ።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #3b82f6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>📌 Key milestones</strong><ul><li><strong>1943:</strong> McCulloch and Pitts created the first mathematical model of a neuron.</li><li><strong>1950:</strong> Alan Turing proposed the Turing Test – can a machine fool a human?</li><li><strong>1956:</strong> The Dartmouth Conference officially named the field &ldquo;Artificial Intelligence.&rdquo;</li><li><strong>1960s–1970s:</strong> Early AI programs solved math problems and played games.</li><li><strong>1974–1980:</strong> First AI Winter – funding dropped because promises were too big.</li><li><strong>1980s:</strong> Expert systems brought AI back to business.</li><li><strong>1987–1993:</strong> Second AI Winter – expert systems were too expensive to maintain.</li><li><strong>1997:</strong> IBM&rsquo;s Deep Blue beat world chess champion Garry Kasparov.</li><li><strong>2010s:</strong> Deep learning, big data, and GPUs created the modern AI boom.</li><li><strong>2016:</strong> AlphaGo beat Go champion Lee Sedol.</li></ul></div>
+
+<svg viewBox='0 0 600 120' width='100%' role='img' aria-label='AI history timeline'><line x1='20' y1='60' x2='580' y2='60' stroke='currentColor' stroke-width='2'/><circle cx='60' cy='60' r='6' fill='currentColor'/><text x='60' y='40' text-anchor='middle' font-size='10' fill='currentColor'>1943</text><circle cx='140' cy='60' r='6' fill='currentColor'/><text x='140' y='40' text-anchor='middle' font-size='10' fill='currentColor'>1950</text><circle cx='220' cy='60' r='6' fill='currentColor'/><text x='220' y='40' text-anchor='middle' font-size='10' fill='currentColor'>1956</text><circle cx='300' cy='60' r='6' fill='currentColor'/><text x='300' y='40' text-anchor='middle' font-size='10' fill='currentColor'>1974</text><circle cx='380' cy='60' r='6' fill='currentColor'/><text x='380' y='40' text-anchor='middle' font-size='10' fill='currentColor'>1980s</text><circle cx='460' cy='60' r='6' fill='currentColor'/><text x='460' y='40' text-anchor='middle' font-size='10' fill='currentColor'>1997</text><circle cx='540' cy='60' r='6' fill='currentColor'/><text x='540' y='40' text-anchor='middle' font-size='10' fill='currentColor'>2016</text></svg>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>The Turing Test is like a blind chat. If you cannot tell if you are chatting with a human or a machine, the machine passes. 💬</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>AI winters were like an Ethiopian rainy season for researchers – cold, long, and lonely. But the sun always came back! ☀️😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>1943</strong> neuron, <strong>1950</strong> Turing, <strong>1956</strong> name, <strong>1997</strong> chess, <strong>2016</strong> Go. Say it like a song! 🎵</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> What is an AI winter?</p><p><strong>A:</strong> A period when interest and funding for AI dropped sharply because results were disappointing.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking AI started in 2016 with ChatGPT-like tools. The field is much older; 1956 is the official birthday.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;Who proposed the Turing Test and in what year?&rdquo; Answer: Alan Turing, 1950.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Turing Test</td><td>ማሽን ሰውን ማሳለፍ የሚችልበት ፈተና</td></tr><tr><td>AI Winter</td><td>የAI ፍላጎት የወደቀበት ጊዜ</td></tr><tr><td>Expert system</td><td>በሙያዊ እውቀት ላይ የተመሰረተ የAI ስርዓት</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Question 2 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> In what year did Deep Blue beat Kasparov?</p><p><strong>A:</strong> 1997.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>AI ታሪክ፦ 1943 የኒውሮን ሞዴል፣ 1950 Turing Test፣ 1956 Dartmouth ስም፣ ከዚያ AI winters፣ 1997 Deep Blue፣ 2016 AlphaGo። እያንዳንዱ ዘመን የራሱ አስተዋጽኦ አለው።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 3 OF 8 · 🟢 Easy · ⭐⭐</p><h2 style='margin:4px 0'>3.3 Levels of AI</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:37.5%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>AI comes in levels, like school grades. Level 1 is simple. Level 3 is super smart (still a dream). The module also talks about seven layers of AI maturity. Let&rsquo;s climb the ladder. 🪜</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>AI እንደ የትምህርት ቤት ክፍል ደረጃዎች አሉት። ደረጃ 1 ቀላል፣ ደረጃ 3 እጅግ በጣም ጎበዝ (አሁንም ህልም ነው)። ሰባት የAI ብስለት ደረጃዎችም አሉ።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #3b82f6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>📌 Three levels of AI</strong><ul><li><strong>Artificial Narrow Intelligence (ANI):</strong> Good at one task only. Example: Siri, Google Translate.</li><li><strong>Artificial General Intelligence (AGI):</strong> Can do any human task. Still theoretical.</li><li><strong>Artificial Super Intelligence (ASI):</strong> Smarter than all humans combined. Science fiction for now.</li></ul></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>📌 Seven layers of AI maturity</strong><ol><li><strong>Manual:</strong> No AI, humans do everything.</li><li><strong>Assisted:</strong> AI helps with small tasks.</li><li><strong>Augmented:</strong> AI and humans work together.</li><li><strong>Automated:</strong> AI does tasks alone.</li><li><strong>Autonomous:</strong> AI makes decisions.</li><li><strong>Adaptive:</strong> AI learns and improves itself.</li><li><strong>Transforming:</strong> AI changes the whole business.</li></ol></div>
+
+<svg viewBox='0 0 400 160' width='100%' role='img' aria-label='Seven layers of AI maturity'><rect x='20' y='130' width='360' height='20' fill='none' stroke='currentColor' stroke-width='2'/><text x='200' y='145' text-anchor='middle' font-size='10' fill='currentColor'>Manual</text><rect x='40' y='110' width='320' height='20' fill='none' stroke='currentColor' stroke-width='2'/><text x='200' y='125' text-anchor='middle' font-size='10' fill='currentColor'>Assisted</text><rect x='60' y='90' width='280' height='20' fill='none' stroke='currentColor' stroke-width='2'/><text x='200' y='105' text-anchor='middle' font-size='10' fill='currentColor'>Augmented</text><rect x='80' y='70' width='240' height='20' fill='none' stroke='currentColor' stroke-width='2'/><text x='200' y='85' text-anchor='middle' font-size='10' fill='currentColor'>Automated</text><rect x='100' y='50' width='200' height='20' fill='none' stroke='currentColor' stroke-width='2'/><text x='200' y='65' text-anchor='middle' font-size='10' fill='currentColor'>Autonomous</text><rect x='120' y='30' width='160' height='20' fill='none' stroke='currentColor' stroke-width='2'/><text x='200' y='45' text-anchor='middle' font-size='10' fill='currentColor'>Adaptive</text><rect x='140' y='10' width='120' height='20' fill='none' stroke='currentColor' stroke-width='2'/><text x='200' y='25' text-anchor='middle' font-size='10' fill='currentColor'>Transforming</text></svg>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>Google Translate is ANI. It translates but cannot cook injera. 🫓😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>AGI is like a student who can pass every exam without studying. We are not there yet! 📚</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>A</strong>ll <strong>N</strong>arrow <strong>G</strong>eneral <strong>S</strong>uper = ANI, AGI, ASI. 🪜</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> Which level are we in today?</p><p><strong>A:</strong> We are in the ANI level. AGI and ASI are still future goals.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking current AI is AGI. No! Today&rsquo;s AI is narrow – great at one job, bad at everything else.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;Define ANI, AGI, and ASI.&rdquo; Answer: ANI – one task; AGI – any human task; ASI – beyond human intelligence.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>ANI</td><td>አንድ ተግባር ብቻ የሚሰራ AI</td></tr><tr><td>AGI</td><td>ማንኛውንም የሰው ስራ የሚሰራ AI</td></tr><tr><td>ASI</td><td>ከሰው በላይ የሚያስብ AI</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Question 3 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> What are the seven layers of AI maturity?</p><p><strong>A:</strong> Manual, assisted, augmented, automated, autonomous, adaptive, transforming.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>AI ሶስት ደረጃዎች አሉት፦ ANI (አንድ ተግባር)፣ AGI (ሁሉንም የሰው ስራ)፣ ASI (ከሰው በላይ)። አሁን ANI ላይ ነን። ሰባት የብስለት ደረጃዎችም አሉ፦ Manual እስከ Transforming።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 4 OF 8 · 🟡 Medium · ⭐⭐⭐</p><h2 style='margin:4px 0'>3.4 Types of AI</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:50%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>AI can be grouped by how it works. Some AI thinks like humans. Some acts like humans. Some thinks rationally. Some acts rationally. Four types! 🧠</p>
+
+<h3>3.4.1 How humans think</h3>
+<p>Humans think by using memories, senses, and logic. We see, hear, remember, and decide. AI tries to copy this in its own way.</p>
+
+<h3>3.4.2 Mapping human thinking to AI components</h3>
+<ul><li><strong>Seeing:</strong> Computer vision.</li><li><strong>Hearing:</strong> Speech recognition.</li><li><strong>Remembering:</strong> Databases and memory.</li><li><strong>Deciding:</strong> Reasoning and planning.</li><li><strong>Learning:</strong> Machine learning.</li></ul>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #3b82f6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>📌 Four types of AI</strong><ol><li><strong>Reactive machines:</strong> React to current situation only. No memory. Example: chess computer.</li><li><strong>Limited memory:</strong> Use past data for a short time. Example: self-driving cars.</li><li><strong>Theory of mind:</strong> Understand human feelings. Still research.</li><li><strong>Self-aware:</strong> Conscious AI. Science fiction.</li></ol></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>የሰው አስተሳሰብ በትውስታ፣ በስሜት እና በሎጂክ ይሰራል። AI ይህን ለመምሰል ይሞክራል። አራት ዓይነት AI አሉ፦ Reactive (ያለ ትውስታ)፣ Limited memory (የተወሰነ ትውስታ)፣ Theory of mind (ስሜት መረዳት)፣ Self-aware (ራሱን ማወቅ)።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>A chess computer is reactive: it sees the board and picks a move. A self-driving car is limited memory: it remembers recent cars around it. 🚗</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>A self-aware AI would ask, &ldquo;Why am I doing this?&rdquo; Today&rsquo;s AI just says, &ldquo;Beep boop, task done!&rdquo; 🤖</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>R</strong>eally <strong>L</strong>ittle <strong>T</strong>heory <strong>S</strong>elf = Reactive, Limited memory, Theory of mind, Self-aware. 🧩</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> Is Siri self-aware?</p><p><strong>A:</strong> No. Siri is a reactive machine. It responds to commands but has no consciousness.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking limited memory means the AI remembers everything forever. It only remembers recent data.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;What are the four types of AI? Give one example of each.&rdquo; Answer: Reactive (chess computer), limited memory (self-driving car), theory of mind (research), self-aware (fiction).</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Reactive machine</td><td>ያለ ትውስታ የሚሰራ AI</td></tr><tr><td>Limited memory</td><td>የተወሰነ ትውስታ ያለው AI</td></tr><tr><td>Theory of mind</td><td>ስሜትን መረዳት የሚችል AI</td></tr><tr><td>Self-aware</td><td>ራሱን የሚያውቅ AI</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Question 4 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> Which AI type uses past data for a short time?</p><p><strong>A:</strong> Limited memory AI.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>ሰው በትውስታ፣ በስሜት እና በሎጂክ ያስባል። AI ይህን ለመምሰል ይሞክራል። አራት ዓይነቶች፦ Reactive, Limited memory, Theory of mind, Self-aware። አሁን ያለነው በ Reactive እና Limited memory ጊዜ ነው።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 5 OF 8 · 🟡 Medium · ⭐⭐⭐</p><h2 style='margin:4px 0'>3.5 Influencers of Artificial Intelligence</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:62.5%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>AI did not grow alone. Three friends helped it: big data, cloud computing with APIs, and data science. Together they made AI strong. 💪</p>
+
+<h3>3.5.1 Big Data</h3>
+<p>AI needs food. Its food is data. The more data, the smarter AI becomes. Big data gives AI plenty to eat. 🍽️</p>
+<p>Without big data, AI is like a student with one page of notes for a whole semester exam. 📄</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>AI ለመማር ዳታ ያስፈልገዋል። ብዙ ዳታ = ብዙ መማር። Big data ለAI ምግብ ነው። ዳታ ከሌለ AI ማደግ አይችልም።</p></div>
+
+<h3>3.5.2 Cloud computing and application programming interfaces (APIs)</h3>
+<p>Cloud computing gives AI a powerful computer in the sky (internet). APIs are like waiters: they carry your request to the AI and bring back the answer. 🍽️➡️🤖</p>
+
+<h3>3.5.3 The emergence of data science</h3>
+<p>Data science gives AI the tools to clean, organize, and understand data. Without data science, AI eats messy food. 🍝</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>You ask Siri a question. Siri uses an API to send your voice to a cloud AI. The AI uses big data to understand you. Data science made that data clean. All three worked together! 📱</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>AI without big data is like a car without fuel. AI without cloud is like a car without roads. AI without data science is like a car with a sleepy driver. 😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>B</strong>ig data = <strong>B</strong>rain food. <strong>C</strong>loud = <strong>C</strong>omputer power. <strong>D</strong>ata science = <strong>D</strong>ish cleaner. 🍽️</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> What is an API in simple words?</p><p><strong>A:</strong> A messenger that lets two programs talk to each other.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking cloud computing means data lives in the sky. It lives in real data centers on the ground!</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;Name three influencers of AI.&rdquo; Answer: Big data, cloud computing with APIs, and data science.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Big data</td><td>ትልቅ እና የተለያየ ዳታ</td></tr><tr><td>Cloud computing</td><td>በኢንተርኔት ላይ የሚሰጥ የኮምፒውቲንግ አገልግሎት</td></tr><tr><td>API</td><td>ፕሮግራሞች እንዲነጋገሩ የሚያግዝ መካከለኛ</td></tr><tr><td>Data science</td><td>ዳታን የማጽዳት እና የመተንተን ጥናት</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Question 5 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> Why does AI need big data?</p><p><strong>A:</strong> Because AI learns from examples, and more data means more examples and better learning.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>AI በሶስት ነገሮች አደገ፦ Big data (ምግብ)፣ Cloud computing እና APIs (ኃይል እና መገናኛ)፣ Data science (ማጽዳት)። ሶስቱም አንድ ላይ ሆነው AIን ጠንካራ አደረጉት።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 6 OF 8 · 🟢 Easy · ⭐⭐⭐</p><h2 style='margin:4px 0'>3.6 Applications of AI</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:75%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>AI is everywhere. In hospitals, schools, farms, banks, and your phone. Let&rsquo;s see where it works. 🌍</p>
+
+<ul><li><strong>Health:</strong> AI reads X-rays, suggests diagnoses, and helps discover drugs. 🏥</li><li><strong>Education:</strong> AI personalizes lessons and grades essays. 🎓</li><li><strong>Agriculture:</strong> AI predicts crop diseases and weather. 🌾</li><li><strong>Business:</strong> AI recommends products and detects fraud. 🏦</li><li><strong>Transport:</strong> Self-driving cars and traffic prediction. 🚗</li><li><strong>Entertainment:</strong> Netflix and YouTube recommendations. 🎬</li></ul>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>AI በሁሉም ቦታ ነው። በሆስፒታል ኤክስሬይ ያነባል። በትምህርት ቤት ትምህርትን ያበጃጃል። በእርሻ የሰብል በሽታ ይተነብያል። በባንክ ማጭበርበርን ይለያል። በመጠቀሚያ አፕሊኬሽኖች ይመክራል።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>A farmer in Bahir Dar takes a photo of a sick leaf. An AI app identifies the disease and suggests medicine. That is AI in agriculture. 🌱</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>Netflix knows you better than your best friend. It knows you will cry at sad movies before you do! 😭📺</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>HEABTE</strong> = Health, Education, Agriculture, Business, Transport, Entertainment. 🎯</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> Can AI replace doctors?</p><p><strong>A:</strong> No. AI helps doctors by analyzing images and data, but human doctors make final decisions and show empathy.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking AI applications are only in rich countries. Ethiopian startups also use AI for farming and health!</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;List four application areas of AI and give one example for each.&rdquo; Answer: Health (X-ray reading), education (personalized learning), agriculture (crop disease detection), business (fraud detection).</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Diagnosis</td><td>በሽታ መለየት</td></tr><tr><td>Personalized learning</td><td>ለእያንዳንዱ ተማሪ የተዘጋጀ ትምህርት</td></tr><tr><td>Fraud detection</td><td>ማጭበርበርን መለየት</td></tr><tr><td>Recommendation</td><td>የሚመከር ነገር</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Question 6 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> Give one AI application in agriculture.</p><p><strong>A:</strong> Detecting crop diseases from photos.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>AI በጤና፣ በትምህርት፣ በእርሻ፣ በቢዝነስ፣ በትራንስፖርት እና በመዝናኛ ይጠቀማል። ለምሳሌ ኤክስሬይ ማንበብ፣ የሰብል በሽታ መለየት፣ ማጭበርበርን መለየት።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 7 OF 8 · 🟢 Easy · ⭐⭐</p><h2 style='margin:4px 0'>3.7 AI tools and platforms</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:87.5%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>You do not need to build AI from scratch. Many tools are ready to use. They are like ready-made meals. 🍱</p>
+
+<ul><li><strong>TensorFlow:</strong> Google&rsquo;s free library for building AI models.</li><li><strong>PyTorch:</strong> Facebook&rsquo;s free library, popular in research.</li><li><strong>Scikit-learn:</strong> Simple tool for machine learning in Python.</li><li><strong>Keras:</strong> Easy high-level API for building neural networks.</li><li><strong>IBM Watson:</strong> Cloud AI services for business.</li><li><strong>Google Cloud AI:</strong> Ready AI APIs for vision, language, and more.</li><li><strong>Microsoft Azure AI:</strong> Similar cloud AI services.</li><li><strong>Amazon AWS AI:</strong> Cloud AI tools from Amazon.</li></ul>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>AIን ከባዶ መስራት አያስፈልግም። ዝግጁ መሳሪያዎች አሉ። TensorFlow እና PyTorch ሞዴል ለመስራት፣ Scikit-learn ለቀላል machine learning፣ Keras ለneural networks፣ IBM Watson፣ Google Cloud AI፣ Microsoft Azure AI፣ Amazon AWS AI ደግሞ በደመና ላይ ዝግጁ አገልግሎቶች ናቸው።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>You want to build a cat detector. Use TensorFlow with 1000 cat photos. In a few hours, you have a model. 🐱</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>Building AI from scratch without tools is like making a phone from sand. Possible, but why torture yourself? 😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>T</strong>ensorFlow, <strong>P</strong>yTorch, <strong>S</strong>cikit, <strong>K</strong>eras = TPSK. Cloud: IBM, Google, Microsoft, Amazon. ☁️</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> Which tool should a beginner use?</p><p><strong>A:</strong> Scikit-learn for simple tasks, then Keras or TensorFlow for deep learning.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking all AI tools are free. Some cloud services charge per use.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;Name two open-source AI libraries and two cloud AI platforms.&rdquo; Answer: TensorFlow and PyTorch; Google Cloud AI and Microsoft Azure AI.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>TensorFlow</td><td>የGoogle ነፃ የAI ላይብረሪ</td></tr><tr><td>PyTorch</td><td>የFacebook ነፃ የAI ላይብረሪ</td></tr><tr><td>Scikit-learn</td><td>ቀላል የmachine learning መሳሪያ</td></tr><tr><td>Keras</td><td>ለneural networks ቀላል API</td></tr><tr><td>IBM Watson</td><td>የIBM የደመና AI አገልግሎት</td></tr><tr><td>Google Cloud AI</td><td>የGoogle የደመና AI አገልግሎት</td></tr><tr><td>Microsoft Azure AI</td><td>የMicrosoft የደመና AI አገልግሎት</td></tr><tr><td>Amazon AWS AI</td><td>የAmazon የደመና AI አገልግሎት</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Question 7 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> What is TensorFlow?</p><p><strong>A:</strong> A free open-source library by Google for building machine learning models.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>AIን ለመስራት ዝግጁ መሳሪያዎች አሉ፦ TensorFlow, PyTorch, Scikit-learn, Keras እና የደመና አገልግሎቶች IBM Watson, Google Cloud AI, Microsoft Azure AI, Amazon AWS AI።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 8 OF 8 · 🟢 Easy · ⭐⭐</p><h2 style='margin:4px 0'>3.8 Sample AI applications</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:100%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>Here are some real AI examples you can try today. No lab needed. 📱</p>
+
+<ul><li><strong>Chatbots:</strong> Talk to you on websites. Example: customer support bots.</li><li><strong>Voice assistants:</strong> Siri, Google Assistant, Alexa.</li><li><strong>Face unlock:</strong> Your phone recognizes your face.</li><li><strong>Spam filters:</strong> Gmail moves bad emails to spam.</li><li><strong>Recommendation systems:</strong> YouTube and Netflix suggest videos.</li><li><strong>Machine translation:</strong> Google Translate changes languages.</li><li><strong>Self-driving cars:</strong> Tesla and Waymo use AI to drive.</li><li><strong>Medical imaging:</strong> AI reads X-rays and MRIs.</li></ul>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>የAI ምሳሌዎች፦ Chatbots (የውይይት ረዳቶች)፣ Voice assistants (Siri, Google Assistant)፣ Face unlock (በፊት መክፈት)፣ Spam filters (አይፈለጉም ኢሜይሎችን ማጣራት)፣ Recommendation systems (YouTube, Netflix)፣ Machine translation (Google Translate)፣ Self-driving cars፣ Medical imaging።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>Your Gmail moves a scam email to spam. That is AI protecting you. 🛡️</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>You search for one video of a cat. YouTube recommends 100 more cats. AI knows you too well! 🐱😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>C</strong>hatbot, <strong>V</strong>oice, <strong>F</strong>ace, <strong>S</strong>pam, <strong>R</strong>ecommend, <strong>T</strong>ranslate, <strong>D</strong>rive, <strong>M</strong>edical = CVFSRTDM. 🤖</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> Is face unlock safe?</p><p><strong>A:</strong> It is convenient but can be tricked by photos or twins. Use a PIN as backup.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking chatbots understand you like a human. They predict likely words, not meaning.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;Give three everyday examples of AI.&rdquo; Answer: Voice assistant, face unlock, spam filter.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Chatbot</td><td>የውይይት ረዳት</td></tr><tr><td>Voice assistant</td><td>የድምጽ ረዳት (Siri)</td></tr><tr><td>Spam filter</td><td>አይፈለጉም ኢሜይሎችን የሚያጣራ</td></tr><tr><td>Recommendation system</td><td>የሚመክር ስርዓት</td></tr><tr><td>Machine translation</td><td>በማሽን ትርጉም</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Question 8 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> What is a chatbot?</p><p><strong>A:</strong> A program that talks with users in text or voice, often for customer support.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>የAI ምሳሌዎች በዕለት ተዕለት ሕይወታችን አሉ፦ Chatbots፣ Voice assistants፣ Face unlock፣ Spam filters፣ Recommendation systems፣ Machine translation፣ Self-driving cars፣ Medical imaging።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<h2>🧠 Master recap</h2>
+<ul><li>AI simulates human intelligence using learning, reasoning, and self-correction.</li><li>AI needs data, speed, and accuracy; goals are reasoning, learning, problem solving, perception, language.</li><li>History: 1943 neuron, 1950 Turing, 1956 Dartmouth, 1997 Deep Blue, 2016 AlphaGo.</li><li>Levels: ANI, AGI, ASI; seven layers from manual to transforming.</li><li>Types: reactive, limited memory, theory of mind, self-aware.</li><li>Influencers: big data, cloud/APIs, data science.</li><li>Applications: health, education, agriculture, business, transport, entertainment.</li><li>Tools: TensorFlow, PyTorch, Scikit-learn, Keras, IBM Watson, Google Cloud AI, Microsoft Azure AI, Amazon AWS AI.</li><li>Samples: chatbots, voice assistants, face unlock, spam filters, recommendations, translation, self-driving cars, medical imaging.</li></ul>
+
+<h2>🗂️ Cheat sheet</h2>
+<div style='overflow-x:auto'><table><thead><tr><th>Item</th><th>Quick fact</th></tr></thead><tbody><tr><td>AI definition</td><td>Simulation of human intelligence by machines</td></tr><tr><td>Components</td><td>Learning, reasoning, problem solving, perception, language</td></tr><tr><td>Turing Test</td><td>1950, Alan Turing</td></tr><tr><td>Dartmouth</td><td>1956, official birth of AI</td></tr><tr><td>Deep Blue</td><td>1997, beat Kasparov</td></tr><tr><td>AlphaGo</td><td>2016, beat Lee Sedol</td></tr><tr><td>Levels</td><td>ANI, AGI, ASI</td></tr><tr><td>Seven layers</td><td>Manual → assisted → augmented → automated → autonomous → adaptive → transforming</td></tr><tr><td>Types</td><td>Reactive, limited memory, theory of mind, self-aware</td></tr><tr><td>Influencers</td><td>Big data, cloud/APIs, data science</td></tr><tr><td>Applications</td><td>Health, education, agriculture, business, transport, entertainment</td></tr><tr><td>Tools</td><td>TensorFlow, PyTorch, Scikit-learn, Keras, IBM Watson, Google Cloud AI, Microsoft Azure AI, Amazon AWS AI</td></tr></tbody></table></div>
+
+<h2>📝 Self-test</h2>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Q1 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> Define AI in one sentence.</p><p><strong>A:</strong> AI is the simulation of human intelligence processes by machines.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Q2 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> List the five components of AI.</p><p><strong>A:</strong> Learning, reasoning, problem solving, perception, language understanding.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Q3 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> Who proposed the Turing Test and when?</p><p><strong>A:</strong> Alan Turing, 1950.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Q4 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> What is the difference between ANI, AGI, and ASI?</p><p><strong>A:</strong> ANI does one task; AGI can do any human task; ASI is beyond all human intelligence.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Q5 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> Name the four types of AI.</p><p><strong>A:</strong> Reactive machines, limited memory, theory of mind, self-aware.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Q6 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> What are the three influencers of AI?</p><p><strong>A:</strong> Big data, cloud computing with APIs, and data science.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Q7 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> Name four application areas of AI.</p><p><strong>A:</strong> Health, education, agriculture, business.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Q8 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> Name two open-source AI libraries.</p><p><strong>A:</strong> TensorFlow and PyTorch.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Q9 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> Give two everyday AI applications.</p><p><strong>A:</strong> Voice assistants and spam filters.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Q10 👆 tap to reveal</summary><div style='margin-top:8px'><p><strong>Q:</strong> What is an AI winter?</p><p><strong>A:</strong> A period when AI funding and interest dropped sharply.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🎉 You finished Chapter 3!</strong><p>Now practise the exam questions 💪. You&rsquo;ve got this! 🚀🏆</p></div>"
+      }
+    }
+  ]
+}
