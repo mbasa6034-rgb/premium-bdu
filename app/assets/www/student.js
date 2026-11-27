@@ -61,7 +61,7 @@ function adapt(items,wr,okq){var k=JSON.stringify,W={},O={};wr.forEach(function(
 function strip(h){return String(h||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim()}
 function aiErrKey(e){return e&&e.s==429?'ai_limit':'ai_error'}
 A.rtm=function(a){var id=+a.getAttribute('data-id');B.kv.get('wrong:'+id).then(function(w){if(w&&w.length)B.go('quiz',{ch:id,title:T('mistakes'),kind:'retry',items:w,m:'practice'})})};
-R.quiz=function(p){var qs=p.items.map(nq);Q={p:p,qs:qs,i:0,ans:[],t0:Date.now(),done:false,limit:p.m=='mock'?(p.min||Math.ceil(qs.length))*60:0};
+R.quiz=function(p){var qs=p.items.map(nq);Q={pg:pgm(p.items),po:{},p:p,qs:qs,i:0,ans:[],t0:Date.now(),done:false,limit:p.m=='mock'?(p.min||Math.ceil(qs.length))*60:0};
  iv=setInterval(tick,1000);return{t:p.title,nonav:true,h:qHtml()}};
 B.hooks.push(function(){if(Q&&!Q.done&&B.top()&&B.top().n!='quiz')Q=null});
 function el(){return Math.floor((Date.now()-Q.t0)/1000)}
@@ -69,11 +69,12 @@ function fmt(s){s=Math.max(0,s);return Math.floor(s/60)+':'+('0'+s%60).slice(-2)
 function tick(){if(!Q||Q.done){clearInterval(iv);return}var e=$('#qt');if(!e)return;var s=Q.limit?Q.limit-el():el();e.textContent=fmt(s);if(Q.limit&&s<=0)finish()}
 function qHtml(){var q=Q.qs[Q.i],pr=Q.p.m=='practice',got=Q.ans[Q.i],shown=pr&&got!=null,L='ABCDEFGH';
  var h='<div class="row" style="margin-bottom:8px"><span class="chip f0">'+(Q.i+1)+' / '+Q.qs.length+'</span><span class="chip f0" id="qt">'+fmt(Q.limit?Q.limit-el():el())+'</span><button class="ib f0" data-a="qnav" aria-label="'+esc(T('navigator'))+'">'+ic('grid')+'</button></div><div class="bar"><i style="width:'+Math.round((Q.ans.filter(function(x){return x!=null}).length/Q.qs.length)*100)+'%"></i></div>';
- h+='<div class="q nt">'+B.san(q.q)+'</div>'+q.o.map(function(o,k){var c='op';if(shown){if(k==q.a)c+=' ok';else if(k==got)c+=' no'}else if(k==got)c+=' sel';return'<button class="'+c+'" data-a="qp" data-k="'+k+'"><span>'+L[k]+'</span><div class="nt" style="flex:1">'+B.san(o)+'</div></button>'}).join('');
+ var pks=String(q.raw.pg||'').split(',').map(function(k){return k.trim()}).filter(function(k){return Q.pg[k]});pks.forEach(function(k,n){h+='<button class="bt gh" data-a="qpg" data-k="'+k+'" style="margin-bottom:8px">📖 '+esc((Q.po[k]?'Hide ':'Read ')+(pks.length>1?'Passage '+(n+1):'passage'))+'</button>'+(Q.po[k]?'<div class="cd nt">'+B.san(Q.pg[k])+'</div>':'')});h+='<div class="q nt">'+B.san(q.q)+'</div>'+q.o.map(function(o,k){var c='op';if(shown){if(k==q.a)c+=' ok';else if(k==got)c+=' no'}else if(k==got)c+=' sel';return'<button class="'+c+'" data-a="qp" data-k="'+k+'"><span>'+L[k]+'</span><div class="nt" style="flex:1">'+B.san(o)+'</div></button>'}).join('');
  if(shown&&q.e)h+='<div class="cd nt"><b>'+esc(T('explanation'))+'</b><div>'+B.san(q.e)+'</div></div>';
  h+='<div class="row" style="margin-top:12px"><button class="bt gh" data-a="qprev"'+(Q.i?'':' disabled')+'>'+esc(T('prev'))+'</button>'+(Q.i<Q.qs.length-1?'<button class="bt" data-a="qnext">'+esc(T('next'))+'</button>':'<button class="bt gd" data-a="qfin">'+esc(T('finish'))+'</button>')+'</div>';return h}
 function rq(){var m=$('#mn');m.innerHTML=qHtml();B.after(m)}
 A.qp=function(a){if(Q.p.m=='practice'&&Q.ans[Q.i]!=null)return;Q.ans[Q.i]=+a.getAttribute('data-k');rq()};
+A.qpg=function(a){var k=a.getAttribute('data-k');Q.po[k]=!Q.po[k];rq()};function pgm(it){var m={};it.forEach(function(x){if(x.passage)m[x.pg||'1']=x.passage});return m}
 A.qnext=function(){if(Q.i<Q.qs.length-1){Q.i++;rq()}};A.qprev=function(){if(Q.i>0){Q.i--;rq()}};
 A.qnav=function(){B.sheet('<h3>'+esc(T('navigator'))+'</h3><div style="display:grid;grid-template-columns:repeat(6,1fr);gap:8px">'+Q.qs.map(function(q,i){return'<button class="chip'+(Q.ans[i]!=null?' on':'')+'" style="justify-content:center;min-height:48px;'+(i==Q.i?'outline:2px solid var(--gold)':'')+'" data-a="qgo" data-i="'+i+'">'+(i+1)+'</button>'}).join('')+'</div>')};
 A.qgo=function(a){Q.i=+a.getAttribute('data-i');B.close();rq()};
