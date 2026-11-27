@@ -1,0 +1,311 @@
+{
+  "course": "Economics",
+  "year": 1,
+  "semester": 1,
+  "no": 1,
+  "title": "Chapter 1: Basics of Economics",
+  "title_am": "ምዕራፍ 1፡ የኢኮኖሚክስ መሰረታዊ ነገሮች",
+  "is_free": true,
+  "items": [
+    {
+      "kind": "notes",
+      "title": "🎓 Master Notes – Simple English + አማርኛ",
+      "title_am": "ሙሉ የጥናት ማስታወሻ",
+      "data": {
+        "html": "<div style='background:linear-gradient(135deg,var(--pr),#7c3aed 60%,#ec4899);color:#fff;border-radius:24px;padding:22px;margin:0 0 16px;box-shadow:0 10px 28px rgba(124,58,237,.35)'><h1 style='margin:0 0 6px'>📈 Basics of Economics</h1><p style='margin:0 0 4px;font-size:18px;font-weight:700'>Economics – Chapter 1</p><p style='margin:0 0 8px'>ምዕራፍ 1፡ የኢኮኖሚክስ መሰረታዊ ነገሮች</p><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>📚 7 sections</span><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>⏱️ about 60 min</span><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>⭐ exam-focused</span><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>🌐 Simple English + አማርኛ</span><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:100%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div><p style='margin:12px 0 0'>You&rsquo;ve got this 😊 – one section at a time! 🚀</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🗺️ Study plan</strong><p>1) Read 📖 the simple explanation.</p><p>2) Cover it and recall 🧠 from memory.</p><p>3) Self-test 🎯 by tapping each question to see the answer.</p><p>💡 Tip: study 25 minutes, then rest 5 minutes ☕.</p></div>
+
+<h2>✅ Checklist – what you must master</h2>
+<div style='overflow-x:auto'><table><thead><tr><th>#</th><th>Module heading</th><th>🔥 Exam importance</th><th>✔</th></tr></thead><tbody><tr><td>1.1</td><td>Definition of economics</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>1.2</td><td>The rationales of economics</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>1.3</td><td>Scope and method of analysis (micro vs macro, positive vs normative, inductive vs deductive)</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>1.4</td><td>Scarcity, choice, opportunity cost, PPF</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>1.5</td><td>Basic economic questions</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>1.6</td><td>Economic systems (capitalist, command, mixed)</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>1.7</td><td>Decision making units and the circular flow model</td><td>⭐⭐⭐</td><td>⬜</td></tr></tbody></table></div>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 1 OF 7 · 🟡 Medium · ⭐⭐⭐</p><h2 style='margin:4px 0'>1.1 Definition of economics</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:14.2%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>Economics is the study of how people use limited things to satisfy unlimited wants. It is about making smart choices with what we have. 🏠</p>
+<p>The word &ldquo;economy&rdquo; comes from a Greek phrase meaning &ldquo;one who manages a household.&rdquo; Just like a family must budget its money, a country must budget its resources.</p>
+<p>Adam Smith, the father of economics, wrote a famous book in 1776 called &ldquo;An Inquiry into the Nature and Causes of Wealth of Nations.&rdquo; Before him, people had economic ideas, but economics as a subject started with his book.</p>
+<p>There is no single agreed definition. Economists have defined it in four ways over time:</p>
+<ol><li><strong>Wealth definition:</strong> Focuses on creating wealth. Example: making money and producing goods.</li><li><strong>Welfare definition:</strong> Focuses on human well-being. Example: improving health and education.</li><li><strong>Scarcity definition:</strong> Focuses on limited resources. Example: choosing between food and clothes.</li><li><strong>Growth definition:</strong> Focuses on economic growth. Example: increasing a country&rsquo;s GDP over time.</li></ol>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>ኢኮኖሚክስ ማለት ውስን ሀብቶችን ተጠቅሞ ያልተገደቡ ፍላጎቶችን ለማርካት የሚደረግ ጥናት ነው። &ldquo;ኢኮኖሚ&rdquo; የሚለው ቃል ከግሪክ &ldquo;ቤት አስተዳዳሪ&rdquo; ማለት ነው። አዳም ስሚዝ በ1776 ታዋቂ መጽሐፉን ጻፈ። ኢኮኖሚክስ አራት ዓይነት ትርጓሜዎች አሉት፦ ሀብት፣ ደህንነት፣ እጥረት እና እድገት።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #3b82f6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>📌 Definition</strong><p>Economics is a social science which studies the efficient allocation of scarce resources to attain the maximum fulfillment of unlimited human needs.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>You have 100 Birr. You can buy lunch or a notebook. You cannot buy both. Economics helps you decide. 🍲📓</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>A student asked, &ldquo;Is economics about money?&rdquo; The teacher said, &ldquo;No, it is about choices, and money is just one choice!&rdquo; 💰😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>W</strong>ealth, <strong>W</strong>elfare, <strong>S</strong>carcity, <strong>G</strong>rowth = WWSG. 📚</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> Why are there different definitions of economics?</p><p><strong>A:</strong> Because the subject has grown over time. Each definition reflects the thinking of its era.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking economics is only about money. It is about choices, scarcity, and how societies use resources.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;Define economics and explain why it is called a social science.&rdquo; Answer: It studies efficient allocation of scarce resources to satisfy unlimited wants; it is social because it studies human behavior.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Economics</td><td>ኢኮኖሚክስ</td></tr><tr><td>Scarcity</td><td>እጥረት</td></tr><tr><td>Resource allocation</td><td>ሀብት ማከፋፈል</td></tr><tr><td>Adam Smith</td><td>አዳም ስሚዝ</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Who is called the father of economics and what book did he write?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Adam Smith; he wrote &ldquo;An Inquiry into the Nature and Causes of Wealth of Nations&rdquo; in 1776.</p><p><strong>Explanation:</strong> His book marked the beginning of economics as a distinct subject.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>ኢኮኖሚክስ ውስን ሀብቶችን ተጠቅሞ ያልተገደቡ ፍላጎቶችን ለማርካት የሚደረግ ጥናት ነው። አዳም ስሚዝ በ1776 መጽሐፉን ጻፈ። አራት ትርጓሜዎች አሉ፦ ሀብት፣ ደህንነት፣ እጥረት፣ እድገት።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 2 OF 7 · 🟡 Medium · ⭐⭐⭐</p><h2 style='margin:4px 0'>1.2 The rationales of economics</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:28.5%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>Why do we study economics? Because of two big facts:</p>
+<ol><li><strong>Human wants are unlimited:</strong> We always want more – a bigger house, a better phone, more food.</li><li><strong>Resources are limited:</strong> There is not enough land, money, or time to make everything.</li></ol>
+<p>This creates the basic economic problem: scarcity and choice. We must choose what to produce, how to produce, and for whom.</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>ኢኮኖሚክስ የምንማርበት ምክንያት ሁለት ነው፦ ሰው ሁልጊዜ ብዙ ይፈልጋል፣ ሀብት ግን ውስን ነው። ስለዚህ መምረጥ አለብን። ምን ማምረት? እንዴት ማምረት? ለማን ማምረት? ይህ መሰረታዊ የኢኮኖሚ ችግር ነው።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>The government has 100 million Birr. It can build a school or a hospital. It must choose. That is the basic economic problem. 🏫🏥</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>A boy wanted a football and a new phone. He only had money for one. He had to choose. 😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>U</strong>nlimited wants + <strong>L</strong>imited resources = <strong>C</strong>hoice. ULC. 🧩</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> What are the two fundamental facts of economics?</p><p><strong>A:</strong> Unlimited wants and limited resources.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking economics is only about money. It is about choices and how we use all resources.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;What is the basic economic problem and why does it exist?&rdquo; Answer: Scarcity and choice; it exists because wants are unlimited but resources are limited.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Basic economic problem</td><td>መሰረታዊ የኢኮኖሚ ችግር</td></tr><tr><td>Unlimited wants</td><td>ያልተገደቡ ፍላጎቶች</td></tr><tr><td>Limited resources</td><td>ውስን ሀብቶች</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Why is choice at the heart of economics?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Because resources are limited, we cannot have everything, so we must choose.</p><p><strong>Explanation:</strong> Every choice means giving up something else.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>መሰረታዊ የኢኮኖሚ ችግር የፍላጎት እና የሀብት ልዩነት ነው። ፍላጎት ያልተገደበ፣ ሀብት ውስን ነው። ስለዚህ መምረጥ አለብን።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 3 OF 7 · 🔴 Hard · ⭐⭐⭐</p><h2 style='margin:4px 0'>1.3 Scope and method of analysis</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:42.8%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>Economics has two big branches: micro and macro. It also has two ways to study: positive and normative. Finally, it uses two types of reasoning: inductive and deductive.</p>
+
+<h3>1.3.1 Scope of economics</h3>
+<p><strong>Microeconomics</strong> looks at small pieces. It studies individual households, firms, and markets. Example: the price of one product.</p>
+<p><strong>Macroeconomics</strong> looks at the whole economy. It studies national income, employment, and inflation. Example: Ethiopia&rsquo;s overall economic growth.</p>
+<p>Both are complementary. You cannot understand the whole without the parts.</p>
+
+<div style='overflow-x:auto'><table><thead><tr><th>Microeconomics</th><th>Macroeconomics</th></tr></thead><tbody><tr><td>Studies individual units</td><td>Studies economy as a whole</td></tr><tr><td>Individual income, prices, outputs</td><td>National income and general price level</td></tr><tr><td>Price determination and resource allocation</td><td>Level of income and employment</td></tr><tr><td>Demand and supply of specific goods</td><td>Aggregate demand and aggregate supply</td></tr><tr><td>Maximizes profits</td><td>Full employment of resources</td></tr><tr><td>Consumer, producer, or industry equilibrium</td><td>Aggregate equilibrium of income and employment</td></tr></tbody></table></div>
+
+<h3>1.3.2 Positive and normative analysis</h3>
+<p><strong>Positive economics</strong> describes what is. It is based on facts. Example: &ldquo;The inflation rate is 12 percent.&rdquo;</p>
+<p><strong>Normative economics</strong> describes what should be. It is based on opinion. Example: &ldquo;The poor should pay no taxes.&rdquo;</p>
+<p>Positive statements can be tested with facts. Normative statements cannot be proven; they are matters of value judgment.</p>
+
+<h3>1.3.3 Inductive and deductive reasoning</h3>
+<p><strong>Inductive reasoning</strong> goes from specific facts to a general theory. Example: observing many students eating bread, then concluding all students like bread.</p>
+<p><strong>Deductive reasoning</strong> goes from a general theory to a specific conclusion. Example: all students like bread; John is a student; therefore John likes bread.</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>ኢኮኖሚክስ ሁለት ዋና ቅርንጫፎች አሉት፦ ማይክሮ (ግለሰብን የሚያጠና) እና ማክሮ (ሙሉውን ኢኮኖሚ የሚያጠና)። ሁለት የጥናት ዘዴዎች አሉ፦ ፖዚቲቭ (እውነታን የሚያሳይ) እና ኖርማቲቭ (ምኞትን የሚያሳይ)። እንዲሁም ኢንዳክቲቭ (ከዝርዝር ወደ ጠቅላላ) እና ዲዳክቲቭ (ከጠቅላላ ወደ ዝርዝር) አሉ።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>Positive: &ldquo;The price of teff is high.&rdquo; Normative: &ldquo;The government should lower the price of teff.&rdquo; 🌾</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>A student said, &ldquo;The teacher should give less homework!&rdquo; That is normative. Whether the homework is actually useful is positive. 😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>P</strong>ositive = <strong>P</strong>roof. <strong>N</strong>ormative = <strong>N</strong>ot provable. <strong>I</strong>nductive = <strong>I</strong>n from specific. <strong>D</strong>eductive = <strong>D</strong>own from general. 🧩</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> Give an example of a positive statement and a normative statement.</p><p><strong>A:</strong> Positive: &ldquo;Unemployment is 10%.&rdquo; Normative: &ldquo;The government should reduce unemployment.&rdquo;</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking positive means &ldquo;good&rdquo; and normative means &ldquo;bad.&rdquo; Positive means factual; normative means value-based.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;Differentiate positive and normative economics with examples.&rdquo; Answer: Positive describes facts (inflation is 12%); normative gives opinions (the poor should pay no taxes).</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Microeconomics</td><td>ማይክሮ ኢኮኖሚክስ</td></tr><tr><td>Macroeconomics</td><td>ማክሮ ኢኮኖሚክስ</td></tr><tr><td>Positive economics</td><td>ፖዚቲቭ ኢኮኖሚክስ (እውነታ)</td></tr><tr><td>Normative economics</td><td>ኖርማቲቭ ኢኮኖሚክስ (ምኞት)</td></tr><tr><td>Inductive reasoning</td><td>ኢንዳክቲቭ (ከዝርዝር ወደ ጠቅላላ)</td></tr><tr><td>Deductive reasoning</td><td>ዲዳክቲቭ (ከጠቅላላ ወደ ዝርዝር)</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is the difference between microeconomics and macroeconomics?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Microeconomics studies individual units; macroeconomics studies the whole economy.</p><p><strong>Explanation:</strong> Micro looks at one firm or household; macro looks at national income and employment.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>ኢኮኖሚክስ ማይክሮ እና ማክሮ ተብሎ ይከፈላል። ፖዚቲቭ እውነታን ያሳያል፣ ኖርማቲቭ ምኞትን። ኢንዳክቲቭ ከዝርዝር ወደ ጠቅላላ፣ ዲዳክቲቭ ከጠቅላላ ወደ ዝርዝር ይሄዳል።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 4 OF 7 · 🔴 Hard · ⭐⭐⭐</p><h2 style='margin:4px 0'>1.4 Scarcity, choice, opportunity cost and PPF</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:57.1%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>Scarcity means we do not have enough resources. Choice means we must decide. Opportunity cost is what we give up. The PPF is a graph that shows the limits of what we can produce. 📊</p>
+
+<h3>1. Scarcity</h3>
+<p>Scarcity is when resources are limited compared to what people want. It is not the same as shortage. Shortage is temporary; scarcity is everywhere and forever.</p>
+<p>Resources are of two types:</p>
+<ul><li><strong>Free resources:</strong> Available in greater amount than people want at zero price. Example: sunshine.</li><li><strong>Scarce resources:</strong> Available in less amount than people want at zero price. Example: fertile land.</li></ul>
+<p>Economic resources are classified into four categories:</p>
+<ol><li><strong>Labour:</strong> Physical and mental effort. Reward: wage.</li><li><strong>Land:</strong> Natural resources. Reward: rent.</li><li><strong>Capital:</strong> Manufactured inputs like machines. Reward: interest.</li><li><strong>Entrepreneurship:</strong> Talent to organize and take risks. Reward: profit.</li></ol>
+
+<h3>2. Choice</h3>
+<p>Because resources are scarce, we cannot produce everything. We must choose what to produce, how much, and what not to produce. Every choice means giving something up.</p>
+
+<h3>3. Opportunity cost</h3>
+<p>Opportunity cost is the value of the next best alternative you give up. If you spend 2 hours studying, the opportunity cost is the movie you could have watched.</p>
+<p>It is measured in goods and services, not money.</p>
+
+<h3>4. Production Possibilities Frontier (PPF)</h3>
+<p>The PPF shows all combinations of two goods an economy can produce with its resources and technology. It assumes resources and technology are fixed, full employment, and specialization.</p>
+
+<svg viewBox='0 0 500 300' width='100%' role='img' aria-label='Production Possibilities Frontier graph'><line x1='50' y1='250' x2='450' y2='250' stroke='currentColor' stroke-width='2'/><line x1='50' y1='250' x2='50' y2='50' stroke='currentColor' stroke-width='2'/><path d='M 50 70 Q 150 100 250 180 Q 350 260 450 250' stroke='currentColor' fill='none' stroke-width='3'/><circle cx='50' cy='70' r='5' fill='currentColor'/><text x='40' y='65' font-size='12' fill='currentColor'>A</text><circle cx='150' cy='115' r='5' fill='currentColor'/><text x='140' y='110' font-size='12' fill='currentColor'>B</text><circle cx='250' cy='180' r='5' fill='currentColor'/><text x='240' y='175' font-size='12' fill='currentColor'>C</text><circle cx='350' cy='225' r='5' fill='currentColor'/><text x='340' y='220' font-size='12' fill='currentColor'>D</text><circle cx='450' cy='250' r='5' fill='currentColor'/><text x='440' y='265' font-size='12' fill='currentColor'>E</text><circle cx='200' cy='200' r='5' fill='currentColor'/><text x='190' y='195' font-size='12' fill='currentColor'>Q</text><circle cx='300' cy='150' r='5' fill='currentColor'/><text x='290' y='145' font-size='12' fill='currentColor'>R</text><text x='250' y='285' text-anchor='middle' font-size='14' fill='currentColor'>Computer</text><text x='20' y='150' text-anchor='middle' font-size='14' fill='currentColor'>Food</text></svg>
+
+<p><strong>Explanation of the graph:</strong></p>
+<ul><li>Points A to E on the curve are attainable and efficient.</li><li>Point Q inside the curve is attainable but inefficient (resources are wasted).</li><li>Point R outside the curve is unattainable with current resources.</li></ul>
+<p>The curve is concave because of the law of increasing opportunity cost: as we produce more of one good, the opportunity cost of each extra unit rises.</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #06b6d4;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧮 Formula</strong><p>Opportunity cost = (amount of next best alternative sacrificed) / (amount of good gained)</p><p><strong>Example:</strong> Moving from B to C, the economy gives up 420 - 320 = 100 tons of food to gain 1000 - 500 = 500 computers. Opportunity cost per computer = 100 / 500 = 0.2 tons of food.</p></div>
+
+<h3>5. Economic growth and the PPF</h3>
+<p>Economic growth happens when resources increase or technology improves. On the PPF, this shifts the curve outward. Asymmetric growth happens when only one sector improves, shifting the curve more along one axis.</p>
+
+<svg viewBox='0 0 400 250' width='100%' role='img' aria-label='PPF shift due to economic growth'><line x1='50' y1='200' x2='350' y2='200' stroke='currentColor' stroke-width='2'/><line x1='50' y1='200' x2='50' y2='50' stroke='currentColor' stroke-width='2'/><path d='M 50 80 Q 150 100 250 180' stroke='currentColor' fill='none' stroke-width='2' stroke-dasharray='5,5'/><text x='180' y='190' font-size='12' fill='currentColor'>Old PPF</text><path d='M 50 50 Q 200 80 330 180' stroke='currentColor' fill='none' stroke-width='3'/><text x='270' y='150' font-size='12' fill='currentColor'>New PPF</text></svg>
+<p><strong>Explanation of the graph:</strong> The outer curve (new PPF) shows economic growth. The economy can now produce more of both goods because of better resources or technology.</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>እጥረት ማለት ውስን ሀብት ከፍላጎት ጋር ሲነጻጸር ማነስ ነው። መምረጥ ማለት አንድን ነገር መርጠን ሌላውን መተው ነው። የዕድል ወጪ የተተወው ምርጥ አማራጭ ዋጋ ነው። PPF በሁለት ምርቶች መካከል ያለውን የምርት ገደብ የሚያሳይ ግራፍ ነው። ከርቭ ላይ ያሉ ነጥቦች ቀልጣፋ ናቸው፣ ውስጥ ያለው ነጥብ ቀልጣፋ አይደለም፣ ውጭ ያለው ነጥብ ሊመረት አይችልም። ኢኮኖሚ ሲያድግ PPF ወደ ውጭ ይሸጋገራል።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>You have 10 hours. You can study or work. If you study for 6 hours, the opportunity cost is the 4 hours of work you gave up. 📚💼</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>A farmer chose to plant teff instead of maize. His opportunity cost was the maize he did not plant. 🌽</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>S</strong>carcity leads to <strong>C</strong>hoice, which leads to <strong>O</strong>pportunity cost, shown on the <strong>P</strong>PF. SCOP. 📈</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> What is the difference between scarcity and shortage?</p><p><strong>A:</strong> Scarcity is permanent and universal; shortage is temporary and occurs at a specific price.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Confusing opportunity cost with money cost. Opportunity cost is what you give up, not what you pay.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;Explain the shape of the PPF and the law of increasing opportunity cost.&rdquo; Answer: The PPF is concave because resources are not perfectly adaptable; producing more of one good costs increasingly more of the other.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Scarcity</td><td>እጥረት</td></tr><tr><td>Choice</td><td>ምርጫ</td></tr><tr><td>Opportunity cost</td><td>የዕድል ወጪ</td></tr><tr><td>PPF</td><td>የምርት ዕድል ገደብ</td></tr><tr><td>Free resource</td><td>ነጻ ሀብት</td></tr><tr><td>Scarce resource</td><td>ውስን ሀብት</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What does a point inside the PPF represent?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> An inefficient use of resources.</p><p><strong>Explanation:</strong> The economy could produce more of at least one good without giving up the other.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>እጥረት ወደ ምርጫ ይመራል፣ ምርጫ ደግሞ ወደ የዕድል ወጪ። PPF የምርት ገደብን ያሳያል። ከርቭ ላይ ያሉ ነጥቦች ቀልጣፋ፣ ውስጥ ያሉት ቀልጣፋ ያልሆኑ፣ ውጭ ያሉት የማይመረቱ ናቸው።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 5 OF 7 · 🟢 Easy · ⭐⭐⭐</p><h2 style='margin:4px 0'>1.5 Basic economic questions</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:71.4%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>Every society must answer three basic questions because of scarcity:</p>
+<ol><li><strong>What to produce?</strong> Which goods and services? Example: more food or more computers?</li><li><strong>How to produce?</strong> Which methods and resources? Example: labor-intensive or machine-intensive?</li><li><strong>For whom to produce?</strong> Who gets the output? Example: rich people or poor people?</li></ol>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>እያንዳንዱ ማህበረሰብ ሶስት መሰረታዊ ጥያቄዎችን መመለስ አለበት፦ ምን ማምረት? እንዴት ማምረት? ለማን ማምረት? እነዚህ ከእጥረት የሚመጡ ናቸው።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>A village must decide: build a school or a road? Use tractors or human labor? Give food to everyone or only to workers? 🏫🛣️</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>A class had one cake and 30 students. The teacher asked, &ldquo;What to produce?&rdquo; The students said, &ldquo;More cake!&rdquo; 😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>W</strong>hat, <strong>H</strong>ow, <strong>F</strong>or whom = WHF. 🧩</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> Why do we need to answer these questions?</p><p><strong>A:</strong> Because resources are limited, we cannot produce everything for everyone.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking these questions apply only to governments. Every individual and firm answers them too.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;List the three basic economic questions.&rdquo; Answer: What to produce, how to produce, and for whom to produce.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>What to produce</td><td>ምን ማምረት</td></tr><tr><td>How to produce</td><td>እንዴት ማምረት</td></tr><tr><td>For whom to produce</td><td>ለማን ማምረት</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What are the three basic economic questions?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> What to produce, how to produce, and for whom to produce.</p><p><strong>Explanation:</strong> These arise because resources are scarce and choices must be made.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>ሶስቱ መሰረታዊ የኢኮኖሚ ጥያቄዎች፦ ምን ማምረት? እንዴት ማምረት? ለማን ማምረት? ሁሉም ከእጥረት የሚመጡ ናቸው።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 6 OF 7 · 🟡 Medium · ⭐⭐⭐</p><h2 style='margin:4px 0'>1.6 Economic systems</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:85.7%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>Economic systems are the ways societies organize production and distribution. There are three main types: capitalist, command, and mixed. 🏛️</p>
+
+<h3>1.6.1 Capitalist economy</h3>
+<p>In a capitalist economy, private individuals own resources. Prices and markets decide what to produce. The government plays a small role.</p>
+<ul><li><strong>Private ownership:</strong> Individuals own businesses.</li><li><strong>Profit motive:</strong> Businesses aim to make profit.</li><li><strong>Market prices:</strong> Supply and demand set prices.</li><li><strong>Competition:</strong> Many firms compete.</li></ul>
+<p>Example: The United States has a largely capitalist system.</p>
+
+<h3>1.6.2 Command economy</h3>
+<p>In a command economy, the government owns resources and decides what to produce. Prices are set by the government, not by markets.</p>
+<ul><li><strong>Public ownership:</strong> Government owns resources.</li><li><strong>Central planning:</strong> Government plans production.</li><li><strong>Price controls:</strong> Government sets prices.</li><li><strong>Limited competition:</strong> Few private firms.</li></ul>
+<p>Example: North Korea has a command economy.</p>
+
+<h3>1.6.3 Mixed economy</h3>
+<p>A mixed economy combines private and public ownership. Markets and government both play a role. Most countries have mixed economies.</p>
+<ul><li><strong>Private and public sectors:</strong> Both exist together.</li><li><strong>Government regulation:</strong> Government corrects market failures.</li><li><strong>Welfare programs:</strong> Government provides services like health and education.</li></ul>
+<p>Example: Ethiopia has a mixed economy.</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>ካፒታሊስት ኢኮኖሚ ውስጥ ግለሰቦች ሀብትን ይይዛሉ፤ ገበያ ዋጋ ይወስናል። ኮማንድ ኢኮኖሚ ውስጥ መንግስት ሀብትን ይይዛል፤ ዋጋ ይወስናል። ሚክስድ ኢኮኖሚ ሁለቱንም ያዋህዳል። ኢትዮጵያ ሚክስድ ኢኮኖሚ ናት።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>In a capitalist country, a private company opens a coffee shop. In a command economy, the government opens it. In a mixed economy, both can. ☕</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>A capitalist asked, &ldquo;Who decides?&rdquo; The market said, &ldquo;Me!&rdquo; A command economist said, &ldquo;No, the government does!&rdquo; 😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>C</strong>apitalist = <strong>C</strong>ompetition. <strong>C</strong>ommand = <strong>C</strong>entral control. <strong>M</strong>ixed = <strong>M</strong>iddle. 🧩</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> Which economic system is most common?</p><p><strong>A:</strong> Mixed economy. Most countries combine markets and government.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking capitalist economies have no government. Even capitalist countries have government regulations.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;Differentiate capitalist, command, and mixed economies.&rdquo; Answer: Capitalist – private ownership and markets; command – government ownership and planning; mixed – both private and public sectors.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Capitalist economy</td><td>ካፒታሊስት ኢኮኖሚ</td></tr><tr><td>Command economy</td><td>ኮማንድ ኢኮኖሚ</td></tr><tr><td>Mixed economy</td><td>ሚክስድ ኢኮኖሚ</td></tr><tr><td>Private ownership</td><td>የግል ባለቤትነት</td></tr><tr><td>Public ownership</td><td>የህዝብ ባለቤትነት</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is a mixed economy?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> An economy where both private individuals and the government own resources and make decisions.</p><p><strong>Explanation:</strong> Markets operate alongside government regulation and public services.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>ሶስት ዋና የኢኮኖሚ ስርዓቶች አሉ፦ ካፒታሊስት (ግል ባለቤትነት)፣ ኮማንድ (የመንግስት ባለቤትነት)፣ ሚክስድ (ሁለቱም)። ኢትዮጵያ ሚክስድ ናት።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 7 OF 7 · 🟡 Medium · ⭐⭐⭐</p><h2 style='margin:4px 0'>1.7 Decision making units and the circular flow model</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:100%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>There are three main decision-making units in an economy: households, firms, and government. They interact in markets.</p>
+<ul><li><strong>Households:</strong> Own resources and consume goods.</li><li><strong>Firms:</strong> Produce goods and services.</li><li><strong>Government:</strong> Collects taxes and provides public goods.</li></ul>
+<p>The circular flow model shows how money and resources move between these units.</p>
+
+<svg viewBox='0 0 500 300' width='100%' role='img' aria-label='Circular flow model diagram'><rect x='30' y='100' width='120' height='80' rx='10' stroke='currentColor' fill='none' stroke-width='2'/><text x='90' y='145' text-anchor='middle' font-size='14' fill='currentColor'>Households</text><rect x='350' y='100' width='120' height='80' rx='10' stroke='currentColor' fill='none' stroke-width='2'/><text x='410' y='145' text-anchor='middle' font-size='14' fill='currentColor'>Firms</text><path d='M 150 120 Q 250 60 350 120' stroke='currentColor' fill='none' stroke-width='2' stroke-dasharray='4,4'/><polygon points='340,115 350,120 340,125' fill='currentColor'/><text x='250' y='70' text-anchor='middle' font-size='12' fill='currentColor'>Goods &amp; services</text><path d='M 350 160 Q 250 220 150 160' stroke='currentColor' fill='none' stroke-width='2' stroke-dasharray='4,4'/><polygon points='160,155 150,160 160,165' fill='currentColor'/><text x='250' y='210' text-anchor='middle' font-size='12' fill='currentColor'>Money (spending)</text><path d='M 150 140 Q 250 180 350 140' stroke='currentColor' fill='none' stroke-width='2'/><polygon points='340,135 350,140 340,145' fill='currentColor'/><text x='250' y='170' text-anchor='middle' font-size='12' fill='currentColor'>Resources (labour, land, capital)</text><path d='M 350 150 Q 250 90 150 150' stroke='currentColor' fill='none' stroke-width='2'/><polygon points='160,145 150,150 160,155' fill='currentColor'/><text x='250' y='100' text-anchor='middle' font-size='12' fill='currentColor'>Income (wages, rent, interest, profit)</text></svg>
+<p><strong>Explanation of the graph:</strong></p>
+<ul><li>Households provide resources (labour, land, capital) to firms.</li><li>Firms pay income (wages, rent, interest, profit) to households.</li><li>Households spend money on goods and services produced by firms.</li><li>Firms receive money and produce more goods.</li></ul>
+<p>This flow repeats, keeping the economy moving. Government also plays a role by collecting taxes and providing public goods.</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>በኢኮኖሚ ውስጥ ሶስት ዋና ውሳኔ ሰጪዎች አሉ፦ ቤተሰቦች፣ ድርጅቶች፣ መንግስት። ቤተሰቦች ሀብት ያቀርባሉ፣ ድርጅቶች ይመረታሉ፣ ገንዘብ ይለዋወጣሉ። ይህ ዑደት ሲደጋገም ኢኮኖሚው ይንቀሳቀሳል።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>Your family works for a company (provides labor) and earns a wage. Then your family buys goods from the company. That is the circular flow. 💼🛒</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>Money went from your pocket to the shop, and the shop paid its worker, and the worker was your father. The money came back home! 😂💸</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>H</strong>ouseholds give <strong>R</strong>esources, get <strong>I</strong>ncome. <strong>F</strong>irms get <strong>M</strong>oney, give <strong>G</strong>oods. HRIFMG. 🔄</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> What is the circular flow model?</p><p><strong>A:</strong> A model showing how money, resources, and goods flow between households and firms.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking the flow is only money. It includes resources and goods too.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;Name the three decision-making units and explain their roles.&rdquo; Answer: Households (own resources, consume), firms (produce), government (taxes, public goods).</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Households</td><td>ቤተሰቦች</td></tr><tr><td>Firms</td><td>ድርጅቶች</td></tr><tr><td>Government</td><td>መንግስት</td></tr><tr><td>Circular flow</td><td>የዑደት ፍሰት</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What are the three decision-making units in an economy?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Households, firms, and government.</p><p><strong>Explanation:</strong> They interact in markets to allocate resources and distribute income.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>ሶስት ውሳኔ ሰጪዎች፦ ቤተሰቦች፣ ድርጅቶች፣ መንግስት። የዑደት ፍሰት ሞዴል ገንዘብ፣ ሀብት እና ምርቶች እንዴት እንደሚለዋወጡ ያሳያል።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<h2>🧠 Master recap</h2>
+<ul><li>Economics studies efficient allocation of scarce resources to satisfy unlimited wants.</li><li>Adam Smith is the father of economics; his book was published in 1776.</li><li>The basic economic problem is scarcity and choice.</li><li>Microeconomics studies individual units; macroeconomics studies the whole economy.</li><li>Positive economics describes facts; normative economics gives opinions.</li><li>Inductive reasoning goes from specific to general; deductive from general to specific.</li><li>Scarcity leads to choice and opportunity cost; the PPF shows production limits.</li><li>The three basic economic questions are what, how, and for whom to produce.</li><li>Economic systems are capitalist, command, and mixed.</li><li>Households, firms, and government are decision-making units in the circular flow model.</li></ul>
+
+<h2>🗂️ Cheat sheet</h2>
+<div style='overflow-x:auto'><table><thead><tr><th>Item</th><th>Quick fact</th></tr></thead><tbody><tr><td>Economics definition</td><td>Efficient allocation of scarce resources for unlimited wants</td></tr><tr><td>Father of economics</td><td>Adam Smith, 1776</td></tr><tr><td>Basic problem</td><td>Scarcity and choice</td></tr><tr><td>Micro vs macro</td><td>Individual units vs whole economy</td></tr><tr><td>Positive vs normative</td><td>Facts vs opinions</td></tr><tr><td>Inductive vs deductive</td><td>Specific to general vs general to specific</td></tr><tr><td>Opportunity cost</td><td>Value of next best alternative sacrificed</td></tr><tr><td>PPF</td><td>Shows production possibilities with fixed resources</td></tr><tr><td>Three economic questions</td><td>What, how, for whom</td></tr><tr><td>Economic systems</td><td>Capitalist, command, mixed</td></tr><tr><td>Decision-making units</td><td>Households, firms, government</td></tr></tbody></table></div>
+
+<h2>📝 Self-test</h2>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Define economics.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> The social science that studies efficient allocation of scarce resources to satisfy unlimited wants.</p><p><strong>Explanation:</strong> It is about how people make choices with limited resources.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is the basic economic problem?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Scarcity and choice.</p><p><strong>Explanation:</strong> Unlimited wants but limited resources force us to choose.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Differentiate microeconomics and macroeconomics.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Micro studies individual units; macro studies the whole economy.</p><p><strong>Explanation:</strong> Micro looks at one household or firm; macro looks at national income and employment.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Give an example of a positive statement.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> &ldquo;The inflation rate is 12%.&rdquo;</p><p><strong>Explanation:</strong> It is a factual statement that can be checked.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Give an example of a normative statement.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> &ldquo;The poor should pay no taxes.&rdquo;</p><p><strong>Explanation:</strong> It is a value judgment that cannot be proven.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is opportunity cost?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> The value of the next best alternative sacrificed.</p><p><strong>Explanation:</strong> It is measured in goods and services, not money.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What does a point outside the PPF mean?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> It is unattainable with current resources and technology.</p><p><strong>Explanation:</strong> The economy cannot produce that combination without more resources or better technology.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What are the three basic economic questions?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> What to produce, how to produce, and for whom to produce.</p><p><strong>Explanation:</strong> Every society must answer them due to scarcity.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is a mixed economy?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> An economy with both private and public ownership.</p><p><strong>Explanation:</strong> Markets and government both play roles.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Name the three decision-making units.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Households, firms, and government.</p><p><strong>Explanation:</strong> They interact in the circular flow of the economy.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🎉 You finished Chapter 1!</strong><p>Now practise the exam questions 💪. You&rsquo;ve got this! 🚀🏆</p></div>"
+      }
+    }
+  ]
+}
