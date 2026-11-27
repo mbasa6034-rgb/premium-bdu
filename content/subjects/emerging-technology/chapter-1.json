@@ -1,18 +1,1237 @@
 {
-  "course": "Emerging Technology",
-  "year": 1,
-  "semester": 1,
-  "no": 1,
+  "course": "EMTE1011/1012",
+  "course_title": "Introduction to Emerging Technologies",
+  "course_code": "EMTE1011/1012",
+  "year": null,
+  "semester": null,
+  "chapter": 1,
   "title": "Introduction to Emerging Technologies",
-  "title_am": "ብቅ ያሉ ቴክኖሎጂዎች",
-  "is_free": true,
+  "title_am": "የታዳጊ ቴክኖሎጂዎች መግቢያ",
+  "is_free": false,
   "items": [
     {
-      "data": {
-        "html": "<article class=\"study\">\n<!-- Premium rebuild: original module text retained; explanatory teaching guide added. -->\n<style>\n.study{--pr:#2457a7;--ln:#d9e2ef;--cd:#ffffff;--s2:#f2f6fc;--gold:#f3b544;--ok:#16845b;color:#172437;font-family:Arial,sans-serif;line-height:1.62}\n.study .hero{background:linear-gradient(130deg,#12294b,#2867ad);color:#fff;padding:20px;border-radius:16px;margin-bottom:14px}\n.study .eyebrow{font-size:12px;letter-spacing:1px;text-transform:uppercase;opacity:.85}\n.study h1{font-size:25px;margin:7px 0}\n.study .sub{font-size:14px;opacity:.95}\n.study h2{font-size:19px;color:var(--pr);margin:20px 0 9px;border-bottom:2px solid var(--ln);padding-bottom:6px}\n.study h3{font-size:16px;color:#214d83;margin:14px 0 6px}\n.study .box{background:var(--s2);border:1px solid var(--ln);padding:12px;border-radius:12px;margin:9px 0}\n.study .plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}\n.study .step{background:var(--cd);border:1px solid var(--ln);padding:10px;border-radius:10px}\n.study .check li{margin:6px 0}\n.study .term,.study .section-card{background:#fff;border:1px solid var(--ln);padding:11px;border-radius:10px;margin:8px 0}\n.study .am{color:#67518a;background:#f7f3fc;padding:7px;border-radius:7px}\n.study .flash,.study .quiz{border:1px solid var(--ln);border-radius:9px;padding:9px 11px;margin:7px 0;background:#fff}\n.study summary{cursor:pointer;font-weight:700;color:var(--pr)}\n.study .activity{background:#fff7e8;border-left:4px solid var(--gold);padding:8px;border-radius:5px}\n.study .section-head{font-weight:700;color:var(--pr)}\n.study .difficulty{font-size:12px;color:#8a641b}\n.study .source-page{border-top:1px dashed var(--ln);padding:10px 0;margin-top:8px}\n.study .pg{font-size:11px;color:#6b7280;font-weight:700;letter-spacing:.6px;margin-bottom:7px}\n.study .bullet{padding-left:12px}\n.study .figure{background:#eef4fb;padding:8px;border-radius:7px}\n.study small{color:#667085}\n.study .finish{background:#eaf7f0;border:1px solid #b8e1ca;border-radius:12px;padding:14px;margin-top:16px}\n.study .muted{color:#667085;font-size:13px}\n</style>\n<div class=\"hero\"><div class=\"eyebrow\">EMERGING TECHNOLOGY • YEAR 1 • SEMESTER 1</div><h1>Chapter 1: Introduction to Emerging Technologies</h1><div class=\"sub\">ብቅ ያሉ ቴክኖሎጂዎች</div><p>Understand how technology changes over time, how data supports new technologies, what programmable devices do, how people interact with machines, and which technologies may shape the future.</p></div>\n<div class=\"box\"><b>🎯 Learning outcomes</b><ul><li>Explain emerging technology and technological evolution</li><li>Compare the four industrial revolutions</li><li>Explain why data is important to emerging technologies</li><li>Identify programmable devices and network equipment</li><li>Explain human–computer interaction and its contributing disciplines</li><li>Recognize future technology trends</li></ul></div>\n<h2>📚 3-step study plan</h2><div class=\"plan\"><div class=\"step\"><b>1. Understand</b><p>Read the explanations and source material. Write down unfamiliar terms.</p></div><div class=\"step\"><b>2. Practice</b><p>Open the flashcards and quick questions. Try answering before revealing.</p></div><div class=\"step\"><b>3. Check yourself</b><p>Complete the self-test without looking at the answers, then review weak areas.</p></div></div>\n<h2>✅ Study checklist</h2><ul class=\"check\"><li>☐ I can explain the chapter's main idea in my own words.</li><li>☐ I understand the key terms and their Amharic meanings.</li><li>☐ I reviewed every numbered section, activity, example, and review question.</li><li>☐ I practiced the flashcards and answered the self-test.</li><li>☐ I can explain at least one real-life application.</li></ul>\n<h2>🧠 Key concepts made simple</h2><div class=\"term\"><b>Emerging technology</b><p>A new or developing technology expected to create important social or economic effects.</p><p class=\"am\">በማደግ ላይ ያለ እና በማህበረሰብ ወይም በኢኮኖሚ ላይ ተፅዕኖ ሊያመጣ የሚችል ቴክኖሎጂ</p></div><div class=\"term\"><b>Industrial Revolution</b><p>A major change in how goods are made and how people work.</p><p class=\"am\">የምርት እና የሥራ ሂደትን በትልቅ ደረጃ የቀየረ ለውጥ</p></div><div class=\"term\"><b>Programmable device</b><p>A device that performs tasks by following stored instructions.</p><p class=\"am\">የተቀመጡ መመሪያዎችን ተከትሎ ሥራ የሚሠራ መሣሪያ</p></div><div class=\"term\"><b>HCI</b><p>The study and design of how people interact with computers.</p><p class=\"am\">ሰዎች ከኮምፒውተር ጋር የሚገናኙበትን መንገድ ማጥናት</p></div>\n<h2>🃏 Flashcards — tap to reveal</h2><p class=\"muted\">Try to answer first, then tap a question to reveal the answer.</p><details class=\"flash\"><summary>What powered much of IR 1.0?</summary><p>Steam power and mechanized production.</p></details><details class=\"flash\"><summary>What defines IR 2.0?</summary><p>Electricity, mass production, and assembly-line methods.</p></details><details class=\"flash\"><summary>What is the key shift in IR 3.0?</summary><p>From analog and mechanical systems to digital electronics, computers, and the Internet.</p></details><details class=\"flash\"><summary>What is central to IR 4.0?</summary><p>Connected, data-driven, intelligent and autonomous cyber-physical systems.</p></details><details class=\"flash\"><summary>Why is data called a strategic asset?</summary><p>It supports analysis, innovation, decisions, and economic activity.</p></details><details class=\"flash\"><summary>Name the four basic digital-system device groups in the module.</summary><p>Memory, microprocessors, logic devices, and networks.</p></details><details class=\"flash\"><summary>What are the three parts of HCI?</summary><p>The user, the computer, and the way they work together.</p></details>\n<h2>⚡ Quick self-test</h2><p class=\"muted\">Tap each question to reveal the answer after you try it.</p><details class=\"quiz\"><summary>1. Where did the first Industrial Revolution begin?</summary><p><b>Answer:</b> Great Britain (England).</p></details><details class=\"quiz\"><summary>2. Which revolution is known as the Digital Revolution?</summary><p><b>Answer:</b> The Third Industrial Revolution (IR 3.0).</p></details><details class=\"quiz\"><summary>3. Name the four basic types of industry described in the module.</summary><p><b>Answer:</b> Primary, secondary, tertiary, and quaternary.</p></details><details class=\"quiz\"><summary>4. What does a microprocessor do?</summary><p><b>Answer:</b> Executes software instructions to perform tasks.</p></details><details class=\"quiz\"><summary>5. Give two examples of service-enabling network devices.</summary><p><b>Answer:</b> Modems and routers (also switches, servers, etc.).</p></details><details class=\"quiz\"><summary>6. What is the main goal of HCI?</summary><p><b>Answer:</b> Make interaction between people and computers more usable and user-friendly.</p></details><details class=\"quiz\"><summary>7. Name two emerging technology trends listed for 2019.</summary><p><b>Answer:</b> Examples: 5G, AI, autonomous devices, blockchain, digital twins, edge computing.</p></details><details class=\"quiz\"><summary>8. What is a cyber-physical system?</summary><p><b>Answer:</b> A mechanism monitored or controlled by computer algorithms and integrated with the Internet and users.</p></details>\n<h2>🔁 Chapter recap</h2><div class=\"box\"><p><b>Main idea:</b> Understand how technology changes over time, how data supports new technologies, what programmable devices do, how people interact with machines, and which technologies may shape the future.</p><p>Remember to connect each definition to its examples and applications. The source pages below preserve the module's detailed discussion and original learning activities.</p></div>\n<h2>📌 Cheat sheet</h2><div class=\"box\"><p><b>Emerging technology:</b> A new or developing technology expected to create important social or economic effects.</p><p><b>Industrial Revolution:</b> A major change in how goods are made and how people work.</p><p><b>Programmable device:</b> A device that performs tasks by following stored instructions.</p><p><b>HCI:</b> The study and design of how people interact with computers.</p></div>\n<section class=\"teaching-guide\">\n<h2>✨ Learn it properly — guided explanations</h2>\n<p class=\"muted\">This is the teaching layer: it explains the chapter ideas in plain language before you use the complete module text below. Keep the source wording and the explanation side by side when revising.</p>\n<div class=\"box\"><b>How to study each idea</b><ol><li>Read the key idea once.</li><li>Follow the explanation in sequence and identify the cause, process and result.</li><li>Close the note and explain it aloud in your own words.</li><li>Use the original source section below to check details, examples and terminology.</li></ol></div>\n<article class=\"section-card\"><h3>1.1 What emerging technology means</h3><p>Start with the word emerging: it describes something that is appearing, developing or becoming important. Technology does not have to be completely new to be emerging; an existing technology can also keep developing and gain new capabilities. The module connects emerging technology with significant social or economic effects. To understand whether a technology is important, ask: what problem does it address, who may use it, and what may change because of it?</p><div class=\"activity\"><b>💡 Think through it:</b> Separate the two ideas in the definition: development describes the technology itself; impact describes the changes it may cause in society, work, education or business.</div></article>\n<article class=\"section-card\"><h3>1.1.1–1.1.3 The Industrial Revolutions</h3><p>Think of an industrial revolution as a major change in the way people produce goods and organize work. The first revolution moved production toward mechanization using water and steam power. The second expanded electricity, factories and mass production. The third introduced electronics, computers and digital automation. The fourth builds on digital systems by connecting machines, data, networks and intelligent automation.</p><div class=\"activity\"><b>💡 Think through it:</b> Compare each revolution by its main power or capability, the way production changed, and the effect on workers and society. Do not memorize only the labels: explain the transition from muscle and hand tools, to powered machines, to digital control, to connected intelligent systems.</div></article>\n<article class=\"section-card\"><h3>1.2 Role of data</h3><p>Data is the recorded material that a system can collect and process. By itself, a raw value may have little meaning; when it is organized and interpreted in context, it becomes useful information. Emerging technologies rely on data to observe conditions, identify patterns, make predictions and support decisions. For example, a sensor reading becomes more useful when it is linked to a time, location and explanation of what was measured.</p><div class=\"activity\"><b>💡 Think through it:</b> Follow the chain: collect data → organize and process it → interpret the result → use the result to make a decision or take an action. Poor, incomplete or misleading data can produce poor conclusions.</div></article>\n<article class=\"section-card\"><h3>1.3 Programmable devices and networks</h3><p>A programmable device performs tasks by following instructions stored in or supplied to it. The device may sense information, process instructions, store data, communicate with other devices, or control an output. A network connects devices so that data and services can move between them. The module&#x27;s examples include processors, logic devices, memory and service-enabling network equipment such as modems, routers and switches.</p><div class=\"activity\"><b>💡 Think through it:</b> When asked why a computer is programmable, explain that its behaviour is governed by instructions. Distinguish a device&#x27;s processing role from a network device&#x27;s communication role.</div></article>\n<article class=\"section-card\"><h3>1.4 Human–computer interaction (HCI)</h3><p>HCI studies how people interact with computers and how those interactions can be designed to be understandable, effective and usable. It is not only about the screen: it includes the person, the computer system and the interaction between them. A good interface helps users understand what is happening, perform tasks, notice errors and recover from mistakes.</p><div class=\"activity\"><b>💡 Think through it:</b> Evaluate an interface by asking: can the intended user learn it, use it efficiently, understand feedback, avoid serious errors and access the functions they need? The module also discusses the disciplines that contribute to HCI; connect each discipline to understanding people, designing systems or evaluating use.</div></article>\n<article class=\"section-card\"><h3>1.5 Future trends</h3><p>Technology trends matter because they can change how organizations operate and how people communicate, learn, travel and work. The module lists examples from its 2019 perspective. Treat dates and trend lists as the module&#x27;s historical framing rather than a claim that every item is still the newest trend today.</p><div class=\"activity\"><b>💡 Think through it:</b> For an exam answer, name a trend from the module and explain its possible role or impact. Avoid listing technology names without explaining what they enable.</div></article>\n</section>\n<h2>📖 Complete source notes — all extracted chapter pages</h2><p class=\"muted\">The following section preserves the chapter text in page order, including headings, lists, activities, examples, and review questions. Refer to the original PDF for the actual visual appearance of figures and diagrams.</p>\n<section class=\"source-page\"><div class=\"pg\">MODULE PDF PAGE 9</div>\n<h3>Chapter 1: Introduction to Emerging Technologies</h3>\n<h3>Introduction</h3>\n<p>In this chapter evolution of technology, the role of data for emerging technology, enabling devices</p>\n<p>and networks for technologies (programmable devices), Human to Machine Interaction (HCI) and</p>\n<p>future trends of technologies are discussed.</p>\n<p>After completing this chapter, the students will be able to:</p>\n<p class=\"bullet\">➢ Develop knowledge about the era of industrial evolutions</p>\n<p class=\"bullet\">➢ Identify the technological advances that made the industrial revolution possible</p>\n<p class=\"bullet\">➢ Analyze the changing conditions created by the industrial revolution in both Europe and</p>\n<p>the united states</p>\n<p class=\"bullet\">➢ Understand the causes of the Industrial Revolution in Great Britain, continental Europe,</p>\n<p>and the United States.</p>\n<p class=\"bullet\">➢ Describe the technological innovations that spurred industrialization</p>\n<p class=\"bullet\">➢ Identifies and understand the programmable device</p>\n<p class=\"bullet\">➢ Understand concepts relating to the design of human-computer interfaces in ways making</p>\n<p>computer-based systems comprehensive, friendly and usable.</p>\n<p class=\"bullet\">➢ Develop general knowledge about emerging technologies</p>\n<p>1.1</p>\n<p>Evolution of Technologies</p>\n<h3 class=\"activity\">Activity 1.1</h3>\n<p class=\"bullet\">➢ Define emerging technologies?</p>\n<p class=\"bullet\">➢ Define Technology and Evolution in the context of your prior knowledge and compare</p>\n<p>it with the discussion given below?</p>\n<p>Emerging technology is a term generally used to describe a new technology, but it may also refer</p>\n<p>to the continuing development of existing technology; it can have slightly different meanings when</p>\n<p>used in different areas, such as media, business, science, or education. The term commonly refers</p>\n<p>to technologies that are currently developing, or that are expected to be available within the next</p>\n<p>five to ten years, and is usually reserved for technologies that are creating or are expected to create</p>\n</section>\n<section class=\"source-page\"><div class=\"pg\">MODULE PDF PAGE 10</div>\n<p>significant social or economic effects. Technological evolution is a theory of radical</p>\n<p>transformation of society through technological development.</p>\n<p>What is the root word of technology and evolution?</p>\n<p class=\"bullet\">• Technology: 1610s, &quot;discourse or treatise on an art or the arts,&quot; from Greek tekhnologia</p>\n<p>&quot;systematic treatment of an art, craft, or technique,&quot; originally referring to grammar, from</p>\n<p>tekhno- (see techno-) + -logy. The meaning &quot;science of the mechanical and industrial</p>\n<p>arts&quot; is first recorded in 1859.</p>\n<p class=\"bullet\">• Evolution: evolution means the process of developing by gradual changes. This noun is</p>\n<p>from Latin evolutio, &quot;an unrolling or opening,&quot; combined from the prefix e-, &quot;out,&quot; plus</p>\n<p>volvere, &quot;to roll.&quot;</p>\n<h3 class=\"activity\">Activity 1.2</h3>\n<p class=\"bullet\">➢ List out at list top five currently available emerged technologies?</p>\n<p>List of some currently available emerged technologies</p>\n<p class=\"bullet\">• Artificial Intelligence</p>\n<p class=\"bullet\">• Blockchain</p>\n<p class=\"bullet\">• Augmented Reality and Virtual Reality</p>\n<p class=\"bullet\">• Cloud Computing</p>\n<p class=\"bullet\">• Angular and React</p>\n<p class=\"bullet\">• DevOps</p>\n<p class=\"bullet\">• Internet of Things (IoT)</p>\n<p class=\"bullet\">• Intelligent Apps (I-Apps)</p>\n<p class=\"bullet\">• Big Data</p>\n<p class=\"bullet\">• Robotic Processor Automation (RPA)</p>\n</section>\n<section class=\"source-page\"><div class=\"pg\">MODULE PDF PAGE 11</div>\n<h3>1.1.1 Introduction to the Industrial Revolution (IR)</h3>\n<p>The Industrial Revolution was a period of major industrialization and innovation that took</p>\n<p>place during the late 1700s and early 1800s. An Industrial Revolution at its core occurs</p>\n<p>when a society shifts from using tools to make products to use new sources of energy, such</p>\n<p>as coal, to power machines in factories. The revolution started in England, with a series of</p>\n<p>innovations to make labor more efficient and productive. The Industrial Revolution was a</p>\n<p>time when the manufacturing of goods moved from small shops and homes to large</p>\n<p>factories. This shift brought about changes in culture as people moved from rural areas to</p>\n<p>big cities in order to work.</p>\n<p>The American Industrial Revolution commonly referred to as the Second Industrial</p>\n<p>Revolution, started sometime between 1820 and 1870. The impact of changing the way</p>\n<p>items was manufactured had a wide reach. Industries such as textile manufacturing,</p>\n<p>mining, glass making, and agriculture all had undergone changes. For example, prior to</p>\n<p>the Industrial Revolution, textiles were primarily made of wool and were handspun.</p>\n<p>From the first industrial revolution (mechanization through water and steam power) to the</p>\n<p>mass production and assembly lines using electricity in the second, the fourth industrial</p>\n<p>revolution will take what was started in the third with the adoption of computers and</p>\n<p>automation and enhance it with smart and autonomous systems fueled by data and machine</p>\n<p>learning.</p>\n<p>Generally, the following industrial revolutions fundamentally changed and transfer the</p>\n<p>world around us into modern society.</p>\n<p class=\"bullet\">• The steam engine,</p>\n<p class=\"bullet\">• The age of science and mass production, and</p>\n<p class=\"bullet\">• The rise of digital technology</p>\n<p class=\"bullet\">• Smart and autonomous systems fueled by data and machine learning.</p>\n<h3 class=\"activity\">Activity 1.3</h3>\n<p class=\"bullet\">➢ What are the most important inventions of industrial revolutions?</p>\n</section>\n<section class=\"source-page\"><div class=\"pg\">MODULE PDF PAGE 12</div>\n<h3>1.1.2 The Most Important Inventions of the Industrial Revolution</h3>\n<p class=\"bullet\">• Transportation: The Steam Engine, The Railroad, The Diesel Engine, The Airplane.</p>\n<p class=\"bullet\">• Communication.: The Telegraph. The Transatlantic Cable. The Phonograph. The</p>\n<p>Telephone.</p>\n<p class=\"bullet\">• Industry: The Cotton Gin. The Sewing Machine. Electric Lights.</p>\n<h3>1.1.3 Historical Background (IR 1.0, IR 2.0, IR 3.0)</h3>\n<p>The industrial revolution began in Great Britain in the late 1770s before spreading to the rest of</p>\n<p>Europe. The first European countries to be industrialized after England were Belgium, France, and</p>\n<p>the German states. The final cause of the Industrial Revolution was the effects created by the</p>\n<p>Agricultural Revolution. As previously stated, the Industrial Revolution began in Britain in the</p>\n<p>18th century due in part to an increase in food production, which was the key outcome of the</p>\n<p>Agricultural Revolution.</p>\n<p>The four types of industries are:</p>\n<p class=\"bullet\">• The primary industry involves getting raw materials e.g. mining, farming, and fishing.</p>\n<p class=\"bullet\">• The secondary industry involves manufacturing e.g. making cars and steel.</p>\n<p class=\"bullet\">• Tertiary industries provide a service e.g. teaching and nursing.</p>\n<p class=\"bullet\">• The quaternary industry involves research and development industries e.g. IT.</p>\n<h3 class=\"activity\">Activity 1.4</h3>\n<p class=\"bullet\">➢ Describe the social, economic, and environmental impact of the Industrial Revolution</p>\n<p>and make connections between the impact of the Industrial Revolution and the</p>\n<p>ideological and political responses?</p>\n<p class=\"bullet\">➢ Discussed the relationship between the industrialized and no industrialized parts of the</p>\n<p>world by demonstrating the cases of China, Egypt, and India?</p>\n<p class=\"bullet\">➢ To write about the First, Second, Third and Fourth Industrial Revolution. After you are</p>\n<p>completed writing then read the discussion below and then compares your notes with it.</p>\n<p>To write your note, use the space provided below?</p>\n</section>\n<section class=\"source-page\"><div class=\"pg\">MODULE PDF PAGE 13</div>\n<h3>1.1.3.1 Industrial Revolution (IR 1.0)</h3>\n<p>The Industrial Revolution (IR) is described as a transition to new manufacturing processes. IR was</p>\n<p>first coined in the 1760s, during the time where this revolution began. The transitions in the first</p>\n<p>IR included going from hand production methods to machines, the increasing use of steam power</p>\n<p>(see Figure 1.1), the development of machine tools and the rise of the factory system.</p>\n<p class=\"figure\">▧ Figure 1.1 steam engine <small>See the corresponding figure/table in the original module.</small></p>\n<h3>1.1.3.2 Industrial Revolution (IR 2.0)</h3>\n<p>The Second IR, also known as the Technological Revolution, began somewhere in the 1870s. The</p>\n<p>advancements in IR 2.0 included the development of methods for manufacturing interchangeable</p>\n<p>parts and widespread adoption of pre-existing technological systems such as telegraph and railroad</p>\n<p>networks. This adoption allowed the vast movement of people and ideas, enhancing</p>\n<p>communication. Moreover, new technological systems were introduced, such as electrical power</p>\n<p>(see Figure 1.2) and telephones.</p>\n<p class=\"figure\">▧ Figure 1.2 Electricity transmission line <small>See the corresponding figure/table in the original module.</small></p>\n</section>\n<section class=\"source-page\"><div class=\"pg\">MODULE PDF PAGE 14</div>\n<h3>1.1.3.3 Industrial Revolution (IR 3.0)</h3>\n<p>Then came the Third Industrial Revolution (IR 3.0). IR 3.0 introduced the transition from</p>\n<p>mechanical and analog electronic technology to digital electronics (see Figure 1.3) which began</p>\n<p>from the late 1950s. Due to the shift towards digitalization, IR 3.0 was given the nickname, “Digital</p>\n<p>Revolution”. The core factor of this revolution is the mass production and widespread use of</p>\n<p>digital logic circuits and its derived technologies such as the computer, handphones and the</p>\n<p>Internet. These technological innovations have arguably transformed traditional production and</p>\n<p>business techniques enabling people to communicate with another without the need of being</p>\n<p>physically present. Certain practices that were enabled during IR 3.0 is still being practiced until</p>\n<p>this current day, for example – the proliferation of digital computers and digital record.</p>\n<p class=\"figure\">▧ Figure 1.3 High Tech Electronics <small>See the corresponding figure/table in the original module.</small></p>\n<h3 class=\"activity\">Activity 1.4</h3>\n<p class=\"bullet\">➢ What do you think that IR 4.0 differs from the previous IR (i.e. 1-3)?</p>\n<h3>1.1.3.4 Fourth Industrial Revolution (IR 4.0)</h3>\n<p>Now, with advancements in various technologies such as robotics, Internet of Things (IoT see</p>\n<p class=\"figure\">▧ Figure 1.4), additive manufacturing and autonomous vehicles, the term “Fourth Industrial <small>See the corresponding figure/table in the original module.</small></p>\n<p>Revolution” or IR 4.0 was coined by Klaus Schwab, the founder and executive chairman of World</p>\n<p>Economic Forum, in the year 2016. The technologies mentioned above are what you call – cyber-</p>\n<p>physical systems. A cyber-physical system is a mechanism that is controlled or monitored by</p>\n<p>computer-based algorithms, tightly integrated with the Internet and its users.</p>\n</section>\n<section class=\"source-page\"><div class=\"pg\">MODULE PDF PAGE 15</div>\n<p>One example that is being widely practiced in industries today is the usage of Computer Numerical</p>\n<p>Control (CNC) machines. These machines are operated by giving it instructions using a computer.</p>\n<p>Another major breakthrough that is associated with IR 4.0 is the adoption of Artificial Intelligence</p>\n<p>(AI), where we can see it being implemented into our smartphones. AI is also one of the main</p>\n<p>elements that give life to Autonomous Vehicles and Automated Robots.</p>\n<p class=\"figure\">▧ Figure 1. 4 Anybody Connected device (ABCD) <small>See the corresponding figure/table in the original module.</small></p>\n<h3 class=\"activity\">Activity 1.5</h3>\n<p class=\"bullet\">➢ Discus about Agricultural Revolutions, Information Revolutions and level of the</p>\n<p>industrial revolution in Ethiopia and also compare with UK, USA, and China?</p>\n<p>1.2</p>\n<p>Role of Data for Emerging Technologies</p>\n<p>Data is regarded as the new oil and strategic asset since we are living in the age of big data, and</p>\n<p>drives or even determines the future of science, technology, the economy, and possibly everything</p>\n<p>in our world today and tomorrow. Data have not only triggered tremendous hype and buzz but</p>\n<p>more importantly, presents enormous challenges that in turn bring incredible innovation and</p>\n<p>economic opportunities. This reshaping and paradigm-shifting are driven not just by data itself but</p>\n<p>all other aspects that could be created, transformed, and/or adjusted by understanding, exploring,</p>\n<p>and utilizing data.</p>\n<p>The preceding trend and its potential have triggered new debate about data-intensive scientific</p>\n<p>discovery as an emerging technology, the so-called “fourth industrial revolution,” There is no</p>\n</section>\n<section class=\"source-page\"><div class=\"pg\">MODULE PDF PAGE 16</div>\n<p>doubt, nevertheless, that the potential of data science and analytics to enable data-driven theory,</p>\n<p>economy, and professional development is increasingly being recognized. This involves not only</p>\n<p>core disciplines such as computing, informatics, and statistics, but also the broad-based fields of</p>\n<p>business, social science, and health/medical science.</p>\n<h3 class=\"activity\">Activity 1.6</h3>\n<p class=\"bullet\">➢ Did barfly discuss Data, Information and Big Data?</p>\n<p class=\"bullet\">➢ List out some programmable devices and explain their property?</p>\n<p>1.3</p>\n<p>Enabling devices and network (Programmable devices)</p>\n<p>In the world of digital electronic systems, there are four basic kinds of devices: memory,</p>\n<p>microprocessors, logic, and networks. Memory devices store random information such as the</p>\n<p>contents of a spreadsheet or database. Microprocessors execute software instructions to perform a</p>\n<p>wide variety of tasks such as running a word processing program or video game. Logic devices</p>\n<p>provide specific functions, including device-to-device interfacing, data communication, signal</p>\n<p>processing, data display, timing and control operations, and almost every other function a system</p>\n<p>must perform. The network is a collection of computers, servers, mainframes, network devices,</p>\n<p>peripherals, or other devices connected to one another to allow the sharing of data. An excellent</p>\n<p>example of a network is the Internet, which connects millions of people all over the world</p>\n<p>Programmable devices (see Figure 1.5) usually refer to chips that incorporate field programmable</p>\n<p>logic devices (FPGAs), complex programmable logic devices (CPLD) and programmable logic</p>\n<p>devices (PLD). There are also devices that are the analog equivalent of these called field-</p>\n<p>programmable analog arrays.</p>\n<p class=\"figure\">▧ Figure 1.5 programmable device <small>See the corresponding figure/table in the original module.</small></p>\n</section>\n<section class=\"source-page\"><div class=\"pg\">MODULE PDF PAGE 17</div>\n<p>Why is a computer referred to as a programmable device?</p>\n<p>Because what makes a computer a computer is that it follows a set of instructions. Many</p>\n<p>electronic devices are computers that perform only one operation, but they are still following</p>\n<p>instructions that reside permanently in the unit.</p>\n<h3>1.3.1 List of some Programmable devices</h3>\n<p class=\"bullet\">• Achronix Speedster SPD60</p>\n<p class=\"bullet\">• Actel’s</p>\n<p class=\"bullet\">• Altera Stratix IV GT and Arria II GX</p>\n<p class=\"bullet\">• Atmel’s AT91CAP7L</p>\n<p class=\"bullet\">• Cypress Semiconductor’s programmable system-on-chip (PSoC) family</p>\n<p class=\"bullet\">• Lattice Semiconductor’s ECP3</p>\n<p class=\"bullet\">• Lime Microsystems’ LMS6002</p>\n<p class=\"bullet\">• Silicon Blue Technologies</p>\n<p class=\"bullet\">• Xilinx Virtex 6 and Spartan 6</p>\n<p class=\"bullet\">• Xmos Semiconductor L series</p>\n<h3 class=\"activity\">Activity 1.7</h3>\n<p class=\"bullet\">➢ Under subtopic of enabling devices and network, we have seen some list of</p>\n<p>programmable devices now barfly discussed futures of some programmable</p>\n<p>devices?</p>\n<p>A full range of network-related equipment referred to as Service Enabling Devices (SEDs), which</p>\n<p>can include:</p>\n<p class=\"bullet\">• Traditional channel service unit (CSU) and data service unit (DSU)</p>\n<p class=\"bullet\">• Modems</p>\n<p class=\"bullet\">• Routers</p>\n<p class=\"bullet\">• Switches</p>\n<p class=\"bullet\">• Conferencing equipment</p>\n<p class=\"bullet\">• Network appliances (NIDs and SIDs)</p>\n<p class=\"bullet\">• Hosting equipment and servers</p>\n</section>\n<section class=\"source-page\"><div class=\"pg\">MODULE PDF PAGE 18</div>\n<p>1.4</p>\n<p>Human to Machine Interaction</p>\n<p>Human-machine interaction (HMI) refers to the communication and interaction between</p>\n<p>a human and a machine via a user interface. Nowadays, natural user interfaces such as gestures</p>\n<p>have gained increasing attention as they allow humans to control machines through natural and</p>\n<p>intuitive behaviors</p>\n<p>What is interaction in human-computer interaction?</p>\n<p>HCI (human-computer interaction) is the study of how people interact with computers and to what</p>\n<p>extent computers are or are not developed for successful interaction with human beings. As its</p>\n<p>name implies, HCI consists of three parts: the user, the computer itself, and the ways they work</p>\n<p>together.</p>\n<p>How do users interact with computers?</p>\n<p>The user interacts directly with hardware for the human input and output such as displays, e.g.</p>\n<p>through a graphical user interface. The user interacts with the computer over this software</p>\n<p>interface using the given input and output (I/O) hardware.</p>\n<p>How important is human-computer interaction?</p>\n<p>The</p>\n<p>goal</p>\n<p>of HCI is</p>\n<p>to</p>\n<p>improve</p>\n<p>the interaction between</p>\n<p>users</p>\n<p>and computers by</p>\n<p>making computers more user-friendly and receptive to the user&#x27;s needs. The main advantages of</p>\n<p>HCI are simplicity, ease of deployment &amp; operations and cost savings for smaller set-ups. They</p>\n<p>also reduce solution design time and integration complexity.</p>\n<h3>1.4.1 Disciplines Contributing to Human-Computer Interaction (HCI)</h3>\n<p class=\"bullet\">• Cognitive psychology: Limitations, information processing, performance prediction,</p>\n<p>cooperative working, and capabilities.</p>\n<p class=\"bullet\">• Computer science: Including graphics, technology, prototyping tools, user interface</p>\n<p>management systems.</p>\n<p class=\"bullet\">• Linguistics.</p>\n<p class=\"bullet\">• Engineering and design.</p>\n<p class=\"bullet\">• Artificial intelligence.</p>\n<p class=\"bullet\">• Human factors.</p>\n</section>\n<section class=\"source-page\"><div class=\"pg\">MODULE PDF PAGE 19</div>\n<p>1.5</p>\n<p>Future Trends in Emerging Technologies</p>\n<h3>1.5.1 Emerging technology trends in 2019</h3>\n<p class=\"bullet\">• 5G Networks</p>\n<p class=\"bullet\">• Artificial Intelligence (AI)</p>\n<p class=\"bullet\">• Autonomous Devices</p>\n<p class=\"bullet\">• Blockchain</p>\n<p class=\"bullet\">• Augmented Analytics</p>\n<p class=\"bullet\">• Digital Twins</p>\n<p class=\"bullet\">• Enhanced Edge Computing and</p>\n<p class=\"bullet\">• Immersive Experiences in Smart Spaces</p>\n<h3 class=\"activity\">Activity 1.8</h3>\n<p class=\"bullet\">➢ Which emerging technologies will have more effect on our day to day life &amp; How?</p>\n<h3>1.5.2 Some emerging technologies that will shape the future of you and your business</h3>\n<p>The future is now or so they say. So-called emerging technologies are taking over our minds more</p>\n<p>and more each day. These are very high-level emerging technologies though. They sound like tools</p>\n<p>that will only affect the top tier of technology companies who employ the world’s top 1% of</p>\n<p>geniuses. This is totally wrong. Chatbots, virtual/augmented reality, blockchain, Ephemeral Apps</p>\n<p>and Artificial Intelligence are already shaping your life whether you like it or not. At the end of</p>\n<p>the day, you can either adapt or die.</p>\n<h3 class=\"activity\">Activity 1.9</h3>\n<p class=\"bullet\">➢ Barfly discussed these emerging technologies how it could be shaping the future of you</p>\n<p>and your business</p>\n<p class=\"bullet\">• Chatbots</p>\n<p class=\"bullet\">• Virtual, Augmented &amp; Mixed Reality</p>\n<p class=\"bullet\">• Blockchain. The blockchain frenzy is real</p>\n<p class=\"bullet\">• Ephemeral Apps and</p>\n<p class=\"bullet\">• Artificial Intelligence.</p>\n</section>\n<section class=\"source-page\"><div class=\"pg\">MODULE PDF PAGE 20</div>\n<h3 class=\"activity\">Activity 1.10</h3>\n<p class=\"bullet\">➢ Divide your class into small groups of 3-5 students. Using an informal debate</p>\n<p>format, assign each group an innovation or invention from the Industrial Revolution</p>\n<p>to discuss the importance of, stating why it was the most important advancement of</p>\n<p>the time. Each student will speak for 1-2 minutes on the following subjects:</p>\n<p class=\"bullet\">•</p>\n<p>Describing what their innovation or invention was.</p>\n<p class=\"bullet\">•</p>\n<p>Why their assigned innovation or invention was the most important?</p>\n<p class=\"bullet\">•</p>\n<p>The impact on society of their innovation. (note, this may not be completely</p>\n<p>apparent at first but will require some critical thinking. These can be both</p>\n<p>positive and negative)</p>\n<p class=\"bullet\">➢ The student&#x27;s job is to convince the class that their invention was the most important</p>\n<p>invention of the industrial revolution. You can even vote after the presentations to</p>\n<p>see which group the class believes had the most important invention.</p>\n<p>Possible innovations and inventions are:</p>\n<p class=\"bullet\">•</p>\n<p>Steam Engine</p>\n<p class=\"bullet\">•</p>\n<p>Railroad</p>\n<p class=\"bullet\">•</p>\n<p>Interchangeable Parts</p>\n<p class=\"bullet\">•</p>\n<p>Steamboat</p>\n<p class=\"bullet\">•</p>\n<p>Spinning Jenny</p>\n<p class=\"bullet\">•</p>\n<p>High-quality iron</p>\n</section>\n<section class=\"source-page\"><div class=\"pg\">MODULE PDF PAGE 21</div>\n<h3 class=\"activity\">Chapter One Review Questions</h3>\n<p>1. Where did the Industrial Revolution start and why did it begin there?</p>\n<p>2. What does “emerging” mean, emerging technologies and how are they found?</p>\n<p>3. What makes “emerging technologies” happen and what impact will they have on</p>\n<p>Individuals, Society, and Environment?</p>\n<p>4. Discussed the economic and ideological causes of the American, the French, and</p>\n<p>the Chinese Revolutions, and to see the larger historical contexts in which these</p>\n<p>events took place?</p>\n<p>5. Discuss and compare the course of the American, the French, and the Chinese</p>\n<p>revolutions and analyze the reasons for and significance of the different outcomes</p>\n<p>of these three revolutions?</p>\n<p>6. Discuss the successes and the shortcomings of the conservative reaction to the</p>\n<p>French Revolution as seen in the actions of the Congress of Vienna and the Holy</p>\n<p>Alliance?</p>\n<p>7. How do recent approaches to “embodied interaction” differ from earlier accounts</p>\n<p>of the role of cognition in human-computer interaction?</p>\n<p>8. What is the reason for taking care of design a good computer-human interface?</p>\n<p>9. Discuss the pros and cons of human-computer interaction technology?</p>\n</section>\n<div class=\"finish\"><b>🎉 Chapter 1 study checkpoint</b><p>When you can explain the learning outcomes, answer the flashcards, and complete the self-test, mark this chapter as reviewed.</p><p>☐ Chapter completed &nbsp;&nbsp; ☐ Ready for exam revision</p></div>\n</article>"
-      },
-      "kind": "notes",
-      "title": "Introduction to Emerging Technologies"
+      "type": "notes",
+      "title": "Chapter 1: Introduction to Emerging Technologies — Full Learning Edition",
+      "html": "<style>.premium-note{font-family:Inter,Arial,sans-serif;line-height:1.72;color:#172033;background:#fff}.hero{padding:28px;border-radius:18px;background:linear-gradient(120deg,#101c35,#253f68);color:#fff;margin-bottom:22px}.eyebrow{letter-spacing:.12em;text-transform:uppercase;font-size:11px;color:#9db9e8}.hero h1{font-size:30px;line-height:1.2;margin:8px 0}.hero p{color:#d9e5f7}.section{padding:18px 20px;margin:14px 0;border:1px solid #e2e8f0;border-radius:14px;background:#fff}.section h2{font-size:20px;color:#17345d;margin:0 0 10px}.amharic{padding:12px 15px;border-left:3px solid #c69b45;background:#fbf7ed;border-radius:8px;margin-top:12px}.label{font-size:11px;font-weight:700;letter-spacing:.08em;color:#8a6829;text-transform:uppercase}.source{white-space:pre-wrap;font-size:14px;line-height:1.55}.study{background:#f2f6fb;border-radius:12px;padding:16px;margin:14px 0}details{border:1px solid #dbe3ef;border-radius:10px;padding:12px 15px;margin:9px 0}summary{cursor:pointer;font-weight:700;color:#18375f}</style>\n<div class=\"premium-note\">\n<div class=\"hero\"><div class=\"eyebrow\">BDU PREMIUM • EMTE1011/1012 • CHAPTER 01</div><h1>Introduction to Emerging Technologies</h1><p>የታዳጊ ቴክኖሎጂዎች መግቢያ · Complete chapter learning edition</p><p>Concept-by-concept explanations • Original module preserved • Exam preparation</p></div>\n<div class=\"section\"><h2>Chapter learning bridge</h2><p>ቴክኖሎጂ ማለት ችግኝን ለመፍታት የሰው እውቀትን በተግባር መጠቀም ነው። የኢንዱስትሪ አብዮቶች የምርት መንገድን ከእጅ ሥራ ወደ ማሽን፣ ከዚያም ወደ ኮምፒውተርና ተገናኝተው የሚሰሩ ሥርዓቶች አሸጋግረዋል። ዳታ የዚህ ዘመናዊ ሥርዓት መሠረት ነው።</p><p><b>How to study:</b> Read each explanation, compare it with the original module text, write your own example, then answer the review questions without looking at the answer key.</p></div>\n<div class=\"section\"><div class=\"label\">Learning section 01</div><h2>1.1 Evolution of technologies</h2><p>Technology is the practical application of knowledge, methods and tools to solve human problems. It evolves cumulatively: a new invention often combines earlier discoveries, materials, skills and social needs. A technology becomes influential when it is useful, affordable, reliable and adopted widely. Technological change affects not only machines but also work, education, communication, culture and the distribution of economic power.</p></div>\n<div class=\"section\"><div class=\"label\">Learning section 02</div><h2>1.1.1 Industrial Revolution</h2><p>An Industrial Revolution is a major change in how goods and services are produced and how society is organized. Mechanization replaces or supports human and animal muscle; factories concentrate production; new energy sources increase scale and speed. The change is not a single invention but a connected system of machines, energy, transport, finance, labor and institutions.</p></div>\n<div class=\"section\"><div class=\"label\">Learning section 03</div><h2>1.1.2 Important inventions</h2><p>The steam engine supplied controllable mechanical power to mines, factories, ships and railways. Spinning and weaving machines increased textile output. Railways and steamships reduced travel time and transport costs. Later, electricity, the internal-combustion engine, telegraph, telephone, radio, computers and networks transformed production and communication. Inventions matter because of the systems and new practices built around them.</p></div>\n<div class=\"section\"><div class=\"label\">Learning section 04</div><h2>1.1.3 IR 1.0–4.0</h2><p>Industry 1.0 is associated with water and steam-powered mechanization; 2.0 with electricity, assembly lines and mass production; 3.0 with electronics, computers and automation; and 4.0 with connected cyber-physical systems, data, AI, robotics, cloud platforms and the Industrial Internet of Things. These stages overlap: older technologies continue while new capabilities are added.</p></div>\n<div class=\"section\"><div class=\"label\">Learning section 05</div><h2>1.2 Role of data</h2><p>Data is the recorded evidence generated by people, machines, sensors, transactions and digital services. Modern technologies use data to describe conditions, detect patterns, predict outcomes and trigger actions. Data is not automatically knowledge: it must be relevant, accurate, contextualized, processed and interpreted. Poor-quality or biased data can produce misleading analytics and harmful automated decisions.</p></div>\n<div class=\"section\"><div class=\"label\">Learning section 06</div><h2>1.3 Programmable devices and networks</h2><p>A programmable device follows instructions stored in software or firmware. A typical system has input (sensor, keyboard or network message), processing (CPU or microcontroller), memory, output (screen, motor or signal) and communication interfaces. Networks allow devices to exchange data using agreed protocols. Connectivity creates useful coordination but also introduces security, privacy, reliability and interoperability concerns.</p></div>\n<div class=\"section\"><div class=\"label\">Learning section 07</div><h2>1.4 Human–Computer Interaction</h2><p>HCI studies how people interact with computers and how to design systems that are useful, usable, accessible, safe and satisfying. It considers users, tasks, devices, interfaces and context. A good interface makes system status visible, uses familiar language, prevents errors, supports recovery and accommodates different abilities.</p></div>\n<div class=\"section\"><div class=\"label\">Learning section 08</div><h2>1.4.1 HCI contributing disciplines</h2><p>HCI is multidisciplinary. Computer science contributes hardware, software and interaction techniques; psychology and cognitive science explain attention, memory and decision-making; design contributes visual hierarchy and interaction patterns; ergonomics studies physical fit and comfort; sociology and anthropology explain social and cultural contexts; linguistics supports language and dialogue design.</p></div>\n<div class=\"section\"><div class=\"label\">Learning section 09</div><h2>1.5 Future trends</h2><p>Emerging trends include AI-assisted services, robotics, connected sensors, immersive interfaces, cloud/edge computing, advanced materials, biotechnology, quantum research and stronger cybersecurity. A trend should be evaluated by maturity, cost, evidence of benefit, infrastructure needs, skills, ethical effects and risks—not by hype alone.</p></div>\n<div class=\"study\"><h2>Active recall</h2><details><summary>What is the central idea of this chapter?</summary><p>Explain the chapter’s main technologies, their purpose, how they work, their applications, and their limitations in your own words.</p></details><details><summary>How should I prepare for an exam question?</summary><p>Define the term, explain its components or stages in order, give a practical example, compare it with a related concept, and mention advantages, limitations and ethical concerns where relevant.</p></details></div>\n<div class=\"section\"><h2>Original module text — preserved</h2><p>The complete extracted text for this chapter follows. It is retained so that definitions, examples, activities, figures captions and review prompts in the source remain available alongside the expanded learning companion.</p><div class=\"source\">Table of Figures\nFigure 1.1 steam engine .............................................................................................................................. 12\nFigure 1.2 Electricity transmission line ...................................................................................................... 12\nFigure 1.3 High Tech Electronics ............................................................................................................... 13\nFigure 1. 4 Anybody Connected device (ABCD) ....................................................................................... 14\nFigure 1.5 programmable device ................................................................................................................ 15\nFigure 2.1 Data Processing Cycle ............................................................................................................... 23\nFigure 2.2 Data types from a data analytics perspective ............................................................................. 25\nFigure 2.3 Data Value Chain ...................................................................................................................... 26\nFigure 2.4 Characteristics of big data ......................................................................................................... 29\nFigure 2.5 Hadoop Ecosystem .................................................................................................................... 31\nFigure 3.1 Artificial Intelligence (AI), Machine Learning (ML) and Deep Learning (DL) ....................... 37\nFigure 3.2 Artificial Intelligence is multidisciplinary ................................................................................. 39\nFigure 3.3 History of Artificial Intelligence (AI) ....................................................................................... 42\nFigure 3.4 The seven layers of AI maturity ............................................................................................... 46\nFigure 3.5 types of Artificial Intelligence (AI) ........................................................................................... 47\nFigure 3.6 Current changes in the data landscape ....................................................................................... 52\nFigure 3.7 The comparison between the growth of structured and unstructured data ............................... 53\nFigure 4.1 IoT in Different Domains .......................................................................................................... 66\nFigure 4.2 Architecture of IoT ..................................................................................................................... 70\nFigure 4.3 Networked IoT Devices ............................................................................................................. 74\nFigure 5.1 Paul Milgram&#x27;s Reality-Virtuality (RV) Continuum ................................................................. 83\nFigure 5.2 Example of Immersive Technology ............................................................................................ 84\nFigure 5.3 VR Case that Inserts a Smartphone ........................................................................................... 84\nFigure 5.4 Direct and Indirect Augmentation of Objects ............................................................................ 85\nFigure 5.5 Mixed Reality in Engineering and Medicine ............................................................................. 86\nFigure 5.6 Mixed Reality in Entertainment ................................................................................................ 86\nFigure 5.7 Augmented Reality Systems (ARS) standard architecture ........................................................ 88\nFigure 7.1 Physicist Richard Feynman, the father of nanotechnology ..................................................... 109\nFigure 7.2 comparisons of a centralized and decentralized network ........................................................ 118\nFigure 7.3 central and peer-to-peer downloading ..................................................................................... 121\nFigure 7.4 Autonomic Characteristics ...................................................................................................... 127\nFigure 7.5 Some industrial applications of computer vision: (a) optical character recognition (OCR) (b)\nmechanical inspection (c) retail (d) medical imaging (e) automotive safety (f) surveillance and traffic\nmonitoring ................................................................................................................................................. 131\nFigure 7.6 Basic structure of an embedded system ................................................................................... 132\n\n\n\n\n                                                                               7\n\n\n                   Chapter 1: Introduction to Emerging Technologies\nIntroduction\nIn this chapter evolution of technology, the role of data for emerging technology, enabling devices\nand networks for technologies (programmable devices), Human to Machine Interaction (HCI) and\nfuture trends of technologies are discussed.\n\nAfter completing this chapter, the students will be able to:\n\n      ➢ Develop knowledge about the era of industrial evolutions\n\n      ➢ Identify the technological advances that made the industrial revolution possible\n      ➢ Analyze the changing conditions created by the industrial revolution in both Europe and\n         the united states\n      ➢ Understand the causes of the Industrial Revolution in Great Britain, continental Europe,\n         and the United States.\n      ➢ Describe the technological innovations that spurred industrialization\n      ➢ Identifies and understand the programmable device\n      ➢ Understand concepts relating to the design of human-computer interfaces in ways making\n         computer-based systems comprehensive, friendly and usable.\n      ➢ Develop general knowledge about emerging technologies\n\n1.1     Evolution of Technologies\n\n\n                                                Activity 1.1\n       ➢ Define emerging technologies?\n       ➢ Define Technology and Evolution in the context of your prior knowledge and compare\n          it with the discussion given below?\n\n\n\nEmerging technology is a term generally used to describe a new technology, but it may also refer\nto the continuing development of existing technology; it can have slightly different meanings when\nused in different areas, such as media, business, science, or education. The term commonly refers\nto technologies that are currently developing, or that are expected to be available within the next\nfive to ten years, and is usually reserved for technologies that are creating or are expected to create\n\n\n\n                                                  8\n\n\nsignificant social or economic effects. Technological evolution is a theory of radical\ntransformation of society through technological development.\n\nWhat is the root word of technology and evolution?\n\n   •     Technology: 1610s, &quot;discourse or treatise on an art or the arts,&quot; from Greek tekhnologia\n         &quot;systematic treatment of an art, craft, or technique,&quot; originally referring to grammar, from\n         tekhno- (see techno-) + -logy. The meaning &quot;science of the mechanical and industrial\n         arts&quot; is first recorded in 1859.\n   •     Evolution: evolution means the process of developing by gradual changes. This noun is\n         from Latin evolutio, &quot;an unrolling or opening,&quot; combined from the prefix e-, &quot;out,&quot; plus\n         volvere, &quot;to roll.&quot;\n\n\n                                                Activity 1.2\n       ➢ List out at list top five currently available emerged technologies?\n\n\n\nList of some currently available emerged technologies\n\n   •     Artificial Intelligence\n\n   •     Blockchain\n\n   •     Augmented Reality and Virtual Reality\n\n   •     Cloud Computing\n\n   •     Angular and React\n\n   •     DevOps\n\n   •     Internet of Things (IoT)\n\n   •     Intelligent Apps (I-Apps)\n\n   •     Big Data\n\n   •     Robotic Processor Automation (RPA)\n\n\n\n                                                  9\n\n\n1.1.1 Introduction to the Industrial Revolution (IR)\n       The Industrial Revolution was a period of major industrialization and innovation that took\n       place during the late 1700s and early 1800s. An Industrial Revolution at its core occurs\n       when a society shifts from using tools to make products to use new sources of energy, such\n       as coal, to power machines in factories. The revolution started in England, with a series of\n       innovations to make labor more efficient and productive. The Industrial Revolution was a\n       time when the manufacturing of goods moved from small shops and homes to large\n       factories. This shift brought about changes in culture as people moved from rural areas to\n       big cities in order to work.\n\n\n       The American Industrial Revolution commonly referred to as the Second Industrial\n       Revolution, started sometime between 1820 and 1870. The impact of changing the way\n       items was manufactured had a wide reach. Industries such as textile manufacturing,\n       mining, glass making, and agriculture all had undergone changes. For example, prior to\n       the Industrial Revolution, textiles were primarily made of wool and were handspun.\n       From the first industrial revolution (mechanization through water and steam power) to the\n       mass production and assembly lines using electricity in the second, the fourth industrial\n       revolution will take what was started in the third with the adoption of computers and\n       automation and enhance it with smart and autonomous systems fueled by data and machine\n       learning.\n       Generally, the following industrial revolutions fundamentally changed and transfer the\n       world around us into modern society.\n           •   The steam engine,\n           •   The age of science and mass production, and\n           •   The rise of digital technology\n           •   Smart and autonomous systems fueled by data and machine learning.\n                                                Activity 1.3\n    ➢ What are the most important inventions of industrial revolutions?\n\n\n\n\n                                                 10\n\n\n1.1.2 The Most Important Inventions of the Industrial Revolution\n   •     Transportation: The Steam Engine, The Railroad, The Diesel Engine, The Airplane.\n   •     Communication.: The Telegraph. The Transatlantic Cable. The Phonograph. The\n         Telephone.\n   •     Industry: The Cotton Gin. The Sewing Machine. Electric Lights.\n\n1.1.3 Historical Background (IR 1.0, IR 2.0, IR 3.0)\nThe industrial revolution began in Great Britain in the late 1770s before spreading to the rest of\nEurope. The first European countries to be industrialized after England were Belgium, France, and\nthe German states. The final cause of the Industrial Revolution was the effects created by the\nAgricultural Revolution. As previously stated, the Industrial Revolution began in Britain in the\n18th century due in part to an increase in food production, which was the key outcome of the\nAgricultural Revolution.\n\nThe four types of industries are:\n\n   •     The primary industry involves getting raw materials e.g. mining, farming, and fishing.\n   •     The secondary industry involves manufacturing e.g. making cars and steel.\n   •     Tertiary industries provide a service e.g. teaching and nursing.\n   •     The quaternary industry involves research and development industries e.g. IT.\n\n\n                                                 Activity 1.4\n       ➢ Describe the social, economic, and environmental impact of the Industrial Revolution\n          and make connections between the impact of the Industrial Revolution and the\n          ideological and political responses?\n       ➢ Discussed the relationship between the industrialized and no industrialized parts of the\n          world by demonstrating the cases of China, Egypt, and India?\n       ➢ To write about the First, Second, Third and Fourth Industrial Revolution. After you are\n          completed writing then read the discussion below and then compares your notes with it.\n          To write your note, use the space provided below?\n\n\n\n\n                                                 11\n\n\n1.1.3.1 Industrial Revolution (IR 1.0)\nThe Industrial Revolution (IR) is described as a transition to new manufacturing processes. IR was\nfirst coined in the 1760s, during the time where this revolution began. The transitions in the first\nIR included going from hand production methods to machines, the increasing use of steam power\n(see Figure 1.1), the development of machine tools and the rise of the factory system.\n\n\n\n\n                                         Figure 1.1 steam engine\n\n1.1.3.2 Industrial Revolution (IR 2.0)\nThe Second IR, also known as the Technological Revolution, began somewhere in the 1870s. The\nadvancements in IR 2.0 included the development of methods for manufacturing interchangeable\nparts and widespread adoption of pre-existing technological systems such as telegraph and railroad\nnetworks. This adoption allowed the vast movement of people and ideas, enhancing\ncommunication. Moreover, new technological systems were introduced, such as electrical power\n(see Figure 1.2) and telephones.\n\n\n\n\n                             Figure 1.2 Electricity transmission line\n\n\n\n                                                   12\n\n\n1.1.3.3 Industrial Revolution (IR 3.0)\nThen came the Third Industrial Revolution (IR 3.0). IR 3.0 introduced the transition from\nmechanical and analog electronic technology to digital electronics (see Figure 1.3) which began\nfrom the late 1950s. Due to the shift towards digitalization, IR 3.0 was given the nickname, “Digital\nRevolution”. The core factor of this revolution is the mass production and widespread use of\ndigital logic circuits and its derived technologies such as the computer, handphones and the\nInternet. These technological innovations have arguably transformed traditional production and\nbusiness techniques enabling people to communicate with another without the need of being\nphysically present. Certain practices that were enabled during IR 3.0 is still being practiced until\nthis current day, for example – the proliferation of digital computers and digital record.\n\n\n\n\n                                 Figure 1.3 High Tech Electronics\n                                             Activity 1.4\n     ➢ What do you think that IR 4.0 differs from the previous IR (i.e. 1-3)?\n\n\n\n1.1.3.4 Fourth Industrial Revolution (IR 4.0)\nNow, with advancements in various technologies such as robotics, Internet of Things (IoT see\nFigure 1.4), additive manufacturing and autonomous vehicles, the term “Fourth Industrial\nRevolution” or IR 4.0 was coined by Klaus Schwab, the founder and executive chairman of World\nEconomic Forum, in the year 2016. The technologies mentioned above are what you call – cyber-\nphysical systems. A cyber-physical system is a mechanism that is controlled or monitored by\ncomputer-based algorithms, tightly integrated with the Internet and its users.\n\n\n\n\n                                                 13\n\n\nOne example that is being widely practiced in industries today is the usage of Computer Numerical\nControl (CNC) machines. These machines are operated by giving it instructions using a computer.\nAnother major breakthrough that is associated with IR 4.0 is the adoption of Artificial Intelligence\n(AI), where we can see it being implemented into our smartphones. AI is also one of the main\nelements that give life to Autonomous Vehicles and Automated Robots.\n\n\n\n\n                         Figure 1. 4 Anybody Connected device (ABCD)\n\n                                               Activity 1.5\n      ➢ Discus about Agricultural Revolutions, Information Revolutions and level of the\n         industrial revolution in Ethiopia and also compare with UK, USA, and China?\n\n\n1.2   Role of Data for Emerging Technologies\n\nData is regarded as the new oil and strategic asset since we are living in the age of big data, and\ndrives or even determines the future of science, technology, the economy, and possibly everything\nin our world today and tomorrow. Data have not only triggered tremendous hype and buzz but\nmore importantly, presents enormous challenges that in turn bring incredible innovation and\neconomic opportunities. This reshaping and paradigm-shifting are driven not just by data itself but\nall other aspects that could be created, transformed, and/or adjusted by understanding, exploring,\nand utilizing data.\n\nThe preceding trend and its potential have triggered new debate about data-intensive scientific\ndiscovery as an emerging technology, the so-called “fourth industrial revolution,” There is no\n\n\n\n                                                14\n\n\ndoubt, nevertheless, that the potential of data science and analytics to enable data-driven theory,\neconomy, and professional development is increasingly being recognized. This involves not only\ncore disciplines such as computing, informatics, and statistics, but also the broad-based fields of\nbusiness, social science, and health/medical science.\n\n\n                                                Activity 1.6\n       ➢ Did barfly discuss Data, Information and Big Data?\n       ➢ List out some programmable devices and explain their property?\n\n\n1.3   Enabling devices and network (Programmable devices)\nIn the world of digital electronic systems, there are four basic kinds of devices: memory,\nmicroprocessors, logic, and networks. Memory devices store random information such as the\ncontents of a spreadsheet or database. Microprocessors execute software instructions to perform a\nwide variety of tasks such as running a word processing program or video game. Logic devices\nprovide specific functions, including device-to-device interfacing, data communication, signal\nprocessing, data display, timing and control operations, and almost every other function a system\nmust perform. The network is a collection of computers, servers, mainframes, network devices,\nperipherals, or other devices connected to one another to allow the sharing of data. An excellent\nexample of a network is the Internet, which connects millions of people all over the world\nProgrammable devices (see Figure 1.5) usually refer to chips that incorporate field programmable\nlogic devices (FPGAs), complex programmable logic devices (CPLD) and programmable logic\ndevices (PLD). There are also devices that are the analog equivalent of these called field-\nprogrammable analog arrays.\n\n\n\n\n                                Figure 1.5 programmable device\n\n\n\n                                                15\n\n\nWhy is a computer referred to as a programmable device?\n\nBecause what makes a computer a computer is that it follows a set of instructions. Many\nelectronic devices are computers that perform only one operation, but they are still following\ninstructions that reside permanently in the unit.\n\n1.3.1 List of some Programmable devices\n   •   Achronix Speedster SPD60\n   •   Actel’s\n   •   Altera Stratix IV GT and Arria II GX\n   •   Atmel’s AT91CAP7L\n   •   Cypress Semiconductor’s programmable system-on-chip (PSoC) family\n   •   Lattice Semiconductor’s ECP3\n   •   Lime Microsystems’ LMS6002\n   •   Silicon Blue Technologies\n   •   Xilinx Virtex 6 and Spartan 6\n   •   Xmos Semiconductor L series\n\n\n                                                Activity 1.7\n               ➢ Under subtopic of enabling devices and network, we have seen some list of\n                  programmable devices now barfly discussed futures of some programmable\n                  devices?\n\nA full range of network-related equipment referred to as Service Enabling Devices (SEDs), which\ncan include:\n\n   •   Traditional channel service unit (CSU) and data service unit (DSU)\n   •   Modems\n   •   Routers\n   •   Switches\n   •   Conferencing equipment\n   •   Network appliances (NIDs and SIDs)\n   •   Hosting equipment and servers\n\n\n                                                    16\n\n\n1.4       Human to Machine Interaction\nHuman-machine interaction (HMI) refers to the communication and interaction between\na human and a machine via a user interface. Nowadays, natural user interfaces such as gestures\nhave gained increasing attention as they allow humans to control machines through natural and\nintuitive behaviors\n\nWhat is interaction in human-computer interaction?\n\nHCI (human-computer interaction) is the study of how people interact with computers and to what\nextent computers are or are not developed for successful interaction with human beings. As its\nname implies, HCI consists of three parts: the user, the computer itself, and the ways they work\ntogether.\n\nHow do users interact with computers?\nThe user interacts directly with hardware for the human input and output such as displays, e.g.\nthrough a graphical user interface. The user interacts with the computer over this software\ninterface using the given input and output (I/O) hardware.\nHow important is human-computer interaction?\nThe        goal    of HCI is    to    improve   the interaction between   users   and computers by\nmaking computers more user-friendly and receptive to the user&#x27;s needs. The main advantages of\nHCI are simplicity, ease of deployment &amp; operations and cost savings for smaller set-ups. They\nalso reduce solution design time and integration complexity.\n1.4.1 Disciplines Contributing to Human-Computer Interaction (HCI)\n      •    Cognitive psychology: Limitations, information processing, performance prediction,\n           cooperative working, and capabilities.\n      •    Computer science: Including graphics, technology, prototyping tools, user interface\n           management systems.\n      •    Linguistics.\n      •    Engineering and design.\n      •    Artificial intelligence.\n      •    Human factors.\n\n\n\n\n                                                    17\n\n\n1.5        Future Trends in Emerging Technologies\n1.5.1 Emerging technology trends in 2019\n      •     5G Networks\n      •     Artificial Intelligence (AI)\n      •     Autonomous Devices\n      •     Blockchain\n      •     Augmented Analytics\n      •     Digital Twins\n      •     Enhanced Edge Computing and\n      •     Immersive Experiences in Smart Spaces\n\n                                               Activity 1.8\n          ➢ Which emerging technologies will have more effect on our day to day life &amp; How?\n\n\n1.5.2 Some emerging technologies that will shape the future of you and your business\n\nThe future is now or so they say. So-called emerging technologies are taking over our minds more\nand more each day. These are very high-level emerging technologies though. They sound like tools\nthat will only affect the top tier of technology companies who employ the world’s top 1% of\ngeniuses. This is totally wrong. Chatbots, virtual/augmented reality, blockchain, Ephemeral Apps\nand Artificial Intelligence are already shaping your life whether you like it or not. At the end of\nthe day, you can either adapt or die.\n\n                                                  Activity 1.9\n          ➢ Barfly discussed these emerging technologies how it could be shaping the future of you\n             and your business\n             •   Chatbots\n             •   Virtual, Augmented &amp; Mixed Reality\n             •   Blockchain. The blockchain frenzy is real\n             •   Ephemeral Apps and\n             •   Artificial Intelligence.\n\n\n\n\n                                                    18\n\n\n                                        Activity 1.10\n➢ Divide your class into small groups of 3-5 students. Using an informal debate\n   format, assign each group an innovation or invention from the Industrial Revolution\n   to discuss the importance of, stating why it was the most important advancement of\n   the time. Each student will speak for 1-2 minutes on the following subjects:\n\n   •   Describing what their innovation or invention was.\n   •   Why their assigned innovation or invention was the most important?\n   •   The impact on society of their innovation. (note, this may not be completely\n       apparent at first but will require some critical thinking. These can be both\n       positive and negative)\n\n➢ The student&#x27;s job is to convince the class that their invention was the most important\n   invention of the industrial revolution. You can even vote after the presentations to\n   see which group the class believes had the most important invention.\n\n   Possible innovations and inventions are:\n\n   •   Steam Engine\n   •   Railroad\n   •   Interchangeable Parts\n   •   Steamboat\n   •   Spinning Jenny\n   •   High-quality iron\n\n\n\n\n                                        19\n</div></div></div>"
     }
-  ]
+  ],
+  "source": {
+    "document": "Introduction to Emerging Technologies Course Module (MOSHE, November 2019)",
+    "original_page_range": [
+      8,
+      20
+    ],
+    "preservation": "Complete extracted chapter text retained verbatim as a source layer; teaching companion added."
+  },
+  "learning_content": {
+    "sections": [
+      {
+        "heading": "1.1 Evolution of technologies",
+        "explanation": "Technology is the practical application of knowledge, methods and tools to solve human problems. It evolves cumulatively: a new invention often combines earlier discoveries, materials, skills and social needs. A technology becomes influential when it is useful, affordable, reliable and adopted widely. Technological change affects not only machines but also work, education, communication, culture and the distribution of economic power.",
+        "key_takeaways": [],
+        "detailed_explanation": {
+          "plain_english": "1.1 Evolution of technologies is an important part of this chapter. In simple terms, Technology is the practical application of knowledge, methods and tools to solve human problems. It evolves cumulatively: a new invention often combines earlier discoveries, materials, skills and social needs. A technology becomes influential when it is useful, affordable, reliable and adopted widely. Technological change affects not only machines but also work, education, communication, culture and the distribution of economic power.",
+          "how_it_works_or_how_to_think_about_it": "To understand it, follow the sequence of ideas rather than memorizing the name. First identify the problem or need. Next identify the people, information, tools, and processes involved. Then examine how the parts work together and what result they produce. Finally, evaluate the result for accuracy, usefulness, cost, safety, accessibility, and possible unintended effects.",
+          "why_it_matters": "This topic matters because it helps explain how emerging technologies are designed, selected, used, and evaluated. Understanding it allows a learner to connect a technical definition to a real problem instead of memorizing terminology alone.",
+          "worked_real_world_example": "Practical example: A small factory first uses hand tools, then steam-powered machines, then electric assembly lines, and finally networked robots that report production data. This illustrates how industrial technologies build on one another.",
+          "limitations_and_common_mistakes": "Do not assume that a technology is automatically beneficial because it is new. Check the quality of inputs, the conditions in which it is used, who may be affected, the cost of operation, security and privacy risks, and whether a simpler solution would work better."
+        },
+        "amharic_explanation": {
+          "language": "am",
+          "text": "ዋና ሐሳብ፦ ቴክኖሎጂ ማለት ችግኝን ለመፍታት እውቀትን፣ መሣሪያንና ዘዴን በተግባር መጠቀም ነው። አዲስ ቴክኖሎጂ ብዙ ጊዜ ከቀድሞ ፈጠራዎች ላይ ይገነባል። የኢንዱስትሪ አብዮት የምርት መንገድን፣ ሥራንና ማኅበረሰብን በሰፊው የሚቀይር ለውጥ ነው።\n\nበዚህ ንዑስ ርዕስ ውስጥ የሚታወሰው፦ 1.1 Evolution of technologies የሚለውን ቃል ከትርጉሙ፣ ከአሠራሩና ከተግባራዊ ምሳሌው ጋር ማያያዝ ነው።",
+          "technical_terms_note": "Keep the English technical term beside its Amharic explanation when revising; many computing terms are commonly used in English."
+        },
+        "examples": [
+          {
+            "title": "Practical example",
+            "scenario": "A small factory first uses hand tools, then steam-powered machines, then electric assembly lines, and finally networked robots that report production data. This illustrates how industrial technologies build on one another.",
+            "lesson": "The example shows how 1.1 evolution of technologies connects to a real decision or task."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Evolution of technologies",
+            "definition": "Technology is the practical application of knowledge, methods and tools to solve human problems. It evolves cumulatively: a new invention often combines earlier discoveries, materials, skills and social needs. A technology becomes influential when it is useful, affordable, reliable and adopted widely. Technological change affects not only machines "
+          }
+        ],
+        "self_check": {
+          "question": "In your own words, explain 1.1 evolution of technologies and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        "quiz_question": {
+          "id": "q001",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.1 Evolution of technologies”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Technology is the practical application of knowledge, methods and tools to solve human problems. It evolves cumulatively: a new invention often combines earlier discoveries, materials, skills and social needs. A technology becomes…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        }
+      },
+      {
+        "heading": "1.1.1 Industrial Revolution",
+        "explanation": "An Industrial Revolution is a major change in how goods and services are produced and how society is organized. Mechanization replaces or supports human and animal muscle; factories concentrate production; new energy sources increase scale and speed. The change is not a single invention but a connected system of machines, energy, transport, finance, labor and institutions.",
+        "key_takeaways": [],
+        "detailed_explanation": {
+          "plain_english": "1.1.1 Industrial Revolution is an important part of this chapter. In simple terms, An Industrial Revolution is a major change in how goods and services are produced and how society is organized. Mechanization replaces or supports human and animal muscle; factories concentrate production; new energy sources increase scale and speed. The change is not a single invention but a connected system of machines, energy, transport, finance, labor and institutions.",
+          "how_it_works_or_how_to_think_about_it": "To understand it, follow the sequence of ideas rather than memorizing the name. First identify the problem or need. Next identify the people, information, tools, and processes involved. Then examine how the parts work together and what result they produce. Finally, evaluate the result for accuracy, usefulness, cost, safety, accessibility, and possible unintended effects.",
+          "why_it_matters": "This topic matters because it helps explain how emerging technologies are designed, selected, used, and evaluated. Understanding it allows a learner to connect a technical definition to a real problem instead of memorizing terminology alone.",
+          "worked_real_world_example": "Practical example: A small factory first uses hand tools, then steam-powered machines, then electric assembly lines, and finally networked robots that report production data. This illustrates how industrial technologies build on one another.",
+          "limitations_and_common_mistakes": "Do not assume that a technology is automatically beneficial because it is new. Check the quality of inputs, the conditions in which it is used, who may be affected, the cost of operation, security and privacy risks, and whether a simpler solution would work better."
+        },
+        "amharic_explanation": {
+          "language": "am",
+          "text": "ዋና ሐሳብ፦ ቴክኖሎጂ ማለት ችግኝን ለመፍታት እውቀትን፣ መሣሪያንና ዘዴን በተግባር መጠቀም ነው። አዲስ ቴክኖሎጂ ብዙ ጊዜ ከቀድሞ ፈጠራዎች ላይ ይገነባል። የኢንዱስትሪ አብዮት የምርት መንገድን፣ ሥራንና ማኅበረሰብን በሰፊው የሚቀይር ለውጥ ነው።\n\nበዚህ ንዑስ ርዕስ ውስጥ የሚታወሰው፦ 1.1.1 Industrial Revolution የሚለውን ቃል ከትርጉሙ፣ ከአሠራሩና ከተግባራዊ ምሳሌው ጋር ማያያዝ ነው።",
+          "technical_terms_note": "Keep the English technical term beside its Amharic explanation when revising; many computing terms are commonly used in English."
+        },
+        "examples": [
+          {
+            "title": "Practical example",
+            "scenario": "A small factory first uses hand tools, then steam-powered machines, then electric assembly lines, and finally networked robots that report production data. This illustrates how industrial technologies build on one another.",
+            "lesson": "The example shows how 1.1.1 industrial revolution connects to a real decision or task."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Industrial Revolution",
+            "definition": "An Industrial Revolution is a major change in how goods and services are produced and how society is organized. Mechanization replaces or supports human and animal muscle; factories concentrate production; new energy sources increase scale and speed. The change is not a single invention but a connected system of machines, energy, transport, finance"
+          }
+        ],
+        "self_check": {
+          "question": "In your own words, explain 1.1.1 industrial revolution and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        "quiz_question": {
+          "id": "q002",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.1.1 Industrial Revolution”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "An Industrial Revolution is a major change in how goods and services are produced and how society is organized. Mechanization replaces or supports human and animal muscle; factories concentrate production; new energy sources increase…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        }
+      },
+      {
+        "heading": "1.1.2 Important inventions",
+        "explanation": "The steam engine supplied controllable mechanical power to mines, factories, ships and railways. Spinning and weaving machines increased textile output. Railways and steamships reduced travel time and transport costs. Later, electricity, the internal-combustion engine, telegraph, telephone, radio, computers and networks transformed production and communication. Inventions matter because of the systems and new practices built around them.",
+        "key_takeaways": [],
+        "detailed_explanation": {
+          "plain_english": "1.1.2 Important inventions is an important part of this chapter. In simple terms, The steam engine supplied controllable mechanical power to mines, factories, ships and railways. Spinning and weaving machines increased textile output. Railways and steamships reduced travel time and transport costs. Later, electricity, the internal-combustion engine, telegraph, telephone, radio, computers and networks transformed production and communication. Inventions matter because of the systems and new practices built around them.",
+          "how_it_works_or_how_to_think_about_it": "To understand it, follow the sequence of ideas rather than memorizing the name. First identify the problem or need. Next identify the people, information, tools, and processes involved. Then examine how the parts work together and what result they produce. Finally, evaluate the result for accuracy, usefulness, cost, safety, accessibility, and possible unintended effects.",
+          "why_it_matters": "This topic matters because it helps explain how emerging technologies are designed, selected, used, and evaluated. Understanding it allows a learner to connect a technical definition to a real problem instead of memorizing terminology alone.",
+          "worked_real_world_example": "Practical example: A small factory first uses hand tools, then steam-powered machines, then electric assembly lines, and finally networked robots that report production data. This illustrates how industrial technologies build on one another.",
+          "limitations_and_common_mistakes": "Do not assume that a technology is automatically beneficial because it is new. Check the quality of inputs, the conditions in which it is used, who may be affected, the cost of operation, security and privacy risks, and whether a simpler solution would work better."
+        },
+        "amharic_explanation": {
+          "language": "am",
+          "text": "ዋና ሐሳብ፦ ቴክኖሎጂ ማለት ችግኝን ለመፍታት እውቀትን፣ መሣሪያንና ዘዴን በተግባር መጠቀም ነው። አዲስ ቴክኖሎጂ ብዙ ጊዜ ከቀድሞ ፈጠራዎች ላይ ይገነባል። የኢንዱስትሪ አብዮት የምርት መንገድን፣ ሥራንና ማኅበረሰብን በሰፊው የሚቀይር ለውጥ ነው።\n\nበዚህ ንዑስ ርዕስ ውስጥ የሚታወሰው፦ 1.1.2 Important inventions የሚለውን ቃል ከትርጉሙ፣ ከአሠራሩና ከተግባራዊ ምሳሌው ጋር ማያያዝ ነው።",
+          "technical_terms_note": "Keep the English technical term beside its Amharic explanation when revising; many computing terms are commonly used in English."
+        },
+        "examples": [
+          {
+            "title": "Practical example",
+            "scenario": "A small factory first uses hand tools, then steam-powered machines, then electric assembly lines, and finally networked robots that report production data. This illustrates how industrial technologies build on one another.",
+            "lesson": "The example shows how 1.1.2 important inventions connects to a real decision or task."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Important inventions",
+            "definition": "The steam engine supplied controllable mechanical power to mines, factories, ships and railways. Spinning and weaving machines increased textile output. Railways and steamships reduced travel time and transport costs. Later, electricity, the internal-combustion engine, telegraph, telephone, radio, computers and networks transformed production and c"
+          }
+        ],
+        "self_check": {
+          "question": "In your own words, explain 1.1.2 important inventions and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        "quiz_question": {
+          "id": "q003",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.1.2 Important inventions”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The steam engine supplied controllable mechanical power to mines, factories, ships and railways. Spinning and weaving machines increased textile output. Railways and steamships reduced travel time and transport costs. Later,…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        }
+      },
+      {
+        "heading": "1.1.3 IR 1.0–4.0",
+        "explanation": "Industry 1.0 is associated with water and steam-powered mechanization; 2.0 with electricity, assembly lines and mass production; 3.0 with electronics, computers and automation; and 4.0 with connected cyber-physical systems, data, AI, robotics, cloud platforms and the Industrial Internet of Things. These stages overlap: older technologies continue while new capabilities are added.",
+        "key_takeaways": [],
+        "detailed_explanation": {
+          "plain_english": "1.1.3 IR 1.0–4.0 is an important part of this chapter. In simple terms, Industry 1.0 is associated with water and steam-powered mechanization; 2.0 with electricity, assembly lines and mass production; 3.0 with electronics, computers and automation; and 4.0 with connected cyber-physical systems, data, AI, robotics, cloud platforms and the Industrial Internet of Things. These stages overlap: older technologies continue while new capabilities are added.",
+          "how_it_works_or_how_to_think_about_it": "To understand it, follow the sequence of ideas rather than memorizing the name. First identify the problem or need. Next identify the people, information, tools, and processes involved. Then examine how the parts work together and what result they produce. Finally, evaluate the result for accuracy, usefulness, cost, safety, accessibility, and possible unintended effects.",
+          "why_it_matters": "This topic matters because it helps explain how emerging technologies are designed, selected, used, and evaluated. Understanding it allows a learner to connect a technical definition to a real problem instead of memorizing terminology alone.",
+          "worked_real_world_example": "Practical example: A small factory first uses hand tools, then steam-powered machines, then electric assembly lines, and finally networked robots that report production data. This illustrates how industrial technologies build on one another.",
+          "limitations_and_common_mistakes": "Do not assume that a technology is automatically beneficial because it is new. Check the quality of inputs, the conditions in which it is used, who may be affected, the cost of operation, security and privacy risks, and whether a simpler solution would work better."
+        },
+        "amharic_explanation": {
+          "language": "am",
+          "text": "ዋና ሐሳብ፦ ቴክኖሎጂ ማለት ችግኝን ለመፍታት እውቀትን፣ መሣሪያንና ዘዴን በተግባር መጠቀም ነው። አዲስ ቴክኖሎጂ ብዙ ጊዜ ከቀድሞ ፈጠራዎች ላይ ይገነባል። የኢንዱስትሪ አብዮት የምርት መንገድን፣ ሥራንና ማኅበረሰብን በሰፊው የሚቀይር ለውጥ ነው።\n\nበዚህ ንዑስ ርዕስ ውስጥ የሚታወሰው፦ 1.1.3 IR 1.0–4.0 የሚለውን ቃል ከትርጉሙ፣ ከአሠራሩና ከተግባራዊ ምሳሌው ጋር ማያያዝ ነው።",
+          "technical_terms_note": "Keep the English technical term beside its Amharic explanation when revising; many computing terms are commonly used in English."
+        },
+        "examples": [
+          {
+            "title": "Practical example",
+            "scenario": "A small factory first uses hand tools, then steam-powered machines, then electric assembly lines, and finally networked robots that report production data. This illustrates how industrial technologies build on one another.",
+            "lesson": "The example shows how 1.1.3 ir 1.0–4.0 connects to a real decision or task."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "IR 1.0–4.0",
+            "definition": "Industry 1.0 is associated with water and steam-powered mechanization; 2.0 with electricity, assembly lines and mass production; 3.0 with electronics, computers and automation; and 4.0 with connected cyber-physical systems, data, AI, robotics, cloud platforms and the Industrial Internet of Things. These stages overlap: older technologies continue w"
+          }
+        ],
+        "self_check": {
+          "question": "In your own words, explain 1.1.3 ir 1.0–4.0 and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        "quiz_question": {
+          "id": "q004",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.1.3 IR 1.0–4.0”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Industry 1.0 is associated with water and steam-powered mechanization; 2.0 with electricity, assembly lines and mass production; 3.0 with electronics, computers and automation; and 4.0 with connected cyber-physical systems, data, AI,…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        }
+      },
+      {
+        "heading": "1.2 Role of data",
+        "explanation": "Data is the recorded evidence generated by people, machines, sensors, transactions and digital services. Modern technologies use data to describe conditions, detect patterns, predict outcomes and trigger actions. Data is not automatically knowledge: it must be relevant, accurate, contextualized, processed and interpreted. Poor-quality or biased data can produce misleading analytics and harmful automated decisions.",
+        "key_takeaways": [],
+        "detailed_explanation": {
+          "plain_english": "1.2 Role of data is an important part of this chapter. In simple terms, Data is the recorded evidence generated by people, machines, sensors, transactions and digital services. Modern technologies use data to describe conditions, detect patterns, predict outcomes and trigger actions. Data is not automatically knowledge: it must be relevant, accurate, contextualized, processed and interpreted. Poor-quality or biased data can produce misleading analytics and harmful automated decisions.",
+          "how_it_works_or_how_to_think_about_it": "To understand it, follow the sequence of ideas rather than memorizing the name. First identify the problem or need. Next identify the people, information, tools, and processes involved. Then examine how the parts work together and what result they produce. Finally, evaluate the result for accuracy, usefulness, cost, safety, accessibility, and possible unintended effects.",
+          "why_it_matters": "This topic matters because it helps explain how emerging technologies are designed, selected, used, and evaluated. Understanding it allows a learner to connect a technical definition to a real problem instead of memorizing terminology alone.",
+          "worked_real_world_example": "Practical example: A school records each learner’s test scores (data). When the scores are organized by subject and term, they become information that can help identify which topics need more teaching.",
+          "limitations_and_common_mistakes": "Do not assume that a technology is automatically beneficial because it is new. Check the quality of inputs, the conditions in which it is used, who may be affected, the cost of operation, security and privacy risks, and whether a simpler solution would work better."
+        },
+        "amharic_explanation": {
+          "language": "am",
+          "text": "ዋና ሐሳብ፦ ቴክኖሎጂ ማለት ችግኝን ለመፍታት እውቀትን፣ መሣሪያንና ዘዴን በተግባር መጠቀም ነው። አዲስ ቴክኖሎጂ ብዙ ጊዜ ከቀድሞ ፈጠራዎች ላይ ይገነባል። የኢንዱስትሪ አብዮት የምርት መንገድን፣ ሥራንና ማኅበረሰብን በሰፊው የሚቀይር ለውጥ ነው።\n\nበዚህ ንዑስ ርዕስ ውስጥ የሚታወሰው፦ 1.2 Role of data የሚለውን ቃል ከትርጉሙ፣ ከአሠራሩና ከተግባራዊ ምሳሌው ጋር ማያያዝ ነው።",
+          "technical_terms_note": "Keep the English technical term beside its Amharic explanation when revising; many computing terms are commonly used in English."
+        },
+        "examples": [
+          {
+            "title": "Practical example",
+            "scenario": "A school records each learner’s test scores (data). When the scores are organized by subject and term, they become information that can help identify which topics need more teaching.",
+            "lesson": "The example shows how 1.2 role of data connects to a real decision or task."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Role of data",
+            "definition": "Data is the recorded evidence generated by people, machines, sensors, transactions and digital services. Modern technologies use data to describe conditions, detect patterns, predict outcomes and trigger actions. Data is not automatically knowledge: it must be relevant, accurate, contextualized, processed and interpreted. Poor-quality or biased dat"
+          }
+        ],
+        "self_check": {
+          "question": "In your own words, explain 1.2 role of data and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        "quiz_question": {
+          "id": "q005",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.2 Role of data”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Data is the recorded evidence generated by people, machines, sensors, transactions and digital services. Modern technologies use data to describe conditions, detect patterns, predict outcomes and trigger actions. Data is not…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        }
+      },
+      {
+        "heading": "1.3 Programmable devices and networks",
+        "explanation": "A programmable device follows instructions stored in software or firmware. A typical system has input (sensor, keyboard or network message), processing (CPU or microcontroller), memory, output (screen, motor or signal) and communication interfaces. Networks allow devices to exchange data using agreed protocols. Connectivity creates useful coordination but also introduces security, privacy, reliability and interoperability concerns.",
+        "key_takeaways": [],
+        "detailed_explanation": {
+          "plain_english": "1.3 Programmable devices and networks is an important part of this chapter. In simple terms, A programmable device follows instructions stored in software or firmware. A typical system has input (sensor, keyboard or network message), processing (CPU or microcontroller), memory, output (screen, motor or signal) and communication interfaces. Networks allow devices to exchange data using agreed protocols. Connectivity creates useful coordination but also introduces security, privacy, reliability and interoperability concerns.",
+          "how_it_works_or_how_to_think_about_it": "To understand it, follow the sequence of ideas rather than memorizing the name. First identify the problem or need. Next identify the people, information, tools, and processes involved. Then examine how the parts work together and what result they produce. Finally, evaluate the result for accuracy, usefulness, cost, safety, accessibility, and possible unintended effects.",
+          "why_it_matters": "This topic matters because it helps explain how emerging technologies are designed, selected, used, and evaluated. Understanding it allows a learner to connect a technical definition to a real problem instead of memorizing terminology alone.",
+          "worked_real_world_example": "Practical example: A school records each learner’s test scores (data). When the scores are organized by subject and term, they become information that can help identify which topics need more teaching.",
+          "limitations_and_common_mistakes": "Do not assume that a technology is automatically beneficial because it is new. Check the quality of inputs, the conditions in which it is used, who may be affected, the cost of operation, security and privacy risks, and whether a simpler solution would work better."
+        },
+        "amharic_explanation": {
+          "language": "am",
+          "text": "ዋና ሐሳብ፦ ቴክኖሎጂ ማለት ችግኝን ለመፍታት እውቀትን፣ መሣሪያንና ዘዴን በተግባር መጠቀም ነው። አዲስ ቴክኖሎጂ ብዙ ጊዜ ከቀድሞ ፈጠራዎች ላይ ይገነባል። የኢንዱስትሪ አብዮት የምርት መንገድን፣ ሥራንና ማኅበረሰብን በሰፊው የሚቀይር ለውጥ ነው።\n\nበዚህ ንዑስ ርዕስ ውስጥ የሚታወሰው፦ 1.3 Programmable devices and networks የሚለውን ቃል ከትርጉሙ፣ ከአሠራሩና ከተግባራዊ ምሳሌው ጋር ማያያዝ ነው።",
+          "technical_terms_note": "Keep the English technical term beside its Amharic explanation when revising; many computing terms are commonly used in English."
+        },
+        "examples": [
+          {
+            "title": "Practical example",
+            "scenario": "A school records each learner’s test scores (data). When the scores are organized by subject and term, they become information that can help identify which topics need more teaching.",
+            "lesson": "The example shows how 1.3 programmable devices and networks connects to a real decision or task."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Programmable devices and networks",
+            "definition": "A programmable device follows instructions stored in software or firmware. A typical system has input (sensor, keyboard or network message), processing (CPU or microcontroller), memory, output (screen, motor or signal) and communication interfaces. Networks allow devices to exchange data using agreed protocols. Connectivity creates useful coordinat"
+          }
+        ],
+        "self_check": {
+          "question": "In your own words, explain 1.3 programmable devices and networks and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        "quiz_question": {
+          "id": "q006",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.3 Programmable devices and networks”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A programmable device follows instructions stored in software or firmware. A typical system has input (sensor, keyboard or network message), processing (CPU or microcontroller), memory, output (screen, motor or signal) and communication…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        }
+      },
+      {
+        "heading": "1.4 Human–Computer Interaction",
+        "explanation": "HCI studies how people interact with computers and how to design systems that are useful, usable, accessible, safe and satisfying. It considers users, tasks, devices, interfaces and context. A good interface makes system status visible, uses familiar language, prevents errors, supports recovery and accommodates different abilities.",
+        "key_takeaways": [],
+        "detailed_explanation": {
+          "plain_english": "1.4 Human–Computer Interaction is an important part of this chapter. In simple terms, HCI studies how people interact with computers and how to design systems that are useful, usable, accessible, safe and satisfying. It considers users, tasks, devices, interfaces and context. A good interface makes system status visible, uses familiar language, prevents errors, supports recovery and accommodates different abilities.",
+          "how_it_works_or_how_to_think_about_it": "To understand it, follow the sequence of ideas rather than memorizing the name. First identify the problem or need. Next identify the people, information, tools, and processes involved. Then examine how the parts work together and what result they produce. Finally, evaluate the result for accuracy, usefulness, cost, safety, accessibility, and possible unintended effects.",
+          "why_it_matters": "This topic matters because it helps explain how emerging technologies are designed, selected, used, and evaluated. Understanding it allows a learner to connect a technical definition to a real problem instead of memorizing terminology alone.",
+          "worked_real_world_example": "Practical example: A soil-moisture sensor sends a reading to a controller. If the soil is too dry, the controller opens a water valve and sends an alert to a farmer.",
+          "limitations_and_common_mistakes": "Do not assume that a technology is automatically beneficial because it is new. Check the quality of inputs, the conditions in which it is used, who may be affected, the cost of operation, security and privacy risks, and whether a simpler solution would work better."
+        },
+        "amharic_explanation": {
+          "language": "am",
+          "text": "ዋና ሐሳብ፦ ቴክኖሎጂ ማለት ችግኝን ለመፍታት እውቀትን፣ መሣሪያንና ዘዴን በተግባር መጠቀም ነው። አዲስ ቴክኖሎጂ ብዙ ጊዜ ከቀድሞ ፈጠራዎች ላይ ይገነባል። የኢንዱስትሪ አብዮት የምርት መንገድን፣ ሥራንና ማኅበረሰብን በሰፊው የሚቀይር ለውጥ ነው።\n\nበዚህ ንዑስ ርዕስ ውስጥ የሚታወሰው፦ 1.4 Human–Computer Interaction የሚለውን ቃል ከትርጉሙ፣ ከአሠራሩና ከተግባራዊ ምሳሌው ጋር ማያያዝ ነው።",
+          "technical_terms_note": "Keep the English technical term beside its Amharic explanation when revising; many computing terms are commonly used in English."
+        },
+        "examples": [
+          {
+            "title": "Practical example",
+            "scenario": "A soil-moisture sensor sends a reading to a controller. If the soil is too dry, the controller opens a water valve and sends an alert to a farmer.",
+            "lesson": "The example shows how 1.4 human–computer interaction connects to a real decision or task."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Human–Computer Interaction",
+            "definition": "HCI studies how people interact with computers and how to design systems that are useful, usable, accessible, safe and satisfying. It considers users, tasks, devices, interfaces and context. A good interface makes system status visible, uses familiar language, prevents errors, supports recovery and accommodates different abilities."
+          }
+        ],
+        "self_check": {
+          "question": "In your own words, explain 1.4 human–computer interaction and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        "quiz_question": {
+          "id": "q007",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.4 Human–Computer Interaction”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "HCI studies how people interact with computers and how to design systems that are useful, usable, accessible, safe and satisfying. It considers users, tasks, devices, interfaces and context. A good interface makes system status visible,…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        }
+      },
+      {
+        "heading": "1.4.1 HCI contributing disciplines",
+        "explanation": "HCI is multidisciplinary. Computer science contributes hardware, software and interaction techniques; psychology and cognitive science explain attention, memory and decision-making; design contributes visual hierarchy and interaction patterns; ergonomics studies physical fit and comfort; sociology and anthropology explain social and cultural contexts; linguistics supports language and dialogue design.",
+        "key_takeaways": [],
+        "detailed_explanation": {
+          "plain_english": "1.4.1 HCI contributing disciplines is an important part of this chapter. In simple terms, HCI is multidisciplinary. Computer science contributes hardware, software and interaction techniques; psychology and cognitive science explain attention, memory and decision-making; design contributes visual hierarchy and interaction patterns; ergonomics studies physical fit and comfort; sociology and anthropology explain social and cultural contexts; linguistics supports language and dialogue design.",
+          "how_it_works_or_how_to_think_about_it": "To understand it, follow the sequence of ideas rather than memorizing the name. First identify the problem or need. Next identify the people, information, tools, and processes involved. Then examine how the parts work together and what result they produce. Finally, evaluate the result for accuracy, usefulness, cost, safety, accessibility, and possible unintended effects.",
+          "why_it_matters": "This topic matters because it helps explain how emerging technologies are designed, selected, used, and evaluated. Understanding it allows a learner to connect a technical definition to a real problem instead of memorizing terminology alone.",
+          "worked_real_world_example": "Practical example: An email service learns patterns in messages marked as spam and uses those patterns to classify new messages. A human should still be able to review mistakes.",
+          "limitations_and_common_mistakes": "Do not assume that a technology is automatically beneficial because it is new. Check the quality of inputs, the conditions in which it is used, who may be affected, the cost of operation, security and privacy risks, and whether a simpler solution would work better."
+        },
+        "amharic_explanation": {
+          "language": "am",
+          "text": "ዋና ሐሳብ፦ ቴክኖሎጂ ማለት ችግኝን ለመፍታት እውቀትን፣ መሣሪያንና ዘዴን በተግባር መጠቀም ነው። አዲስ ቴክኖሎጂ ብዙ ጊዜ ከቀድሞ ፈጠራዎች ላይ ይገነባል። የኢንዱስትሪ አብዮት የምርት መንገድን፣ ሥራንና ማኅበረሰብን በሰፊው የሚቀይር ለውጥ ነው።\n\nበዚህ ንዑስ ርዕስ ውስጥ የሚታወሰው፦ 1.4.1 HCI contributing disciplines የሚለውን ቃል ከትርጉሙ፣ ከአሠራሩና ከተግባራዊ ምሳሌው ጋር ማያያዝ ነው።",
+          "technical_terms_note": "Keep the English technical term beside its Amharic explanation when revising; many computing terms are commonly used in English."
+        },
+        "examples": [
+          {
+            "title": "Practical example",
+            "scenario": "An email service learns patterns in messages marked as spam and uses those patterns to classify new messages. A human should still be able to review mistakes.",
+            "lesson": "The example shows how 1.4.1 hci contributing disciplines connects to a real decision or task."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "HCI contributing disciplines",
+            "definition": "HCI is multidisciplinary. Computer science contributes hardware, software and interaction techniques; psychology and cognitive science explain attention, memory and decision-making; design contributes visual hierarchy and interaction patterns; ergonomics studies physical fit and comfort; sociology and anthropology explain social and cultural contex"
+          }
+        ],
+        "self_check": {
+          "question": "In your own words, explain 1.4.1 hci contributing disciplines and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        "quiz_question": {
+          "id": "q008",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.4.1 HCI contributing disciplines”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "HCI is multidisciplinary. Computer science contributes hardware, software and interaction techniques; psychology and cognitive science explain attention, memory and decision-making; design contributes visual hierarchy and interaction…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        }
+      },
+      {
+        "heading": "1.5 Future trends",
+        "explanation": "Emerging trends include AI-assisted services, robotics, connected sensors, immersive interfaces, cloud/edge computing, advanced materials, biotechnology, quantum research and stronger cybersecurity. A trend should be evaluated by maturity, cost, evidence of benefit, infrastructure needs, skills, ethical effects and risks—not by hype alone.",
+        "key_takeaways": [],
+        "detailed_explanation": {
+          "plain_english": "1.5 Future trends is an important part of this chapter. In simple terms, Emerging trends include AI-assisted services, robotics, connected sensors, immersive interfaces, cloud/edge computing, advanced materials, biotechnology, quantum research and stronger cybersecurity. A trend should be evaluated by maturity, cost, evidence of benefit, infrastructure needs, skills, ethical effects and risks—not by hype alone.",
+          "how_it_works_or_how_to_think_about_it": "To understand it, follow the sequence of ideas rather than memorizing the name. First identify the problem or need. Next identify the people, information, tools, and processes involved. Then examine how the parts work together and what result they produce. Finally, evaluate the result for accuracy, usefulness, cost, safety, accessibility, and possible unintended effects.",
+          "why_it_matters": "This topic matters because it helps explain how emerging technologies are designed, selected, used, and evaluated. Understanding it allows a learner to connect a technical definition to a real problem instead of memorizing terminology alone.",
+          "worked_real_world_example": "Practical example: An email service learns patterns in messages marked as spam and uses those patterns to classify new messages. A human should still be able to review mistakes.",
+          "limitations_and_common_mistakes": "Do not assume that a technology is automatically beneficial because it is new. Check the quality of inputs, the conditions in which it is used, who may be affected, the cost of operation, security and privacy risks, and whether a simpler solution would work better."
+        },
+        "amharic_explanation": {
+          "language": "am",
+          "text": "ዋና ሐሳብ፦ ቴክኖሎጂ ማለት ችግኝን ለመፍታት እውቀትን፣ መሣሪያንና ዘዴን በተግባር መጠቀም ነው። አዲስ ቴክኖሎጂ ብዙ ጊዜ ከቀድሞ ፈጠራዎች ላይ ይገነባል። የኢንዱስትሪ አብዮት የምርት መንገድን፣ ሥራንና ማኅበረሰብን በሰፊው የሚቀይር ለውጥ ነው።\n\nበዚህ ንዑስ ርዕስ ውስጥ የሚታወሰው፦ 1.5 Future trends የሚለውን ቃል ከትርጉሙ፣ ከአሠራሩና ከተግባራዊ ምሳሌው ጋር ማያያዝ ነው።",
+          "technical_terms_note": "Keep the English technical term beside its Amharic explanation when revising; many computing terms are commonly used in English."
+        },
+        "examples": [
+          {
+            "title": "Practical example",
+            "scenario": "An email service learns patterns in messages marked as spam and uses those patterns to classify new messages. A human should still be able to review mistakes.",
+            "lesson": "The example shows how 1.5 future trends connects to a real decision or task."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Future trends",
+            "definition": "Emerging trends include AI-assisted services, robotics, connected sensors, immersive interfaces, cloud/edge computing, advanced materials, biotechnology, quantum research and stronger cybersecurity. A trend should be evaluated by maturity, cost, evidence of benefit, infrastructure needs, skills, ethical effects and risks—not by hype alone."
+          }
+        ],
+        "self_check": {
+          "question": "In your own words, explain 1.5 future trends and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        "quiz_question": {
+          "id": "q009",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.5 Future trends”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Emerging trends include AI-assisted services, robotics, connected sensors, immersive interfaces, cloud/edge computing, advanced materials, biotechnology, quantum research and stronger cybersecurity. A trend should be evaluated by…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        }
+      }
+    ],
+    "amharic_concept_bridge": "ቴክኖሎጂ ማለት ችግኝን ለመፍታት የሰው እውቀትን በተግባር መጠቀም ነው። የኢንዱስትሪ አብዮቶች የምርት መንገድን ከእጅ ሥራ ወደ ማሽን፣ ከዚያም ወደ ኮምፒውተርና ተገናኝተው የሚሰሩ ሥርዓቶች አሸጋግረዋል። ዳታ የዚህ ዘመናዊ ሥርዓት መሠረት ነው።",
+    "study_method": [
+      "Read concept explanation",
+      "Review original module passage",
+      "Create a real-world example",
+      "Use active recall",
+      "Practice structured exam answers"
+    ],
+    "chapter_learning_outcomes": [
+      "Define and explain the main concepts in Chapter 1 using clear language.",
+      "Describe how the concepts work and how their major parts relate to one another.",
+      "Apply the concepts to a realistic example or problem.",
+      "Identify limitations, risks, and responsible-use considerations.",
+      "Answer review questions and explain the reasoning behind each answer."
+    ],
+    "chapter_summary": {
+      "overview": "This chapter develops the concepts listed in its topic sections. Study each detailed explanation, then compare the examples and limitations before attempting the quiz.",
+      "revision_checklist": [
+        "I can define 1.1 Evolution of technologies.",
+        "I can define 1.1.1 Industrial Revolution.",
+        "I can define 1.1.2 Important inventions.",
+        "I can define 1.1.3 IR 1.0–4.0.",
+        "I can define 1.2 Role of data.",
+        "I can define 1.3 Programmable devices and networks.",
+        "I can define 1.4 Human–Computer Interaction.",
+        "I can define 1.4.1 HCI contributing disciplines.",
+        "I can define 1.5 Future trends."
+      ]
+    },
+    "interactive_learning": {
+      "flashcards": [
+        {
+          "front": "1.1 Evolution of technologies",
+          "back": "Technology is the practical application of knowledge, methods and tools to solve human problems. It evolves cumulatively: a new invention often combines earlier discoveries, materials, skills and social needs. A technology becomes influential when it is useful, affordable, reliable and adopted widely. Technological change affects not only machines but also work, education, communication, culture and the distribution of economic power."
+        },
+        {
+          "front": "1.1.1 Industrial Revolution",
+          "back": "An Industrial Revolution is a major change in how goods and services are produced and how society is organized. Mechanization replaces or supports human and animal muscle; factories concentrate production; new energy sources increase scale and speed. The change is not a single invention but a connected system of machines, energy, transport, finance, labor and institutions."
+        },
+        {
+          "front": "1.1.2 Important inventions",
+          "back": "The steam engine supplied controllable mechanical power to mines, factories, ships and railways. Spinning and weaving machines increased textile output. Railways and steamships reduced travel time and transport costs. Later, electricity, the internal-combustion engine, telegraph, telephone, radio, computers and networks transformed production and communication. Inventions matter because of the systems and new practices built around them."
+        },
+        {
+          "front": "1.1.3 IR 1.0–4.0",
+          "back": "Industry 1.0 is associated with water and steam-powered mechanization; 2.0 with electricity, assembly lines and mass production; 3.0 with electronics, computers and automation; and 4.0 with connected cyber-physical systems, data, AI, robotics, cloud platforms and the Industrial Internet of Things. These stages overlap: older technologies continue while new capabilities are added."
+        },
+        {
+          "front": "1.2 Role of data",
+          "back": "Data is the recorded evidence generated by people, machines, sensors, transactions and digital services. Modern technologies use data to describe conditions, detect patterns, predict outcomes and trigger actions. Data is not automatically knowledge: it must be relevant, accurate, contextualized, processed and interpreted. Poor-quality or biased data can produce misleading analytics and harmful automated decisions."
+        },
+        {
+          "front": "1.3 Programmable devices and networks",
+          "back": "A programmable device follows instructions stored in software or firmware. A typical system has input (sensor, keyboard or network message), processing (CPU or microcontroller), memory, output (screen, motor or signal) and communication interfaces. Networks allow devices to exchange data using agreed protocols. Connectivity creates useful coordination but also introduces security, privacy, reliability and interoperability concerns."
+        },
+        {
+          "front": "1.4 Human–Computer Interaction",
+          "back": "HCI studies how people interact with computers and how to design systems that are useful, usable, accessible, safe and satisfying. It considers users, tasks, devices, interfaces and context. A good interface makes system status visible, uses familiar language, prevents errors, supports recovery and accommodates different abilities."
+        },
+        {
+          "front": "1.4.1 HCI contributing disciplines",
+          "back": "HCI is multidisciplinary. Computer science contributes hardware, software and interaction techniques; psychology and cognitive science explain attention, memory and decision-making; design contributes visual hierarchy and interaction patterns; ergonomics studies physical fit and comfort; sociology and anthropology explain social and cultural contexts; linguistics supports language and dialogue design."
+        },
+        {
+          "front": "1.5 Future trends",
+          "back": "Emerging trends include AI-assisted services, robotics, connected sensors, immersive interfaces, cloud/edge computing, advanced materials, biotechnology, quantum research and stronger cybersecurity. A trend should be evaluated by maturity, cost, evidence of benefit, infrastructure needs, skills, ethical effects and risks—not by hype alone."
+        }
+      ],
+      "section_quiz": [
+        {
+          "id": "q001",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.1 Evolution of technologies”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Technology is the practical application of knowledge, methods and tools to solve human problems. It evolves cumulatively: a new invention often combines earlier discoveries, materials, skills and social needs. A technology becomes…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q002",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.1.1 Industrial Revolution”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "An Industrial Revolution is a major change in how goods and services are produced and how society is organized. Mechanization replaces or supports human and animal muscle; factories concentrate production; new energy sources increase…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q003",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.1.2 Important inventions”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The steam engine supplied controllable mechanical power to mines, factories, ships and railways. Spinning and weaving machines increased textile output. Railways and steamships reduced travel time and transport costs. Later,…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q004",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.1.3 IR 1.0–4.0”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Industry 1.0 is associated with water and steam-powered mechanization; 2.0 with electricity, assembly lines and mass production; 3.0 with electronics, computers and automation; and 4.0 with connected cyber-physical systems, data, AI,…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q005",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.2 Role of data”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Data is the recorded evidence generated by people, machines, sensors, transactions and digital services. Modern technologies use data to describe conditions, detect patterns, predict outcomes and trigger actions. Data is not…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q006",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.3 Programmable devices and networks”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A programmable device follows instructions stored in software or firmware. A typical system has input (sensor, keyboard or network message), processing (CPU or microcontroller), memory, output (screen, motor or signal) and communication…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q007",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.4 Human–Computer Interaction”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "HCI studies how people interact with computers and how to design systems that are useful, usable, accessible, safe and satisfying. It considers users, tasks, devices, interfaces and context. A good interface makes system status visible,…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q008",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.4.1 HCI contributing disciplines”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "HCI is multidisciplinary. Computer science contributes hardware, software and interaction techniques; psychology and cognitive science explain attention, memory and decision-making; design contributes visual hierarchy and interaction…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q009",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.5 Future trends”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Emerging trends include AI-assisted services, robotics, connected sensors, immersive interfaces, cloud/edge computing, advanced materials, biotechnology, quantum research and stronger cybersecurity. A trend should be evaluated by…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        }
+      ],
+      "short_answer_tasks": [
+        {
+          "question": "In your own words, explain 1.1 evolution of technologies and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        {
+          "question": "In your own words, explain 1.1.1 industrial revolution and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        {
+          "question": "In your own words, explain 1.1.2 important inventions and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        {
+          "question": "In your own words, explain 1.1.3 ir 1.0–4.0 and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        {
+          "question": "In your own words, explain 1.2 role of data and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        {
+          "question": "In your own words, explain 1.3 programmable devices and networks and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        {
+          "question": "In your own words, explain 1.4 human–computer interaction and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        {
+          "question": "In your own words, explain 1.4.1 hci contributing disciplines and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        },
+        {
+          "question": "In your own words, explain 1.5 future trends and give one example from education, business, health, agriculture, or daily life.",
+          "answer_guide": "A strong answer should define the idea accurately, explain at least one important part of it, and connect it to a realistic example. Use this topic explanation as the marking guide."
+        }
+      ],
+      "scoring": {
+        "method": "one point per multiple-choice question",
+        "pass_mark_percent": 70,
+        "feedback": "Show the explanation after each submitted answer. Allow the learner to retry incorrect questions."
+      },
+      "interaction_contract": {
+        "recommended_controls": [
+          "expandable_topic_panel",
+          "flashcard_flip",
+          "multiple_choice_selection",
+          "submit_answer",
+          "show_explanation",
+          "retry_wrong_answers",
+          "chapter_progress"
+        ],
+        "state_to_persist": [
+          "completed_topic_ids",
+          "selected_answers",
+          "quiz_score",
+          "attempt_count"
+        ],
+        "accessibility": [
+          "keyboard_operable_controls",
+          "visible_focus",
+          "text_labels_for_icons",
+          "do_not_use_color_as_the_only_feedback"
+        ]
+      }
+    },
+    "chapter_quiz": {
+      "title": "Chapter 1 knowledge check",
+      "instructions": "Choose the best answer. Submit to see the correct answer and an explanation. Review the related topic if you miss a question.",
+      "questions": [
+        {
+          "id": "q001",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.1 Evolution of technologies”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Technology is the practical application of knowledge, methods and tools to solve human problems. It evolves cumulatively: a new invention often combines earlier discoveries, materials, skills and social needs. A technology becomes…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q002",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.1.1 Industrial Revolution”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "An Industrial Revolution is a major change in how goods and services are produced and how society is organized. Mechanization replaces or supports human and animal muscle; factories concentrate production; new energy sources increase…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q003",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.1.2 Important inventions”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The steam engine supplied controllable mechanical power to mines, factories, ships and railways. Spinning and weaving machines increased textile output. Railways and steamships reduced travel time and transport costs. Later,…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q004",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.1.3 IR 1.0–4.0”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Industry 1.0 is associated with water and steam-powered mechanization; 2.0 with electricity, assembly lines and mass production; 3.0 with electronics, computers and automation; and 4.0 with connected cyber-physical systems, data, AI,…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q005",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.2 Role of data”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Data is the recorded evidence generated by people, machines, sensors, transactions and digital services. Modern technologies use data to describe conditions, detect patterns, predict outcomes and trigger actions. Data is not…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q006",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.3 Programmable devices and networks”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A programmable device follows instructions stored in software or firmware. A typical system has input (sensor, keyboard or network message), processing (CPU or microcontroller), memory, output (screen, motor or signal) and communication…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q007",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.4 Human–Computer Interaction”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "HCI studies how people interact with computers and how to design systems that are useful, usable, accessible, safe and satisfying. It considers users, tasks, devices, interfaces and context. A good interface makes system status visible,…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q008",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.4.1 HCI contributing disciplines”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "HCI is multidisciplinary. Computer science contributes hardware, software and interaction techniques; psychology and cognitive science explain attention, memory and decision-making; design contributes visual hierarchy and interaction…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        },
+        {
+          "id": "q009",
+          "type": "multiple_choice",
+          "difficulty": "medium",
+          "question": "Which statement best captures the main idea of “1.5 Future trends”?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Emerging trends include AI-assisted services, robotics, connected sensors, immersive interfaces, cloud/edge computing, advanced materials, biotechnology, quantum research and stronger cybersecurity. A trend should be evaluated by…"
+            },
+            {
+              "id": "B",
+              "text": "It is useful only as a theoretical idea and has no practical application."
+            },
+            {
+              "id": "C",
+              "text": "It removes the need for people to check quality, safety, or results."
+            },
+            {
+              "id": "D",
+              "text": "It always works correctly regardless of context, data, or resources."
+            }
+          ],
+          "correct_option_id": "A",
+          "explanation": "The correct choice restates the central concept described in this topic. The other choices make absolute claims that are not supported: real technologies have practical uses, still require human judgement, and depend on their context and quality.",
+          "points": 1
+        }
+      ],
+      "total_points": 9,
+      "recommended_pass_mark_percent": 70
+    },
+    "premium_presentation": {
+      "design_direction": "Clean academic premium interface; strong typographic hierarchy; calm navy and warm-gold accents; generous spacing; readable line length; responsive cards; subtle borders; consistent icons.",
+      "components": [
+        "chapter_hero",
+        "learning_outcomes",
+        "topic_cards",
+        "english_explanation",
+        "amharic_support_panel",
+        "worked_example",
+        "key_term_chips",
+        "self_check",
+        "flashcards",
+        "chapter_quiz",
+        "progress_indicator",
+        "chapter_summary"
+      ],
+      "responsive": true,
+      "reduced_motion_supported": true
+    }
+  },
+  "schema_version": "2.0.0",
+  "content_status": "expanded_learning_edition; application_renderer_compatibility_not_yet_verified",
+  "integration": {
+    "format": "JSON",
+    "backward_compatibility": "Original top-level fields and items[].html are retained; new learning_content fields are additive.",
+    "renderer_requirement": "The app must explicitly render learning_content.sections[].detailed_explanation, amharic_explanation, examples, key_terms, self_check, interactive_learning, and chapter_quiz to expose all new functionality. Unknown JSON fields will not automatically create UI.",
+    "quiz_logic": "Use quiz_question.correct_option_id to score; reveal explanation only after submission; persist progress using stable question IDs."
+  }
 }
