@@ -1,0 +1,226 @@
+{
+  "course": "Economics",
+  "year": 1,
+  "semester": 1,
+  "no": 2,
+  "title": "Chapter 2: Theory of Demand and Supply",
+  "title_am": "ምዕራፍ 2፡ የፍላጎት እና አቅርቦት ንድፈ ሀሳብ",
+  "is_free": false,
+  "items": [
+    {
+      "kind": "notes",
+      "title": "🎓 Master Notes – Simple English + አማርኛ",
+      "title_am": "ሙሉ የጥናት ማስታወሻ",
+      "data": {
+        "html": "<div style='background:linear-gradient(135deg,var(--pr),#7c3aed 60%,#ec4899);color:#fff;border-radius:24px;padding:22px;margin:0 0 16px;box-shadow:0 10px 28px rgba(124,58,237,.35)'><h1 style='margin:0 0 6px'>⚖️ Theory of Demand and Supply</h1><p style='margin:0 0 4px;font-size:18px;font-weight:700'>Economics – Chapter 2</p><p style='margin:0 0 8px'>ምዕራፍ 2፡ የፍላጎት እና አቅርቦት ንድፈ ሀሳብ</p><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>📚 3 sections</span><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>⏱️ about 60 min</span><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>⭐ exam-focused</span><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>🌐 Simple English + አማርኛ</span><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:100%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div><p style='margin:12px 0 0'>You&rsquo;ve got this 😊 – one line at a time! 🚀</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🗺️ Study plan</strong><p>1) Read 📖 the detailed explanation for every line.</p><p>2) Cover it and recall 🧠 from memory.</p><p>3) Self-test 🎯 by tapping each question to see the answer.</p><p>💡 Tip: study 25 minutes, then rest 5 minutes ☕.</p></div>
+
+<h2>✅ Checklist – what you must master</h2>
+<div style='overflow-x:auto'><table><thead><tr><th>#</th><th>Module heading</th><th>🔥 Exam importance</th><th>✔</th></tr></thead><tbody><tr><td>2.1</td><td>Theory of demand (schedule, curve, function)</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>2.1.2</td><td>Determinants of demand</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>2.1.3</td><td>Elasticity of demand</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>2.2</td><td>Theory of supply (schedule, curve, function)</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>2.2.2</td><td>Determinants of supply</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>2.2.3</td><td>Elasticity of supply</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>2.3</td><td>Market equilibrium</td><td>⭐⭐⭐</td><td>⬜</td></tr></tbody></table></div>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 1 OF 3 · 🟡 Medium · ⭐⭐⭐</p><h2 style='margin:4px 0'>2.1 Theory of demand</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:33.3%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English: What is Demand?</h3>
+<p>Imagine you walk into a shop and see a beautiful jacket. You really want it. But if you have 0 Birr in your pocket, do you have demand for it? No. You only have a <strong>wish</strong> or a <strong>need</strong>. 🧥</p>
+<p>For economists, <strong>demand</strong> is very specific. It is the combination of three things:</p>
+<ol><li><strong>Desire:</strong> You want the good.</li><li><strong>Ability to pay:</strong> You have the money.</li><li><strong>Willingness to pay:</strong> You are ready to spend that money.</li></ol>
+<p>Therefore, demand is the quantity of a good or service that consumers are willing and able to buy at a given price in a given time period. If any of those three things is missing, it is not demand.</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>በኢኮኖሚክስ ውስጥ &ldquo;ፍላጎት (Demand)&rdquo; ማለት ሰዎች አንድን ሸቀጥ ለመግዛት ያላቸው ፈቃድ እና ችሎታ ነው። ልብስ ብትፈልግ ግን ገንዘብ ከሌለህ፣ በኢኮኖሚክስ ቋንቋ ፍላጎት የለህም ማለት ነው። ፍላጎት ለመባል ሶስት ነገሮች ያስፈልጋሉ፦ መፈለግ፣ የመክፈል ችሎታ እና የመክፈል ፈቃድ።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #3b82f6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>📌 Definition</strong><p>Demand is the quantity of a good or service that consumers are willing and able to buy at a given price in a given time period.</p></div>
+
+<h3>2.1.1 Demand Schedule, Demand Curve and Demand Function</h3>
+<p>How do we show demand? We can use a table, a graph, or an equation.</p>
+<p><strong>1. Demand Schedule (Table):</strong> It is simply a list showing the quantity of a good people want to buy at different prices. Let&rsquo;s look at the table below. As the price drops from 40 Birr to 10 Birr, the quantity people want to buy increases from 40 to 100.</p>
+
+<div style='overflow-x:auto'><table><thead><tr><th>Price (Birr)</th><th>Quantity Demanded</th></tr></thead><tbody><tr><td>10</td><td>100</td></tr><tr><td>20</td><td>80</td></tr><tr><td>30</td><td>60</td></tr><tr><td>40</td><td>40</td></tr></tbody></table></div>
+
+<p><strong>2. Demand Curve (Graph):</strong> When we plot the numbers from the table on a graph, we get a demand curve. The price is on the vertical axis (y-axis) and quantity is on the horizontal axis (x-axis). Because price and quantity move in opposite directions, the curve slopes <strong>downward</strong> from left to right.</p>
+
+<svg viewBox='0 0 300 250' width='100%' role='img' aria-label='Demand curve'><line x1='50' y1='200' x2='250' y2='200' stroke='currentColor' stroke-width='2'/><line x1='50' y1='200' x2='50' y2='50' stroke='currentColor' stroke-width='2'/><line x1='50' y1='150' x2='200' y2='50' stroke='currentColor' stroke-width='3'/><text x='150' y='230' font-size='12' fill='currentColor'>Quantity</text><text x='20' y='125' font-size='12' fill='currentColor'>Price</text><text x='170' y='60' font-size='12' fill='currentColor'>D</text></svg>
+<p><strong>Graph explanation:</strong> The line goes down. This visually proves the Law of Demand. High price = low quantity. Low price = high quantity.</p>
+
+<p><strong>3. Demand Function (Equation):</strong> This is the mathematical way to show the relationship. It looks like this: <strong>Qd = f(P)</strong>. This means Quantity Demanded (Qd) is a function (f) of Price (P).</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>ፍላጎትን ለመግለጽ ሶስት መንገዶች አሉ፦ ሰንጠረዥ (Demand Schedule)፣ ግራፍ (Demand Curve) እና ቀመር (Demand Function)። ሰንጠረዡ ዋጋና መጠንን በሰንጠረዥ ያሳያል። ግራፉ ወደ ታች የሚወርድ መስመር ነው፤ ምክንያቱም ዋጋ ሲጨምር ግዢ ይቀንሳል። ቀመሩ ደግሞ Qd = f(P) በሚል መልኩ የሂሳብ ግንኙነትን ያሳያል።</p></div>
+
+<h3>2.1.2 Determinants of Demand</h3>
+<p>The Law of Demand tells us what happens when the <strong>price</strong> changes. But price is not the only thing that affects demand. There are other factors that can shift the whole demand curve left or right. These are called determinants.</p>
+<ul>
+<li><strong>Income:</strong> If your salary increases, you can afford to buy more things. Demand for normal goods (like meat or clothes) goes up. Demand for inferior goods (like cheaper alternatives) might go down.</li>
+<li><strong>Prices of Related Goods:</strong> This has two parts.
+<ul><li><em>Substitutes:</em> If the price of tea goes up, people will buy more coffee. So, demand for coffee increases.</li><li><em>Complements:</em> If the price of cars goes up, fewer people buy cars. Therefore, the demand for tires (which go with cars) also goes down.</li></ul>
+</li>
+<li><strong>Tastes and Preferences:</strong> If a famous athlete starts wearing a specific brand of shoes, people want them more. Demand increases.</li>
+<li><strong>Expectations:</strong> If people think the price of oil will double next week, they will rush to buy it today. Current demand increases.</li>
+<li><strong>Number of Buyers (Population):</strong> If a new university opens in a town, the demand for housing and food in that town will increase.</li>
+</ul>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>የፍላጎት መጠን የሚለወጥባቸው ሌሎች ምክንያቶች አሉ፦ ገቢ (Income) - ገንዘብ ሲጨምር ግዢ ይጨምራል፤ የተዛማጅ ሸቀጦች ዋጋ - ሻይ ሲያንስ ቡና መጠጣት ይበዛል፤ ምርጫ (Tastes) - አዲስ ፋሽን ሲመጣ ፍላጎት ይጨምራል፤ ተስፋ (Expectations) - ነገ ዋጋ ይጨምራል ብለን ካሰብን ዛሬ እንገዛለን፤ የገዢዎች ብዛት (Population) - ሰዎች ሲበዙ ፍላጎት ይጨምራል።</p></div>
+
+<h3>2.1.3 Elasticity of Demand</h3>
+<p>Elasticity is a measure of <strong>responsiveness</strong>. It asks: &ldquo;If the price changes by a little bit, does the quantity demanded change by a lot, or just a little?&rdquo;</p>
+<p><strong>1. Price Elasticity of Demand (PED):</strong> This measures how much quantity demanded reacts to a change in price. The formula is:</p>
+<div style='border:1px solid var(--ln);border-left:6px solid #06b6d4;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧮 Formula</strong><p>PED = (% Change in Quantity Demanded) / (% Change in Price)</p></div>
+<p><strong>Types of Elasticity:</strong></p>
+<ul>
+<li><strong>Elastic Demand (PED > 1):</strong> Quantity changes a lot when price changes a little. Example: Luxury goods like expensive phones. If the price goes up 10%, demand might drop 30%.</li>
+<li><strong>Inelastic Demand (PED < 1):</strong> Quantity changes very little when price changes. Example: Necessities like salt or life-saving medicine. Even if price doubles, people must buy it.</li>
+<li><strong>Unitary Elastic (PED = 1):</strong> The percentage change in quantity is exactly equal to the percentage change in price.</li>
+<li><strong>Perfectly Inelastic (PED = 0):</strong> Quantity demanded does not change at all when price changes. The demand curve is a vertical line. (e.g., life-saving drugs).</li>
+<li><strong>Perfectly Elastic (PED = ∞):</strong> Consumers will buy any amount at a specific price, but if the price rises even slightly, demand drops to zero. The demand curve is a horizontal line.</li>
+</ul>
+<p><strong>2. Income Elasticity of Demand:</strong> Measures how demand changes when consumer income changes. Formula: % change in Qd / % change in Income.</p>
+<p><strong>3. Cross Elasticity of Demand:</strong> Measures how demand for one good changes when the price of another good changes. Formula: % change in Qd of Good X / % change in Price of Good Y.</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>ላስቲክነት (Elasticity) ማለት ዋጋ ሲቀያየር ፍላጎት ምን ያህል እንደሚቀያየር የሚለካ ነው። ላስቲክ (Elastic) ማለት ትንሽ የዋጋ ለውጥ ትልቅ የፍላጎት ለውጥ ያመጣል ማለት ነው (ለምሳሌ የቅንጦት እቃዎች)። ኢንላስቲክ (Inelastic) ማለት ዋጋ ቢቀያየርም ፍላጎት ብዙም አይለወጥም ማለት ነው (ለምሳሌ ጨው ወይም መድሃኒት)።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>If the price of bread doubles, people still buy it because they need it. Bread demand is inelastic. 🍞 If the price of a luxury watch doubles, people stop buying it. Watch demand is elastic. ⌚</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>Why did the price of salt double but people still bought it? Because it's inelastic! 😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>P</strong>rice up, <strong>Q</strong>uantity down = Law of Demand. PUQD. 📉 <strong>E</strong>lastic = <strong>E</strong>asily changes. Inelastic = Insensitive.</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 What is the difference between a change in demand and a change in quantity demanded?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> A change in demand shifts the whole curve (due to income, tastes, etc.). A change in quantity demanded moves along the curve (due to price).</p><p><strong>Explanation:</strong> Changing the price of the good itself causes a movement along the demand curve. Changing other factors (like income) shifts the curve left or right.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking demand means need. Demand requires willingness AND ability to pay. Also, confusing substitutes (tea and coffee) with complements (car and petrol).</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;State the law of demand and list three determinants of demand.&rdquo; Answer: As price rises, quantity demanded falls (ceteris paribus). Determinants: income, tastes, prices of related goods.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Demand</td><td>ፍላጎት</td></tr><tr><td>Demand schedule</td><td>የፍላጎት ሰንጠረዥ</td></tr><tr><td>Demand curve</td><td>የፍላጎት ከርቭ</td></tr><tr><td>Demand function</td><td>የፍላጎት ተግባር</td></tr><tr><td>Elasticity of demand</td><td>የፍላጎት ላስቲክነት</td></tr><tr><td>Determinants</td><td>ተጽዕኖ ፈጣሪዎች</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is the law of demand?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> As price rises, quantity demanded falls, and as price falls, quantity demanded rises, all else equal.</p><p><strong>Explanation:</strong> This inverse relationship causes the demand curve to slope downward.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>ፍላጎት መፈለግ እና መግዛት መቻል ነው። የፍላጎት ህግ፦ ዋጋ ሲጨምር ፍላጎት ይቀንሳል። ተጽዕኖ ፈጣሪዎች፦ ገቢ፣ ምርጫ፣ የተዛማጅ ሸቀጦች ዋጋ። ላስቲክነት የፍላጎት ለውጥን ይለካል።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 2 OF 3 · 🟡 Medium · ⭐⭐⭐</p><h2 style='margin:4px 0'>2.2 Theory of supply</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:66.6%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English: What is Supply?</h3>
+<p>Supply is the other side of the market. It is how much sellers are willing and able to offer for sale at a given price. 🏪</p>
+<p>For example, if the price of bread is very high, bakeries will bake and sell a lot of bread to make a profit. If the price is very low, they might bake less or stop baking. So, supply is the quantity of a good or service that producers are willing and able to offer for sale at a given price in a given time period.</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>አቅርቦት (Supply) ማለት ሻጮች በተሰጠው ዋጋ ለመሸጥ ፈቃደኛ እና ችሎታ ያላቸው መጠን ነው። የገበያው ሌላኛው ጎን ነው። ዋጋ ሲጨምር ሻጮች የበለጠ ለመሸጥ ይፈልጋሉ፤ ዋጋ ሲቀንስ ደግሞ መሸጥ ያቆማሉ ወይም ይቀንሳሉ።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #3b82f6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>📌 Definition</strong><p>Supply is the quantity of a good or service that producers are willing and able to offer for sale at a given price in a given time period.</p></div>
+
+<h3>2.2.1 Supply Schedule, Supply Curve and Supply Function</h3>
+<p>Just like demand, supply can be shown in three ways.</p>
+<p><strong>1. Supply Schedule:</strong> This is a table showing the relationship between price and quantity supplied. Look at the table below. As the price increases from 10 Birr to 40 Birr, the quantity supplied increases from 40 to 100.</p>
+
+<div style='overflow-x:auto'><table><thead><tr><th>Price (Birr)</th><th>Quantity Supplied</th></tr></thead><tbody><tr><td>10</td><td>40</td></tr><tr><td>20</td><td>60</td></tr><tr><td>30</td><td>80</td></tr><tr><td>40</td><td>100</td></tr></tbody></table></div>
+
+<p><strong>2. Supply Curve:</strong> This is the graph of the supply schedule. Unlike the demand curve, the supply curve slopes <strong>upward</strong> from left to right. This shows the Law of Supply.</p>
+
+<svg viewBox='0 0 300 250' width='100%' role='img' aria-label='Supply curve'><line x1='50' y1='200' x2='250' y2='200' stroke='currentColor' stroke-width='2'/><line x1='50' y1='200' x2='50' y2='50' stroke='currentColor' stroke-width='2'/><line x1='50' y1='180' x2='220' y2='60' stroke='currentColor' stroke-width='3'/><text x='150' y='230' font-size='12' fill='currentColor'>Quantity</text><text x='20' y='125' font-size='12' fill='currentColor'>Price</text><text x='200' y='70' font-size='12' fill='currentColor'>S</text></svg>
+<p><strong>Graph explanation:</strong> The line goes up. High price = high quantity supplied. Low price = low quantity supplied.</p>
+
+<p><strong>3. Supply Function:</strong> The mathematical equation showing the relationship. It looks like: <strong>Qs = f(P)</strong> or <strong>Qs = c + dP</strong> (where c and d are constants).</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>አቅርቦትም ልክ እንደ ፍላጎት በሰንጠረዥ፣ በግራፍ እና በቀመር ይታያል። የአቅርቦት ግራፍ ወደ ላይ ይወጣል፤ ምክንያቱም ዋጋ ሲጨምር ሻጮች የበለጠ ለመሸጥ ይፈልጋሉ።</p></div>
+
+<h3>2.2.2 Determinants of Supply</h3>
+<p>Again, price is not the only thing that changes supply. Other factors shift the whole supply curve.</p>
+<ul>
+<li><strong>Cost of Inputs:</strong> If the price of flour goes up, baking bread becomes more expensive. Supply of bread decreases (shifts left).</li>
+<li><strong>Technology:</strong> Better technology makes production cheaper and faster. Supply increases (shifts right).</li>
+<li><strong>Number of Sellers:</strong> If more bakeries open, the total supply of bread in the market increases.</li>
+<li><strong>Expectations:</strong> If sellers expect the price of their good to rise next month, they might hold back supply today.</li>
+<li><strong>Government Policies:</strong> Taxes increase production costs, reducing supply. Subsidies (government support) lower costs, increasing supply.</li>
+</ul>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>የአቅርቦት መጠንን የሚለውጡ ሌሎች ነገሮች፦ የግብዓት ወጪ - ዱቄት ሲያንስ ዳቦ ማምረት ይከብዳል፤ ቴክኖሎጂ - ዘመናዊ ማሽን ምርትን ይጨምራል፤ የሻጮች ብዛት - ብዙ ዳቦ ቤቶች ሲከፈቱ አቅርቦት ይጨምራል፤ ተስፋ - ነገ ዋጋ ይጨምራል ብለው ካሰቡ ዛሬ አይሸጡም፤ የመንግስት ፖሊሲ - ታክስ አቅርቦትን ይቀንሳል፣ ድጎማ ይጨምራል።</p></div>
+
+<h3>2.2.3 Elasticity of Supply</h3>
+<p>Elasticity of supply measures how much the quantity supplied responds to a change in price.</p>
+<div style='border:1px solid var(--ln);border-left:6px solid #06b6d4;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧮 Formula</strong><p>Price Elasticity of Supply (PES) = (% Change in Quantity Supplied) / (% Change in Price)</p></div>
+<p>If supply can change easily (like manufacturing t-shirts), it is elastic. If it is hard to change quickly (like growing coffee, which takes years), it is inelastic.</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>If the price of bread rises, bakeries can quickly bake more. Supply is elastic. But if the price of coffee rises, farmers cannot instantly grow more coffee trees. Supply is inelastic. 🥖☕</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>A farmer sold 10 bags of teff when the price was low. When the price went up, he sold 50 bags. That is the law of supply! 😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>P</strong>rice up, <strong>Q</strong>uantity supplied up = Law of Supply. PUQS. 📈</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 What is the difference between a change in supply and a change in quantity supplied?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> A change in supply shifts the whole curve (due to costs, technology, etc.). A change in quantity supplied moves along the curve (due to price).</p><p><strong>Explanation:</strong> A change in the good's own price causes a movement along the curve. Changes in other factors shift the curve.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking supply means the amount produced. Supply is what sellers are willing to sell at a given price. Also, getting confused by taxes (which reduce supply) and subsidies (which increase supply).</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;State the law of supply and list three determinants of supply.&rdquo; Answer: As price rises, quantity supplied rises. Determinants: input costs, technology, number of sellers.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Supply</td><td>አቅርቦት</td></tr><tr><td>Supply schedule</td><td>የአቅርቦት ሰንጠረዥ</td></tr><tr><td>Supply curve</td><td>የአቅርቦት ከርቭ</td></tr><tr><td>Supply function</td><td>የአቅርቦት ተግባር</td></tr><tr><td>Elasticity of supply</td><td>የአቅርቦት ላስቲክነት</td></tr><tr><td>Determinants</td><td>ተጽዕኖ ፈጣሪዎች</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is the law of supply?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> As price rises, quantity supplied rises, and as price falls, quantity supplied falls.</p><p><strong>Explanation:</strong> This direct relationship causes the supply curve to slope upward.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>አቅርቦት ሻጮች በተሰጠው ዋጋ ለመሸጥ ያላቸው ፈቃድ ነው። የአቅርቦት ህግ፦ ዋጋ ሲጨምር አቅርቦት ይጨምራል። ተጽዕኖ ፈጣሪዎች፦ የግብዓት ወጪ፣ ቴክኖሎጂ፣ የሻጮች ብዛት።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 3 OF 3 · 🟡 Medium · ⭐⭐⭐</p><h2 style='margin:4px 0'>2.3 Market equilibrium</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:100%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English: What is Market Equilibrium?</h3>
+<p>In a market, buyers want to buy at a low price, and sellers want to sell at a high price. Where do they meet? They meet at the <strong>equilibrium point</strong>. ⚖️</p>
+<p>Market equilibrium is the situation where the quantity demanded by buyers equals the quantity supplied by sellers. The price at which this happens is called the <strong>equilibrium price</strong>, and the quantity is the <strong>equilibrium quantity</strong>. At this point, the market is stable. There is no shortage (too much demand) and no surplus (too much supply).</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>የገበያ ሚዛን (Market Equilibrium) ማለት የገዢዎች ፍላጎትና የሻጮች አቅርቦት እኩል የሚሆኑበት ሁኔታ ነው። ያ ዋጋ የሚዛን ዋጋ (Equilibrium Price) ይባላል። በዚህ ዋጋ ገዢዎች የሚፈልጉት መጠን እና ሻጮች የሚያቀርቡት መጠን እኩል ነው። እጥረትም ሆነ ትርፍ አይኖርም።</p></div>
+
+<p>How is equilibrium found? We put the demand curve and the supply curve on the same graph. The point where they cross is the equilibrium.</p>
+
+<svg viewBox='0 0 400 300' width='100%' role='img' aria-label='Market equilibrium graph'><line x1='50' y1='250' x2='350' y2='250' stroke='currentColor' stroke-width='2'/><line x1='50' y1='250' x2='50' y2='50' stroke='currentColor' stroke-width='2'/><line x1='50' y1='200' x2='300' y2='60' stroke='currentColor' stroke-width='3'/><text x='270' y='70' font-size='12' fill='currentColor'>S</text><line x1='50' y1='60' x2='300' y2='200' stroke='currentColor' stroke-width='3'/><text x='270' y='200' font-size='12' fill='currentColor'>D</text><circle cx='175' cy='130' r='6' fill='currentColor'/><text x='185' y='125' font-size='12' fill='currentColor'>E</text><text x='200' y='280' font-size='12' fill='currentColor'>Quantity</text><text x='20' y='150' font-size='12' fill='currentColor'>Price</text></svg>
+<p><strong>Graph explanation:</strong> The supply curve (S) goes up. The demand curve (D) goes down. They meet at point E. The price at E is the equilibrium price, and the quantity at E is the equilibrium quantity.</p>
+
+<h3>What if the price is not at equilibrium?</h3>
+<p>The market always tries to push itself back to equilibrium.</p>
+<ul>
+<li><strong>Surplus (Excess Supply):</strong> If the price is <em>above</em> equilibrium, sellers produce more than buyers want. Unsold goods pile up. To get rid of the surplus, sellers lower the price. As price falls, quantity demanded rises and quantity supplied falls until equilibrium is reached.</li>
+<li><strong>Shortage (Excess Demand):</strong> If the price is <em>below</em> equilibrium, buyers want more than sellers offer. Goods run out. Buyers are willing to pay more to get the good. Sellers raise the price. As price rises, quantity supplied increases and quantity demanded decreases until equilibrium is reached.</li>
+</ul>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>ዋጋው ከሚዛን ዋጋ በላይ ከሆነ፣ ሻጮች የሚያቀርቡት ምርት ከገዢዎች ፍላጎት ይበልጣል። ይህ ትርፍ አቅርቦት (Surplus) ይባላል። ሻጮች ምርታቸውን ለመሸጥ ዋጋውን ይቀንሳሉ። በተቃራኒው ዋጋው ከሚዛን በታች ከሆነ፣ የገዢዎች ፍላጎት ከአቅርቦት ይበልጣል። ይህ እጥረት (Shortage) ይባላል። ገዢዎች ለማግኘት የበለጠ ለመክፈል ስለሚዘጋጁ ዋጋው ይጨምራል።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>Think of a market for tomatoes. If there are too many tomatoes (surplus), sellers drop the price to sell them before they spoil. If there are too few tomatoes (shortage), buyers pay higher prices. Price finds its balance. 🍅</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>The seller asked, &ldquo;Why did you lower the price?&rdquo; The buyer said, &ldquo;Because nobody was buying!&rdquo; That is equilibrium. 😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>D</strong>emand = <strong>S</strong>upply at <strong>E</strong>quilibrium. DSE. ⚖️ If price is high, <strong>S</strong>urplus. If price is low, <strong>S</strong>hortage.</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 What happens if the price is above equilibrium?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> There is a surplus because supply exceeds demand. Sellers lower prices until equilibrium is reached.</p><p><strong>Explanation:</strong> Unsold goods force sellers to reduce prices, which increases demand and decreases supply until they are equal.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking equilibrium is always fair. It is just where demand meets supply. Also, forgetting that a surplus means supply > demand (not the other way around).</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;Define market equilibrium and explain what happens if the price is above or below equilibrium.&rdquo; Answer: Equilibrium is where demand equals supply. Above – surplus; below – shortage. In both cases, market forces push the price back to equilibrium.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Market equilibrium</td><td>የገበያ ሚዛን</td></tr><tr><td>Equilibrium price</td><td>የሚዛን ዋጋ</td></tr><tr><td>Equilibrium quantity</td><td>የሚዛን መጠን</td></tr><tr><td>Surplus</td><td>ትርፍ አቅርቦት</td></tr><tr><td>Shortage</td><td>እጥረት</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is equilibrium price?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> The price at which quantity demanded equals quantity supplied.</p><p><strong>Explanation:</strong> At this price, there is no shortage or surplus. The market is stable.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>የገበያ ሚዛን ፍላጎትና አቅርቦት እኩል የሚሆኑበት ሁኔታ ነው። ዋጋ ከሚዛን በላይ ከሆነ ትርፍ አቅርቦት (Surplus) ይኖራል፤ ሻጮች ዋጋ ይቀንሳሉ። ከሚዛን በታች ከሆነ እጥረት (Shortage) ይኖራል፤ ገዢዎች ዋጋ ይጨምራሉ።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<h2>🧠 Master recap</h2>
+<ul><li>Demand is the willingness and ability to buy at a given price.</li><li>The law of demand: price up, quantity demanded down.</li><li>Determinants of demand include income, tastes, and prices of related goods.</li><li>Supply is the willingness and ability to sell at a given price.</li><li>The law of supply: price up, quantity supplied up.</li><li>Determinants of supply include input costs, technology, and number of sellers.</li><li>Elasticity measures responsiveness to price changes.</li><li>Market equilibrium occurs where demand equals supply.</li></ul>
+
+<h2>🗂️ Cheat sheet</h2>
+<div style='overflow-x:auto'><table><thead><tr><th>Item</th><th>Quick fact</th></tr></thead><tbody><tr><td>Demand definition</td><td>Willingness and ability to buy at a price</td></tr><tr><td>Law of demand</td><td>Price up, quantity demanded down</td></tr><tr><td>Demand determinants</td><td>Income, tastes, prices of related goods, expectations, population</td></tr><tr><td>Supply definition</td><td>Willingness and ability to sell at a price</td></tr><tr><td>Law of supply</td><td>Price up, quantity supplied up</td></tr><tr><td>Supply determinants</td><td>Input costs, technology, number of sellers, expectations, government policies</td></tr><tr><td>Elasticity formula</td><td>% change in quantity / % change in price</td></tr><tr><td>Market equilibrium</td><td>Demand equals supply</td></tr><tr><td>Surplus</td><td>Supply > demand</td></tr><tr><td>Shortage</td><td>Demand > supply</td></tr></tbody></table></div>
+
+<h2>📝 Self-test</h2>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Define demand.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> The willingness and ability to buy a good at a given price.</p><p><strong>Explanation:</strong> It requires both desire and purchasing power.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 State the law of demand.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> As price rises, quantity demanded falls.</p><p><strong>Explanation:</strong> This is why the demand curve slopes downward.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 List three determinants of demand.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Income, tastes, prices of related goods.</p><p><strong>Explanation:</strong> These shift the demand curve.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Define supply.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> The willingness and ability to sell a good at a given price.</p><p><strong>Explanation:</strong> It is the seller&rsquo;s side of the market.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 State the law of supply.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> As price rises, quantity supplied rises.</p><p><strong>Explanation:</strong> This is why the supply curve slopes upward.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 List three determinants of supply.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Input costs, technology, number of sellers.</p><p><strong>Explanation:</strong> These shift the supply curve.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is price elasticity of demand?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> A measure of how much quantity demanded changes when price changes.</p><p><strong>Explanation:</strong> Formula: % change in quantity / % change in price.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is market equilibrium?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> The point where quantity demanded equals quantity supplied.</p><p><strong>Explanation:</strong> The price at this point is the equilibrium price.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What happens if price is above equilibrium?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> A surplus occurs because supply exceeds demand.</p><p><strong>Explanation:</strong> Sellers lower prices until equilibrium is restored.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What happens if price is below equilibrium?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> A shortage occurs because demand exceeds supply.</p><p><strong>Explanation:</strong> Buyers bid prices up until equilibrium is restored.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🎉 You finished Chapter 2!</strong><p>Now practise the exam questions 💪. You&rsquo;ve got this! 🚀🏆</p></div>"
+      }
+    }
+  ]
+}
