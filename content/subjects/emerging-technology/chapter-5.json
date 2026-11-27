@@ -1,0 +1,190 @@
+{
+  "course": "Emerging Technology",
+  "year": 1,
+  "semester": 1,
+  "no": 5,
+  "title": "Chapter 5: Augmented Reality (AR)",
+  "title_am": "ምዕራፍ 5፡ አግመንትድ ሪያሊቲ (AR)",
+  "is_free": false,
+  "items": [
+    {
+      "kind": "notes",
+      "title": "🎓 Master Notes – Simple English + አማርኛ",
+      "title_am": "ሙሉ የጥናት ማስታወሻ",
+      "data": {
+        "html": "<div style='background:linear-gradient(135deg,var(--pr),#7c3aed 60%,#ec4899);color:#fff;border-radius:24px;padding:22px;margin:0 0 16px;box-shadow:0 10px 28px rgba(124,58,237,.35)'><h1 style='margin:0 0 6px'>🕶️ Augmented Reality (AR)</h1><p style='margin:0 0 4px;font-size:18px;font-weight:700'>Emerging Technology – Chapter 5</p><p style='margin:0 0 8px'>ምዕራፍ 5፡ አግመንትድ ሪያሊቲ (AR)</p><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>📚 4 sections</span><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>⏱️ about 40 min</span><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>⭐ exam-focused</span><span style='display:inline-block;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;margin:6px 6px 0 0;font-size:12px;font-weight:700'>🌐 Simple English + አማርኛ</span><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:100%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div><p style='margin:12px 0 0'>You&rsquo;ve got this 😊 – one section at a time! 🚀</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🗺️ Study plan</strong><p>1) Read 📖 the simple explanation.</p><p>2) Cover it and recall 🧠 from memory.</p><p>3) Self-test 🎯 by tapping each question to see the answer.</p><p>💡 Tip: study 25 minutes, then rest 5 minutes ☕.</p></div>
+
+<h2>✅ Checklist – what you must master</h2>
+<div style='overflow-x:auto'><table><thead><tr><th>#</th><th>Module heading</th><th>🔥 Exam importance</th><th>✔</th></tr></thead><tbody><tr><td>5.1</td><td>Overview of augmented reality</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>5.2</td><td>Virtual reality (VR), Augmented Reality (AR) vs Mixed reality (MR)</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>5.2.1</td><td>Virtual Reality (VR)</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>5.2.2</td><td>Augmented Reality (AR)</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>5.2.3</td><td>Mixed Reality (MR)</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>5.3</td><td>The architecture of AR Systems</td><td>⭐⭐</td><td>⬜</td></tr><tr><td>5.4</td><td>Applications of AR Systems</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>5.4.1</td><td>AR in education</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>5.4.2</td><td>AR in medicine</td><td>⭐⭐⭐</td><td>⬜</td></tr><tr><td>5.4.3</td><td>AR in entertainment</td><td>⭐⭐⭐</td><td>⬜</td></tr></tbody></table></div>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 1 OF 4 · 🟡 Medium · ⭐⭐⭐</p><h2 style='margin:4px 0'>5.1 Overview of augmented reality</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:25%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>AR adds digital things on top of the real world. You still see your room, but a Pokémon appears on your table. 🐱</p>
+<p>Think of a transparent sticker on your eyes: the world is real, the sticker is digital. That is AR.</p>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>AR በእውነተኛው ዓለም ላይ ዲጂታል ነገሮችን ይጨምራል። ክፍልህን ታያለህ፣ ግን በጠረጴዛህ ላይ ፖኬሞን ይታያል። ዓለሙ እውነተኛ ነው፣ የተጨመረው ነገር ዲጂታል ነው።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #3b82f6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>📌 Definition</strong><p>Augmented Reality (AR) is a technology that overlays digital information (images, text, sounds) onto the real world in real time.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>You point your phone at a restaurant. A menu and reviews pop up on the screen. That is AR. 🍽️</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>Your friend says, &ldquo;There is a dragon in the classroom!&rdquo; You look through your phone and see it. AR makes imagination visible! 🐉😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>A</strong>dd <strong>R</strong>eality = AR. You add digital to real. 🎨</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> Does AR replace the real world?</p><p><strong>A:</strong> No. It adds to it. You still see the real world around you.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking AR needs special glasses. Most AR today works on a normal smartphone.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;Define Augmented Reality and give one example.&rdquo; Answer: AR overlays digital information on the real world; example – a phone app showing restaurant reviews on the camera view.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Augmented Reality</td><td>በእውነተኛ ዓለም ላይ ዲጂታል የሚጨመርበት ቴክኖሎጂ</td></tr><tr><td>Overlay</td><td>በላይ መጨመር</td></tr><tr><td>Real time</td><td>በቅጽበት</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is Augmented Reality (AR)?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> AR adds digital information like images, text, or sound on top of the real world in real time.</p><p><strong>Explanation:</strong> You still see reality, but extra digital content is layered over it, like a phone camera showing a menu above a restaurant.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>AR በእውነተኛው ዓለም ላይ ዲጂታል ነገር ይጨምራል። ዓለሙ እውነተኛ ነው፣ የተጨመረው ዲጂታል ነው። በስልክ ላይ ሆኖ ይሰራል።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 2 OF 4 · 🟡 Medium · ⭐⭐⭐</p><h2 style='margin:4px 0'>5.2 Virtual reality (VR), Augmented Reality (AR) vs Mixed reality (MR)</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:50%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>VR, AR, and MR are cousins. VR replaces the real world. AR adds to the real world. MR mixes both and lets them interact. 🧩</p>
+<p>Paul Milgram&rsquo;s Reality-Virtuality Continuum explains this clearly: one end is real life, the other is fully virtual.</p>
+
+<svg viewBox='0 0 500 100' width='100%' role='img' aria-label='Reality-Virtuality Continuum'><line x1='20' y1='50' x2='480' y2='50' stroke='currentColor' stroke-width='3'/><circle cx='40' cy='50' r='7' fill='currentColor'/><text x='40' y='30' text-anchor='middle' font-size='10' fill='currentColor'>Real</text><circle cx='140' cy='50' r='7' fill='currentColor'/><text x='140' y='30' text-anchor='middle' font-size='10' fill='currentColor'>AR</text><circle cx='250' cy='50' r='7' fill='currentColor'/><text x='250' y='30' text-anchor='middle' font-size='10' fill='currentColor'>MR</text><circle cx='360' cy='50' r='7' fill='currentColor'/><text x='360' y='30' text-anchor='middle' font-size='10' fill='currentColor'>AV</text><circle cx='460' cy='50' r='7' fill='currentColor'/><text x='460' y='30' text-anchor='middle' font-size='10' fill='currentColor'>VR</text></svg>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>VR፣ AR እና MR የአንድ ቤተሰብ አባላት ናቸው። VR እውነተኛውን ዓለም ይተካል። AR በእውነተኛው ዓለም ላይ ይጨምራል። MR ሁለቱንም አዋህዶ እንዲገናኙ ያደርጋል። ፖል ሚልግራም የReality-Virtuality Continuum ሀሳብ ይህን ያሳያል።</p></div>
+
+<h3>5.2.1 Virtual Reality (VR)</h3>
+<p>VR puts you inside a computer world. You wear a headset. You see and hear only virtual things. The real world is blocked. 🎮</p>
+<ul><li><strong>Full immersion:</strong> Real world is hidden.</li><li><strong>Headset needed:</strong> Oculus, HTC Vive, or a phone case (Figure 5.3).</li><li><strong>Examples:</strong> VR games, virtual classrooms.</li></ul>
+
+<h3>5.2.2 Augmented Reality (AR)</h3>
+<p>AR keeps you in the real world but adds digital content. You see both at once. 📱</p>
+<ul><li><strong>Partial immersion:</strong> Real + digital.</li><li><strong>Works on phones and smart glasses:</strong> Like Google Glass.</li><li><strong>Examples:</strong> Pokémon Go, Google Translate camera, IKEA Place app.</li></ul>
+
+<h3>5.2.3 Mixed Reality (MR)</h3>
+<p>MR mixes real and virtual worlds so they interact. A virtual ball can bounce on your real table. 🌐</p>
+<ul><li><strong>Interaction:</strong> Digital objects respond to real objects.</li><li><strong>Devices:</strong> Microsoft HoloLens, Magic Leap.</li><li><strong>Examples:</strong> Surgeon planning with a 3D heart on the real patient, engineering design.</li></ul>
+
+<div style='overflow-x:auto'><table><thead><tr><th>Feature</th><th>VR</th><th>AR</th><th>MR</th></tr></thead><tbody><tr><td>Real world visible?</td><td>No</td><td>Yes</td><td>Yes</td></tr><tr><td>Digital content</td><td>Full scene</td><td>Overlay</td><td>Mixed + interacting</td></tr><tr><td>Device</td><td>Headset</td><td>Phone or glasses</td><td>Headset like HoloLens</td></tr><tr><td>Example</td><td>VR game</td><td>Pokémon Go</td><td>Medical surgery planning</td></tr></tbody></table></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>VR ውስጥ ሁሉም ዓለም ምናባዊ ነው። AR ውስጥ እውነተኛው ዓለም ይታያል፣ ግን ዲጂታል ነገር ይጨመራል። MR ደግሞ ሁለቱም አንድ ላይ ሆነው ይገናኛሉ፣ ለምሳሌ ምናባዊ ኳስ በእውነተኛ ጠረጴዛ ላይ ይንሸራተታል።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>VR: you visit Paris virtually from your bedroom. AR: you see the Eiffel Tower model on your desk through your phone. MR: you build the Eiffel Tower with virtual blocks and the blocks fall on your real floor. 🗼</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>VR is like sleeping and dreaming. AR is like seeing ghosts in your room. MR is like the ghost helps you clean. 😂👻</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>V</strong>R = <strong>V</strong>acation in virtual. <strong>A</strong>R = <strong>A</strong>dd to real. <strong>M</strong>R = <strong>M</strong>ix and interact. 🎯</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> Can a phone do AR without special glasses?</p><p><strong>A:</strong> Yes. Most AR apps use your phone&rsquo;s camera and screen.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Calling every headset &ldquo;VR.&rdquo; HoloLens is MR because it shows and interacts with the real world.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;Differentiate VR, AR, and MR with examples.&rdquo; Answer: VR replaces reality (VR game); AR adds digital content (Pokémon Go); MR mixes both with interaction (HoloLens surgery planning).</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Virtual Reality</td><td>ሙሉ ምናባዊ ዓለም</td></tr><tr><td>Augmented Reality</td><td>በእውነተኛ ዓለም ላይ የሚጨመር</td></tr><tr><td>Mixed Reality</td><td>የእውነተኛ እና ምናባዊ ውህደት</td></tr><tr><td>Immersion</td><td>ሙሉ ተሳትፎ</td></tr><tr><td>Reality-Virtuality Continuum</td><td>ከእውነት እስከ ምናብ ያለ ቀጣይነት</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is the main difference between VR and AR?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> VR replaces the real world with a virtual one; AR adds digital content on top of the real world.</p><p><strong>Explanation:</strong> VR blocks reality (you wear a headset and see only virtual scenes), while AR keeps reality visible (like a phone camera showing a virtual character in your room).</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>VR፣ AR እና MR ሶስት የተለያዩ ቴክኖሎጂዎች ናቸው። VR እውነታውን ይተካል፣ AR በእውነታው ላይ ይጨምራል፣ MR ሁለቱንም አዋህዶ ያገናኛል። ሚልግራም የReality-Virtuality Continuum ፅንሰ-ሀሳብ ይህን ያብራራል።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 3 OF 4 · 🟡 Medium · ⭐⭐</p><h2 style='margin:4px 0'>5.3 The architecture of AR Systems</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:75%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>An AR system has three main parts: sensors (eyes), processor (brain), and display (screen). They work together in steps. 🧠👁️📺</p>
+
+<ol><li><strong>Step 1 – Sensing:</strong> Cameras, GPS, gyroscope, and accelerometer collect information about the world and your movement.</li><li><strong>Step 2 – Processing:</strong> The computer recognizes objects and tracks position using computer vision and SLAM (Simultaneous Localization and Mapping).</li><li><strong>Step 3 – Rendering:</strong> Digital content is generated and aligned with the real world.</li><li><strong>Step 4 – Display:</strong> The combined view is shown on a screen, glasses, or projector.</li></ol>
+
+<svg viewBox='0 0 400 200' width='100%' role='img' aria-label='AR system architecture'><rect x='20' y='70' width='80' height='60' rx='8' stroke='currentColor' fill='none' stroke-width='2'/><text x='60' y='105' text-anchor='middle' font-size='11' fill='currentColor'>Sensors</text><line x1='100' y1='100' x2='140' y2='100' stroke='currentColor' stroke-width='2'/><polygon points='140,95 150,100 140,105' fill='currentColor'/><rect x='150' y='70' width='100' height='60' rx='8' stroke='currentColor' fill='none' stroke-width='2'/><text x='200' y='105' text-anchor='middle' font-size='11' fill='currentColor'>Processor</text><line x1='250' y1='100' x2='290' y2='100' stroke='currentColor' stroke-width='2'/><polygon points='290,95 300,100 290,105' fill='currentColor'/><rect x='300' y='70' width='80' height='60' rx='8' stroke='currentColor' fill='none' stroke-width='2'/><text x='340' y='105' text-anchor='middle' font-size='11' fill='currentColor'>Display</text></svg>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>የAR ስርዓት ሶስት ዋና ክፍሎች አሉት፦ ሴንሰሮች (ዓይን)፣ ፕሮሰሰር (አእምሮ) እና ማሳያ (ስክሪን)። ደረጃ 1 መረጃ መሰብሰብ፣ ደረጃ 2 ማቀነባበር፣ ደረጃ 3 ማዘጋጀት፣ ደረጃ 4 ማሳየት።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>You open an AR app and point at a chair. The camera (sensor) sees it, the processor understands its shape, and the app places a virtual cushion on it (display). 🪑</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>The processor is like a detective: &ldquo;This is a table! Put the digital cake on it!&rdquo; 🎂🔍</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>S</strong>ense, <strong>P</strong>rocess, <strong>R</strong>ender, <strong>D</strong>isplay = SPRD. 📸🧠🎨📺</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> What is SLAM?</p><p><strong>A:</strong> Simultaneous Localization and Mapping – the AR system maps the room and tracks its own position at the same time.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking AR only uses a camera. It also uses gyroscope, accelerometer, and sometimes GPS.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;List the main components of an AR system.&rdquo; Answer: Sensors, processor, rendering engine, display.</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Sensor</td><td>ሴንሰር</td></tr><tr><td>Processor</td><td>ፕሮሰሰር</td></tr><tr><td>Rendering</td><td>ምስል ማዘጋጀት</td></tr><tr><td>Display</td><td>ማሳያ</td></tr><tr><td>SLAM</td><td>በአንድ ጊዜ መፈለግ እና ካርታ ማድረግ</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What are the four steps of AR system operation?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Sensing, processing, rendering, and display.</p><p><strong>Explanation:</strong> Sensors collect data, the processor understands the scene, the renderer creates digital content, and the display shows the combined view to the user.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>የAR ስርዓት አራት ደረጃዎች አሉት፦ Sensing, Processing, Rendering, Display። ሴንሰሮች መረጃ ይሰበስባሉ፣ ፕሮሰሰር ያቀናብራል፣ ሬንደሪንግ ምስል ያዘጋጃል፣ ማሳያ ያሳያል።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<div style='background:linear-gradient(90deg,rgba(59,130,246,.20),rgba(139,92,246,.14));border-left:6px solid var(--pr);border-radius:16px;padding:14px;margin:28px 0 12px'><p style='margin:0;font-size:12px;font-weight:700;letter-spacing:1px'>SECTION 4 OF 4 · 🟢 Easy · ⭐⭐⭐</p><h2 style='margin:4px 0'>5.4 Applications of AR Systems</h2><div style='height:8px;border-radius:99px;background:rgba(127,127,127,.25);margin-top:10px'><div style='height:8px;border-radius:99px;width:100%;background:linear-gradient(90deg,#22c55e,#3b82f6)'></div></div></div>
+
+<h3>📖 In simple English</h3>
+<p>AR is used in many fields. It helps us learn, heal, and have fun. Let&rsquo;s see three big areas: education, medicine, and entertainment. 🌟</p>
+
+<h3>5.4.1 AR in education</h3>
+<p>AR makes learning visible. Students see 3D models of planets, animals, or human organs on their desks. 🌍</p>
+<ul><li><strong>Interactive textbooks:</strong> Scan a page and a 3D model appears.</li><li><strong>Virtual field trips:</strong> Visit historical sites in class.</li><li><strong>Science experiments:</strong> Do dangerous experiments safely in AR.</li></ul>
+
+<h3>5.4.2 AR in medicine</h3>
+<p>Doctors use AR to see inside the body without cutting. It helps in surgery and training. 🏥</p>
+<ul><li><strong>Surgery guidance:</strong> Overlay organs on the patient.</li><li><strong>Medical training:</strong> Practice on virtual patients.</li><li><strong>Patient education:</strong> Show patients their condition in 3D.</li></ul>
+
+<h3>5.4.3 AR in entertainment</h3>
+<p>AR makes games and shows more exciting. Characters appear in your room, and you can play with them. 🎮</p>
+<ul><li><strong>Games:</strong> Pokémon Go, AR shooters.</li><li><strong>Live shows:</strong> Virtual concerts and effects.</li><li><strong>Social media:</strong> Snapchat and Instagram filters.</li></ul>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🇪🇹 በአማርኛ ሲብራራ</strong><p>AR በትምህርት ላይ 3D ሞዴሎችን በጠረጴዛ ላይ ያሳያል። በህክምና ሐኪሞች የውስጥ አካላትን ሳይቀዱ እንዲያዩ ያግዛል። በመዝናኛ ደግሞ ጨዋታዎችና ማህበራዊ ሚዲያ ፊልተሮች ይታያሉ።</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🌍 Practical example</strong><p>In a biology class, students point their phones at a book page, and a beating heart model appears. That is AR in education. ❤️📱</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>😄 Story time</strong><p>A student put a virtual dinosaur on the teacher&rsquo;s desk. The teacher screamed. The dinosaur didn&rsquo;t eat anyone, but the teacher&rsquo;s coffee did spill! 🦖☕😂</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #8b5cf6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🧠 Memory trick</strong><p><strong>E</strong>ducation, <strong>M</strong>edicine, <strong>E</strong>ntertainment = EME. 🎓🏥🎮</p></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>💬 Student question 👆 tap to open</summary><div style='margin-top:8px'><p><strong>Q:</strong> Is AR used in Ethiopian classrooms?</p><p><strong>A:</strong> Some schools and universities are experimenting with AR apps on smartphones.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #ef4444;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚠️ Common mistake</strong><p>Thinking AR is only for games. It has serious uses in hospitals and classrooms.</p></div>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⭐ ብዙ ጊዜ ይመጣል — Exam focus</strong><p>Likely question: &ldquo;List three application areas of AR with one example each.&rdquo; Answer: Education (3D textbook models), medicine (surgery guidance), entertainment (Pokémon Go).</p></div>
+
+<h3>🔑 Key terms / ቁልፍ ቃላት</h3>
+<div style='overflow-x:auto'><table><thead><tr><th>English</th><th>አማርኛ</th></tr></thead><tbody><tr><td>Interactive textbook</td><td>በAR የሚነቃ መጽሐፍ</td></tr><tr><td>Surgery guidance</td><td>በቀዶ ጥገና ጊዜ የAR እርዳታ</td></tr><tr><td>AR game</td><td>በAR የሚጫወት ጨዋታ</td></tr></tbody></table></div>
+
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Give three application areas of AR.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Education, medicine, and entertainment.</p><p><strong>Explanation:</strong> In education AR shows 3D models; in medicine it guides surgery; in entertainment it powers games and social filters.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #14b8a6;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>⚡ 1-minute recap</strong><p>AR በትምህርት፣ በህክምና እና በመዝናኛ ይጠቀማል። በትምህርት 3D ሞዴሎችን ያሳያል፣ በህክምና ቀዶ ጥገናን ያግዛል፣ በመዝናኛ ጨዋታዎችን ያስደስታል።</p></div>
+<p>Great job! 🎉 +1 step closer to an A 🏆</p>
+
+<h2>🧠 Master recap</h2>
+<ul><li>AR adds digital content on top of the real world in real time.</li><li>VR replaces reality, AR adds to it, MR mixes and lets both interact.</li><li>Milgram&rsquo;s Reality-Virtuality Continuum explains the spectrum from real to virtual.</li><li>AR systems work in four steps: sensing, processing, rendering, display.</li><li>AR is used in education, medicine, and entertainment.</li></ul>
+
+<h2>🗂️ Cheat sheet</h2>
+<div style='overflow-x:auto'><table><thead><tr><th>Item</th><th>Quick fact</th></tr></thead><tbody><tr><td>AR definition</td><td>Digital overlay on real world in real time</td></tr><tr><td>VR definition</td><td>Fully virtual world, real world blocked</td></tr><tr><td>MR definition</td><td>Real and virtual worlds interact</td></tr><tr><td>Continuum author</td><td>Paul Milgram</td></tr><tr><td>AR system steps</td><td>Sensing, processing, rendering, display</td></tr><tr><td>Key AR sensors</td><td>Camera, GPS, gyroscope, accelerometer</td></tr><tr><td>Key AR technique</td><td>SLAM</td></tr><tr><td>Education example</td><td>3D textbook models</td></tr><tr><td>Medicine example</td><td>Surgery guidance</td></tr><tr><td>Entertainment example</td><td>Pokémon Go</td></tr></tbody></table></div>
+
+<h2>📝 Self-test</h2>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Define Augmented Reality (AR).</summary><div style='margin-top:8px'><p><strong>Answer:</strong> AR is a technology that overlays digital information onto the real world in real time.</p><p><strong>Explanation:</strong> You still see reality; digital images, text, or sounds are added on top.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is the difference between VR and AR?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> VR replaces the real world; AR adds to the real world.</p><p><strong>Explanation:</strong> VR blocks reality with a headset; AR keeps reality visible and adds digital content.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is Mixed Reality (MR)?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> A blend of real and virtual worlds where digital and real objects interact.</p><p><strong>Explanation:</strong> Example: a virtual ball bounces on your real table using a HoloLens.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Who introduced the Reality-Virtuality Continuum?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Paul Milgram.</p><p><strong>Explanation:</strong> The continuum shows the spectrum from real environment to fully virtual environment.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 List the four main steps of an AR system.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Sensing, processing, rendering, and display.</p><p><strong>Explanation:</strong> Sensors collect data, processor interprets, renderer creates digital content, display shows the result.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 What is SLAM used for in AR?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Simultaneous Localization and Mapping – tracking the device&rsquo;s position while mapping the environment.</p><p><strong>Explanation:</strong> It lets AR place digital objects accurately in the real world.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Give one example of AR in education.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> A 3D model of a human heart appearing on a textbook page.</p><p><strong>Explanation:</strong> Students see and interact with the model, making learning more visual.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Give one example of AR in medicine.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Overlaying a 3D organ model on a patient during surgery.</p><p><strong>Explanation:</strong> Surgeons see internal structures without cutting, improving precision.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Give one example of AR in entertainment.</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Pokémon Go, where virtual creatures appear in the real world.</p><p><strong>Explanation:</strong> The phone camera shows real streets with digital Pokémon on them.</p></div></details>
+<details style='border:1px solid var(--ln);border-radius:14px;padding:10px 12px;margin:10px 0;background:var(--cd)'><summary style='cursor:pointer;font-weight:700'>🎯 Which device is a well-known example of Mixed Reality?</summary><div style='margin-top:8px'><p><strong>Answer:</strong> Microsoft HoloLens.</p><p><strong>Explanation:</strong> It shows digital objects that interact with the real environment around you.</p></div></details>
+
+<div style='border:1px solid var(--ln);border-left:6px solid #22c55e;border-radius:16px;padding:14px;margin:14px 0;background:var(--cd);box-shadow:0 4px 14px rgba(0,0,0,.08)'><strong>🎉 You finished Chapter 5!</strong><p>Now practise the exam questions 💪. You&rsquo;ve got this! 🚀🏆</p></div>"
+      }
+    }
+  ]
+}
