@@ -1,0 +1,4 @@
+#app{max-width:none}
+#hd,#mn,#nv{max-width:720px;width:100%;margin-left:auto;margin-right:auto}
+.chips:has([data-a="ys"]){display:none}
+:root{--bg:#F8F1E0;--cd:#FFFBF1;--s2:#F2E8D0;--ln:#E5D7B5;--ink:#1E1A12;--sub:#6B5F45}
