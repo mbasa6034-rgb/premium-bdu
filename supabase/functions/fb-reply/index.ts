@@ -7,8 +7,10 @@ serve(async (req) => {
   if (!id || !reply) throw new HttpErr(400, "input");
   const { data: f } = await sb.from("feedback").select("user_id").eq("id", id).maybeSingle();
   if (!f) throw new HttpErr(404, "feedback");
-  const { error } = await sb.from("feedback").update({ reply, replied_at: new Date().toISOString(), read: true }).eq("id", id);
+  const now = new Date().toISOString();
+  const { error } = await sb.from("feedback").update({ reply, replied_at: now, read: true }).eq("id", id);
   if (error) throw new Error(error.message);
-  if (f.user_id) await pushTo([f.user_id], { en: { title: "Admin replied to your feedback", body: reply.slice(0, 120) } }).catch(() => {});
+  await sb.from("feedback_replies").insert({ feedback_id: id, user_id: f.user_id, body: reply });
+  if (f.user_id) await pushTo([f.user_id], { en: { title: "Admin replied to your feedback", body: reply.slice(0, 120) }, am: { title: "አስተዳዳሪው ለአስተያየትዎ መልስ ሰጥቷል", body: reply.slice(0, 120) } }).catch(() => {});
   return json({ ok: true });
 });
