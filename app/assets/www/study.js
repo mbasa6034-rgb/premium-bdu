@@ -1,0 +1,28 @@
+(function(){var W=window,B=W.BDU;if(!B)return;var R=B.R,A=B.A,S=B.S,SB=W.SB,esc=B.esc,ic=B.ic,DAY=864e5,INT=[1,2,4,7,15],os=B.kv.set;
+function am(){return B.am&&B.am()}
+function hs(s){var h=5381;for(var i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return(h>>>0).toString(36)}
+W.yk=function(v){var s=String(v==null?'':v).trim();return!s||s=='0'||s.toLowerCase()=='unknown'?'unknown':s};
+function load(){return B.kv.get('srs').then(function(v){return v&&v.m?v:{m:{},n:0}}).catch(function(){return{m:{},n:0}})}
+function sync(ch,arr){return load().then(function(s){var run=W.__srsRun,now=Date.now(),ids={};arr.forEach(function(q){ids[hs(JSON.stringify(q))]=q});
+if(run&&run.ch==ch){run.ids.forEach(function(i){var e=s.m[i];if(!e)return;if(ids[i]){e.b=0;e.d=now+DAY}else{e.b++;if(e.b>=INT.length){delete s.m[i];s.n++}else e.d=now+INT[e.b]*DAY}});W.__srsRun=null}
+Object.keys(ids).forEach(function(i){if(!s.m[i])s.m[i]={c:ch,q:ids[i],b:0,d:now}});return os.call(B.kv,'srs',s)})}
+B.kv.set=function(k,v){var p=os.apply(this,arguments);if(String(k).indexOf('wrong:')==0&&Array.isArray(v))p=Promise.resolve(p).then(function(){return sync(String(k).slice(6),v)}).catch(function(){});return p};
+B.hooks.push(function(){var t=B.top&&B.top();if(!t||t.n!='quiz')W.__srsRun=null});
+function seed(){return B.kv.keys().then(function(ks){return ks.filter(function(k){return String(k).indexOf('wrong:')==0}).reduce(function(p,k){return p.then(function(){return B.kv.get(k).then(function(v){return Array.isArray(v)&&v.length?sync(String(k).slice(6),v):0})})},Promise.resolve())}).catch(function(){})}
+R.revise=function(){return seed().then(load).then(function(s){var now=Date.now(),by={},d=0,n=0;Object.keys(s.m).forEach(function(i){var e=s.m[i],o=by[e.c]||(by[e.c]={n:0,d:0});o.n++;n++;if(e.d<=now){o.d++;d++}});
+var ks=Object.keys(by).sort(function(a,b){return by[b].d-by[a].d}),h='<div class="cd"><h3>🔁 '+(am()?'ክለሳ':'Revise')+'</h3><div class="sm">'+d+' '+(am()?'ለዛሬ':'due today')+' · '+n+' '+(am()?'በክትትል':'tracked')+' · ✅ '+(s.n||0)+' '+(am()?'የተካኑ':'mastered')+'</div><div class="sm" style="margin-top:6px">'+(am()?'የተሳሳቱ ጥያቄዎች በትክክለኛው ጊዜ ይደገማሉ።':'Wrong answers come back at the right time until you master them.')+'</div></div>';
+h+=ks.length?ks.map(function(c){var ch=S.ch&&S.ch[c]||{},co=S.co&&S.co[ch.course_id]||{};return'<button class="li" data-a="srsgo" data-ch="'+esc(c)+'"><div class="avt">🔁</div><div class="b"><b>'+esc(B.nm(ch)||'#'+c)+'</b><small>'+esc((B.nm(co)||'')+' · '+by[c].d+' '+(am()?'ለዛሬ':'due')+' · '+by[c].n)+'</small></div>'+ic('chev')+'</button>'}).join(''):B.empty('chart',am()?'እስካሁን የተሳሳተ ጥያቄ የለም። ልምምድ ይስሩ።':'No wrong answers yet. Do some practice first.');
+h+='<button class="li" data-a="weak"><div class="avt">⚠️</div><div class="b"><b>'+(am()?'ደካማ ርዕሶች':'Weak topics')+'</b></div>'+ic('chev')+'</button>';return{t:am()?'ክለሳ':'Revise',h:h}})};
+A.revise=function(){B.go('revise')};
+A.srsgo=function(a){var c=a.getAttribute('data-ch');load().then(function(s){var now=Date.now(),all=Object.keys(s.m).filter(function(i){return s.m[i].c==c}),due=all.filter(function(i){return s.m[i].d<=now}),ids=(due.length?due:all).slice(0,20);if(!ids.length)return;W.__srsRun={ch:c,ids:ids};B.go('quiz',{ch:+c,title:'🔁 '+(B.nm(S.ch[c]||{})||''),kind:'retry',items:ids.map(function(i){return s.m[i].q}),m:'practice'})})};
+function pct(a){return a.total?Math.round(a.score*100/a.total):0}
+function avg(x){return x.length?Math.round(x.reduce(function(s,v){return s+v},0)/x.length):null}
+function fp(x){return x==null?'—':x+'%'}
+function prog(id){if(!id||!SB||!SB.uid)return Promise.resolve('');return B.cached('att','practice_attempts?select=chapter_id,kind,score,total,created_at&user_id=eq.'+SB.uid()+'&order=created_at.desc&limit=1000').then(function(rows){var r=(rows||[]).filter(function(a){return a.kind!='retry'&&((S.ch[a.chapter_id]||{}).course_id==id)});
+if(!r.length)return'<div class="cd"><div class="row"><b>📈 '+(am()?'እድገት':'Progress')+'</b></div><div class="sm">'+(am()?'እስካሁን ውጤት የለም።':'No scores yet.')+'</div></div>';
+var a=avg(r.map(pct)),k=function(t){return avg(r.filter(function(x){return t?x.kind==t:x.kind!='mid'&&x.kind!='final'}).map(pct))};
+return'<div class="cd"><div class="row"><b>📈 '+(am()?'እድገት':'Progress')+'</b><span class="bdg f0 '+(a>=60?'ok':'er')+'">'+a+'%</span></div><div class="bar"><i style="width:'+a+'%"></i></div><div class="sm" style="margin-top:6px">'+r.length+' '+(am()?'ሙከራዎች':'attempts')+' · Mid '+fp(k('mid'))+' · Final '+fp(k('final'))+' · Practice '+fp(k())+'</div></div>'}).catch(function(){return''})}
+var rs=R.subject;R.subject=function(p){return Promise.resolve(rs.apply(this,arguments)).then(function(r){if(!r||r.h==null)return r;r.h=r.h.replace(/<button class="li" data-a="insights"[\s\S]*?<\/button>/,'');return prog(p&&p.id).then(function(c){r.h=c+r.h;return r})})};
+var rm=R.me;if(rm)R.me=function(){return Promise.resolve(rm.apply(this,arguments)).then(function(r){if(!r||r.h==null)return r;return load().then(function(s){var now=Date.now(),d=Object.keys(s.m).filter(function(i){return s.m[i].d<=now}).length,t='<button class="mtl" data-a="revise"><span class="mti">🔁</span><span><b>'+(am()?'ክለሳ':'Revise')+'</b>'+(d?'<small>'+d+' '+(am()?'ለዛሬ':'due today')+'</small>':'')+'</span></button>',m=['<div class="mtg"><button class="mtl" data-a="mynotes">','<div class="mtg"><button class="mtl" data-a="tour">'],i;
+for(i=0;i<m.length;i++)if(r.h.indexOf(m[i])>=0){r.h=r.h.replace(m[i],'<div class="mtg">'+t+m[i].slice(17));return r}
+r.h=r.h.replace('<button class="mtx" data-a="logout">','<div class="mtg">'+t+'</div><button class="mtx" data-a="logout">');return r})})}})();
