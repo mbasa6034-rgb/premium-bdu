@@ -2,7 +2,7 @@ function yk(v){return v==null||v===''||v==0?'201-':String(v)}
 (function(){
 var W=window,B=W.BDU,R=B.R,A=B.A,S=B.S,T=B.T,esc=B.esc,ic=B.ic;
 function L(k,en){var x=T(k);return x==k?en:x}
-var SEC=[['notes','crown','Premium Note',1],['practice','book','Practice',0],['mid','star','Mid Exam',1],['final','star','Final Exam',1]];
+var SEC=[['notes','crown','Premium Note',1],['practice','book','Practice',0],['mid','star','Mid Exam',1],['final','star','Final Exam',1],['test','star','Past Test',1]];
 var LOCKED={notes:1,mid:1,final:1};
 function chsOf(c){return S.chs.filter(function(x){return x.course_id==c.id})}
 function aiBar(ctx){return B.aiBar?B.aiBar(ctx):''}
