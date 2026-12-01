@@ -1,0 +1,362 @@
+{
+  "exam": "mid",
+  "course": "Civics and Ethical Education",
+  "year": 2016,
+  "semester": 1,
+  "title": "Mid Exam 2016 E.C. Semester 1 – Civics and Ethical Education (Bahir Dar University)",
+  "title_am": "የመካከለኛ ፈተና 2016 ዓ.ም. ሴሚስተር 1 – ሲቪክስና ሥነ ምግባር ትምህርት (ባሕር ዳር ዩኒቨርሲቲ)",
+  "items": [
+    {
+      "id": 1,
+      "q": "According to Friedrich Nietzsche, it is virtuous to treat others as more important than us aimed to realize excellence and creativity.",
+      "o": [
+        "TRUE",
+        "FALSE"
+      ],
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "a": 1,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks whether Nietzsche taught that virtue means placing others above yourself.</p>\n<p><b>🧠 Concepts from zero:</b> Virtue means a strong quality that helps a person live well. Nietzsche focused on strength, creativity, self-overcoming, and developing one's abilities. He questioned moral systems that demand self-denial or make people feel guilty for seeking excellence. This does not mean people should harm others. It means his view of excellence is not simply putting everyone else first.</p>\n<p><b>💡 Everyday example:</b> A student develops a new idea through effort and courage. The student does not need to make their own growth unimportant.</p>\n<p><b>✅ Correct answer: FALSE.</b> The statement describes self-sacrificing altruism more than Nietzsche's central view of virtue.</p>\n<p><b>❌ Why TRUE is wrong:</b> It treats self-denial as Nietzsche's main ideal. That misses his emphasis on self-development and excellence.</p>\n<p><b>📌 Conclusion:</b> Nietzsche is linked with self-overcoming and creativity. <b>Exam tip:</b> Do not confuse Nietzsche with ethical altruism.</p>",
+      "explain_am": "<p><b>ጥያቄው ምን ይጠይቃል?</b> ኒቼ በጎነት ማለት ሌሎችን ከራሳችን በላይ ማስቀደም ነው ብሎ አስተምሯልን?</p>\n<p><b>🧠 ጽንሰ-ሐሳቡ:</b> በጎነት (Virtue) ማለት ሰውን ጥሩ ኑሮ እንዲኖር የሚረዳ ጥሩ ባህሪ ነው። ኒቼ (Nietzsche) ራስን ማሻሻል (Self-overcoming)፣ ፈጠራ (Creativity) እና ብቃትን ማዳበርን አጽንኦት ሰጥቷል። ሁልጊዜ ራስን ከሌሎች በታች ማድረግ የእሱ ዋና ሐሳብ አይደለም።</p>\n<p><b>ምሳሌ:</b> ተማሪ በጥረት አዲስ ሐሳብ ሲያፈልቅ የራሱን ችሎታ እያዳበረ ነው።</p>\n<p><b>✅ ትክክለኛ መልስ: FALSE.</b> ይህ አባባል ራስን መስዋዕት ማድረግን እንደ ኒቼ ዋና ትምህርት ያቀርባል፤ ይህ ግን ትክክል አይደለም።</p>\n<p><b>📌 የፈተና ማስታወሻ:</b> Nietzsche = Self-overcoming, creativity, and excellence.</p>"
+    },
+    {
+      "id": 2,
+      "q": "In a democratic system, enjoying one's own right has an implication to recognize the rights of others.",
+      "o": [
+        "TRUE",
+        "FALSE"
+      ],
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "a": 0,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks whether using your rights also requires respecting other people's rights.</p>\n<p><b>🧠 Concepts from zero:</b> A right is a freedom or protection that people are entitled to enjoy. Democracy protects the rights of all people, not only one person. Your freedom has limits when it harms another person's equal freedom. Rights therefore come with respect and responsibility.</p>\n<p><b>💡 Everyday example:</b> You may speak freely during a campus discussion. You should also allow classmates to speak.</p>\n<p><b>✅ Correct answer: TRUE.</b> Democratic rights work together. Respecting your rights includes recognizing the same rights in others.</p>\n<p><b>❌ Why FALSE is wrong:</b> It separates your rights from other people's rights. That encourages selfish use of freedom.</p>\n<p><b>📌 Conclusion:</b> Democracy requires mutual respect. <b>Exam tip:</b> Remember that rights and responsibilities go together.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> በዴሞክራሲ ውስጥ የራስን መብት መጠቀም የሌሎችንም መብት ማክበርን ይጠይቃልን?</p>\n<p><b>🧠 ጽንሰ-ሐሳብ:</b> መብት (Right) ማለት ሰው ሊያገኘው የሚገባ ነፃነት ወይም ጥበቃ ነው። ዴሞክራሲ (Democracy) የአንድ ሰውን ብቻ ሳይሆን የሁሉንም ሰዎች መብት ይጠብቃል። የእኔ ነፃነት የሌላውን እኩል ነፃነት መጉዳት የለበትም።</p>\n<p><b>ምሳሌ:</b> በክፍል ውስጥ ሃሳብህን መግለጽ ትችላለህ፤ የክፍል ጓደኞችህም እንዲናገሩ መፍቀድ አለብህ።</p>\n<p><b>✅ ትክክለኛ መልስ: TRUE.</b> የራስን መብት ማክበር የሌሎችንም መብት ማወቅና ማክበር ያካትታል።</p>\n<p><b>📌 የፈተና ማስታወሻ:</b> መብትና ኃላፊነት (Rights and responsibilities) አብረው ይሄዳሉ።</p>"
+    },
+    {
+      "id": 3,
+      "q": "To Aristotle, a virtuous life tests the extremes of both excessive repression and enjoys excessive indulgence.",
+      "o": [
+        "TRUE",
+        "FALSE"
+      ],
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "a": 1,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks whether Aristotle thought a virtuous life involves extreme repression and extreme indulgence.</p>\n<p><b>🧠 Concepts from zero:</b> Aristotle's virtue ethics teaches that virtue usually lies between two extremes. One extreme is excess. The other is deficiency. The virtuous mean is the balanced response that fits the situation. It is not always a mathematical middle. It requires practical wisdom.</p>\n<p><b>💡 Everyday example:</b> Courage lies between cowardice and recklessness. A courageous student faces a fair challenge without acting carelessly.</p>\n<p><b>✅ Correct answer: FALSE.</b> Aristotle advised avoiding extremes, not enjoying both extremes. The statement's wording also conflicts with his doctrine of the mean.</p>\n<p><b>❌ Why TRUE is wrong:</b> It suggests virtue accepts extreme repression and excessive indulgence. Aristotle instead teaches balance guided by reason.</p>\n<p><b>📌 Conclusion:</b> Aristotle = Golden Mean. <b>Exam tip:</b> Match virtue with balance between excess and deficiency.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> አሪስጣጣሊስ በጎ ሕይወት ከሁለቱም ጽንፎች ማለትም ከመጠን በላይ መገደብና ከመጠን በላይ መደሰት ጋር ይያያዛል ብሎ ያስተምራልን?</p>\n<p><b>🧠 ጽንሰ-ሐሳብ:</b> የአሪስጣጣሊስ የበጎ ምግባር ሥነ-ምግባር (Virtue Ethics) በጎ ባህሪ ብዙ ጊዜ በሁለት ጽንፎች መካከል እንዳለ ያስተምራል። አንዱ ከመጠን በላይ መሆን (Excess) ነው፤ ሌላው ከመጠን በታች መሆን (Deficiency) ነው። ተገቢው መካከለኛ መጠን (Golden Mean) በምክንያትና በሁኔታ የሚመራ ሚዛናዊ ባህሪ ነው።</p>\n<p><b>ምሳሌ:</b> ድፍረት (Courage) በፍርሃትና በግዴለሽነት መካከል ያለ ተገቢ ባህሪ ነው።</p>\n<p><b>✅ ትክክለኛ መልስ: FALSE.</b> አሪስጣጣሊስ ጽንፎችን አይደግፍም፤ ሚዛንን ያስተምራል።</p>\n<p><b>📌 የፈተና ማስታወሻ:</b> Aristotle = Golden Mean (መካከለኛ ሚዛን).</p>"
+    },
+    {
+      "id": 4,
+      "q": "Deontological theory defines a morally right action in terms of its intention without giving due regard to consequences.",
+      "o": [
+        "TRUE",
+        "FALSE"
+      ],
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "a": 0,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks whether duty-based ethics judges actions mainly by moral duty and intention, not results.</p>\n<p><b>🧠 Concepts from zero:</b> Deontology is an ethical theory focused on duties, rules, and moral principles. It asks whether an action follows a moral duty. Consequences may matter in real decisions, but they do not determine moral rightness in the same way they do in consequentialist theories. Kant is a major deontological thinker.</p>\n<p><b>💡 Everyday example:</b> Returning a lost wallet is right because honesty and respect for ownership matter. You should return it even if nobody is watching.</p>\n<p><b>✅ Correct answer: TRUE.</b> The statement describes the central contrast between deontological ethics and consequence-based ethics.</p>\n<p><b>❌ Why FALSE is wrong:</b> It would deny the role of duty and intention in deontology.</p>\n<p><b>📌 Conclusion:</b> Deontology = duty and moral rules. <b>Exam tip:</b> Compare it with utilitarianism, which focuses on outcomes.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> Deontological theory ድርጊትን በግዴታና በዓላማ እንጂ በውጤቱ ብቻ አይመዝንም ይላልን?</p>\n<p><b>🧠 ጽንሰ-ሐሳብ:</b> ግዴታ-ተኮር ሥነ-ምግባር (Deontology) በግዴታ (Duty)፣ በሕግጋትና በሥነ-ምግባር መርሆዎች ላይ ያተኩራል። ድርጊቱ ተገቢውን ግዴታ ተከትሏልን ብሎ ይጠይቃል። ይህ ከውጤት-ተኮር አስተሳሰብ (Consequentialism) ይለያል።</p>\n<p><b>ምሳሌ:</b> የጠፋ ቦርሳ መመለስ ትክክል ነው፤ ምክንያቱም ሐቀኝነትና የሌላውን ንብረት ማክበር ግዴታ ናቸው።</p>\n<p><b>✅ ትክክለኛ መልስ: TRUE.</b> አባባሉ የDeontology ዋና ሐሳብን ይገልጻል።</p>\n<p><b>📌 የፈተና ማስታወሻ:</b> Deontology = Duty; Utilitarianism = Consequences.</p>"
+    },
+    {
+      "id": 5,
+      "q": "According to Kant, good motive is a prerequisite to judge the morality of human actions regardless of consequences.",
+      "o": [
+        "TRUE",
+        "FALSE"
+      ],
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "a": 0,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks whether Kant gives central importance to a good motive when judging moral actions.</p>\n<p><b>🧠 Concepts from zero:</b> Kant says a good will is good in itself. A person acts with moral worth when acting from duty. This means doing what is right because it is right, not merely for reward, praise, fear, or personal benefit. The result may not be successful, but the moral intention still matters.</p>\n<p><b>💡 Everyday example:</b> You help a classmate because helping is your duty. You do not help only to receive a gift.</p>\n<p><b>✅ Correct answer: TRUE.</b> Kant's ethics gives strong importance to the motive and the duty behind an action.</p>\n<p><b>❌ Why FALSE is wrong:</b> It ignores Kant's idea of good will and acting from duty.</p>\n<p><b>📌 Conclusion:</b> Kant focuses on good will and duty. <b>Exam tip:</b> A good result alone does not prove moral worth in Kant's theory.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> ካንት የሰውን ድርጊት ሥነ-ምግባራዊነት ለመመዘን ጥሩ ዓላማ (Good motive) አስፈላጊ ነው ይላልን?</p>\n<p><b>🧠 ጽንሰ-ሐሳብ:</b> ካንት (Kant) ጥሩ ፈቃድ (Good Will) በራሱ ጥሩ ነው ይላል። ሰው ትክክለኛውን ነገር የሚያደርገው ትክክል ስለሆነ ከሆነ ድርጊቱ ሥነ-ምግባራዊ ዋጋ አለው። ለሽልማት፣ ለዝና ወይም ለጥቅም ብቻ መሥራት ከዚህ ይለያል።</p>\n<p><b>ምሳሌ:</b> ጓደኛህን የምትረዳው መርዳት ተገቢ ስለሆነ እንጂ ስጦታ ለማግኘት ብቻ አይደለም።</p>\n<p><b>✅ ትክክለኛ መልስ: TRUE.</b> ካንት የድርጊቱን ዓላማና ከግዴታ መነሳቱን አጽንኦት ይሰጣል።</p>\n<p><b>📌 የፈተና ማስታወሻ:</b> Kant = Good Will + Duty (ጥሩ ፈቃድና ግዴታ).</p>"
+    },
+    {
+      "id": 6,
+      "q": "To ethical subjectivists, moral values and principles are relative to the culture of the society.",
+      "o": [
+        "TRUE",
+        "FALSE"
+      ],
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "a": 1,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks whether ethical subjectivism says moral values depend on a society's culture.</p>\n<p><b>🧠 Concepts from zero:</b> Ethical subjectivism usually connects moral judgments to an individual's attitudes or feelings. Cultural relativism says moral standards differ across cultures. These are related forms of moral relativism, but they are not the same theory. The statement describes cultural relativism more accurately.</p>\n<p><b>💡 Everyday example:</b> If one person says an action is wrong because they personally dislike it, that is subjectivist reasoning. If a rule differs between societies, that is a cultural-relativist claim.</p>\n<p><b>✅ Correct answer: FALSE.</b> The statement confuses individual ethical subjectivism with cultural relativism.</p>\n<p><b>❌ Why TRUE is wrong:</b> It assigns the culture-based definition to ethical subjectivism. Culture is the key focus of cultural relativism.</p>\n<p><b>📌 Conclusion:</b> Subjectivism focuses on personal attitudes; cultural relativism focuses on social cultures. <b>Exam tip:</b> Watch the difference between individual and society.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> Ethical Subjectivism የሥነ-ምግባር እሴቶች በማህበረሰቡ ባህል ላይ ይመሰረታሉ ይላልን?</p>\n<p><b>⚠️ አስፈላጊ ልዩነት:</b> የግል ሥነ-ምግባር አመለካከት (Ethical Subjectivism) የሥነ-ምግባር ፍርድን ከግለሰብ ስሜትና አመለካከት ጋር ያያይዛል። ባህላዊ አንጻራዊነት (Cultural Relativism) ግን የሥነ-ምግባር መርሆዎች ከማህበረሰብ ባህል ጋር እንደሚለያዩ ይናገራል። ሁለቱ ተመሳሳይ አይደሉም።</p>\n<p><b>ምሳሌ:</b> “ይህ ድርጊት ለእኔ ስህተት ነው” ማለት የግል አመለካከት ነው። የተለያዩ ማህበረሰቦች የተለያዩ ልማዶች አሏቸው ማለት ደግሞ ባህላዊ አንጻራዊነት ነው።</p>\n<p><b>✅ ትክክለኛ መልስ: FALSE.</b> አባባሉ የCultural Relativism ሐሳብን ከEthical Subjectivism ጋር አቀላቅሏል።</p>\n<p><b>📌 የፈተና ማስታወሻ:</b> Subjectivism = individual view; Cultural relativism = society's culture.</p>"
+    },
+    {
+      "id": 7,
+      "q": "According to Plato's philosophy of virtue, vice happens when the irrational parts of the soul is dominated by reason.",
+      "o": [
+        "TRUE",
+        "FALSE"
+      ],
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "a": 1,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks whether Plato thought vice occurs when reason controls the non-rational parts of the soul.</p>\n<p><b>🧠 Concepts from zero:</b> Plato describes the soul as having three parts: reason, spirit, and appetite. Reason should guide the whole soul. Spirit should support courage and honor. Appetite seeks bodily desires, such as food and pleasure. A well-ordered soul exists when each part performs its proper role under reason. Vice appears when the soul is disordered, not when reason guides it.</p>\n<p><b>💡 Everyday example:</b> You want to cheat for a quick mark. Your reason reminds you that honesty matters. Following reason supports a virtuous choice.</p>\n<p><b>✅ Correct answer: FALSE.</b> Reason's proper leadership is part of virtue. Vice results from disorder or improper control among the soul's parts.</p>\n<p><b>❌ Why TRUE is wrong:</b> It reverses Plato's idea. It treats reason's proper role as a cause of vice.</p>\n<p><b>📌 Conclusion:</b> Plato values a harmonious soul guided by reason. <b>Exam tip:</b> Reason should rule; appetite should not rule.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> በፕላቶ አስተሳሰብ ምክንያት የማይመሩ የነፍስ ክፍሎች በምክንያት ሲቆጣጠሩ ክፋት ይፈጠራልን?</p>\n<p><b>🧠 ጽንሰ-ሐሳብ:</b> ፕላቶ (Plato) ነፍስን በሦስት ክፍሎች ይመለከታል፤ ምክንያት (Reason)፣ መንፈስ/ጽናት (Spirit) እና ፍላጎት (Appetite)። ምክንያት ሌሎቹን መምራት አለበት። ይህ ሚዛናዊ ነፍስን ይፈጥራል። ክፋት (Vice) የሚመጣው ነፍስ ሥርዓቷን ስታጣ ነው፤ ምክንያት በትክክል ሲመራ አይደለም።</p>\n<p><b>ምሳሌ:</b> ፈተና ላይ ለመኮረጅ ፍላጎት ቢኖርህም ምክንያትህ ሐቀኝነትን እንድትመርጥ ይመራሃል።</p>\n<p><b>✅ ትክክለኛ መልስ: FALSE.</b> ምክንያት ነፍስን በትክክል መምራቱ የበጎ ምግባር መሠረት ነው።</p>\n<p><b>📌 የፈተና ማስታወሻ:</b> Plato = Reason should guide spirit and appetite.</p>"
+    },
+    {
+      "id": 8,
+      "q": "Its main concern is giving priority for common good.",
+      "o": [
+        "A. Civic-mindedness",
+        "B. Compromise",
+        "C. Civil Discourse",
+        "D. Civility"
+      ],
+      "options": [
+        "A. Civic-mindedness",
+        "B. Compromise",
+        "C. Civil Discourse",
+        "D. Civility"
+      ],
+      "a": 0,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to match the definition with the correct civic virtue principle.</p>\n<p><b>🧠 Concept from zero:</b> Common good means what benefits the community as a whole. Civic-mindedness means thinking beyond personal benefit and caring about public welfare. A civic-minded person supports fair rules, shared services, and community needs. For example, protecting a shared campus library helps many students. The best match is A, Civic-mindedness. B is about reaching an agreement by mutual adjustment. C is respectful discussion. D is polite behavior. Those ideas may support the common good, but they are not its main definition.</p>\n<p><b>✅ Correct answer: A. Civic-mindedness.</b> This option gives the closest meaning of the statement.</p>\n<p><b>❌ Why each other choice is wrong:</b></p><ul><li><b>B. Compromise:</b> Compromise means adjusting positions to reach an agreement. It does not specifically mean putting the common good first.</li><li><b>C. Civil Discourse:</b> Civil discourse means respectful discussion. It describes how people debate, not the main concern of serving the common good.</li><li><b>D. Civility:</b> Civility means polite and respectful behavior. It does not by itself mean prioritizing the community's shared welfare.</li></ul>\n<p><b>📌 Conclusion:</b> Learn the difference between common good, agreement, discussion, and polite conduct. <b>Exam tip:</b> Match the key phrase in the definition to the exact meaning of each term.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> የተሰጠውን ትርጉም ከትክክለኛው የሲቪክ በጎ ባህሪ ጋር ማዛመድ ነው።</p><p>የጋራ ጥቅም (Common Good) ማለት ለአንድ ሰው ብቻ ሳይሆን ለማህበረሰቡ በአጠቃላይ የሚጠቅም ነገር ነው። Civic-mindedness ማለት የግል ጥቅምን ብቻ ሳይመለከት የህዝብን ደህንነትና ጥቅም ማሰብ ነው። ለምሳሌ የዩኒቨርሲቲ ቤተ-መጻሕፍትን መጠበቅ ለብዙ ተማሪዎች ይጠቅማል። A ትክክለኛ ነው። B ስምምነት ለመድረስ መስማማት ነው፤ C በክብር መወያየት ነው፤ D ጨዋነት ነው።</p><p><b>📌 ማስታወሻ:</b> Civic-mindedness = የጋራ ጥቅም፤ Compromise = ስምምነት፤ Civil Discourse = በክብር ውይይት፤ Civility = ጨዋነት።</p>"
+    },
+    {
+      "id": 9,
+      "q": "A behavior that should prevail to settle conflicts peacefully.",
+      "o": [
+        "A. Civic-mindedness",
+        "B. Compromise",
+        "C. Civil Discourse",
+        "D. Civility"
+      ],
+      "options": [
+        "A. Civic-mindedness",
+        "B. Compromise",
+        "C. Civil Discourse",
+        "D. Civility"
+      ],
+      "a": 1,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to match the definition with the correct civic virtue principle.</p>\n<p><b>🧠 Concept from zero:</b> Compromise means that people with different views each adjust something to reach an acceptable agreement. Neither side gets everything it wants. This can settle a disagreement without force. For example, two student groups may agree to share a meeting room at different times. The best match is B, Compromise. A is concern for the common good. C is respectful public discussion. D is polite conduct.</p>\n<p><b>✅ Correct answer: B. Compromise.</b> This option gives the closest meaning of the statement.</p>\n<p><b>❌ Why each other choice is wrong:</b></p><ul><li><b>A. Civic-mindedness:</b> Civic-mindedness means caring about public welfare. It does not specifically describe the act of settling a disagreement through mutual adjustment.</li><li><b>C. Civil Discourse:</b> Civil discourse means discussing disagreements respectfully. People may discuss an issue without reaching a compromise.</li><li><b>D. Civility:</b> Civility means polite conduct. It helps peaceful discussion, but it is not the process of making mutual concessions.</li></ul>\n<p><b>📌 Conclusion:</b> Learn the difference between common good, agreement, discussion, and polite conduct. <b>Exam tip:</b> Match the key phrase in the definition to the exact meaning of each term.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> የተሰጠውን ትርጉም ከትክክለኛው የሲቪክ በጎ ባህሪ ጋር ማዛመድ ነው።</p><p>Compromise (መግባባት/መካከለኛ መፍትሔ) ማለት ሁለት ወይም ከዚያ በላይ የተለያዩ አመለካከቶች ያላቸው ወገኖች እያንዳንዳቸው ትንሽ በመለወጥ የሚቀበሉት ስምምነት ላይ መድረስ ነው። ለምሳሌ ሁለት የተማሪ ቡድኖች አንድን ክፍል በተለያየ ሰዓት ለመጠቀም ሊስማሙ ይችላሉ። B ትክክለኛ ነው። A የጋራ ጥቅምን ማስቀደም ነው፤ C በክብር መወያየት ነው፤ D ጨዋነት ነው።</p><p><b>📌 ማስታወሻ:</b> Civic-mindedness = የጋራ ጥቅም፤ Compromise = ስምምነት፤ Civil Discourse = በክብር ውይይት፤ Civility = ጨዋነት።</p>"
+    },
+    {
+      "id": 10,
+      "q": "Arguing in a way that doesn't cause violence to the public.",
+      "o": [
+        "A. Civic-mindedness",
+        "B. Compromise",
+        "C. Civil Discourse",
+        "D. Civility"
+      ],
+      "options": [
+        "A. Civic-mindedness",
+        "B. Compromise",
+        "C. Civil Discourse",
+        "D. Civility"
+      ],
+      "a": 2,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to match the definition with the correct civic virtue principle.</p>\n<p><b>🧠 Concept from zero:</b> Civil discourse means discussing or debating public issues through words and reasons. It avoids threats, insults, and violence. People can disagree strongly while still listening and giving reasons. For example, students can debate a campus rule without fighting. The best match is C, Civil Discourse. A focuses on the common good. B is mutual adjustment to reach agreement. D is polite behavior in general.</p>\n<p><b>✅ Correct answer: C. Civil Discourse.</b> This option gives the closest meaning of the statement.</p>\n<p><b>❌ Why each other choice is wrong:</b></p><ul><li><b>A. Civic-mindedness:</b> Civic-mindedness means caring about the common good. It is not specifically the method of discussing public issues.</li><li><b>B. Compromise:</b> Compromise means each side adjusts something to reach agreement. Discussion can happen even when no agreement is reached.</li><li><b>D. Civility:</b> Civility means polite behavior. Civil discourse is more specific: it is respectful reasoning and debate about issues.</li></ul>\n<p><b>📌 Conclusion:</b> Learn the difference between common good, agreement, discussion, and polite conduct. <b>Exam tip:</b> Match the key phrase in the definition to the exact meaning of each term.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> የተሰጠውን ትርጉም ከትክክለኛው የሲቪክ በጎ ባህሪ ጋር ማዛመድ ነው።</p><p>Civil Discourse (በሥልጡንና በክብር መወያየት) ማለት ስለ ህዝባዊ ጉዳዮች በምክንያትና በቃላት መከራከር ነው። ስድብ፣ ማስፈራራትና ጥቃት አይጠቀምም። ሰዎች በጣም ቢለያዩም በክብር መወያየት ይችላሉ። C ትክክለኛ ነው። A የጋራ ጥቅም ነው፤ B ስምምነት ነው፤ D አጠቃላይ ጨዋነት ነው።</p><p><b>📌 ማስታወሻ:</b> Civic-mindedness = የጋራ ጥቅም፤ Compromise = ስምምነት፤ Civil Discourse = በክብር ውይይት፤ Civility = ጨዋነት።</p>"
+    },
+    {
+      "id": 11,
+      "q": "Being behave in a polite and civilized way to respect others.",
+      "o": [
+        "A. Civic-mindedness",
+        "B. Compromise",
+        "C. Civil Discourse",
+        "D. Civility"
+      ],
+      "options": [
+        "A. Civic-mindedness",
+        "B. Compromise",
+        "C. Civil Discourse",
+        "D. Civility"
+      ],
+      "a": 3,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to match the definition with the correct civic virtue principle.</p>\n<p><b>🧠 Concept from zero:</b> Civility means treating people with politeness, respect, and self-control. It applies even when people disagree. For example, listening without interrupting and speaking without insults show civility. The best match is D, Civility. A means caring about the community's common good. B means adjusting positions to reach agreement. C means respectful discussion of public issues.</p>\n<p><b>✅ Correct answer: D. Civility.</b> This option gives the closest meaning of the statement.</p>\n<p><b>❌ Why each other choice is wrong:</b></p><ul><li><b>A. Civic-mindedness:</b> Civic-mindedness means concern for the community's welfare. It is not simply polite behavior toward another person.</li><li><b>B. Compromise:</b> Compromise means mutual adjustment to reach agreement. A person can behave politely without making a compromise.</li><li><b>C. Civil Discourse:</b> Civil discourse means respectful discussion of public matters. Civility is the broader habit of polite and respectful conduct.</li></ul>\n<p><b>📌 Conclusion:</b> Learn the difference between common good, agreement, discussion, and polite conduct. <b>Exam tip:</b> Match the key phrase in the definition to the exact meaning of each term.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> የተሰጠውን ትርጉም ከትክክለኛው የሲቪክ በጎ ባህሪ ጋር ማዛመድ ነው።</p><p>Civility (ጨዋነትና አክብሮት) ማለት ሌሎችን በትህትና፣ በክብርና በራስ ቁጥጥር መያዝ ነው። በአመለካከት ልዩነት ጊዜም ይህ መታየት አለበት። ሰውን ሳታቋርጥ ማዳመጥና ሳትሳደብ መናገር ጨዋነት ነው። D ትክክለኛ ነው። A የጋራ ጥቅምን ማሰብ ነው፤ B መስማማት ነው፤ C በክብር መከራከር ነው።</p><p><b>📌 ማስታወሻ:</b> Civic-mindedness = የጋራ ጥቅም፤ Compromise = ስምምነት፤ Civil Discourse = በክብር ውይይት፤ Civility = ጨዋነት።</p>"
+    },
+    {
+      "id": 12,
+      "q": "What motivates moral actions in the framework of ethical altruism?",
+      "o": [
+        "A. Self-interest and personal gain.",
+        "B. Individual happiness and well-being.",
+        "C. Sympathy and compassion towards others.",
+        "D. Social conformity and societal expectations."
+      ],
+      "options": [
+        "A. Self-interest and personal gain.",
+        "B. Individual happiness and well-being.",
+        "C. Sympathy and compassion towards others.",
+        "D. Social conformity and societal expectations."
+      ],
+      "a": 2,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to identify the correct idea about this topic.</p>\n<p><b>🧠 Concepts from zero:</b> Ethical altruism says that morally good action is motivated by concern for other people. Altruism means caring about another person's welfare, sometimes even when it costs you time or effort. Sympathy means feeling concern for someone who is suffering. Compassion adds a desire to help. For example, helping an injured student without expecting payment shows altruistic concern. C is correct because sympathy and compassion direct attention toward others. A focuses on personal gain. B focuses on the individual's own well-being. D focuses on following social pressure, not necessarily helping others.</p>\n<p><b>✅ Correct answer: C. Sympathy and compassion towards others.</b> This option best matches the concept explained above.</p>\n<p><b>❌ Why each other choice is wrong:</b></p><ul><li><b>A. Self-interest and personal gain.</b> A focuses on personal benefit. Altruism focuses on other people.</li><li><b>B. Individual happiness and well-being.</b> B focuses on one's own happiness. Altruism places others' welfare at the center.</li><li><b>D. Social conformity and societal expectations.</b> D is about obeying social expectations. People may conform without caring for others.</li></ul>\n<p><b>📌 Conclusion:</b> Learn the main concept and how it differs from nearby theories. <b>Exam tip:</b> Identify the key phrase before selecting an option.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> የተሰጡትን አማራጮች በመመርመር ትክክለኛውን ጽንሰ-ሐሳብ መምረጥ ነው።</p><p>Ethical Altruism (ለሌሎች ጥቅም መቆም) ማለት ሰው የሌሎችን ደህንነትና ጥቅም በማሰብ በጎ ድርጊት ማድረጉ ነው። Sympathy (ርኅራኄ) ሌላ ሰው ችግር ላይ ሲሆን ለእሱ መጨነቅ ነው። Compassion (ርኅራኄና ለመርዳት ፍላጎት) ደግሞ ከስሜቱ በላይ ለመርዳት መነሳሳትን ያካትታል። ለምሳሌ የተጎዳ ተማሪን ሽልማት ሳትጠብቅ መርዳት ነው። C ትክክለኛ ነው። A የግል ጥቅምን፣ B የግል ደስታን፣ D የማህበረሰብን ግፊት ያመለክታሉ።</p><p><b>📌 የማስታወሻ ምክር:</b> በጥያቄው ውስጥ ያለውን ቁልፍ ቃል ፈልግ፤ ከዚያ አማራጮቹን አነጻጽር።</p>"
+    },
+    {
+      "id": 13,
+      "q": "According to Immanuel Kant's statement that \"only good will is good without qualification,\" what is the defining characteristic of a morally good will?",
+      "o": [
+        "A. It depends on external circumstances and conditions.",
+        "B. It is influenced by personal talents and character traits.",
+        "C. It remains good under all conditions and is independent of external factors.",
+        "D. It is only considered good if it leads to personal gain or pleasure."
+      ],
+      "options": [
+        "A. It depends on external circumstances and conditions.",
+        "B. It is influenced by personal talents and character traits.",
+        "C. It remains good under all conditions and is independent of external factors.",
+        "D. It is only considered good if it leads to personal gain or pleasure."
+      ],
+      "a": 2,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to identify the correct idea about this topic.</p>\n<p><b>🧠 Concepts from zero:</b> Kant says a good will is good in itself. Its moral value does not depend on luck, success, wealth, talent, or praise. A person has a good will when choosing to act from duty and respect for moral law. A helpful result can happen by chance. But a good will is about the moral reason for choosing the action. C is correct because it says good will remains good regardless of outside conditions. A makes it depend on circumstances. B makes it depend on talents. D makes it depend on personal benefit.</p>\n<p><b>✅ Correct answer: C. It remains good under all conditions and is independent of external factors.</b> This option best matches the concept explained above.</p>\n<p><b>❌ Why each other choice is wrong:</b></p><ul><li><b>A. It depends on external circumstances and conditions.</b> A makes moral worth depend on outside conditions. Kant says good will is good in itself.</li><li><b>B. It is influenced by personal talents and character traits.</b> B makes goodness depend on talents or personality traits. Kant does not define good will this way.</li><li><b>D. It is only considered good if it leads to personal gain or pleasure.</b> D makes goodness depend on pleasure or gain. Kant separates moral worth from personal reward.</li></ul>\n<p><b>📌 Conclusion:</b> Learn the main concept and how it differs from nearby theories. <b>Exam tip:</b> Identify the key phrase before selecting an option.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> የተሰጡትን አማራጮች በመመርመር ትክክለኛውን ጽንሰ-ሐሳብ መምረጥ ነው።</p><p>ካንት ጥሩ ፈቃድ (Good Will) በራሱ ጥሩ ነው ይላል። ዋጋው በውጫዊ ሁኔታ፣ በዕድል፣ በሀብት፣ በችሎታ ወይም በሽልማት አይወሰንም። ሰው ትክክለኛውን ነገር ከግዴታ (Duty) ተነስቶ ሲያደርግ ጥሩ ፈቃድ ያሳያል። C ይህን ትርጉም ይይዛል። A በሁኔታ ላይ፣ B በችሎታ ላይ፣ D በግል ጥቅም ላይ ይመሰረታል ይላሉ።</p><p><b>📌 የማስታወሻ ምክር:</b> በጥያቄው ውስጥ ያለውን ቁልፍ ቃል ፈልግ፤ ከዚያ አማራጮቹን አነጻጽር።</p>"
+    },
+    {
+      "id": 14,
+      "q": "An important virtue to step out of one's own comfort zone and to be sympathetic to diverse thoughts is:",
+      "o": [
+        "A. Open-mindedness",
+        "B. Healthy skepticism",
+        "C. Civil discourse",
+        "D. Civility"
+      ],
+      "options": [
+        "A. Open-mindedness",
+        "B. Healthy skepticism",
+        "C. Civil discourse",
+        "D. Civility"
+      ],
+      "a": 0,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to identify the correct idea about this topic.</p>\n<p><b>🧠 Concepts from zero:</b> Open-mindedness means being willing to consider ideas that differ from your own. It does not mean accepting every idea. It means listening fairly and checking reasons before judging. A comfort zone is a familiar way of thinking or acting. Leaving it helps you learn from people with different experiences. A is correct. Healthy skepticism means asking for evidence. Civil discourse means respectful discussion. Civility means polite behavior. These can support open-mindedness, but they are not its main meaning.</p>\n<p><b>✅ Correct answer: A. Open-mindedness</b> This option best matches the concept explained above.</p>\n<p><b>❌ Why each other choice is wrong:</b></p><ul><li><b>B. Healthy skepticism</b> B means questioning claims and asking for evidence. It is not the same as welcoming different views.</li><li><b>C. Civil discourse</b> C means respectful public discussion. It describes how people discuss, not the attitude of considering new ideas.</li><li><b>D. Civility</b> D means polite conduct. A person can be polite without being open to different ideas.</li></ul>\n<p><b>📌 Conclusion:</b> Learn the main concept and how it differs from nearby theories. <b>Exam tip:</b> Identify the key phrase before selecting an option.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> የተሰጡትን አማራጮች በመመርመር ትክክለኛውን ጽንሰ-ሐሳብ መምረጥ ነው።</p><p>Open-mindedness (ክፍት አስተሳሰብ) ማለት ከራስህ የተለየ ሐሳብ ለማዳመጥና ለመመርመር ፈቃደኛ መሆን ነው። ሁሉንም ሐሳብ ያለ ምርመራ መቀበል ማለት አይደለም። ምክንያቱን ማዳመጥና ከመፍረድ በፊት ማሰብ ነው። A ትክክለኛ ነው። Healthy skepticism ማስረጃ መጠየቅ ነው፤ Civil discourse በክብር መወያየት ነው፤ Civility ጨዋነት ነው።</p><p><b>📌 የማስታወሻ ምክር:</b> በጥያቄው ውስጥ ያለውን ቁልፍ ቃል ፈልግ፤ ከዚያ አማራጮቹን አነጻጽር።</p>"
+    },
+    {
+      "id": 15,
+      "q": "When individuals have a clear knowledge and understanding but they refuse to be actors in the politics of their country is known as:",
+      "o": [
+        "A. Parochial political culture",
+        "B. Participant Political Culture",
+        "C. Subject political culture",
+        "D. Maximal political culture"
+      ],
+      "options": [
+        "A. Parochial political culture",
+        "B. Participant Political Culture",
+        "C. Subject political culture",
+        "D. Maximal political culture"
+      ],
+      "a": 2,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to identify the correct idea about this topic.</p>\n<p><b>🧠 Concepts from zero:</b> Political culture describes how people understand and relate to politics. In a subject political culture, people know about government and political authority. However, they mostly see themselves as followers or receivers of government decisions. They do not actively take part in political life. A parochial culture has little awareness of the political system. A participant culture involves active participation. C is correct because the question describes awareness without active involvement. D is not the standard category in the usual classification.</p>\n<p><b>✅ Correct answer: C. Subject political culture</b> This option best matches the concept explained above.</p>\n<p><b>❌ Why each other choice is wrong:</b></p><ul><li><b>A. Parochial political culture</b> A describes low awareness or involvement in the wider political system. The question says people understand politics.</li><li><b>B. Participant Political Culture</b> B describes active political involvement. The question says they refuse to act.</li><li><b>D. Maximal political culture</b> D is not a standard category in the classic parochial, subject, and participant classification.</li></ul>\n<p><b>📌 Conclusion:</b> Learn the main concept and how it differs from nearby theories. <b>Exam tip:</b> Identify the key phrase before selecting an option.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> የተሰጡትን አማራጮች በመመርመር ትክክለኛውን ጽንሰ-ሐሳብ መምረጥ ነው።</p><p>Political Culture (የፖለቲካ ባህል) ማለት ሰዎች ስለ ፖለቲካና ስለ መንግሥት ያላቸው እውቀትና ተሳትፎ ነው። Subject Political Culture ውስጥ ሰዎች ስለ መንግሥት ያውቃሉ፤ ግን በፖለቲካ ውሳኔና ተግባር በንቃት አይሳተፉም። እንደ ውሳኔ ተቀባይ ይቆያሉ። C ትክክለኛ ነው። Parochial ዝቅተኛ የፖለቲካ ግንዛቤ ነው፤ Participant ንቁ ተሳትፎ ነው።</p><p><b>📌 የማስታወሻ ምክር:</b> በጥያቄው ውስጥ ያለውን ቁልፍ ቃል ፈልግ፤ ከዚያ አማራጮቹን አነጻጽር።</p>"
+    },
+    {
+      "id": 16,
+      "q": "Theory of morality that stipulates 'an action is morally good if it's done with good intention even that would mean the consequence of the action is bad'?",
+      "o": [
+        "A. Prima facie duty",
+        "B. Utilitarianism",
+        "C. Virtue ethics",
+        "D. Kantianism"
+      ],
+      "options": [
+        "A. Prima facie duty",
+        "B. Utilitarianism",
+        "C. Virtue ethics",
+        "D. Kantianism"
+      ],
+      "a": 3,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to identify the correct idea about this topic.</p>\n<p><b>🧠 Concepts from zero:</b> This question asks which theory gives priority to duty and intention, even when the result is bad. Kantianism is based on Kant's moral philosophy. It judges moral worth by the principle behind the action and whether the person acts from duty. Utilitarianism judges actions by their consequences, especially overall happiness or welfare. Virtue ethics focuses on good character. Prima facie duties are duties that normally apply but can conflict. D is correct. A is a duty concept, B is outcome-focused, and C is character-focused.</p>\n<p><b>✅ Correct answer: D. Kantianism</b> This option best matches the concept explained above.</p>\n<p><b>❌ Why each other choice is wrong:</b></p><ul><li><b>A. Prima facie duty</b> A refers to duties that normally apply, even when duties may conflict. It is not the full theory described.</li><li><b>B. Utilitarianism</b> B judges actions mainly by outcomes. The question says intention matters even if the outcome is bad.</li><li><b>C. Virtue ethics</b> C focuses on moral character and virtues. The question focuses on intention and duty.</li></ul>\n<p><b>📌 Conclusion:</b> Learn the main concept and how it differs from nearby theories. <b>Exam tip:</b> Identify the key phrase before selecting an option.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> የተሰጡትን አማራጮች በመመርመር ትክክለኛውን ጽንሰ-ሐሳብ መምረጥ ነው።</p><p>ጥያቄው ውጤቱ መጥፎ ቢሆንም በጥሩ ዓላማና በግዴታ የተፈጸመ ድርጊትን የሚያጽንኦት ንድፈ-ሐሳብ ይጠይቃል። Kantianism የካንት ሥነ-ምግባር ነው፤ የድርጊቱን መርህና ከግዴታ መነሳቱን ይመለከታል። Utilitarianism ውጤትንና አጠቃላይ ደስታን ያስቀድማል። Virtue Ethics ጥሩ ባህሪን ያተኩራል። D ትክክለኛ ነው።</p><p><b>📌 የማስታወሻ ምክር:</b> በጥያቄው ውስጥ ያለውን ቁልፍ ቃል ፈልግ፤ ከዚያ አማራጮቹን አነጻጽር።</p>"
+    },
+    {
+      "id": 17,
+      "q": "Aristotle's famous dictum \"man [human being] is by nature a social animal\" roughly implies....",
+      "o": [
+        "A. Human beings need each other for sustenance, survival and co-existence.",
+        "B. Human beings are by nature egoistic and instinct.",
+        "C. Human beings capability to distinguish what is 'right' from what is 'wrong'.",
+        "D. Human beings are territorial animals."
+      ],
+      "options": [
+        "A. Human beings need each other for sustenance, survival and co-existence.",
+        "B. Human beings are by nature egoistic and instinct.",
+        "C. Human beings capability to distinguish what is 'right' from what is 'wrong'.",
+        "D. Human beings are territorial animals."
+      ],
+      "a": 0,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to identify the correct idea about this topic.</p>\n<p><b>🧠 Concepts from zero:</b> Aristotle's statement means that human beings naturally live with others. People need cooperation, communication, shared rules, and relationships. Families, communities, and political societies help people survive and develop. Humans are not fully self-sufficient. For example, students depend on farmers, drivers, teachers, health workers, and other people. A is correct because it describes human interdependence. B describes selfishness, C concerns moral judgment, and D concerns control of territory.</p>\n<p><b>✅ Correct answer: A. Human beings need each other for sustenance, survival and co-existence.</b> This option best matches the concept explained above.</p>\n<p><b>❌ Why each other choice is wrong:</b></p><ul><li><b>B. Human beings are by nature egoistic and instinct.</b> B describes selfishness. Aristotle's point is human social dependence, not natural egoism.</li><li><b>C. Human beings capability to distinguish what is 'right' from what is 'wrong'.</b> C concerns moral reasoning. It does not explain why humans are social by nature.</li><li><b>D. Human beings are territorial animals.</b> D describes territorial behavior. It does not express human cooperation and interdependence.</li></ul>\n<p><b>📌 Conclusion:</b> Learn the main concept and how it differs from nearby theories. <b>Exam tip:</b> Identify the key phrase before selecting an option.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> የተሰጡትን አማራጮች በመመርመር ትክክለኛውን ጽንሰ-ሐሳብ መምረጥ ነው።</p><p>የአሪስጣጣሊስ “ሰው በተፈጥሮ ማህበራዊ ፍጡር ነው” ማለት ሰዎች ከሌሎች ጋር በመኖር እንደሚያድጉና እንደሚኖሩ ያመለክታል። ሰው ለምግብ፣ ለደህንነት፣ ለትምህርትና ለመተባበር ሌሎችን ይፈልጋል። ማህበረሰብ (Society) ሰዎች እንዲኖሩና እንዲያድጉ ይረዳል። A ትክክለኛ ነው። B ራስ ወዳድነትን፣ C ትክክልና ስህተትን መለየትን፣ D ግዛትን መጠበቅን ይገልጻሉ።</p><p><b>📌 የማስታወሻ ምክር:</b> በጥያቄው ውስጥ ያለውን ቁልፍ ቃል ፈልግ፤ ከዚያ አማራጮቹን አነጻጽር።</p>"
+    },
+    {
+      "id": 18,
+      "q": "Under which type of political culture do individuals think personal/family advantages (than that of the society/country) as the only goal to work for?",
+      "o": [
+        "A. Parochial",
+        "B. Participant",
+        "C. Subject",
+        "D. Civic"
+      ],
+      "options": [
+        "A. Parochial",
+        "B. Participant",
+        "C. Subject",
+        "D. Civic"
+      ],
+      "a": 0,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to identify the correct idea about this topic.</p>\n<p><b>🧠 Concepts from zero:</b> Parochial political culture is marked by a narrow focus on local or personal life. People have little connection with, or awareness of, the wider political system. In the wording of this question, people focus only on personal or family benefit instead of public affairs. That points to a parochial outlook. Participant culture involves active political involvement. Subject culture involves awareness but limited participation. Civic culture combines orientations that support a stable democratic system. A is the intended answer.</p>\n<p><b>✅ Correct answer: A. Parochial</b> This option best matches the concept explained above.</p>\n<p><b>❌ Why each other choice is wrong:</b></p><ul><li><b>B. Participant</b> B means people actively take part in political life. The question describes a narrow personal focus.</li><li><b>C. Subject</b> C means people know political authority but mostly remain passive. The question focuses on personal and family goals.</li><li><b>D. Civic</b> D refers to civic culture, which includes orientations that support public participation and democratic stability.</li></ul>\n<p><b>📌 Conclusion:</b> Learn the main concept and how it differs from nearby theories. <b>Exam tip:</b> Identify the key phrase before selecting an option.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> የተሰጡትን አማራጮች በመመርመር ትክክለኛውን ጽንሰ-ሐሳብ መምረጥ ነው።</p><p>Parochial Political Culture (ጠባብ/አካባቢያዊ የፖለቲካ ባህል) ማለት ሰዎች በግል ወይም በቤተሰብ ጉዳይ ብቻ ተጠምደው ስለ ሰፊው የፖለቲካ ሥርዓት ትንሽ ግንዛቤ ወይም ተሳትፎ ሲኖራቸው ነው። በጥያቄው ውስጥ የግል/ቤተሰብ ጥቅምን ብቻ ማሰብ ይህን ያመለክታል። A የታሰበው መልስ ነው። Participant ንቁ ተሳትፎ ነው፤ Subject እውቀት ነገር ግን ዝቅተኛ ተሳትፎ ነው።</p><p><b>📌 የማስታወሻ ምክር:</b> በጥያቄው ውስጥ ያለውን ቁልፍ ቃል ፈልግ፤ ከዚያ አማራጮቹን አነጻጽር።</p>"
+    },
+    {
+      "id": 19,
+      "q": "A teleological person is more likely to make decisions",
+      "o": [
+        "A. Based on intuition and common sense",
+        "B. According to the circumstances involved",
+        "C. Based on cost-benefit considerations",
+        "D. Based on the weight given to the action itself"
+      ],
+      "options": [
+        "A. Based on intuition and common sense",
+        "B. According to the circumstances involved",
+        "C. Based on cost-benefit considerations",
+        "D. Based on the weight given to the action itself"
+      ],
+      "a": 2,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to identify the correct idea about this topic.</p>\n<p><b>🧠 Concepts from zero:</b> Teleological ethics judges actions by their goals or consequences. The word comes from a term meaning purpose or end. A teleological decision-maker asks what results an action will produce. Cost-benefit thinking compares expected benefits with expected costs. For example, a policy may be chosen if it produces greater overall welfare than its alternatives. C is correct. D is closer to duty-based thinking about the action itself. A and B do not state the central test of teleological ethics.</p>\n<p><b>✅ Correct answer: C. Based on cost-benefit considerations</b> This option best matches the concept explained above.</p>\n<p><b>❌ Why each other choice is wrong:</b></p><ul><li><b>A. Based on intuition and common sense</b> A relies on instinct or quick judgment. It does not identify the outcome-based test.</li><li><b>B. According to the circumstances involved</b> B says circumstances matter, but it does not explain the main teleological method.</li><li><b>D. Based on the weight given to the action itself</b> D focuses on the action or duty itself. That is closer to deontological reasoning.</li></ul>\n<p><b>📌 Conclusion:</b> Learn the main concept and how it differs from nearby theories. <b>Exam tip:</b> Identify the key phrase before selecting an option.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> የተሰጡትን አማራጮች በመመርመር ትክክለኛውን ጽንሰ-ሐሳብ መምረጥ ነው።</p><p>Teleological Ethics (ውጤት/ዓላማ ተኮር ሥነ-ምግባር) ድርጊትን በሚያመጣው ውጤት ወይም በሚያሳካው ዓላማ ይመዝናል። ሰው “ይህ ድርጊት ምን ውጤት ያመጣል?” ብሎ ይጠይቃል። Cost-benefit analysis ወጪንና ጥቅምን ማነጻጸር ነው። ለምሳሌ ለብዙ ሰዎች የሚበልጥ ጥቅም የሚያመጣ ውሳኔ መምረጥ። C ትክክለኛ ነው። D የድርጊቱን ግዴታ የሚያተኩር አቀራረብ ነው።</p><p><b>📌 የማስታወሻ ምክር:</b> በጥያቄው ውስጥ ያለውን ቁልፍ ቃል ፈልግ፤ ከዚያ አማራጮቹን አነጻጽር።</p>"
+    },
+    {
+      "id": 20,
+      "q": "Among the following statements one is true regarding ethics and law.",
+      "o": [
+        "A. Both have the same scope and measurement.",
+        "B. Both have prohibition and allowance.",
+        "C. They don't have shared principles.",
+        "D. Law has broader scope than ethics."
+      ],
+      "options": [
+        "A. Both have the same scope and measurement.",
+        "B. Both have prohibition and allowance.",
+        "C. They don't have shared principles.",
+        "D. Law has broader scope than ethics."
+      ],
+      "a": 1,
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to identify the correct idea about this topic.</p>\n<p><b>🧠 Concepts from zero:</b> Ethics concerns principles about right and wrong conduct. Law consists of formal rules enforced by the state. Ethics and law are different, but both can say what people must not do and what they are allowed to do. For example, both ethical rules and laws may prohibit stealing. They may also permit actions such as owning property under proper conditions. B is correct. A is wrong because their scope and enforcement differ. C is wrong because they can share principles. D is not generally correct because ethical concerns can extend beyond written law.</p>\n<p><b>✅ Correct answer: B. Both have prohibition and allowance.</b> This option best matches the concept explained above.</p>\n<p><b>❌ Why each other choice is wrong:</b></p><ul><li><b>A. Both have the same scope and measurement.</b> A is wrong because ethics and law do not have identical scope, sources, or enforcement.</li><li><b>C. They don't have shared principles.</b> C is wrong because ethics and law can share principles, such as fairness and respect for others.</li><li><b>D. Law has broader scope than ethics.</b> D is wrong because ethical duties can extend beyond what written law requires.</li></ul>\n<p><b>📌 Conclusion:</b> Learn the main concept and how it differs from nearby theories. <b>Exam tip:</b> Identify the key phrase before selecting an option.</p>",
+      "explain_am": "<p><b>ጥያቄው:</b> የተሰጡትን አማራጮች በመመርመር ትክክለኛውን ጽንሰ-ሐሳብ መምረጥ ነው።</p><p>Ethics (ሥነ-ምግባር) ትክክልና ስህተት ስለሆነ የሚመሩ መርሆዎች ናቸው። Law (ሕግ) ደግሞ በመንግሥት የሚወጡና በሥልጣን የሚፈጸሙ ደንቦች ናቸው። ሁለቱ ቢለያዩም የሚከለክሉትና የሚፈቅዱት ነገር ሊኖራቸው ይችላል። ለምሳሌ ስርቆትን ሁለቱም ይከለክላሉ። B ትክክለኛ ነው። A ስፋታቸውና መለኪያቸው አንድ ነው ይላል፤ ይህ ስህተት ነው። C የጋራ መርሆዎች የላቸውም ይላል፤ ይህም ስህተት ነው።</p><p><b>📌 የማስታወሻ ምክር:</b> በጥያቄው ውስጥ ያለውን ቁልፍ ቃል ፈልግ፤ ከዚያ አማራጮቹን አነጻጽር።</p>"
+    }
+  ]
+}
