@@ -4,7 +4,7 @@ function L(k,en){var x=T(k);return x==k?en:x}
 function wrap(fn,f){return function(){var r=fn.apply(this,arguments);return r&&r.then?r.then(f):f(r)}}
 var TABS={home:1,pnotes:1,exams:1,me:1},og=B.go;
 B.go=function(n){if(TABS[n])W.__tab=n;return og.apply(this,arguments)};
-var KEEP={pnotes:['notes'],exams:['mid','final','practice']};
+var KEEP={pnotes:['notes'],exams:['mid','final','test','practice']};
 R.subject=wrap(R.subject,function(r){var k=KEEP[W.__tab];if(!k||!r||r.h==null)return r;var d=document.createElement('div');d.innerHTML=r.h;
  [].forEach.call(d.querySelectorAll('button[data-a=sec]'),function(b){if(k.indexOf(b.getAttribute('data-k'))<0)b.parentNode.removeChild(b)});r.h=d.innerHTML;return r});
 A.exopen=function(a){var r=(S.exl||[])[+a.getAttribute('data-i')];if(!r)return;S.pendEx=r;
