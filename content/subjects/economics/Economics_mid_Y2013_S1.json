@@ -546,8 +546,9 @@
         "D. በ6% ይጨምራል"
       ],
       "explain_am": "<p><b>🎯 ጥያቄው:</b> Price Elasticity ተሰጥቶ የQuantity Demanded መቶኛ ለውጥ እንድናገኝ ይጠይቃል።</p>\n<p><b>🧠 ከመሠረቱ:</b> Price Elasticity = %ΔQd ÷ %ΔP ነው። −2 ማለት ዋጋ በ1% ሲጨምር የሚፈለገው መጠን በ2% ይቀንሳል ማለት ነው። ምልክቱ ተቃራኒ አቅጣጫን ያሳያል።</p>\n<p><b>🔢 ስሌት:</b><br/>የተሰጠው: Ed = −2፤ የዋጋ ጭማሪ = 3%።<br/>ቀመር: Ed = %ΔQd ÷ %ΔP።<br/>−2 = %ΔQd ÷ 3%።<br/>ሁለቱን በ3% እናባዛ፦ %ΔQd = −6%።<br/>አሉታዊ ምልክቱ መቀነስን ያመለክታል።</p>\n<p><b>✅ ትክክለኛ መልስ: 6% decrease.</b> የዱቄት የሚፈለገው መጠን በ6% ይቀንሳል።</p>\n<p><b>❌ የተለመዱ ስህተቶች:</b> 3% ብሎ መመለስ Elasticityን መተው ነው። 2% ማለት የElasticity ቁጥሩን ብቻ መውሰድ ነው። 1.5% ማለት በተሳሳተ መንገድ መክፈል ነው።</p>\n<p><b>📌 የፈተና ምክር:</b> %ΔQd = Elasticity × %ΔP። ምልክቱን በትክክል ተርጉም።</p>",
-      "answer": "6% decrease",
-      "answer_am": "በ6% ይቀንሳል"
+      "answer": "B. 6% decrease",
+      "answer_am": "በ6% ይቀንሳል",
+      "a": 1
     },
     {
       "id": 23,
@@ -573,8 +574,9 @@
         "D. አይቀየርም፤ አይቀየርም"
       ],
       "explain_am": "<p><b>🎯 ጥያቄው:</b> Demand እና Supply በእኩል መጠን ሲጨምሩ Equilibrium Price እና Quantity ምን ይሆናሉ?</p>\n<p><b>🧠 ከመሠረቱ:</b> Demand ሲጨምር ኩርባው ወደ ቀኝ ይሄዳል፤ ብቻውን ከሆነ Priceና Quantity ያሳድጋል። Supply ሲጨምር ኩርባውም ወደ ቀኝ ይሄዳል፤ ብቻውን ከሆነ Price ያሳንሳል፣ Quantity ያሳድጋል። ሁለቱ በእኩል መጠን ሲጨምሩ በመደበኛው የመማሪያ ሞዴል የዋጋ ተቃራኒ ተፅዕኖዎች ይሰረዛሉ፤ Quantity ግን ይጨምራል።</p>\n<p><b>💡 ምሳሌ:</b> ገዢዎች ሲበዙ አምራቾችም በተመጣጣኝ መጠን ምርት ካሳደጉ፣ የሚሸጠው መጠን ይጨምራል፤ ዋጋው ግን አይቀየርም።</p>\n<p><b>✅ ትክክለኛ መልስ:</b> Equilibrium Price አይቀየርም፤ Equilibrium Quantity ይጨምራል።</p>\n<p><b>❌ የተለመዱ ስህተቶች:</b> Price ይጨምራል ማለት Demand ብቻን ማየት ነው። Price ይቀንሳል ማለት Supply ብቻን ማየት ነው። Quantity አይቀየርም ማለት የሁለቱን የቀኝ ሽግግር መተው ነው።</p>\n<p><b>📌 የፈተና ምክር:</b> Demand ↑ እና Supply ↑ በእኩል መጠን → Price unchanged፣ Quantity ↑።</p>",
-      "answer": "No change in equilibrium price; increase in equilibrium quantity",
-      "answer_am": "የEquilibrium Price አይቀየርም፤ Equilibrium Quantity ይጨምራል"
+      "answer": "C. No change; increase",
+      "answer_am": "የEquilibrium Price አይቀየርም፤ Equilibrium Quantity ይጨምራል",
+      "a": 2
     },
     {
       "id": 24,
@@ -600,8 +602,9 @@
         "D. ድርጅቶች፤ ድርጅቶች"
       ],
       "explain_am": "<p><b>🎯 ጥያቄው:</b> በResource Market እና Product Market ሻጮች እነማን ናቸው?</p>\n<p><b>🧠 ከመሠረቱ:</b> በResource Market ቤተሰቦች የምርት ግብዓቶችን ያቀርባሉ፤ ለምሳሌ ጉልበት፣ መሬትና ካፒታል። ድርጅቶች እነዚህን ይገዛሉ። በProduct Market ድርጅቶች የተመረቱ እቃዎችንና አገልግሎቶችን ይሸጣሉ፤ ቤተሰቦች ይገዛሉ።</p>\n<p><b>💡 ምሳሌ:</b> ተማሪ በሱቅ ሲሠራ ጉልበቱን ለሱቁ ያቀርባል። ሱቁ ደግሞ ምግብና ሌሎች እቃዎችን ለቤተሰቦች ይሸጣል።</p>\n<p><b>✅ ትክክለኛ መልስ:</b> Resource Market ውስጥ ቤተሰቦች ሻጮች ናቸው፤ Product Market ውስጥ ድርጅቶች ሻጮች ናቸው።</p>\n<p><b>❌ የተለመደ ስህተት:</b> ሚናዎቹን መቀልበስ ነው። ቤተሰቦች እቃ ይገዛሉ ግን ግብዓት ይሸጣሉ። ድርጅቶች ግብዓት ይገዛሉ ግን እቃ ይሸጣሉ።</p>\n<p><b>📌 የፈተና ምክር:</b> Resource Market: households sell. Product Market: firms sell.</p>",
-      "answer": "Households; firms",
-      "answer_am": "ቤተሰቦች፤ ድርጅቶች"
+      "answer": "B. Households; firms",
+      "answer_am": "ቤተሰቦች፤ ድርጅቶች",
+      "a": 1
     }
   ],
   "source_note": "Year corrected to 2013 E.C. to match the uploaded paper. The uploaded paper is printed as semester II; the semester field remains 1 because only the year was changed in this revision. The paper's instruction before the demand-supply calculation says questions 12 to 14, but the actual calculation questions are numbered 17 to 19. Question 13 has two defensible statements (A and D); D is treated as the intended fuller answer."
