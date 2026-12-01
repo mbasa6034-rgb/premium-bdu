@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>BDU PREMIUM</title>
-<script>(function(){function s(m){var b=document.body||document.documentElement,d=document.getElementById('dbg');if(!d){d=document.createElement('pre');d.id='dbg';d.setAttribute('style','position:fixed;left:0;right:0;top:0;max-height:50vh;overflow:auto;z-index:9999;background:#400;color:#fff;font:12px monospace;padding:8px;margin:0;white-space:pre-wrap');b.appendChild(d)}d.textContent+=m+'\n'}window.addEventListener('error',function(e){s(e.message?'ERR: '+e.message+' @'+String(e.filename).split('/').pop()+':'+e.lineno:'LOAD FAIL: '+(e.target.src||e.target.href))},true);window.addEventListener('unhandledrejection',function(e){s('PROMISE: '+(e.reason&&(e.reason.message||e.reason)))})})();</script>
+<style>#sp{position:fixed;inset:0;z-index:99999;background:#14142b;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .35s}#sp img{width:92px;height:92px;border-radius:24px}#sp b{color:#f3d58a;font:800 20px system-ui;letter-spacing:.08em}</style>
 <link rel="stylesheet" href="vendor/fonts/fonts.css">
 <link rel="stylesheet" href="app.css">
 <link rel="stylesheet" href="p1.css">
@@ -13,6 +13,8 @@
 <body>
 <div id="app"><header id="hd"></header><main id="mn"></main><nav id="nv"></nav></div>
 <div id="wm"></div><div id="ov"></div><div id="zm"></div><div id="tt" role="status"></div>
+<div id="sp"><img src="icon.png" alt=""><b>BDU PREMIUM</b></div>
+<script src="speed.js" defer></script>
 <script src="i18n-data.js" defer></script>
 <script src="i18n.js" defer></script>
 <script src="auth.js" defer></script>
@@ -60,6 +62,9 @@
 <script src="p8.js" defer></script>
 <script src="p9.js" defer></script>
 <script src="p10.js" defer></script>
+<script src="look.js" defer></script>
+<script src="note.js" defer></script>
+<script src="study.js" defer></script>
 <script>setTimeout(function(){function l(u,f,e){var s=document.createElement('script');s.src=u;s.onload=f;s.onerror=e;document.head.appendChild(s)}function go(b,c,e){l(b+'katex.min.js',function(){l(b+c+'auto-render.min.js',function(){try{BDU.refreshView()}catch(x){}},e)},e)}go('vendor/katex/','',function(){go('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/','contrib/')})},300)</script>
 </body>
-</html>
+  </html>
