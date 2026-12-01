@@ -12,7 +12,7 @@ def err(message):
     E.append(message)
 
 
-EX = ("questions", "quiz", "mid", "final", "mock")
+EX = ("questions", "quiz", "mid", "final", "mock", "test")
 KINDS = ("notes",) + EX
 
 IMG = re.compile(
@@ -316,7 +316,7 @@ for f in files:
                 "%s ch%s" % (f, no)
             )
 
-    elif c.get("exam") in ("mid", "final"):
+    elif c.get("exam") in ("mid", "final", "test"):
         check_exam(c, f)
 
     elif "items" in c:
