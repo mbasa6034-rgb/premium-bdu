@@ -1,0 +1,436 @@
+{
+  "exam": "mid",
+  "course": "Economics",
+  "year": null,
+  "semester": 1,
+  "title": "Midterm Exam – Unknown Year, Semester 1 – Economics (Bahir Dar University)",
+  "title_am": "የመካከለኛ ፈተና – ዓመት ያልታወቀ፣ ሴሚስተር 1 – ኢኮኖሚክስ (ባሕር ዳር ዩኒቨርሲቲ)",
+  "items": [
+    {
+      "id": 1,
+      "q": "Had it not been for the problem of scarcity we would not need to study Economics.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "q_am": "የእጥረት (Scarcity) ችግር ባይኖር ኖሮ ኢኮኖሚክስን ማጥናት አያስፈልግም ነበር።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks why Economics is studied.<br><b>🧠 Concepts from zero:</b> Scarcity means resources are limited, but human wants are many. Economics studies how people use limited resources to satisfy wants. For example, a student has limited birr and must choose what to buy.<br><b>🔢 Working:</b> This is a concept question. Limited resources create choices, so Economics is needed.<br><b>✅ Correct answer: True.</b> Without scarcity, difficult economic choices would not be necessary.<br><b>❌ Why the other option is wrong:</b> False ignores the basic reason Economics exists: scarcity.<br><b>📌 Conclusion:</b> Remember: scarcity is the central economic problem.",
+      "explain_am": "<b>🎯 ጥያቄው ምን ይጠይቃል?</b> ኢኮኖሚክስን ለምን እንደምናጠና ይጠይቃል።<br><b>🧠 ከመሠረቱ:</b> እጥረት (Scarcity) ማለት ሀብቶች ውስን ሲሆኑ የሰው ፍላጎቶች ግን ብዙ መሆናቸው ነው። ስለዚህ ምን እንደሚመረጥ መወሰን ያስፈልጋል።<br><b>🔢 ማስላት:</b> የሂሳብ ስሌት የለውም፤ ውስን ሀብት ምርጫን ይፈጥራል።<br><b>✅ ትክክለኛ መልስ: True (እውነት).</b> እጥረት ባይኖር የኢኮኖሚክስ ዋና ችግር አይኖርም ነበር።<br><b>❌ ሌላው:</b> False የእጥረትን መሠረታዊ ሚና ይክዳል።<br><b>📌 የፈተና ምክር:</b> Scarcity ከ Economics ጋር አገናኝ።",
+      "options": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "id": 2,
+      "q": "Developed countries such as United States of America are free from the problem of scarcity.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "q_am": "እንደ አሜሪካ ያሉ ያደጉ አገሮች ከእጥረት ችግር ነፃ ናቸው።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks whether rich countries have unlimited resources.<br><b>🧠 Concepts from zero:</b> Scarcity exists because resources are limited compared with wants. Development can increase resources, but it cannot make them unlimited. Even wealthy countries must choose how to use budgets, land, workers, and time.<br><b>🔢 Working:</b> No calculation is needed. Compare limited resources with unlimited wants.<br><b>✅ Correct answer: False.</b> Developed countries also face scarcity.<br><b>❌ Why the other option is wrong:</b> True wrongly assumes wealth removes all resource limits.<br><b>📌 Conclusion:</b> Scarcity affects every economy, although its severity may differ.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> ሀብታም አገሮች እጥረት እንደሌለባቸው ይጠይቃል።<br><b>🧠 ጽንሰ ሐሳብ:</b> አገር ቢያድግም መሬት፣ ጊዜ፣ ጉልበትና በጀት ውስን ናቸው። ፍላጎቶች ግን ያልተገደቡ ናቸው።<br><b>🔢 ማስላት:</b> ስሌት አያስፈልግም። የሀብት ውስንነትን ብቻ አስታውስ።<br><b>✅ መልስ: False (ሐሰት).</b> ያደጉ አገሮችም እጥረት ያጋጥማቸዋል።<br><b>❌ True ለምን ስህተት ነው?</b> ሀብታም መሆን ሀብትን ያልተገደበ አያደርገውም።<br><b>📌 ምክር:</b> Scarcity በሁሉም አገር ይኖራል።",
+      "options": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "id": 3,
+      "q": "Positive economics is verifiable with data.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "q_am": "አዎንታዊ ኢኮኖሚክስ (Positive Economics) በመረጃ ሊረጋገጥ ይችላል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks whether positive economic statements can be tested using evidence.<br><b>🧠 Concepts from zero:</b> Positive economics describes what is or what happens. Its claims can be checked with facts and data. Example: 'The price of teff increased this month' can be checked using market prices.<br><b>🔢 Working:</b> Identify whether the statement is factual and testable.<br><b>✅ Correct answer: True.</b> Positive economics uses observable evidence.<br><b>❌ Why the other option is wrong:</b> False confuses positive analysis with value judgments.<br><b>📌 Conclusion:</b> Positive = testable description; normative = opinion about what should be.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> Positive Economics በመረጃ መፈተሽ ይቻላልን ይላል።<br><b>🧠 ጽንሰ ሐሳብ:</b> Positive Economics ምን እንዳለ ወይም ምን እንደሚፈጠር ይገልጻል። በዋጋ፣ በብዛትና በሌሎች መረጃዎች ማረጋገጥ ይቻላል።<br><b>🔢 ማስላት:</b> አስተያየቱ በማስረጃ ሊፈተሽ ይችላል ወይ? ብለህ ጠይቅ።<br><b>✅ መልስ: True (እውነት).</b> በመረጃ ሊረጋገጥ ይችላል።<br><b>❌ False:</b> Positive ን ከግምት/እሴት ፍርድ ጋር ያቀላቅላል።<br><b>📌 ምክር:</b> Positive = testable facts፤ Normative = should/ought የሚል አስተያየት።",
+      "options": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "id": 4,
+      "q": "The price of goods and services in a command economic system is determined by the forces of demand and supply.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "q_am": "በትእዛዝ ኢኮኖሚ ስርዓት (Command Economy) የዕቃና አገልግሎት ዋጋ በፍላጎትና በአቅርቦት ኃይሎች ይወሰናል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks who mainly determines prices in a command economy.<br><b>🧠 Concepts from zero:</b> In a command economy, the government makes major production and pricing decisions. In a market economy, demand and supply play the main role in setting prices.<br><b>🔢 Working:</b> Match the system with its price-setting method.<br><b>✅ Correct answer: False.</b> The statement describes a market-based price mechanism, not the typical command system.<br><b>❌ Why the other option is wrong:</b> True mixes up command and market economies.<br><b>📌 Conclusion:</b> Command = central government decisions; market = demand and supply.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> በCommand Economy ዋጋን ማን እንደሚወስን ይጠይቃል።<br><b>🧠 ጽንሰ ሐሳብ:</b> በትእዛዝ ኢኮኖሚ (Command Economy) መንግሥት ዋና የምርትና የዋጋ ውሳኔዎችን ይወስናል። በMarket Economy ግን ፍላጎት (Demand) እና አቅርቦት (Supply) ዋጋን ይወስናሉ።<br><b>🔢 ማስላት:</b> የኢኮኖሚ ስርዓቱን ከዋጋ ውሳኔ ጋር አዛምድ።<br><b>✅ መልስ: False (ሐሰት).</b> የተሰጠው መግለጫ የMarket Economy ባህሪ ነው።<br><b>❌ True:</b> ሁለቱን የኢኮኖሚ ስርዓቶች ያቀላቅላል።<br><b>📌 ምክር:</b> Command = government፤ Market = demand and supply።",
+      "options": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "id": 5,
+      "q": "For a student the opportunity cost of watching TV, must include the value of time that could have been spent for studying.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "q_am": "ለተማሪ ቴሌቪዥን የማየት የአማራጭ ወጪ (Opportunity Cost) በማጥናት ሊያሳልፈው የሚችለውን ጊዜ ዋጋ ማካተት አለበት።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks what a student gives up by watching TV.<br><b>🧠 Concepts from zero:</b> Opportunity cost is the value of the next best alternative sacrificed. If a student watches TV instead of studying, lost study time is part of the opportunity cost.<br><b>🔢 Working:</b> Chosen activity = watching TV. Next best alternative = studying. Include the value of the study time given up.<br><b>✅ Correct answer: True.</b> The sacrificed study time is an opportunity cost.<br><b>❌ Why the other option is wrong:</b> False ignores the value of the best alternative forgone.<br><b>📌 Conclusion:</b> Always ask: what is the best thing I gave up?",
+      "explain_am": "<b>🎯 ጥያቄው:</b> ተማሪ ቴሌቪዥን ሲያይ ምን እንደሚያጣ ይጠይቃል።<br><b>🧠 ጽንሰ ሐሳብ:</b> የአማራጭ ወጪ (Opportunity Cost) ማለት አንድን ነገር ስንመርጥ የምንተወው ቀጣዩ ምርጥ አማራጭ ዋጋ ነው። ቲቪ ሲያይ ማጥናት የሚችለውን ጊዜ ያጣል።<br><b>🔢 ደረጃ:</b> የተመረጠው ቲቪ ማየት ነው፤ የተተወው ምርጥ አማራጭ ማጥናት ነው።<br><b>✅ መልስ: True (እውነት).</b> የጠፋው የማጥናት ጊዜ የOpportunity Cost ክፍል ነው።<br><b>❌ False:</b> የተተወውን አማራጭ ዋጋ ይተዋል።<br><b>📌 ምክር:</b> ሁልጊዜ “ምንን ተውኩ?” ብለህ ጠይቅ።",
+      "options": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "id": 6,
+      "q": "Irrespective of the proportion, someone can be sure about the direction of change in price, when both market demand and supply increases.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "q_am": "የገበያ ፍላጎትና አቅርቦት ሁለቱም ሲጨምሩ፣ የጨመሩበት መጠን ምንም ይሁን ምን የዋጋ ለውጥ አቅጣጫን በእርግጠኝነት ማወቅ ይቻላል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks whether price direction is certain when demand and supply both rise.<br><b>🧠 Concepts from zero:</b> Higher demand tends to raise equilibrium price. Higher supply tends to lower it. The final price effect depends on which shift is larger. The quantity generally rises when both increase.<br><b>🔢 Working:</b> Compare the size of the demand increase with the supply increase. The question gives no proportions, so price direction cannot be known for sure.<br><b>✅ Correct answer: False.</b> The price effect is ambiguous.<br><b>❌ Why the other option is wrong:</b> True ignores the relative sizes of the two shifts.<br><b>📌 Conclusion:</b> When demand and supply move together, check their relative magnitudes.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> Demand እና Supply ሁለቱም ሲጨምሩ የዋጋ አቅጣጫ እርግጠኛ ነውን ይጠይቃል።<br><b>🧠 ጽንሰ ሐሳብ:</b> Demand መጨመር ዋጋን ወደ ላይ ይገፋል። Supply መጨመር ደግሞ ዋጋን ወደ ታች ይገፋል። ሁለቱም ሲከሰቱ የትኛው ለውጥ እንደበለጠ ማወቅ ያስፈልጋል።<br><b>🔢 ደረጃ:</b> የDemand ጭማሪን ከSupply ጭማሪ ጋር አወዳድር። መጠናቸው ካልተሰጠ የዋጋ ውጤት አይታወቅም።<br><b>✅ መልስ: False (ሐሰት).</b> የዋጋ ለውጥ አቅጣጫ እርግጠኛ አይደለም።<br><b>❌ True:</b> የሁለቱን ለውጦች መጠን አያስብም።<br><b>📌 ምክር:</b> Demand ↑ እና Supply ↑ ሲሆኑ Quantity ↑፤ Price ግን የማይታወቅ ነው።",
+      "options": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "id": 7,
+      "q": "Cross price elasticity of demand for a good measures:<br>A. Change in demand for a good as a result of change in quantity of a related good.<br>B. Change in demand for a good as a result of change in price of a related good.<br>C. Change in demand for a good as a result of change in own price of the good.<br>D. None of the above",
+      "o": [
+        "Change in demand for a good as a result of change in quantity of a related good.",
+        "Change in demand for a good as a result of change in price of a related good.",
+        "Change in demand for a good as a result of change in own price of the good.",
+        "None of the above"
+      ],
+      "a": 1,
+      "q_am": "የአንድ ዕቃ የተሻጋሪ የዋጋ የፍላጎት መለዋወጥ (Cross Price Elasticity of Demand) ምንን ይለካል?",
+      "options_am": [
+        "ከተዛማጅ ዕቃ የተፈለገው ብዛት ለውጥ የተነሳ የዚህ ዕቃ ፍላጎት ለውጥ።",
+        "ከተዛማጅ ዕቃ ዋጋ ለውጥ የተነሳ የዚህ ዕቃ ፍላጎት ለውጥ።",
+        "ከዚህ ዕቃ የራሱ ዋጋ ለውጥ የተነሳ የፍላጎት ለውጥ።",
+        "ከላይ ያሉት አይደሉም።"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks what cross-price elasticity measures.<br><b>🧠 Concepts from zero:</b> Cross-price elasticity measures how demand for good X responds to a price change in related good Y. Substitutes usually give a positive value; complements usually give a negative value. Example: a rise in tea's price may increase demand for coffee.<br><b>🔢 Working:</b> Identify the two variables: demand for one good and price of another related good.<br><b>✅ Correct answer: B — Change in demand for a good as a result of change in price of a related good.</b> This is the definition.<br><b>❌ Why each wrong option is wrong:</b><ul><li>A uses the quantity of the related good, not its price.</li><li>C describes own-price elasticity.</li><li>D is wrong because B is correct.</li></ul><b>📌 Conclusion:</b> Cross-price elasticity uses the price of another good.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> Cross Price Elasticity ምን እንደሚለካ ይጠይቃል።<br><b>🧠 ከመሠረቱ:</b> የተሻጋሪ የዋጋ መለዋወጥ (Cross-price elasticity) የአንድ ዕቃ ፍላጎት በሌላ ተዛማጅ ዕቃ ዋጋ ለውጥ ምን ያህል እንደሚለወጥ ይለካል። ለምሳሌ የሻይ ዋጋ ሲጨምር የቡና ፍላጎት ሊጨምር ይችላል።<br><b>🔢 ደረጃ:</b> የአንዱን ዕቃ Demand ከሌላው ዕቃ Price ጋር አገናኝ።<br><b>✅ መልስ: B.</b> የተዛማጅ ዕቃ ዋጋ ሲለወጥ የዚህ ዕቃ ፍላጎት ይለወጣል።<br><b>❌ ሌሎች ምርጫዎች:</b><ul><li>A የዋጋ ሳይሆን የብዛት ለውጥ ይጠቅሳል።</li><li>C የራሱን ዋጋ ይጠቅሳል፤ ይህ Own-price elasticity ነው።</li><li>D ስህተት ነው፤ B ትክክል ነው።</li></ul><b>📌 ምክር:</b> Cross = የሌላ ተዛማጅ ዕቃ ዋጋ።",
+      "options": [
+        "Change in demand for a good as a result of change in quantity of a related good.",
+        "Change in demand for a good as a result of change in price of a related good.",
+        "Change in demand for a good as a result of change in own price of the good.",
+        "None of the above"
+      ]
+    },
+    {
+      "id": 8,
+      "q": "Income elasticity of demand can be:<br>A. Negative, if the good is normal good.<br>B. Positive, if the good is inferior good.<br>C. Positive, if the good is normal good.<br>D. Positive, if it is substitute good.",
+      "o": [
+        "Negative, if the good is normal good.",
+        "Positive, if the good is inferior good.",
+        "Positive, if the good is normal good.",
+        "Positive, if it is substitute good."
+      ],
+      "a": 2,
+      "q_am": "የገቢ የፍላጎት መለዋወጥ (Income Elasticity of Demand) ምን ዓይነት ምልክት ሊኖረው ይችላል?",
+      "options_am": [
+        "ዕቃው Normal ከሆነ አሉታዊ ሊሆን ይችላል።",
+        "ዕቃው Inferior ከሆነ አዎንታዊ ሊሆን ይችላል።",
+        "ዕቃው Normal ከሆነ አዎንታዊ ሊሆን ይችላል።",
+        "ዕቃው Substitute ከሆነ አዎንታዊ ሊሆን ይችላል።"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks how income elasticity relates to types of goods.<br><b>🧠 Concepts from zero:</b> Income elasticity measures the percentage change in quantity demanded divided by the percentage change in income. Normal goods have positive income elasticity: higher income raises demand. Inferior goods have negative income elasticity: higher income lowers demand.<br><b>🔢 Working:</b> For a normal good, income ↑ means quantity demanded ↑, so the ratio is positive.<br><b>✅ Correct answer: C — Positive, if the good is normal good.</b><br><b>❌ Why each wrong option is wrong:</b><ul><li>A gives the sign for an inferior good, not a normal good.</li><li>B reverses the sign for an inferior good.</li><li>D describes a relationship between goods, not the income classification.</li></ul><b>📌 Conclusion:</b> Normal = positive; inferior = negative.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> Income Elasticity ከNormal እና Inferior goods ጋር ያለውን ግንኙነት ይጠይቃል።<br><b>🧠 ጽንሰ ሐሳብ:</b> Income Elasticity ገቢ ሲለወጥ የሚፈለገው ብዛት ምን ያህል እንደሚለወጥ ይለካል። Normal Good ላይ ገቢ ሲጨምር ፍላጎት ይጨምራል፤ ስለዚህ ምልክቱ Positive ነው። Inferior Good ላይ ገቢ ሲጨምር ፍላጎት ይቀንሳል።<br><b>🔢 ደረጃ:</b> Normal: Income ↑, Demand ↑፤ ሁለቱም ተመሳሳይ አቅጣጫ ስለሚሄዱ ውጤቱ Positive ነው።<br><b>✅ መልስ: C.</b> Normal good አዎንታዊ Income Elasticity አለው።<br><b>❌ ሌሎች:</b><ul><li>A የInferior good ምልክትን ከNormal ጋር ያቀላቅላል።</li><li>B የInferior good ምልክትን በተቃራኒው ይሰጣል።</li><li>D የተተኪ ዕቃዎችን ግንኙነት ከገቢ ጋር ያቀላቅላል።</li></ul><b>📌 ምክር:</b> Normal = +፤ Inferior = −።",
+      "options": [
+        "Negative, if the good is normal good.",
+        "Positive, if the good is inferior good.",
+        "Positive, if the good is normal good.",
+        "Positive, if it is substitute good."
+      ]
+    },
+    {
+      "id": 9,
+      "q": "Suppose the elasticity of demand for a commodity is very low, it shows that the product:<br>A. Is inferior goods<br>B. Is necessary good<br>C. Is luxury good<br>D. Has little importance",
+      "o": [
+        "Is inferior goods",
+        "Is necessary good",
+        "Is luxury good",
+        "Has little importance"
+      ],
+      "a": 1,
+      "q_am": "የአንድ ምርት የፍላጎት መለዋወጥ (Elasticity of Demand) በጣም ዝቅተኛ ከሆነ ምርቱ ምን ያመለክታል?",
+      "options_am": [
+        "Inferior ዕቃ ነው።",
+        "አስፈላጊ ዕቃ (Necessary Good) ነው።",
+        "Luxury ዕቃ ነው።",
+        "አስፈላጊነቱ ትንሽ ነው።"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks what low price elasticity suggests about a product.<br><b>🧠 Concepts from zero:</b> Price elasticity measures how strongly quantity demanded responds to price. Very low elasticity means buyers change quantity only a little when price changes. Necessities often have relatively inelastic demand because people still need them.<br><b>🔢 Working:</b> Low elasticity → small quantity response → often a necessary good.<br><b>✅ Correct answer: B — Is necessary good.</b><br><b>❌ Why each wrong option is wrong:</b><ul><li>A confuses price elasticity with income elasticity.</li><li>C luxury goods often have more elastic demand.</li><li>D low elasticity does not mean the good has little importance.</li></ul><b>📌 Conclusion:</b> Necessities tend to have inelastic demand.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> Elasticity ዝቅተኛ ሲሆን ምርቱ ምን እንደሚሆን ይጠይቃል።<br><b>🧠 ጽንሰ ሐሳብ:</b> Price Elasticity የዋጋ ለውጥ በDemand ላይ ምን ያህል ተፅዕኖ እንዳለው ይለካል። ዝቅተኛ ሲሆን ዋጋ ቢለወጥም የሚፈለገው ብዛት ብዙ አይለወጥም። ምግብ ወይም መድኃኒት እንደ አስፈላጊ ዕቃ ምሳሌ ሊሆኑ ይችላሉ።<br><b>🔢 ደረጃ:</b> Low elasticity → ትንሽ የQuantity ምላሽ → Necessary good።<br><b>✅ መልስ: B.</b> አስፈላጊ ዕቃ ነው።<br><b>❌ ሌሎች:</b><ul><li>A የPrice Elasticity ን ከIncome Elasticity ጋር ያቀላቅላል።</li><li>C Luxury ዕቃዎች ብዙ ጊዜ የበለጠ Elastic ናቸው።</li><li>D ዝቅተኛ Elasticity ማለት አስፈላጊነቱ ትንሽ ነው ማለት አይደለም።</li></ul><b>📌 ምክር:</b> Necessary goods ብዙ ጊዜ Inelastic ናቸው።",
+      "options": [
+        "Is inferior goods",
+        "Is necessary good",
+        "Is luxury good",
+        "Has little importance"
+      ]
+    },
+    {
+      "id": 10,
+      "q": "Which of the following statement is an example of a positive economics?<br>A. Government should not redistribute income.<br>B. Households are the primary source of saving.<br>C. Bankers should pay more tax.<br>D. The foreign sector should be more tightly controlled.",
+      "o": [
+        "Government should not redistribute income.",
+        "Households are the primary source of saving.",
+        "Bankers should pay more tax.",
+        "The foreign sector should be more tightly controlled."
+      ],
+      "a": 1,
+      "q_am": "ከሚከተሉት ውስጥ የPositive Economics ምሳሌ የሆነው የትኛው ነው?",
+      "options_am": [
+        "መንግሥት ገቢን እንደገና ማከፋፈል የለበትም።",
+        "ቤተሰቦች የቁጠባ ዋና ምንጭ ናቸው።",
+        "ባንከኞች ተጨማሪ ግብር መክፈል አለባቸው።",
+        "የውጭ ዘርፍ በጥብቅ መቆጣጠር አለበት።"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks you to identify a factual, testable economic statement.<br><b>🧠 Concepts from zero:</b> Positive economics describes facts that can be investigated. Normative economics expresses what should happen and includes value judgments. Words such as 'should' often signal a normative statement.<br><b>🔢 Working:</b> Check each option for an opinion or a testable claim. Option B can be examined using saving data.<br><b>✅ Correct answer: B — Households are the primary source of saving.</b><br><b>❌ Why each wrong option is wrong:</b><ul><li>A says what government should do; it is normative.</li><li>C says what bankers should do; it is normative.</li><li>D says what should happen to the foreign sector; it is normative.</li></ul><b>📌 Conclusion:</b> Positive statements can be tested; normative statements express judgments.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> በመረጃ ሊመረመር የሚችል መግለጫ እንድትለይ ይጠይቃል።<br><b>🧠 ጽንሰ ሐሳብ:</b> Positive Economics እውነታን ይገልጻል፤ በመረጃ ሊፈተሽ ይችላል። Normative Economics ግን ምን መሆን እንዳለበት የሚናገር አስተያየት ነው። 'Should' የሚለው ቃል ብዙ ጊዜ Normative መሆኑን ያመለክታል።<br><b>🔢 ደረጃ:</b> እያንዳንዱን ምርጫ በመረጃ ማረጋገጥ ይቻላል ወይ ብለህ ፈትሽ። B በቁጠባ መረጃ ሊመረመር ይችላል።<br><b>✅ መልስ: B.</b> የቤተሰብ ቁጠባ መረጃ ሊመረመር ይችላል።<br><b>❌ ሌሎች:</b><ul><li>A መንግሥት ምን ማድረግ እንዳለበት ይናገራል።</li><li>C ባንከኞች ምን ማድረግ እንዳለባቸው ይናገራል።</li><li>D የውጭ ዘርፍ እንዴት መቆጣጠር እንዳለበት ይናገራል።</li></ul><b>📌 ምክር:</b> Positive = fact፤ Normative = opinion/should።",
+      "options": [
+        "Government should not redistribute income.",
+        "Households are the primary source of saving.",
+        "Bankers should pay more tax.",
+        "The foreign sector should be more tightly controlled."
+      ]
+    },
+    {
+      "id": 11,
+      "q": "Imagine that the market of coffee is in an equilibrium condition; however, both the supply and demand side of the market automatically shifts to the upward direction simultaneously resulting from a change in the determinants. Therefore, the resultant increment of the equilibrium price is associated with?<br>A. An increase in the supply side of the market out weighs that of the demand.<br>B. An increase in the demand side of the market out weighs that of the supply.<br>C. An increase in the demand side of the market is equivalent to that of the supply.<br>D. The demand and supply side of the market will never be in equilibrium.",
+      "o": [
+        "An increase in the supply side of the market outweighs that of the demand.",
+        "An increase in the demand side of the market outweighs that of the supply.",
+        "An increase in the demand side of the market is equivalent to that of the supply.",
+        "The demand and supply side of the market will never be in equilibrium."
+      ],
+      "a": 1,
+      "q_am": "የቡና ገበያ በEquilibrium ላይ ነው። Demand እና Supply ሁለቱም ወደ ቀኝ/ላይ ሲጨምሩ የEquilibrium Price እንዲጨምር የትኛው ሁኔታ መኖር አለበት?",
+      "options_am": [
+        "የSupply ጭማሪ ከDemand ጭማሪ ይበልጣል።",
+        "የDemand ጭማሪ ከSupply ጭማሪ ይበልጣል።",
+        "የDemand እና Supply ጭማሪ እኩል ነው።",
+        "Demand እና Supply ፈጽሞ Equilibrium ላይ አይደርሱም።"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks why equilibrium price rises when demand and supply both increase.<br><b>🧠 Concepts from zero:</b> An increase in demand pushes equilibrium price upward. An increase in supply pushes it downward. If demand increases more strongly than supply, the upward pressure dominates. Both curves can still meet at a new equilibrium.<br><b>🔢 Working:</b> Compare the two shifts. Demand shift &gt; supply shift, so price rises. Quantity also rises when both demand and supply increase.<br><b>✅ Correct answer: B — An increase in the demand side of the market outweighs that of the supply.</b><br><b>❌ Why each wrong option is wrong:</b><ul><li>A says supply rises more; that would put downward pressure on price.</li><li>C says shifts are equivalent; it does not explain the stated price increase in the usual equal-shift case.</li><li>D is wrong because demand and supply can meet at a new equilibrium.</li></ul><b>📌 Conclusion:</b> For price to rise, the demand increase must dominate the supply increase.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> Demand እና Supply ሁለቱም ሲጨምሩ ዋጋ ለምን እንደሚጨምር ይጠይቃል።<br><b>🧠 ጽንሰ ሐሳብ:</b> Demand መጨመር ዋጋን ወደ ላይ ይገፋል። Supply መጨመር ደግሞ ዋጋን ወደ ታች ይገፋል። Demand ከSupply በላይ ከጨመረ የዋጋ ጭማሪ ይበልጣል።<br><b>🔢 ደረጃ:</b> Demand shift ከSupply shift ጋር አወዳድር። Demand ጭማሪ ከበለጠ ዋጋ ይጨምራል።<br><b>✅ መልስ: B.</b> የDemand ጭማሪ ከSupply ጭማሪ ይበልጣል።<br><b>❌ ሌሎች:</b><ul><li>A Supply በላይ ከጨመረ ዋጋን ወደ ታች ይገፋል።</li><li>C እኩል ጭማሪ የዋጋ ጭማሪን አያረጋግጥም።</li><li>D አዲስ Equilibrium ሊፈጠር ስለሚችል ስህተት ነው።</li></ul><b>📌 ምክር:</b> Price ↑ እንዲሆን Demand ጭማሪ መበለጥ አለበት።",
+      "options": [
+        "An increase in the supply side of the market outweighs that of the demand.",
+        "An increase in the demand side of the market outweighs that of the supply.",
+        "An increase in the demand side of the market is equivalent to that of the supply.",
+        "The demand and supply side of the market will never be in equilibrium."
+      ]
+    },
+    {
+      "id": 12,
+      "q": "The choice of proportion of labor and capital, and the type of technology used to produce commodity refers to the question of:<br>A. What to produce<br>B. How to produce<br>C. For whom to produce<br>D. Why we produce",
+      "o": [
+        "What to produce",
+        "How to produce",
+        "For whom to produce",
+        "Why we produce"
+      ],
+      "a": 1,
+      "q_am": "ምርት ለማምረት የሠራተኛና የካፒታል መጠን እንዲሁም የቴክኖሎጂ ዓይነት መምረጥ የየትኛው መሠረታዊ የኢኮኖሚ ጥያቄ ነው?",
+      "options_am": [
+        "ምን ማምረት?",
+        "እንዴት ማምረት?",
+        "ለማን ማምረት?",
+        "ለምን ማምረት?"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks which basic economic question concerns production methods.<br><b>🧠 Concepts from zero:</b> 'What to produce' concerns the goods and services made. 'How to produce' concerns methods and resource combinations. 'For whom to produce' concerns who receives the output.<br><b>🔢 Working:</b> Labor, capital, and technology are inputs and methods. Therefore, they answer how production happens.<br><b>✅ Correct answer: B — How to produce.</b><br><b>❌ Why each wrong option is wrong:</b><ul><li>A concerns the type and amount of goods.</li><li>C concerns distribution among people.</li><li>D is not the standard basic economic question in this list.</li></ul><b>📌 Conclusion:</b> Inputs and technology = how to produce.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> የምርት ዘዴን መምረጥ ከየትኛው ጥያቄ ጋር እንደሚያያዝ ይጠይቃል።<br><b>🧠 ጽንሰ ሐሳብ:</b> What to produce = ምን ዕቃ እንደሚመረት። How to produce = በምን ዘዴ፣ በምን ቴክኖሎጂና በምን የሀብት ጥምረት እንደሚመረት። For whom = ማን እንደሚጠቀምበት።<br><b>🔢 ደረጃ:</b> Labor፣ Capital እና Technology የምርት ዘዴን ያመለክታሉ።<br><b>✅ መልስ: B — How to produce.</b><br><b>❌ ሌሎች:</b><ul><li>A የሚመረተውን ዕቃ ይጠይቃል።</li><li>C ምርቱን ማን እንደሚያገኝ ይጠይቃል።</li><li>D ከተለመዱት ሦስት መሠረታዊ ጥያቄዎች አንዱ አይደለም።</li></ul><b>📌 ምክር:</b> Technology + Labor + Capital = How።",
+      "options": [
+        "What to produce",
+        "How to produce",
+        "For whom to produce",
+        "Why we produce"
+      ]
+    },
+    {
+      "id": 13,
+      "q": "Suppose commodity X has many close substitutes available, then:<br>A. The demand for that good will be relatively inelastic, compared to goods for which there are few close substitutes.<br>B. The demand for that good will be relatively elastic, compared to goods for which there are few close substitutes.<br>C. The supply of that good will be relatively elastic, compared to goods for which there are few close substitutes.<br>D. The supply of that good will be relatively inelastic, compared to goods for which there are few close substitutes.",
+      "o": [
+        "The demand for that good will be relatively inelastic, compared to goods for which there are few close substitutes.",
+        "The demand for that good will be relatively elastic, compared to goods for which there are few close substitutes.",
+        "The supply of that good will be relatively elastic, compared to goods for which there are few close substitutes.",
+        "The supply of that good will be relatively inelastic, compared to goods for which there are few close substitutes."
+      ],
+      "a": 1,
+      "q_am": "X ዕቃ ብዙ ቅርብ ተተኪዎች (Close Substitutes) ካሉት ምን ይከሰታል?",
+      "options_am": [
+        "ከጥቂት ተተኪ ካላቸው ዕቃዎች ይልቅ Demand ያነሰ Elastic ይሆናል።",
+        "ከጥቂት ተተኪ ካላቸው ዕቃዎች ይልቅ Demand የበለጠ Elastic ይሆናል።",
+        "ከጥቂት ተተኪ ካላቸው ዕቃዎች ይልቅ Supply የበለጠ Elastic ይሆናል።",
+        "ከጥቂት ተተኪ ካላቸው ዕቃዎች ይልቅ Supply ያነሰ Elastic ይሆናል።"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks how many substitutes affect demand elasticity.<br><b>🧠 Concepts from zero:</b> Close substitutes are goods people can switch to easily. If the price of one good rises, buyers can choose another. This makes its demand more responsive, or more elastic. Example: if one coffee brand becomes expensive, buyers may switch brands.<br><b>🔢 Working:</b> Many close substitutes → easy switching → larger response in quantity demanded → elastic demand.<br><b>✅ Correct answer: B — The demand for that good will be relatively elastic.</b><br><b>❌ Why each wrong option is wrong:</b><ul><li>A says inelastic, the opposite of the expected effect.</li><li>C talks about supply rather than demand.</li><li>D also talks about supply and gives no correct demand relationship.</li></ul><b>📌 Conclusion:</b> More close substitutes usually mean more elastic demand.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> ብዙ ተተኪ ዕቃዎች ሲኖሩ Demand Elasticity ምን እንደሚሆን ይጠይቃል።<br><b>🧠 ጽንሰ ሐሳብ:</b> Close Substitutes ማለት በቀላሉ እርስ በርሳቸው ሊተኩ የሚችሉ ዕቃዎች ናቸው። አንዱ ዋጋ ሲጨምር ገዢዎች ወደ ሌላ ይሄዳሉ። ስለዚህ Demand በጣም ምላሽ ይሰጣል (Elastic)።<br><b>🔢 ደረጃ:</b> ብዙ ተተኪ → ቀላል መቀየር → የQuantity ትልቅ ምላሽ → Elastic Demand።<br><b>✅ መልስ: B.</b> Demand የበለጠ Elastic ይሆናል።<br><b>❌ ሌሎች:</b><ul><li>A ተቃራኒውን Inelastic ይላል።</li><li>C Supply ን ይጠቅሳል፣ ጥያቄው Demand ነው።</li><li>D Supply ን ይጠቅሳል እና የDemand ግንኙነትን አይመልስም።</li></ul><b>📌 ምክር:</b> More substitutes = more elastic demand።",
+      "options": [
+        "The demand for that good will be relatively inelastic, compared to goods for which there are few close substitutes.",
+        "The demand for that good will be relatively elastic, compared to goods for which there are few close substitutes.",
+        "The supply of that good will be relatively elastic, compared to goods for which there are few close substitutes.",
+        "The supply of that good will be relatively inelastic, compared to goods for which there are few close substitutes."
+      ]
+    },
+    {
+      "id": 14,
+      "q": "Given the price elasticity of demand for orange is -1/3 and the slope of individual demand function for orange is -0.5 and the quantity demand for orange is 30 Kg, then the corresponding price per Kg is equal to?<br>A. 30<br>B. 40<br>C. 20<br>D. 15",
+      "o": [
+        "30",
+        "40",
+        "20",
+        "15"
+      ],
+      "a": 2,
+      "q_am": "የብርቱካን የዋጋ የፍላጎት መለዋወጥ -1/3፣ የIndividual Demand ዝንባሌ -0.5 እና የሚፈለገው ብዛት 30 Kg ከሆነ፣ የአንድ Kg ዋጋ ስንት ነው?",
+      "options_am": [
+        "30",
+        "40",
+        "20",
+        "15"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks you to find price using elasticity, slope, and quantity.<br><b>🧠 Concepts from zero:</b> Point price elasticity is E = (dQ/dP) × (P/Q). The slope of the inverse demand curve P as a function of Q is dP/dQ. Therefore dQ/dP is its reciprocal. Here the paper gives the slope as -0.5; in the standard demand-function interpretation used for this calculation, take dQ/dP = -0.5.<br><b>🔢 Working:</b><br>Given: E = -1/3, dQ/dP = -0.5, Q = 30 Kg.<br>Formula: E = (dQ/dP)(P/Q).<br>Substitute: -1/3 = -0.5 × (P/30).<br>Compute: 1/3 = P/60, so P = 20.<br>Unit: 20 birr per Kg if price is measured in birr.<br><b>✅ Correct answer: C — 20.</b><br><b>❌ Why each wrong option is wrong:</b><ul><li>A (30) may come from using quantity as price.</li><li>B (40) can result from an incorrect rearrangement or sign handling.</li><li>D (15) can result from multiplying instead of correctly isolating P.</li></ul><b>📌 Conclusion:</b> Use E = slope × P/Q and rearrange carefully. Note: if -0.5 is strictly the slope dP/dQ of an inverse demand curve, its reciprocal should be used; the wording is ambiguous.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> Elasticity፣ slope እና quantity ተጠቅመህ Price እንድታገኝ ይጠይቃል።<br><b>🧠 ጽንሰ ሐሳብ:</b> የPoint Price Elasticity ቀመር E = (dQ/dP) × (P/Q) ነው። የተሰጠው -0.5 እንደ dQ/dP ከተወሰደ ስሌቱ ይህን ይሰጣል። ማስታወሻ፦ ጥያቄው slope ምን ዓይነት እንደሆነ በግልጽ አልገለጸም።<br><b>🔢 ደረጃ በደረጃ:</b><br>Given: E = -1/3፣ dQ/dP = -0.5፣ Q = 30 Kg።<br>Formula: E = (dQ/dP)(P/Q)።<br>Substitute: -1/3 = -0.5 × (P/30)።<br>Compute: 1/3 = P/60፤ ሁለቱንም በ60 ሲባዛ P = 20።<br><b>✅ መልስ: C — 20.</b> ዋጋው 20 ነው።<br><b>❌ ሌሎች:</b><ul><li>A (30) የQuantity ቁጥርን እንደ Price በመውሰድ ሊመጣ ይችላል።</li><li>B (40) ቀመሩን በስህተት በማደራጀት ሊመጣ ይችላል።</li><li>D (15) P ን በስህተት በማግኘት ሊመጣ ይችላል።</li></ul><b>📌 ምክር:</b> መጀመሪያ Formula ጻፍ፣ ከዚያ P ን ብቻውን አውጣ።",
+      "options": [
+        "30",
+        "40",
+        "20",
+        "15"
+      ]
+    },
+    {
+      "id": 15,
+      "q": "A surplus occurs when the price is:<br>A. Equal to the equilibrium price.<br>B. Less than the equilibrium price<br>C. Greater than the equilibrium price<br>D. None",
+      "o": [
+        "Equal to the equilibrium price.",
+        "Less than the equilibrium price.",
+        "Greater than the equilibrium price.",
+        "None"
+      ],
+      "a": 2,
+      "q_am": "Surplus የሚፈጠረው ዋጋ ከየትኛው ሁኔታ ጋር ሲያያዝ ነው?",
+      "options_am": [
+        "ከEquilibrium Price ጋር እኩል ሲሆን።",
+        "ከEquilibrium Price በታች ሲሆን።",
+        "ከEquilibrium Price በላይ ሲሆን።",
+        "ከላይ ያሉት አይደሉም።"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks when a market has a surplus.<br><b>🧠 Concepts from zero:</b> A surplus occurs when quantity supplied is greater than quantity demanded. At a price above equilibrium, sellers want to sell more while buyers want to buy less. Unsold goods remain.<br><b>🔢 Working:</b> Price &gt; equilibrium price → Qs &gt; Qd → surplus.<br><b>✅ Correct answer: C — Greater than the equilibrium price.</b><br><b>❌ Why each wrong option is wrong:</b><ul><li>A gives equilibrium, where Qs = Qd.</li><li>B gives a price below equilibrium, which causes a shortage.</li><li>D is wrong because C is correct.</li></ul><b>📌 Conclusion:</b> Above equilibrium = surplus; below equilibrium = shortage.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> Surplus መቼ እንደሚፈጠር ይጠይቃል።<br><b>🧠 ጽንሰ ሐሳብ:</b> Surplus ማለት የቀረበው ብዛት (Qs) ከተፈለገው ብዛት (Qd) ሲበልጥ ነው። ዋጋ ከEquilibrium በላይ ሲሆን ሻጮች ብዙ ያቀርባሉ፣ ገዢዎች ግን ትንሽ ይፈልጋሉ።<br><b>🔢 ደረጃ:</b> Price &gt; Equilibrium Price → Qs &gt; Qd → Surplus።<br><b>✅ መልስ: C.</b> ዋጋው ከEquilibrium Price በላይ ነው።<br><b>❌ ሌሎች:</b><ul><li>A ላይ Qs = Qd ነው፤ Surplus የለም።</li><li>B ከEquilibrium በታች ሲሆን Shortage ይፈጠራል።</li><li>D ስህተት ነው፤ C ትክክል ነው።</li></ul><b>📌 ምክር:</b> Above = Surplus፤ Below = Shortage።",
+      "options": [
+        "Equal to the equilibrium price.",
+        "Less than the equilibrium price.",
+        "Greater than the equilibrium price.",
+        "None"
+      ]
+    },
+    {
+      "id": 16,
+      "q": "One of the following is not assumed in the PPF model?<br>A. Specialization<br>B. Fixed resource<br>C. Fixed technology<br>D. None",
+      "o": [
+        "Specialization",
+        "Fixed resource",
+        "Fixed technology",
+        "None"
+      ],
+      "a": 0,
+      "q_am": "ከሚከተሉት ውስጥ በPPF ሞዴል ውስጥ እንደ ግምት የማይወሰደው የትኛው ነው?",
+      "options_am": [
+        "ልዩ ሙያ መከፋፈል (Specialization)",
+        "የሀብት መጠን ቋሚ መሆን",
+        "ቴክኖሎጂ ቋሚ መሆን",
+        "ከላይ ያሉት አይደሉም"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks which item is not a standard assumption of the Production Possibility Frontier model.<br><b>🧠 Concepts from zero:</b> A basic PPF model commonly assumes fixed resources, fixed technology, and production of two goods over a period. It illustrates scarcity, choice, and opportunity cost. Specialization is not a required basic assumption of the simple PPF model.<br><b>🔢 Working:</b> Check which choices are standard fixed conditions. Resources and technology are fixed; specialization is not required.<br><b>✅ Correct answer: A — Specialization.</b><br><b>❌ Why each wrong option is wrong:</b><ul><li>B is a standard assumption: available resources are fixed.</li><li>C is a standard assumption: technology is fixed.</li><li>D is wrong because A is the exception.</li></ul><b>📌 Conclusion:</b> Basic PPF assumptions include fixed resources and technology.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> በPPF ሞዴል ውስጥ ግምት ያልሆነውን እንድትለይ ይጠይቃል።<br><b>🧠 ጽንሰ ሐሳብ:</b> Production Possibility Frontier (PPF) በተለመደው ቀላል ሞዴል የሀብት መጠን ቋሚ (Fixed Resources) እና ቴክኖሎጂ ቋሚ (Fixed Technology) እንደሆኑ ይወስዳል። Specialization ግን የግድ መሠረታዊ ግምት አይደለም።<br><b>🔢 ደረጃ:</b> B እና C የተለመዱ ግምቶች ናቸው፤ A አይደለም።<br><b>✅ መልስ: A — Specialization.</b><br><b>❌ ሌሎች:</b><ul><li>B የሀብት ቋሚነት መሠረታዊ ግምት ነው።</li><li>C የቴክኖሎጂ ቋሚነት መሠረታዊ ግምት ነው።</li><li>D ስህተት ነው፤ A የተለየው ነው።</li></ul><b>📌 ምክር:</b> PPF ላይ Fixed resources እና Fixed technology አስታውስ።",
+      "options": [
+        "Specialization",
+        "Fixed resource",
+        "Fixed technology",
+        "None"
+      ]
+    },
+    {
+      "id": 17,
+      "q": "<b>PART III: WORKOUT</b><br>Suppose there are 120 identical buyers and 100 similar sellers in the market for teff. The inverse individual demand and supply function is given as:<br>P = 180 − 4Q<br>P = 10Q + 60<br>Based on the above information, answer the following questions:<br>A. Find the equilibrium price and quantity? (3 marks)<br>B. A market status when p = 140? (1 mark)",
+      "o": [
+        "Equilibrium: P = 150 and Q = 900; at P = 140 there is a shortage of 400 units.",
+        "Equilibrium: P = 140 and Q = 1,200; at P = 140 the market is in equilibrium.",
+        "Equilibrium: P = 150 and Q = 800; at P = 140 there is a surplus of 400 units."
+      ],
+      "a": 0,
+      "q_am": "<b>ክፍል III: ስሌት</b><br>በጤፍ ገበያ 120 ተመሳሳይ ገዢዎችና 100 ተመሳሳይ ሻጮች አሉ። የግለሰብ የተገላቢጦሽ Demand እና Supply ተግባራት P = 180 − 4Q እና P = 10Q + 60 ናቸው። (A) Equilibrium Price እና Quantity ፈልግ። (B) P = 140 ሲሆን የገበያውን ሁኔታ ግለጽ።",
+      "options_am": [
+        "Equilibrium: P = 150 እና Q = 900፤ P = 140 ሲሆን 400 የክፍተት ፍላጎት (Shortage) አለ።",
+        "Equilibrium: P = 140 እና Q = 1,200፤ P = 140 ላይ ገበያው Equilibrium ነው።",
+        "Equilibrium: P = 150 እና Q = 800፤ P = 140 ሲሆን 400 Surplus አለ።"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> Find market equilibrium using the numbers of buyers and sellers. Then classify the market at P = 140.<br><b>🧠 Concepts from zero:</b> The given equations are individual inverse demand and supply. Market demand adds the quantities demanded by all 120 buyers. Market supply adds the quantities supplied by all 100 sellers. Equilibrium is where market Qd = market Qs. A shortage occurs when Qd &gt; Qs.<br><b>🔢 Working, step by step:</b><br><b>Given:</b> Buyers = 120; sellers = 100; individual demand P = 180 − 4q; individual supply P = 10q + 60.<br><b>1. Individual demand:</b> P = 180 − 4q → 4q = 180 − P → qd = (180 − P)/4.<br><b>2. Market demand:</b> Qd = 120 × (180 − P)/4 = 30(180 − P) = 5400 − 30P.<br><b>3. Individual supply:</b> P = 10q + 60 → 10q = P − 60 → qs = (P − 60)/10.<br><b>4. Market supply:</b> Qs = 100 × (P − 60)/10 = 10(P − 60) = 10P − 600.<br><b>5. Equilibrium:</b> Set Qd = Qs: 5400 − 30P = 10P − 600. Add 30P and 600: 6000 = 40P. Divide by 40: P = 150.<br><b>6. Equilibrium quantity:</b> Q = 5400 − 30(150) = 5400 − 4500 = 900 units. Check supply: 10(150) − 600 = 900. Both sides agree.<br><b>7. At P = 140:</b> Qd = 5400 − 30(140) = 1200. Qs = 10(140) − 600 = 800. Shortage = 1200 − 800 = 400 units.<br><b>✅ Correct answer: A — Equilibrium P = 150 and Q = 900; at P = 140 there is a shortage of 400 units.</b><br><b>❌ Why each wrong option is wrong:</b><ul><li>B uses the demand quantity at P = 140 as if it were equilibrium, without comparing supply.</li><li>C uses the market supply quantity at P = 140 as equilibrium quantity and incorrectly calls Qd &gt; Qs a surplus.</li></ul><b>📌 Conclusion:</b> Add individual quantities to get market curves. At a price below equilibrium, expect shortage.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> የገዢና ሻጭ ብዛትን ተጠቅመህ Market Equilibrium ማግኘት እና P = 140 ላይ የገበያውን ሁኔታ መወሰን ነው።<br><b>🧠 ከመሠረቱ:</b> የተሰጡት ቀመሮች የአንድ ገዢና የአንድ ሻጭ ቀመሮች ናቸው። Market Demand ለማግኘት የአንድ ገዢ ፍላጎትን በ120 እና Market Supply ለማግኘት የአንድ ሻጭ አቅርቦትን በ100 እናባዛለን። Equilibrium ማለት Qd = Qs ነው።<br><b>🔢 ደረጃ በደረጃ:</b><br><b>Given:</b> Buyers = 120፤ Sellers = 100፤ Demand: P = 180 − 4q፤ Supply: P = 10q + 60።<br><b>1. Individual Demand:</b> P = 180 − 4q። 4q = 180 − P፤ ስለዚህ qd = (180 − P)/4።<br><b>2. Market Demand:</b> Qd = 120 × (180 − P)/4 = 30(180 − P) = 5400 − 30P። 120 ገዢዎች ስላሉ በ120 እናባዛለን።<br><b>3. Individual Supply:</b> P = 10q + 60፤ 10q = P − 60፤ qs = (P − 60)/10።<br><b>4. Market Supply:</b> Qs = 100 × (P − 60)/10 = 10(P − 60) = 10P − 600።<br><b>5. Equilibrium:</b> Qd = Qs እናደርጋለን። 5400 − 30P = 10P − 600። 6000 = 40P፤ P = 6000/40 = 150።<br><b>6. Equilibrium Quantity:</b> Q = 5400 − 30(150) = 5400 − 4500 = 900 units። በSupply በኩልም 10(150) − 600 = 900 ይሆናል፤ ስለዚህ ሁለቱ እኩል ናቸው።<br><b>7. P = 140 ሲሆን:</b> Qd = 5400 − 30(140) = 1200። Qs = 10(140) − 600 = 800። Shortage = Qd − Qs = 1200 − 800 = 400 units።<br><b>⚠️ Hard concept:</b> Shortage ማለት የሚፈለገው ብዛት ከሚቀርበው ብዛት ሲበልጥ ነው። እዚህ 1200 ይፈለጋል፣ 800 ብቻ ይቀርባል፤ ስለዚህ 400 እጥረት አለ።<br><b>✅ መልስ: A.</b> Equilibrium P = 150፣ Q = 900፤ P = 140 ላይ Shortage = 400።<br><b>❌ ሌሎች:</b><ul><li>B 1200 የDemand ብዛት ነው፤ Supply 800 ስለሆነ Equilibrium አይደለም።</li><li>C 800 የSupply ብዛት ነው፤ Qd 1200 ስለሆነ Surplus ሳይሆን Shortage ነው።</li></ul><b>📌 የፈተና ምክር:</b> Market curves ለማግኘት በገዢዎችና ሻጮች ብዛት አባዛ። ከዚያ Qd = Qs አድርግ።",
+      "options": [
+        "Equilibrium: P = 150 and Q = 900; at P = 140 there is a shortage of 400 units.",
+        "Equilibrium: P = 140 and Q = 1,200; at P = 140 the market is in equilibrium.",
+        "Equilibrium: P = 150 and Q = 800; at P = 140 there is a surplus of 400 units."
+      ]
+    },
+    {
+      "id": 18,
+      "q": "What is a difference between change in quantity demand and change in demand?",
+      "o": [
+        "Change in quantity demanded is caused by a change in the good's own price and is shown by movement along the same demand curve; change in demand is caused by a non-price determinant and shifts the whole demand curve.",
+        "Both terms mean exactly the same thing: any price change shifts the entire demand curve.",
+        "Change in quantity demanded is caused by income changes, while change in demand is caused only by the good's own price."
+      ],
+      "a": 0,
+      "q_am": "በQuantity Demanded ለውጥ (Change in Quantity Demanded) እና በDemand ለውጥ (Change in Demand) መካከል ልዩነቱ ምንድን ነው?",
+      "options_am": [
+        "Change in Quantity Demanded በዕቃው የራሱ ዋጋ ለውጥ ይከሰታል፤ በተመሳሳይ Demand Curve ላይ እንቅስቃሴ ነው። Change in Demand በዋጋ ያልሆኑ ሌሎች ምክንያቶች ይከሰታል፤ ሙሉ Curve ይንቀሳቀሳል።",
+        "ሁለቱም ተመሳሳይ ናቸው፤ ማንኛውም የዋጋ ለውጥ ሙሉ Demand Curve ያንቀሳቅሳል።",
+        "Change in Quantity Demanded በገቢ ለውጥ ይከሰታል፤ Change in Demand ደግሞ በዕቃው የራሱ ዋጋ ብቻ ይከሰታል።"
+      ],
+      "explain": "<b>🎯 What is it asking?</b> It asks you to distinguish movement along a demand curve from a shift of the curve.<br><b>🧠 Concepts from zero:</b> Change in quantity demanded happens because the good's own price changes. It is shown by moving to another point on the same demand curve. Change in demand happens because another factor changes, such as income, tastes, population, or related-good prices. The whole curve shifts right or left.<br><b>🔢 Working:</b> Own price changes → movement along the curve. Non-price determinant changes → shift of the curve.<br><b>✅ Correct answer: A — Change in quantity demanded is caused by a change in the good's own price and is shown by movement along the same demand curve; change in demand is caused by a non-price determinant and shifts the whole demand curve.</b><br><b>❌ Why each wrong option is wrong:</b><ul><li>B treats two different economic ideas as identical and wrongly says every price change shifts the curve.</li><li>C reverses the causes: income changes shift demand, while own-price changes quantity demanded.</li></ul><b>📌 Conclusion:</b> Own price = movement; other determinants = shift.",
+      "explain_am": "<b>🎯 ጥያቄው:</b> Change in Quantity Demanded እና Change in Demand ልዩነትን እንድትገልጽ ይጠይቃል።<br><b>🧠 ከመሠረቱ:</b> Change in Quantity Demanded የሚፈጠረው የዕቃው የራሱ ዋጋ ሲለወጥ ነው። በተመሳሳይ Demand Curve ላይ ከአንድ ነጥብ ወደ ሌላ ነጥብ መንቀሳቀስ ነው። Change in Demand ግን በገቢ፣ በጣዕም፣ በሕዝብ ብዛት ወይም በተዛማጅ ዕቃዎች ዋጋ ለውጥ ይከሰታል። ሙሉ Demand Curve ወደ ቀኝ ወይም ወደ ግራ ይንቀሳቀሳል።<br><b>🔢 ደረጃ:</b> Own price ሲለወጥ → Movement along the curve። ሌላ የDemand determinant ሲለወጥ → Shift of the curve።<br><b>⚠️ Hard concept:</b> Movement እና Shift አንድ አይደሉም። Movement በአንድ ተመሳሳይ መስመር ላይ ነው፤ Shift ግን ሙሉ መስመሩን ያንቀሳቅሳል።<br><b>✅ መልስ: A.</b> የራሱ ዋጋ ለውጥ Movement ያመጣል፤ ዋጋ ያልሆኑ ምክንያቶች Shift ያመጣሉ።<br><b>❌ ሌሎች:</b><ul><li>B ሁለቱን ተመሳሳይ እንደሆኑ ይቆጥራል፤ ይህ ስህተት ነው።</li><li>C ምክንያቶቹን በተቃራኒው ይገልጻል፤ Income ፍላጎትን ያንቀሳቅሳል፣ own price ግን quantity demanded ይለውጣል።</li></ul><b>📌 ምክር:</b> Own price = Movement፤ Other factors = Shift።",
+      "options": [
+        "Change in quantity demanded is caused by a change in the good's own price and is shown by movement along the same demand curve; change in demand is caused by a non-price determinant and shifts the whole demand curve.",
+        "Both terms mean exactly the same thing: any price change shifts the entire demand curve.",
+        "Change in quantity demanded is caused by income changes, while change in demand is caused only by the good's own price."
+      ]
+    }
+  ]
+}
