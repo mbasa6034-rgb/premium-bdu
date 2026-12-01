@@ -1,0 +1,519 @@
+{
+ "exam": "mid",
+ "course": "Economics",
+ "year": 2018,
+ "title": "Mid Exam 2018 E.C. – Economics (Bahir Dar University)",
+ "title_am": "የመካከለኛ ፈተና 2018 ዓ.ም. – ኢኮኖሚክስ (ባሕር ዳር ዩኒቨርሲቲ)",
+ "items": [
+  {
+   "id": 1,
+   "q": "<p><i>Bahir Dar University, College of Business and Economics, Department of Economics. Introduction to Economics (Economics) Mid-Exam. Target group: Freshman Social Science Students. Time allowed: 1:00. Maximum weight: 30%. Exam date: 13/04/18.</i></p><p><b>PART I: WRITE TRUE IF THE STATEMENT IS CORRECT AND FALSE IF IT IS INCORRECT (1 PT. EACH)</b></p><p>1. Deductive reasoning in economics moves from specific observations to general principles and is mainly used for formulating theories based on empirical evidence.</p>",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>The statement says deduction goes from specific facts to general rules. Is that true or false?</p><p><b>🧠 Concepts from zero</b></p><ul><li>⚠️ Hard concept: Deductive reasoning starts with a general rule. It then moves to a specific case.</li><li>Inductive reasoning is the opposite. It starts with many specific facts. It then builds a general rule.</li><li>Deductive example: All buses in Bahir Dar stop at the station. This bus is from Bahir Dar. So it stops there.</li><li>Inductive example: You see prices rise for three weeks in the market. You decide that prices always rise before a holiday.</li><li>Economists build theories from data using induction. They test those theories with deduction.</li></ul><p><b>🔢 Working, step by step</b></p><p>No calculation is needed. Use this short check.</p><ol><li>Given: The statement says deduction goes from specific to general.</li><li>Rule: Deduction goes from general to specific.</li><li>Compare: The statement reverses the direction.</li><li>Answer: The statement is false.</li></ol><p><b>✅ Correct answer</b></p><p><b>False</b> Deductive reasoning goes from general to specific. The statement describes inductive reasoning.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>True</b> is wrong. A student sees the words 'empirical evidence' and thinks of deduction. Building theory from evidence is induction.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests deductive versus inductive reasoning. Exam tip: Deductive means Down, from a general rule to one case.</p>",
+   "q_am": "<p><i>ባሕር ዳር ዩኒቨርሲቲ፣ የቢዝነስና ኢኮኖሚክስ ኮሌጅ፣ የኢኮኖሚክስ ትምህርት ክፍል። የኢኮኖሚክስ መግቢያ (Introduction to Economics) የመካከለኛ ፈተና (Mid-Exam)። ተፈታኝ ቡድን፦ አንደኛ ዓመት ማኅበራዊ ሳይንስ ተማሪዎች። የተፈቀደ ጊዜ፦ 1:00። ከፍተኛ ክብደት፦ 30%። የፈተና ቀን፦ 13/04/18።</i></p><p><b>ክፍል 1፦ መግለጫው ትክክል ከሆነ እውነት (TRUE)፣ ስህተት ከሆነ ሐሰት (FALSE) ብለው ይጻፉ (እያንዳንዳቸው 1 ነጥብ)።</b></p><p>1. በኢኮኖሚክስ ውስጥ ተቀናሽ አመክንዮ (Deductive reasoning) ከተወሰኑ ምልከታዎች ወደ ጠቅላላ መርሆዎች ይሄዳል፤ በዋናነትም በተጨባጭ ማስረጃ (empirical evidence) ላይ ተመሥርቶ ንድፈ ሐሳቦችን ለመቅረጽ ያገለግላል።</p>",
+   "options_am": [
+    "እውነት",
+    "ሐሰት"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>መግለጫው ተቀናሽ አመክንዮ (Deductive reasoning) ከተወሰኑ እውነታዎች ወደ ጠቅላላ ሕግ ይሄዳል ይላል። ይህ እውነት ነው ወይስ ሐሰት?</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>⚠️ ከባድ ጽንሰ ሐሳብ (Hard concept)፦ ተቀናሽ አመክንዮ (Deductive reasoning) የሚጀምረው ከጠቅላላ ሕግ ነው። ከዚያ ወደ አንድ የተወሰነ ጉዳይ ይወርዳል። ማለትም ከጠቅላላ ወደ ልዩ ነው።</li><li>ተገላቢጦሹ ኢንዳክቲቭ አመክንዮ (Inductive reasoning) ነው። ከብዙ የተወሰኑ ምልከታዎች (observations) ጀምሮ ወደ ጠቅላላ ሕግ ይደርሳል።</li><li>የተቀናሽ ምሳሌ፦ በባሕር ዳር ያሉ ሁሉም አውቶቡሶች ጣቢያ ያቆማሉ። ይህ አውቶቡስ የባሕር ዳር ነው። ስለዚህ ጣቢያ ያቆማል።</li><li>የኢንዳክቲቭ ምሳሌ፦ ገበያ ውስጥ ለሦስት ሳምንት ዋጋ ሲጨምር ታያለህ። 'ከበዓል በፊት ዋጋ ሁልጊዜ ይጨምራል' ብለህ ትደመድማለህ።</li><li>ኢኮኖሚስቶች ከመረጃ ንድፈ ሐሳብ (theory) ሲገነቡ ኢንዳክሽን ይጠቀማሉ። ንድፈ ሐሳቡን ደግሞ በተቀናሽ አመክንዮ ይፈትኑታል።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><p>ስሌት አያስፈልግም። ይህን አጭር ምርመራ ተጠቀም።</p><ol><li>የተሰጠው፦ መግለጫው ተቀናሽ አመክንዮ ከተወሰነ ወደ ጠቅላላ ይሄዳል ይላል።</li><li>ሕጉ፦ ተቀናሽ አመክንዮ ከጠቅላላ ወደ ተወሰነ ይሄዳል።</li><li>ማነጻጸር፦ መግለጫው አቅጣጫውን ገልብጦታል።</li><li>መልስ፦ መግለጫው ሐሰት ነው።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>ሐሰት</b> ተቀናሽ አመክንዮ ከጠቅላላ ወደ ተወሰነ ይሄዳል። መግለጫው የሚገልጸው ኢንዳክቲቭ አመክንዮን ነው።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>እውነት</b> ስህተት ነው። ተማሪው 'ተጨባጭ ማስረጃ' የሚለውን ቃል አይቶ ተቀናሽ ይመስለዋል። ከማስረጃ ንድፈ ሐሳብ መገንባት ግን ኢንዳክሽን ነው።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ የተቀናሽና የኢንዳክቲቭ አመክንዮ ልዩነትን ይፈትናል። የፈተና ምክር፦ ተቀናሽ (Deductive) ማለት ከጠቅላላ ሕግ ወደ አንድ ጉዳይ ወደ ታች መውረድ ነው።</p>"
+  },
+  {
+   "id": 2,
+   "q": "<p>2. The availability of substitutes can make price elasticity of demand more elastic.</p>",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Can the availability of substitutes make demand more elastic? Say true or false.</p><p><b>🧠 Concepts from zero</b></p><ul><li>Price elasticity of demand shows how strongly buyers react when price changes.</li><li>Elastic demand means buyers react a lot to a price change.</li><li>A substitute is a good that can do the same job. Tea and coffee are an example.</li><li>When many substitutes exist, buyers switch easily. A price rise then cuts demand a lot.</li><li>Example: One café on campus raises tea prices. Students walk to the next café.</li></ul><p><b>🔢 Working, step by step</b></p><p>No calculation is needed. Use this short check.</p><ol><li>Given: Substitutes are available.</li><li>Rule: Easy switching makes buyers react strongly to price.</li><li>Strong reaction means elastic demand.</li><li>Answer: The statement is true.</li></ol><p><b>✅ Correct answer</b></p><p><b>True</b> Easy switching to substitutes makes buyers react strongly to price changes.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>False</b> is wrong. A student may think substitutes do not affect elasticity. They do, because they give buyers another choice.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests what decides the price elasticity of demand. Exam tip: More substitutes means more elastic demand.</p>",
+   "q_am": "<p>2. ተለዋጭ ዕቃዎች (substitutes) መኖር የፍላጎት የዋጋ ተጣጣፊነትን (price elasticity of demand) የበለጠ ተጣጣፊ ሊያደርገው ይችላል።</p>",
+   "options_am": [
+    "እውነት",
+    "ሐሰት"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>ተለዋጭ ዕቃዎች (Substitutes) መኖር ፍላጎትን የበለጠ ተጣጣፊ (elastic) ሊያደርገው ይችላል? እውነት ወይስ ሐሰት።</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>የፍላጎት የዋጋ ተጣጣፊነት (Price elasticity of demand) ዋጋ ሲቀየር ገዢዎች ምን ያህል ጠንካራ ምላሽ እንደሚሰጡ ያሳያል።</li><li>ተጣጣፊ ፍላጎት (Elastic demand) ማለት ዋጋ ሲቀየር ገዢዎች ብዙ ምላሽ ይሰጣሉ ማለት ነው።</li><li>ተለዋጭ ዕቃ (Substitute) ተመሳሳይ ሥራ ሊሠራ የሚችል ዕቃ ነው። ለምሳሌ ሻይና ቡና።</li><li>ብዙ ተለዋጭ ዕቃዎች ሲኖሩ ገዢዎች በቀላሉ ወደ ሌላ ይሸጋገራሉ። ስለዚህ ዋጋ ሲጨምር ፍላጎቱ በብዙ ይቀንሳል።</li><li>ምሳሌ፦ በግቢ ውስጥ አንድ ካፌ የሻይ ዋጋ ይጨምራል። ተማሪዎች ወደ ቀጣዩ ካፌ ይሄዳሉ።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><p>ስሌት አያስፈልግም። ይህን አጭር ምርመራ ተጠቀም።</p><ol><li>የተሰጠው፦ ተለዋጭ ዕቃዎች አሉ።</li><li>ሕጉ፦ በቀላሉ መቀየር መቻል ገዢዎች ለዋጋ ጠንካራ ምላሽ እንዲሰጡ ያደርጋል።</li><li>ጠንካራ ምላሽ ማለት ተጣጣፊ ፍላጎት ማለት ነው።</li><li>መልስ፦ መግለጫው እውነት ነው።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>እውነት</b> ወደ ተለዋጭ ዕቃ በቀላሉ መሸጋገር ገዢዎች ለዋጋ ለውጥ ጠንካራ ምላሽ እንዲሰጡ ያደርጋል።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>ሐሰት</b> ስህተት ነው። ተማሪው ተለዋጭ ዕቃዎች በተጣጣፊነት ላይ ተጽዕኖ የላቸውም ብሎ ሊያስብ ይችላል። ግን ተጽዕኖ አላቸው፤ ምክንያቱም ለገዢው ሌላ አማራጭ ይሰጣሉ።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ የፍላጎት የዋጋ ተጣጣፊነትን የሚወስኑ ነገሮችን (determinants) ይፈትናል። የፈተና ምክር፦ ብዙ ተለዋጭ ዕቃዎች ማለት የበለጠ ተጣጣፊ ፍላጎት ማለት ነው።</p>"
+  },
+  {
+   "id": 3,
+   "q": "<p>3. Based on the effect of change in buyer's income on demand, there are two type of goods named as substitute and complementary.</p>",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Are the two income-based types of goods substitute and complementary? Say true or false.</p><p><b>🧠 Concepts from zero</b></p><ul><li>Income elasticity of demand shows how demand changes when buyers' income changes.</li><li>By income effect, goods are normal goods or inferior goods.</li><li>Normal good: demand rises when income rises. Example: meat or new clothes.</li><li>Inferior good: demand falls when income rises. Example: cheap second-hand clothes.</li><li>Substitute and complement come from the price of another good. They do not come from income.</li><li>Substitutes: tea and coffee. Complements: tea and sugar.</li></ul><p><b>🔢 Working, step by step</b></p><p>No calculation is needed. Use this short check.</p><ol><li>Given: The statement says income splits goods into substitute and complementary.</li><li>Rule: Income splits goods into normal and inferior goods.</li><li>Compare: Substitute and complementary are grouped by the price of another good.</li><li>Answer: The statement is false.</li></ol><p><b>✅ Correct answer</b></p><p><b>False</b> By income, the two types are normal goods and inferior goods.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>True</b> is wrong. A student mixes two different groupings. Substitute and complement depend on another good's price, not on income.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests how goods are classified by income and by cross price. Exam tip: Income gives normal or inferior. Another good's price gives substitute or complement.</p>",
+   "q_am": "<p>3. በገዢ ገቢ ለውጥ በፍላጎት ላይ ባለው ተጽዕኖ መሠረት ተለዋጭ (substitute) እና ተደጋጋፊ (complementary) የሚባሉ ሁለት ዓይነት ዕቃዎች አሉ።</p>",
+   "options_am": [
+    "እውነት",
+    "ሐሰት"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>በገዢ ገቢ ለውጥ ተጽዕኖ መሠረት የዕቃ ዓይነቶች ተለዋጭ (substitute) እና ተደጋጋፊ (complementary) ናቸው? እውነት ወይስ ሐሰት።</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>የፍላጎት የገቢ ተጣጣፊነት (Income elasticity of demand) ገቢ ሲቀየር ፍላጎት እንዴት እንደሚቀየር ያሳያል።</li><li>በገቢ ተጽዕኖ መሠረት ዕቃዎች መደበኛ ዕቃ (Normal goods) ወይም ዝቅተኛ ዕቃ (Inferior goods) ናቸው።</li><li>መደበኛ ዕቃ፦ ገቢ ሲጨምር ፍላጎቱ ይጨምራል። ለምሳሌ ሥጋ ወይም አዲስ ልብስ።</li><li>ዝቅተኛ ዕቃ፦ ገቢ ሲጨምር ፍላጎቱ ይቀንሳል። ለምሳሌ ርካሽ ያገለገለ ልብስ።</li><li>ተለዋጭና ተደጋጋፊ ዕቃዎች የሚመደቡት በሌላ ዕቃ ዋጋ ነው። በገቢ አይደለም።</li><li>ተለዋጭ፦ ሻይና ቡና። ተደጋጋፊ፦ ሻይና ስኳር።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><p>ስሌት አያስፈልግም። ይህን አጭር ምርመራ ተጠቀም።</p><ol><li>የተሰጠው፦ መግለጫው ገቢ ዕቃዎችን ተለዋጭና ተደጋጋፊ ብሎ ይከፍላል ይላል።</li><li>ሕጉ፦ ገቢ ዕቃዎችን መደበኛና ዝቅተኛ ብሎ ይከፍላል።</li><li>ማነጻጸር፦ ተለዋጭና ተደጋጋፊ የሚመደቡት በሌላ ዕቃ ዋጋ ነው።</li><li>መልስ፦ መግለጫው ሐሰት ነው።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>ሐሰት</b> በገቢ መሠረት ሁለቱ ዓይነቶች መደበኛ ዕቃና ዝቅተኛ ዕቃ ናቸው።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>እውነት</b> ስህተት ነው። ተማሪው ሁለት የተለያዩ ምደባዎችን ያደባልቃል። ተለዋጭና ተደጋጋፊ የሚወሰኑት በሌላ ዕቃ ዋጋ ነው፤ በገቢ አይደለም።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ ዕቃዎች በገቢና በተሻጋሪ ዋጋ (cross price) እንዴት እንደሚመደቡ ይፈትናል። የፈተና ምክር፦ ገቢ ሲሆን መደበኛ ወይም ዝቅተኛ። የሌላ ዕቃ ዋጋ ሲሆን ተለዋጭ ወይም ተደጋጋፊ።</p>"
+  },
+  {
+   "id": 4,
+   "q": "<p>4. The elasticity of supply measures the degree to which buyers react to changes in price, holding other things constant.</p>",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Does elasticity of supply measure how buyers react to price? Say true or false.</p><p><b>🧠 Concepts from zero</b></p><ul><li>Elasticity of supply shows how strongly sellers change the quantity supplied when price changes.</li><li>Formula: Es = % change in quantity supplied ÷ % change in price.</li><li>Sellers react in supply. Buyers react in demand.</li><li>Buyers' reaction to price is called price elasticity of demand.</li><li>Example: Onion price rises 10%. Farmers supply 20% more. So Es = 2.</li></ul><p><b>🔢 Working, step by step</b></p><p>No calculation is needed. Use this short check.</p><ol><li>Given: The statement says supply elasticity measures buyers' reaction.</li><li>Rule: Supply elasticity measures sellers' reaction.</li><li>Compare: The statement names the wrong group.</li><li>Answer: The statement is false.</li></ol><p><b>✅ Correct answer</b></p><p><b>False</b> Elasticity of supply measures how sellers react, not buyers.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>True</b> is wrong. A student mixes supply and demand. Buyers' reaction belongs to price elasticity of demand.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests the meaning of elasticity of supply. Exam tip: Supply means sellers. Demand means buyers.</p>",
+   "q_am": "<p>4. የአቅርቦት ተጣጣፊነት (elasticity of supply) ሌሎች ነገሮች ቋሚ ሲሆኑ ገዢዎች ለዋጋ ለውጥ የሚሰጡትን ምላሽ መጠን ይለካል።</p>",
+   "options_am": [
+    "እውነት",
+    "ሐሰት"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>የአቅርቦት ተጣጣፊነት (Elasticity of supply) ገዢዎች ለዋጋ ለውጥ የሚሰጡትን ምላሽ ይለካል? እውነት ወይስ ሐሰት።</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>የአቅርቦት ተጣጣፊነት ዋጋ ሲቀየር ሻጮች የሚያቀርቡትን ብዛት ምን ያህል እንደሚቀይሩ ያሳያል።</li><li>ቀመር፦ Es = የቀረበ ብዛት መቶኛ ለውጥ ÷ የዋጋ መቶኛ ለውጥ።</li><li>ሻጮች በአቅርቦት ምላሽ ይሰጣሉ። ገዢዎች በፍላጎት ምላሽ ይሰጣሉ።</li><li>የገዢዎች ለዋጋ ምላሽ የፍላጎት የዋጋ ተጣጣፊነት (Price elasticity of demand) ይባላል።</li><li>ምሳሌ፦ የሽንኩርት ዋጋ በ10% ይጨምራል። አርሶ አደሮች 20% ተጨማሪ ያቀርባሉ። ስለዚህ Es = 2።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><p>ስሌት አያስፈልግም። ይህን አጭር ምርመራ ተጠቀም።</p><ol><li>የተሰጠው፦ መግለጫው የአቅርቦት ተጣጣፊነት የገዢዎችን ምላሽ ይለካል ይላል።</li><li>ሕጉ፦ የአቅርቦት ተጣጣፊነት የሻጮችን ምላሽ ይለካል።</li><li>ማነጻጸር፦ መግለጫው የተሳሳተውን ቡድን ጠቅሷል።</li><li>መልስ፦ መግለጫው ሐሰት ነው።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>ሐሰት</b> የአቅርቦት ተጣጣፊነት የሚለካው የሻጮችን ምላሽ ነው፤ የገዢዎችን አይደለም።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>እውነት</b> ስህተት ነው። ተማሪው አቅርቦትንና ፍላጎትን ያደባልቃል። የገዢዎች ምላሽ የፍላጎት የዋጋ ተጣጣፊነት ነው።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ የአቅርቦት ተጣጣፊነትን ትርጉም ይፈትናል። የፈተና ምክር፦ አቅርቦት ማለት ሻጮች ናቸው። ፍላጎት ማለት ገዢዎች ናቸው።</p>"
+  },
+  {
+   "id": 5,
+   "q": "<p>5. Necessity goods tend to have less elastic demand as compared to luxury goods.</p>",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Is demand for necessity goods less elastic than demand for luxury goods? Say true or false.</p><p><b>🧠 Concepts from zero</b></p><ul><li>A necessity good is something people must buy. Examples are salt, medicine, and bread.</li><li>A luxury good is something people can do without. Examples are jewelry and an expensive phone.</li><li>If the price of a necessity rises, people still buy it. So demand changes little.</li><li>If the price of a luxury rises, people delay buying. So demand changes a lot.</li><li>Less elastic means a smaller reaction to price change. Necessities are inelastic and luxuries are elastic.</li></ul><p><b>🔢 Working, step by step</b></p><p>No calculation is needed. Use this short check.</p><ol><li>Given: We compare necessity goods with luxury goods.</li><li>Rule: Needs cannot be delayed, so buyers react little to price.</li><li>Luxuries can be delayed, so buyers react a lot.</li><li>Answer: The statement is true.</li></ol><p><b>✅ Correct answer</b></p><p><b>True</b> Buyers must keep buying necessities, so their demand reacts less to price.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>False</b> is wrong. A student may think big sales mean big reaction. Elasticity is about reaction to price, not size of sales.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests necessity goods versus luxury goods in elasticity. Exam tip: Necessity means inelastic. Luxury means elastic.</p>",
+   "q_am": "<p>5. አስፈላጊ ዕቃዎች (necessity goods) ከቅንጦት ዕቃዎች (luxury goods) ጋር ሲነጻጸሩ ያነሰ ተጣጣፊ ፍላጎት የመያዝ ዝንባሌ አላቸው።</p>",
+   "options_am": [
+    "እውነት",
+    "ሐሰት"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>የአስፈላጊ ዕቃዎች (Necessity goods) ፍላጎት ከቅንጦት ዕቃዎች (Luxury goods) ፍላጎት ያነሰ ተጣጣፊ ነው? እውነት ወይስ ሐሰት።</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>አስፈላጊ ዕቃ ሰዎች መግዛት የግድ ያለባቸው ነው። ለምሳሌ ጨው፣ መድኃኒትና ዳቦ።</li><li>የቅንጦት ዕቃ ሰዎች ሳይኖራቸው ሊኖሩ የሚችሉት ነው። ለምሳሌ ጌጣጌጥና ውድ ስልክ።</li><li>የአስፈላጊ ዕቃ ዋጋ ሲጨምር ሰዎች አሁንም ይገዛሉ። ስለዚህ ፍላጎቱ በጥቂቱ ብቻ ይቀየራል።</li><li>የቅንጦት ዕቃ ዋጋ ሲጨምር ሰዎች ግዢውን ያዘገያሉ። ስለዚህ ፍላጎቱ በብዙ ይቀየራል።</li><li>ያነሰ ተጣጣፊ ማለት ለዋጋ ለውጥ ያነሰ ምላሽ ማለት ነው። አስፈላጊ ዕቃዎች ተጣጣፊ አይደሉም (inelastic)፤ የቅንጦት ዕቃዎች ተጣጣፊ (elastic) ናቸው።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><p>ስሌት አያስፈልግም። ይህን አጭር ምርመራ ተጠቀም።</p><ol><li>የተሰጠው፦ አስፈላጊ ዕቃዎችን ከቅንጦት ዕቃዎች ጋር እናነጻጽራለን።</li><li>ሕጉ፦ አስፈላጊ ነገር ሊዘገይ አይችልም፤ ስለዚህ ገዢዎች ለዋጋ ትንሽ ምላሽ ይሰጣሉ።</li><li>የቅንጦት ዕቃ ሊዘገይ ይችላል፤ ስለዚህ ገዢዎች ብዙ ምላሽ ይሰጣሉ።</li><li>መልስ፦ መግለጫው እውነት ነው።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>እውነት</b> ገዢዎች አስፈላጊ ዕቃዎችን መግዛታቸውን መቀጠል አለባቸው፤ ስለዚህ ፍላጎታቸው ለዋጋ ያነሰ ምላሽ ይሰጣል።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>ሐሰት</b> ስህተት ነው። ተማሪው ብዙ ሽያጭ ማለት ብዙ ምላሽ ነው ብሎ ሊያስብ ይችላል። ተጣጣፊነት የሚያመለክተው ለዋጋ ያለውን ምላሽ እንጂ የሽያጭን መጠን አይደለም።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ በተጣጣፊነት ውስጥ አስፈላጊና የቅንጦት ዕቃዎችን ይፈትናል። የፈተና ምክር፦ አስፈላጊ ማለት ተጣጣፊ ያልሆነ። ቅንጦት ማለት ተጣጣፊ።</p>"
+  },
+  {
+   "id": 6,
+   "q": "<p>6. Opportunity cost refers to the total monetary cost incurred in producing a good or service.</p>",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Is opportunity cost the total money spent to produce a good? Say true or false.</p><p><b>🧠 Concepts from zero</b></p><ul><li>Opportunity cost is the value of the next best choice you give up.</li><li>It is not always money. It can be time, fun, or output.</li><li>Example: A student studies tonight and misses a party. The missed party is the opportunity cost.</li><li>Money spent on production is a monetary (explicit) cost. It is only one part of cost.</li><li>Opportunity cost shows the real trade-off that scarcity forces on us.</li></ul><p><b>🔢 Working, step by step</b></p><p>No calculation is needed. Use this short check.</p><ol><li>Given: The statement says opportunity cost is total money cost.</li><li>Rule: Opportunity cost is the best alternative given up.</li><li>Compare: Total money cost is not the same thing.</li><li>Answer: The statement is false.</li></ol><p><b>✅ Correct answer</b></p><p><b>False</b> Opportunity cost is the next best alternative given up, not total money cost.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>True</b> is wrong. A student mixes opportunity cost with accounting cost. Accounting cost counts only money paid out.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests the meaning of opportunity cost. Exam tip: Opportunity cost is what you give up, not what you pay.</p>",
+   "q_am": "<p>6. የዕድል ወጪ (Opportunity cost) አንድን ዕቃ ወይም አገልግሎት ለማምረት የወጣውን ጠቅላላ የገንዘብ ወጪ ያመለክታል።</p>",
+   "options_am": [
+    "እውነት",
+    "ሐሰት"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>የዕድል ወጪ (Opportunity cost) አንድ ዕቃ ለማምረት የወጣው ጠቅላላ የገንዘብ ወጪ ነው? እውነት ወይስ ሐሰት።</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>የዕድል ወጪ (Opportunity cost) የምንተወው ቀጣዩ ምርጥ ምርጫ ዋጋ ነው።</li><li>ሁልጊዜ ገንዘብ አይደለም። ጊዜ፣ መዝናኛ ወይም ምርትም ሊሆን ይችላል።</li><li>ምሳሌ፦ አንድ ተማሪ ዛሬ ማታ ያጠናል፤ ድግስ ይቀርበታል። የቀረው ድግስ የዕድል ወጪ ነው።</li><li>ለምርት የወጣ ገንዘብ የገንዘብ (explicit) ወጪ ነው። ከጠቅላላ ወጪ አንድ ክፍል ብቻ ነው።</li><li>የዕድል ወጪ እጥረት (scarcity) የሚያስገድደንን እውነተኛ ልውውጥ (trade-off) ያሳያል።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><p>ስሌት አያስፈልግም። ይህን አጭር ምርመራ ተጠቀም።</p><ol><li>የተሰጠው፦ መግለጫው የዕድል ወጪ ጠቅላላ የገንዘብ ወጪ ነው ይላል።</li><li>ሕጉ፦ የዕድል ወጪ የተተወው ምርጥ አማራጭ ነው።</li><li>ማነጻጸር፦ ጠቅላላ የገንዘብ ወጪ ከዚህ የተለየ ነው።</li><li>መልስ፦ መግለጫው ሐሰት ነው።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>ሐሰት</b> የዕድል ወጪ የተተወው ቀጣዩ ምርጥ አማራጭ ነው፤ ጠቅላላ የገንዘብ ወጪ አይደለም።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>እውነት</b> ስህተት ነው። ተማሪው የዕድል ወጪን ከሂሳብ ወጪ (accounting cost) ያደባልቃል። የሂሳብ ወጪ የሚቆጥረው የተከፈለ ገንዘብን ብቻ ነው።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ የዕድል ወጪን ትርጉም ይፈትናል። የፈተና ምክር፦ የዕድል ወጪ የምትተወው ነው እንጂ የምትከፍለው አይደለም።</p>"
+  },
+  {
+   "id": 7,
+   "q": "<p><b>PART II: CHOOSE THE BEST ANSWER FOR THE FOLLOWING QUESTIONS (1.5 PT. EACH)</b></p><p>1. The fundamental problem that gives rise to the study of economics is:</p>",
+   "o": [
+    "Inflation",
+    "Scarcity",
+    "Inequality",
+    "Economic growth"
+   ],
+   "options": [
+    "Inflation",
+    "Scarcity",
+    "Inequality",
+    "Economic growth"
+   ],
+   "a": 1,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Which problem is the root cause of studying economics?</p><p><b>🧠 Concepts from zero</b></p><ul><li>Scarcity means resources are limited. Human wants are unlimited.</li><li>Resources are land, labor, capital, and entrepreneurship. There is never enough of them.</li><li>Because of scarcity, we must choose. Every choice gives up something else.</li><li>Example: A student has 100 birr a week. She cannot buy everything she wants.</li><li>Choice under scarcity leads to three questions: what, how, and for whom to produce.</li></ul><p><b>🔢 Working, step by step</b></p><p>No calculation is needed. Follow these thinking steps.</p><ol><li>Ask: Why do we need economics at all?</li><li>Resources are limited and wants are unlimited.</li><li>That gap is called scarcity.</li><li>So the root problem is scarcity.</li></ol><p><b>✅ Correct answer</b></p><p><b>B. Scarcity</b> Scarcity forces every person and country to choose.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>A. Inflation</b> is wrong. A student sees inflation in daily news. But inflation is a price problem that comes after, not the root.</li><li><b>C. Inequality</b> is wrong. Inequality is about who gets the output. It is one result of the 'for whom' question, not the root.</li><li><b>D. Economic growth</b> is wrong. Growth is a goal, not a problem. Even fast-growing countries still face scarcity.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests the central economic problem. Exam tip: For 'fundamental problem', scarcity is the first answer to think of.</p>",
+   "q_am": "<p><b>ክፍል 2፦ ለሚከተሉት ጥያቄዎች ምርጡን መልስ ይምረጡ (እያንዳንዳቸው 1.5 ነጥብ)።</b></p><p>1. ኢኮኖሚክስን ለማጥናት መሠረት የሆነው መሠረታዊ ችግር፦</p>",
+   "options_am": [
+    "የዋጋ ንረት (Inflation)",
+    "እጥረት (Scarcity)",
+    "እኩልነት አለመኖር (Inequality)",
+    "ኢኮኖሚያዊ ዕድገት (Economic growth)"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>ኢኮኖሚክስን ለማጥናት መሠረታዊ ምክንያት የሆነው ችግር የቱ ነው?</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>እጥረት (Scarcity) ማለት ሀብት ውስን ነው ማለት ነው። የሰው ፍላጎት ግን ገደብ የለውም።</li><li>ሀብቶች መሬት፣ ጉልበት፣ ካፒታልና ሥራ ፈጣሪነት ናቸው። በቂ ሆነው አያውቁም።</li><li>በእጥረት ምክንያት መምረጥ አለብን። እያንዳንዱ ምርጫ ሌላ ነገርን መተው ማለት ነው።</li><li>ምሳሌ፦ አንዲት ተማሪ በሳምንት 100 ብር አላት። የምትፈልገውን ሁሉ መግዛት አትችልም።</li><li>በእጥረት ውስጥ መምረጥ ሦስት ጥያቄዎችን ይወልዳል፦ ምን፣ እንዴት፣ ለማን ማምረት።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><p>ስሌት አያስፈልግም። እነዚህን የአስተሳሰብ ደረጃዎች ተከተል።</p><ol><li>ጠይቅ፦ ኢኮኖሚክስ ለምን ያስፈልገናል?</li><li>ሀብት ውስን ነው፤ ፍላጎት ግን ገደብ የለውም።</li><li>ይህ ክፍተት እጥረት (Scarcity) ይባላል።</li><li>ስለዚህ መሠረታዊው ችግር እጥረት ነው።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>B. እጥረት (Scarcity)</b> እጥረት እያንዳንዱ ሰውና ሀገር እንዲመርጥ ያስገድዳል።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>A. የዋጋ ንረት (Inflation)</b> ስህተት ነው። ተማሪው የዋጋ ንረትን በዕለታዊ ዜና ያያል። የዋጋ ንረት ግን በኋላ የሚመጣ የዋጋ ችግር እንጂ መሠረታዊው ምክንያት አይደለም።</li><li><b>C. እኩልነት አለመኖር (Inequality)</b> ስህተት ነው። እኩልነት አለመኖር ምርቱ ለማን እንደሚደርስ ነው። ይህ ከ'ለማን ማምረት' ጥያቄ የሚወጣ ውጤት እንጂ መሠረቱ አይደለም።</li><li><b>D. ኢኮኖሚያዊ ዕድገት (Economic growth)</b> ስህተት ነው። ዕድገት ግብ ነው እንጂ ችግር አይደለም። በፍጥነት የሚያድጉ ሀገሮችም እጥረት አለባቸው።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ ማዕከላዊውን የኢኮኖሚ ችግር ይፈትናል። የፈተና ምክር፦ 'መሠረታዊ ችግር' ሲባል መጀመሪያ እጥረት (Scarcity) ብለህ አስብ።</p>"
+  },
+  {
+   "id": 8,
+   "q": "<p>2. Suppose good X and good Y are complements. If the price of Y falls, ceteris paribus, which of the following must occur?</p>",
+   "o": [
+    "The demand for X increases and the demand curve for X shifts rightward.",
+    "The demand for X decreases because cross elasticity is positive.",
+    "The quantity demanded of X remains constant but price elasticity rises.",
+    "The slope of X's demand curve becomes positive."
+   ],
+   "options": [
+    "The demand for X increases and the demand curve for X shifts rightward.",
+    "The demand for X decreases because cross elasticity is positive.",
+    "The quantity demanded of X remains constant but price elasticity rises.",
+    "The slope of X's demand curve becomes positive."
+   ],
+   "a": 0,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>X and Y are complements. Y gets cheaper. What must happen to demand for X?</p><p><b>🧠 Concepts from zero</b></p><ul><li>Complements are goods used together. Examples are tea and sugar, or a car and fuel.</li><li>When Y gets cheaper, people buy more Y. They then also want more X.</li><li>A change in the price of another good shifts the demand curve. It is not a move along the curve.</li><li>⚠️ Hard concept: Cross price elasticity is negative for complements. The price of Y and demand for X move in opposite directions.</li><li>Cross price elasticity is positive for substitutes. The price of Y and demand for X move in the same direction.</li><li>The demand curve for X still slopes downward. Only its position changes.</li></ul><p><b>🔢 Working, step by step</b></p><ol><li>Given: X and Y are complements. The price of Y falls.</li><li>Rule: Complements move opposite to the price of the partner good.</li><li>Step: The price of Y falls, so demand for X rises.</li><li>Step: Demand for X rises at every price, so the curve shifts right.</li><li>Answer: Option A.</li></ol><p><b>✅ Correct answer</b></p><p><b>A. The demand for X increases and the demand curve for X shifts rightward.</b> Cheaper Y raises demand for X at every price, so the curve shifts right.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>B. The demand for X decreases because cross elasticity is positive.</b> is wrong. A student confuses complements with substitutes. For complements, cross elasticity is negative, and demand for X rises.</li><li><b>C. The quantity demanded of X remains constant but price elasticity rises.</b> is wrong. Demand shifts, so quantity demanded of X at any given price changes. Own price elasticity is a different idea.</li><li><b>D. The slope of X's demand curve becomes positive.</b> is wrong. A positive slope breaks the law of demand. Another good's price shifts the curve. It never flips the slope.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests complements and shifts in demand. Exam tip: Complements move opposite. Their cross elasticity is negative.</p>",
+   "q_am": "<p>2. ዕቃ X እና ዕቃ Y ተደጋጋፊ (complements) ናቸው እንበል። ሌሎች ነገሮች ቋሚ ሲሆኑ (ceteris paribus) የY ዋጋ ቢቀንስ ከሚከተሉት ውስጥ የትኛው መሆን አለበት?</p>",
+   "options_am": [
+    "የX ፍላጎት ይጨምራል፤ የX የፍላጎት ኩርባም ወደ ቀኝ ይሸጋገራል።",
+    "ተሻጋሪ ተጣጣፊነት (cross elasticity) አዎንታዊ ስለሆነ የX ፍላጎት ይቀንሳል።",
+    "የX ተፈላጊ ብዛት ቋሚ ሆኖ ይቆያል፤ የዋጋ ተጣጣፊነት ግን ይጨምራል።",
+    "የX የፍላጎት ኩርባ ተዳፋት (slope) አዎንታዊ ይሆናል።"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>X እና Y ተደጋጋፊ ናቸው። የY ዋጋ ይቀንሳል። በX ፍላጎት ላይ ምን መሆን አለበት?</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>ተደጋጋፊ ዕቃዎች (Complements) አብረው የሚያገለግሉ ዕቃዎች ናቸው። ለምሳሌ ሻይና ስኳር፣ ወይም መኪናና ነዳጅ።</li><li>የY ዋጋ ሲቀንስ ሰዎች ብዙ Y ይገዛሉ። ከዚያ ብዙ Xም ይፈልጋሉ።</li><li>የሌላ ዕቃ ዋጋ ለውጥ የፍላጎት ኩርባውን ያሸጋግራል (shift)። በኩርባው ላይ መንቀሳቀስ (movement along) አይደለም።</li><li>⚠️ ከባድ ጽንሰ ሐሳብ (Hard concept)፦ ለተደጋጋፊ ዕቃዎች ተሻጋሪ የዋጋ ተጣጣፊነት (Cross price elasticity) አሉታዊ ነው። የY ዋጋና የX ፍላጎት በተቃራኒ አቅጣጫ ይሄዳሉ።</li><li>ለተለዋጭ ዕቃዎች (substitutes) ደግሞ አዎንታዊ ነው። የY ዋጋና የX ፍላጎት በአንድ አቅጣጫ ይሄዳሉ።</li><li>የX ፍላጎት ኩርባ አሁንም ወደ ታች ይዘነበላል። የሚቀየረው ቦታው ብቻ ነው።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><ol><li>የተሰጠው፦ X እና Y ተደጋጋፊ ናቸው። የY ዋጋ ይቀንሳል።</li><li>ሕጉ፦ ተደጋጋፊዎች ከአጋራቸው ዋጋ ጋር በተቃራኒ ይንቀሳቀሳሉ።</li><li>ደረጃ፦ የY ዋጋ ይቀንሳል፤ ስለዚህ የX ፍላጎት ይጨምራል።</li><li>ደረጃ፦ የX ፍላጎት በእያንዳንዱ ዋጋ ይጨምራል፤ ስለዚህ ኩርባው ወደ ቀኝ ይሸጋገራል።</li><li>መልስ፦ አማራጭ A።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>A. የX ፍላጎት ይጨምራል፤ የX የፍላጎት ኩርባም ወደ ቀኝ ይሸጋገራል።</b> የY ዋጋ መቀነስ በእያንዳንዱ ዋጋ የX ፍላጎትን ይጨምራል፤ ስለዚህ ኩርባው ወደ ቀኝ ይሸጋገራል።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>B. ተሻጋሪ ተጣጣፊነት (cross elasticity) አዎንታዊ ስለሆነ የX ፍላጎት ይቀንሳል።</b> ስህተት ነው። ተማሪው ተደጋጋፊን ከተለዋጭ ጋር ያደባልቃል። ለተደጋጋፊ ተሻጋሪ ተጣጣፊነት አሉታዊ ነው፤ የX ፍላጎትም ይጨምራል።</li><li><b>C. የX ተፈላጊ ብዛት ቋሚ ሆኖ ይቆያል፤ የዋጋ ተጣጣፊነት ግን ይጨምራል።</b> ስህተት ነው። ፍላጎቱ ይሸጋገራል፤ ስለዚህ በማንኛውም ዋጋ የX ተፈላጊ ብዛት ይቀየራል። የራስ ዋጋ ተጣጣፊነት የተለየ ጽንሰ ሐሳብ ነው።</li><li><b>D. የX የፍላጎት ኩርባ ተዳፋት (slope) አዎንታዊ ይሆናል።</b> ስህተት ነው። አዎንታዊ ተዳፋት የፍላጎት ሕግን ይቃረናል። የሌላ ዕቃ ዋጋ ኩርባውን ያሸጋግራል እንጂ ተዳፋቱን አይገለብጥም።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ የተደጋጋፊ ዕቃዎችንና የፍላጎት ሽግግርን ይፈትናል። የፈተና ምክር፦ ተደጋጋፊ ማለት ተቃራኒ አቅጣጫ ማለት ነው፤ ተሻጋሪ ተጣጣፊነቱም አሉታዊ ነው።</p>"
+  },
+  {
+   "id": 9,
+   "q": "<p>3. When price of Y rises by 50%, the demand for X falls by 20%, the cross price elasticity</p>",
+   "o": [
+    "-0.4",
+    "2.5",
+    "0.4",
+    "-2.5"
+   ],
+   "options": [
+    "-0.4",
+    "2.5",
+    "0.4",
+    "-2.5"
+   ],
+   "a": 0,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Y's price rises 50%. X's demand falls 20%. What is the cross price elasticity?</p><p><b>🧠 Concepts from zero</b></p><ul><li>⚠️ Hard concept: Cross price elasticity shows how demand for X reacts to the price of Y.</li><li>Formula: Exy = %ΔQx ÷ %ΔPy. Here Qx is quantity demanded of X. Py is the price of Y.</li><li>Keep the sign. A fall is negative. A rise is positive.</li><li>Negative Exy means X and Y are complements. Positive Exy means substitutes.</li><li>Example: Fuel price rises, and demand for cars falls. That gives a negative Exy.</li></ul><p><b>🔢 Working, step by step</b></p><ol><li>Given: % change in price of Y = +50%. % change in demand for X = -20%.</li><li>Formula: Exy = %ΔQx ÷ %ΔPy.</li><li>Substitute: Exy = (-20) ÷ (+50).</li><li>Compute: -20 ÷ 50 = -0.4.</li><li>Meaning: The sign is negative, so X and Y are complements.</li><li>Answer: -0.4.</li></ol><p><b>✅ Correct answer</b></p><p><b>A. -0.4</b> The ratio is -20 ÷ 50, and the negative sign shows complements.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>B. 2.5</b> is wrong. A student puts the price change on top: 50 ÷ 20 = 2.5. The quantity change must be on top.</li><li><b>C. 0.4</b> is wrong. A student divides correctly but drops the minus sign. Demand fell, so the sign must be negative.</li><li><b>D. -2.5</b> is wrong. A student flips the ratio to get 2.5 and also keeps the minus sign. Both steps are wrong.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests the cross price elasticity formula and its sign. Exam tip: Put the demand change of X on top. Put the price change of Y at the bottom.</p>",
+   "q_am": "<p>3. የY ዋጋ በ50% ሲጨምር የX ፍላጎት በ20% ይቀንሳል፤ ተሻጋሪ የዋጋ ተጣጣፊነቱ (cross price elasticity)፦</p>",
+   "options_am": [
+    "-0.4",
+    "2.5",
+    "0.4",
+    "-2.5"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>የY ዋጋ በ50% ይጨምራል። የX ፍላጎት በ20% ይቀንሳል። ተሻጋሪ የዋጋ ተጣጣፊነቱ ስንት ነው?</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>⚠️ ከባድ ጽንሰ ሐሳብ (Hard concept)፦ ተሻጋሪ የዋጋ ተጣጣፊነት (Cross price elasticity) የX ፍላጎት ለY ዋጋ ምን ያህል ምላሽ እንደሚሰጥ ያሳያል።</li><li>ቀመር፦ Exy = የX ተፈላጊ ብዛት መቶኛ ለውጥ ÷ የY ዋጋ መቶኛ ለውጥ።</li><li>ምልክቱን ጠብቅ። መቀነስ አሉታዊ ነው። መጨመር አዎንታዊ ነው።</li><li>Exy አሉታዊ ከሆነ X እና Y ተደጋጋፊ (complements) ናቸው። አዎንታዊ ከሆነ ተለዋጭ (substitutes) ናቸው።</li><li>ምሳሌ፦ የነዳጅ ዋጋ ይጨምራል፤ የመኪና ፍላጎት ይቀንሳል። ይህ አሉታዊ Exy ይሰጣል።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><ol><li>የተሰጠው፦ የY ዋጋ መቶኛ ለውጥ = +50%። የX ፍላጎት መቶኛ ለውጥ = -20%።</li><li>ቀመር፦ Exy = %ΔQx ÷ %ΔPy።</li><li>ማስገባት፦ Exy = (-20) ÷ (+50)።</li><li>ማስላት፦ -20 ÷ 50 = -0.4።</li><li>ትርጉም፦ ምልክቱ አሉታዊ ስለሆነ X እና Y ተደጋጋፊ ናቸው።</li><li>መልስ፦ -0.4።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>A. -0.4</b> ሬሾው -20 ÷ 50 ነው፤ አሉታዊው ምልክት ተደጋጋፊ መሆናቸውን ያሳያል።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>B. 2.5</b> ስህተት ነው። ተማሪው የዋጋ ለውጡን ከላይ ያደርጋል፦ 50 ÷ 20 = 2.5። የብዛት ለውጡ ከላይ መሆን አለበት።</li><li><b>C. 0.4</b> ስህተት ነው። ተማሪው በትክክል ይካፈላል፤ ግን አሉታዊ ምልክቱን ይተዋል። ፍላጎቱ ስለቀነሰ ምልክቱ አሉታዊ መሆን አለበት።</li><li><b>D. -2.5</b> ስህተት ነው። ተማሪው ሬሾውን ገልብጦ 2.5 ያገኛል፤ አሉታዊ ምልክቱንም ይይዛል። ሁለቱም እርምጃዎች ስህተት ናቸው።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ የተሻጋሪ ተጣጣፊነት ቀመርንና ምልክቱን ይፈትናል። የፈተና ምክር፦ የX ፍላጎት ለውጥ ከላይ፤ የY ዋጋ ለውጥ ከታች።</p>"
+  },
+  {
+   "id": 10,
+   "q": "<p>4. Which statement about opportunity cost is always true, regardless of PPF shape?</p>",
+   "o": [
+    "It increases as output expands",
+    "It is measured in monetary terms",
+    "It equals the slope of the PPF",
+    "It disappears at full employment"
+   ],
+   "options": [
+    "It increases as output expands",
+    "It is measured in monetary terms",
+    "It equals the slope of the PPF",
+    "It disappears at full employment"
+   ],
+   "a": 2,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Which statement about opportunity cost holds for every PPF shape?</p><p><b>🧠 Concepts from zero</b></p><ul><li>A PPF (production possibility frontier) shows the most of two goods an economy can make.</li><li>Opportunity cost is the amount of one good we give up. We give it up to get more of another.</li><li>⚠️ Hard concept: The slope of the PPF, in absolute value, is the opportunity cost.</li><li>A straight PPF has a constant slope. A curved PPF has a changing slope. The link to slope holds in both cases.</li><li>Opportunity cost is measured in units of the other good, not in birr.</li><li>Example: Give up 2 tons of teff to get 1 ton of coffee. The cost of coffee is 2 tons of teff.</li><li>Even at full employment, more of one good means less of the other. So the cost never disappears.</li></ul><p><b>🔢 Working, step by step</b></p><p>No calculation is needed. Follow these thinking steps.</p><ol><li>Ask: Which statement is true for straight and curved PPFs?</li><li>Check A: Cost rises only on a concave PPF. A straight PPF has constant cost.</li><li>Check B: Cost is measured in goods given up, not money.</li><li>Check C: Slope shows the goods given up per extra unit. This holds always.</li><li>Check D: At full employment, trade-offs are strongest.</li><li>Answer: Option C.</li></ol><p><b>✅ Correct answer</b></p><p><b>C. It equals the slope of the PPF</b> The slope shows what we give up for one more unit, on any PPF.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>A. It increases as output expands</b> is wrong. This is true only for a concave PPF. A straight-line PPF has constant opportunity cost.</li><li><b>B. It is measured in monetary terms</b> is wrong. Opportunity cost is measured in the other good given up. It is not measured in money.</li><li><b>D. It disappears at full employment</b> is wrong. At full employment we are on the PPF. Then more of one good always costs some of the other.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests the link between opportunity cost and the PPF slope. Exam tip: When you see 'always', pick the statement that holds for every shape.</p>",
+   "q_am": "<p>4. ስለ ዕድል ወጪ (opportunity cost) የPPF ቅርጽ ምንም ይሁን ምን ሁልጊዜ እውነት የሆነው አባባል የቱ ነው?</p>",
+   "options_am": [
+    "ምርት ሲስፋፋ ይጨምራል።",
+    "በገንዘብ ይለካል።",
+    "ከPPF ተዳፋት (slope) ጋር እኩል ነው።",
+    "ሙሉ ቅጥር (full employment) ላይ ይጠፋል።"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>ስለ ዕድል ወጪ የትኛው አባባል ለማንኛውም የPPF ቅርጽ ሁልጊዜ እውነት ነው?</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>PPF (የምርት ዕድል ወሰን፣ Production possibility frontier) አንድ ኢኮኖሚ ሊያመርታቸው የሚችለውን የሁለት ዕቃዎች ከፍተኛ ጥምረት ያሳያል።</li><li>የዕድል ወጪ (Opportunity cost) ሌላ ዕቃ ለማግኘት ምን ያህል አንዱን እንደምንተው ነው።</li><li>⚠️ ከባድ ጽንሰ ሐሳብ (Hard concept)፦ የPPF ተዳፋት (slope) ፍጹም እሴት (absolute value) የዕድል ወጪ ነው።</li><li>ቀጥተኛ PPF ቋሚ ተዳፋት አለው። ጥምዝ PPF የሚለዋወጥ ተዳፋት አለው። ከተዳፋቱ ጋር ያለው ግንኙነት በሁለቱም ይሠራል።</li><li>የዕድል ወጪ በሌላው ዕቃ መጠን ይለካል እንጂ በብር አይደለም።</li><li>ምሳሌ፦ 1 ቶን ቡና ለማግኘት 2 ቶን ጤፍ ትተዋለህ። የቡና ወጪ 2 ቶን ጤፍ ነው።</li><li>ሙሉ ቅጥር (full employment) ላይም ቢሆን የአንዱ መጨመር የሌላውን መቀነስ ይጠይቃል። ስለዚህ ወጪው አይጠፋም።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><p>ስሌት አያስፈልግም። እነዚህን የአስተሳሰብ ደረጃዎች ተከተል።</p><ol><li>ጠይቅ፦ ለቀጥተኛና ለጥምዝ PPF የትኛው አባባል እውነት ነው?</li><li>A ፈትሽ፦ ወጪው የሚጨምረው በኮንኬቭ (concave) PPF ላይ ብቻ ነው። ቀጥተኛ PPF ቋሚ ወጪ አለው።</li><li>B ፈትሽ፦ ወጪው በተተዉ ዕቃዎች ይለካል እንጂ በገንዘብ አይደለም።</li><li>C ፈትሽ፦ ተዳፋቱ ለአንድ ተጨማሪ ክፍል የምንተወውን መጠን ያሳያል። ይህ ሁልጊዜ ይሠራል።</li><li>D ፈትሽ፦ በሙሉ ቅጥር ላይ ልውውጡ በጣም ጠንካራ ነው።</li><li>መልስ፦ አማራጭ C።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>C. ከPPF ተዳፋት (slope) ጋር እኩል ነው።</b> ተዳፋቱ በማንኛውም PPF ላይ ለአንድ ተጨማሪ ክፍል የምንተወውን ያሳያል።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>A. ምርት ሲስፋፋ ይጨምራል።</b> ስህተት ነው። ይህ እውነት የሚሆነው ለኮንኬቭ PPF ብቻ ነው። ቀጥተኛ PPF ቋሚ የዕድል ወጪ አለው።</li><li><b>B. በገንዘብ ይለካል።</b> ስህተት ነው። የዕድል ወጪ የሚለካው በተተወው ሌላ ዕቃ ነው። በገንዘብ አይለካም።</li><li><b>D. ሙሉ ቅጥር (full employment) ላይ ይጠፋል።</b> ስህተት ነው። በሙሉ ቅጥር ላይ ነን ማለት PPF ላይ ነን ማለት ነው። ያኔ የአንዱ መጨመር ሁልጊዜ ከሌላው ይቀንሳል።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ በዕድል ወጪና በPPF ተዳፋት መካከል ያለውን ግንኙነት ይፈትናል። የፈተና ምክር፦ 'ሁልጊዜ' የሚል ቃል ሲኖር ለሁሉም ቅርጾች የሚሠራ አባባል ምረጥ።</p>"
+  },
+  {
+   "id": 11,
+   "q": "<p>5. If the price is set below the equilibrium price, what is likely to happen in the market?</p>",
+   "o": [
+    "There will be a shortage of goods",
+    "The market will clear quickly",
+    "There will be a surplus of goods",
+    "Equilibrium price will rise immediately"
+   ],
+   "options": [
+    "There will be a shortage of goods",
+    "The market will clear quickly",
+    "There will be a surplus of goods",
+    "Equilibrium price will rise immediately"
+   ],
+   "a": 0,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>What happens in a market when price is set below equilibrium?</p><p><b>🧠 Concepts from zero</b></p><ul><li>Equilibrium price is where quantity demanded equals quantity supplied.</li><li>Below that price, buyers want more. Sellers offer less.</li><li>Quantity demanded then exceeds quantity supplied. That gap is a shortage.</li><li>Example: Injera sells at 3 birr, far below its normal price. Queues form and stock runs out.</li><li>A surplus happens when price is above equilibrium. The gap goes the other way.</li><li>If the price is fixed by law, it cannot rise. The shortage then stays.</li></ul><p><b>🔢 Working, step by step</b></p><ol><li>Given: Price is below the equilibrium price.</li><li>Step: At a low price, quantity demanded is high.</li><li>Step: At a low price, quantity supplied is low.</li><li>Compare: Quantity demanded is greater than quantity supplied.</li><li>Answer: There is a shortage.</li></ol><p><b>✅ Correct answer</b></p><p><b>A. There will be a shortage of goods</b> A low price makes buyers want more than sellers offer.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>B. The market will clear quickly</b> is wrong. The market clears only at equilibrium. Here the two quantities do not match.</li><li><b>C. There will be a surplus of goods</b> is wrong. A surplus needs a price above equilibrium. A student mixes up the direction.</li><li><b>D. Equilibrium price will rise immediately</b> is wrong. Price may rise later, as buyers compete. It does not rise immediately, and a fixed price cannot rise.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests shortage and surplus. Exam tip: Price below equilibrium gives a shortage. Price above gives a surplus.</p>",
+   "q_am": "<p>5. ዋጋው ከተመጣጣኝ ዋጋ (equilibrium price) በታች ቢወሰን በገበያው ውስጥ ምን ሊሆን ይችላል?</p>",
+   "options_am": [
+    "የሸቀጦች እጥረት (shortage) ይኖራል።",
+    "ገበያው በፍጥነት ይጸዳል (clear)።",
+    "የሸቀጦች ትርፍ (surplus) ይኖራል።",
+    "የተመጣጣኝ ዋጋ (equilibrium price) ወዲያውኑ ይጨምራል።"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>ዋጋ ከተመጣጣኝ ዋጋ (equilibrium price) በታች ሲወሰን በገበያው ውስጥ ምን ይሆናል?</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>የተመጣጣኝ ዋጋ (Equilibrium price) ተፈላጊ ብዛትና የቀረበ ብዛት እኩል የሚሆኑበት ዋጋ ነው።</li><li>ከዚህ ዋጋ በታች ገዢዎች የበለጠ ይፈልጋሉ። ሻጮች ያነሰ ያቀርባሉ።</li><li>ያኔ ተፈላጊ ብዛት ከቀረበው ብዛት ይበልጣል። ይህ ክፍተት እጥረት (shortage) ነው።</li><li>ምሳሌ፦ እንጀራ ከመደበኛ ዋጋው በጣም ባነሰ በ3 ብር ይሸጣል። ሰልፍ ይፈጠራል፤ ዕቃውም ያልቃል።</li><li>ትርፍ (surplus) የሚከሰተው ዋጋው ከተመጣጣኙ በላይ ሲሆን ነው። ክፍተቱ ወደ ተቃራኒው ይሆናል።</li><li>ዋጋው በሕግ ከተወሰነ ሊጨምር አይችልም። ያኔ እጥረቱ ይቀጥላል።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><ol><li>የተሰጠው፦ ዋጋው ከተመጣጣኝ ዋጋ በታች ነው።</li><li>ደረጃ፦ ዋጋ ሲያንስ ተፈላጊ ብዛት ከፍተኛ ነው።</li><li>ደረጃ፦ ዋጋ ሲያንስ የቀረበ ብዛት ዝቅተኛ ነው።</li><li>ማነጻጸር፦ ተፈላጊ ብዛት ከቀረበው ብዛት ይበልጣል።</li><li>መልስ፦ እጥረት ይኖራል።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>A. የሸቀጦች እጥረት (shortage) ይኖራል።</b> ዝቅተኛ ዋጋ ገዢዎች ሻጮች ከሚያቀርቡት በላይ እንዲፈልጉ ያደርጋል።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>B. ገበያው በፍጥነት ይጸዳል (clear)።</b> ስህተት ነው። ገበያው የሚጸዳው በተመጣጣኝ ዋጋ ላይ ብቻ ነው። እዚህ ሁለቱ ብዛቶች አይመጣጠኑም።</li><li><b>C. የሸቀጦች ትርፍ (surplus) ይኖራል።</b> ስህተት ነው። ትርፍ ለመኖር ዋጋው ከተመጣጣኙ በላይ መሆን አለበት። ተማሪው አቅጣጫውን ያደባልቃል።</li><li><b>D. የተመጣጣኝ ዋጋ (equilibrium price) ወዲያውኑ ይጨምራል።</b> ስህተት ነው። ገዢዎች ሲወዳደሩ ዋጋው በኋላ ሊጨምር ይችላል። ወዲያውኑ አይጨምርም፤ በሕግ የተወሰነ ዋጋም ሊጨምር አይችልም።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ እጥረትንና ትርፍን ይፈትናል። የፈተና ምክር፦ ከተመጣጣኝ በታች ዋጋ እጥረት ይሰጣል። ከተመጣጣኝ በላይ ዋጋ ትርፍ ይሰጣል።</p>"
+  },
+  {
+   "id": 12,
+   "q": "<p>6. Which of the following best explains why the PPF is concave to the origin?</p>",
+   "o": [
+    "Resources are perfectly substitutable",
+    "Resources are perfect complements",
+    "Resources are specialized and not equally adaptable",
+    "Technology improves as output increases"
+   ],
+   "options": [
+    "Resources are perfectly substitutable",
+    "Resources are perfect complements",
+    "Resources are specialized and not equally adaptable",
+    "Technology improves as output increases"
+   ],
+   "a": 2,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Why is the PPF curved outward (concave to the origin)?</p><p><b>🧠 Concepts from zero</b></p><ul><li>A PPF is concave when it bows outward from the origin.</li><li>⚠️ Hard concept: Resources are specialized. Some are better for one good than for another.</li><li>Example: Fertile land suits teff. Other land suits coffee. Workers have different skills too.</li><li>First we move the resources best suited to the other good. The cost is small.</li><li>Later we must move resources that are poorly suited. The cost grows.</li><li>This is the law of increasing opportunity cost. It creates the concave shape.</li></ul><p><b>🔢 Working, step by step</b></p><p>No calculation is needed. Follow these thinking steps.</p><ol><li>Ask: What makes opportunity cost rise as we move along the PPF?</li><li>If resources fit both goods equally, cost stays constant. The PPF is a straight line.</li><li>If resources fit the goods differently, cost rises. The PPF is a concave curve.</li><li>So the cause is specialized resources.</li><li>Answer: Option C.</li></ol><p><b>✅ Correct answer</b></p><p><b>C. Resources are specialized and not equally adaptable</b> Specialized resources make opportunity cost rise, which bends the PPF outward.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>A. Resources are perfectly substitutable</b> is wrong. Perfectly substitutable resources give constant cost. That makes a straight-line PPF.</li><li><b>B. Resources are perfect complements</b> is wrong. Perfect complements means inputs used in fixed proportions. It does not explain rising opportunity cost.</li><li><b>D. Technology improves as output increases</b> is wrong. Better technology shifts the whole PPF outward. It does not explain its curved shape.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests why the PPF is concave. Exam tip: Concave PPF means increasing opportunity cost. The cause is specialized resources.</p>",
+   "q_am": "<p>6. PPF ወደ መነሻው (origin) ኮንኬቭ (concave) የሆነበትን ምክንያት ከሚከተሉት ውስጥ የትኛው በተሻለ ሁኔታ ያስረዳል?</p>",
+   "options_am": [
+    "ሀብቶች ፍጹም ተለዋጭ (perfectly substitutable) ናቸው።",
+    "ሀብቶች ፍጹም ተደጋጋፊ (perfect complements) ናቸው።",
+    "ሀብቶች ልዩ ሙያ ያላቸው (specialized) ናቸው፤ ሁሉም ለሁሉም ሥራ እኩል አይስማሙም።",
+    "ምርት ሲጨምር ቴክኖሎጂ ይሻሻላል።"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>PPF ወደ መነሻው (origin) ኮንኬቭ (concave) የሆነው ለምንድን ነው?</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>PPF ከመነሻው ወደ ውጭ ሲጠማዘዝ ኮንኬቭ ነው ይባላል።</li><li>⚠️ ከባድ ጽንሰ ሐሳብ (Hard concept)፦ ሀብቶች ልዩ ሙያ ያላቸው (specialized) ናቸው። አንዳንዱ ለአንድ ዕቃ ከሌላው ይሻላል።</li><li>ምሳሌ፦ ለም መሬት ለጤፍ ይስማማል። ሌላ መሬት ለቡና ይስማማል። ሠራተኞችም የተለያየ ክህሎት አላቸው።</li><li>በመጀመሪያ ለሌላው ዕቃ በጣም የሚስማሙትን ሀብቶች እናዞራለን። ወጪው ትንሽ ነው።</li><li>በኋላ በደንብ የማይስማሙትን ሀብቶች ማዞር አለብን። ወጪው ይጨምራል።</li><li>ይህ የሚጨምር የዕድል ወጪ ሕግ (law of increasing opportunity cost) ነው። ኮንኬቭ ቅርጽን ይፈጥራል።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><p>ስሌት አያስፈልግም። እነዚህን የአስተሳሰብ ደረጃዎች ተከተል።</p><ol><li>ጠይቅ፦ በPPF ላይ ስንሄድ የዕድል ወጪ እንዲጨምር የሚያደርገው ምንድን ነው?</li><li>ሀብቶች ለሁለቱም ዕቃዎች እኩል ከተስማሙ ወጪው ቋሚ ነው። PPF ቀጥተኛ መስመር ይሆናል።</li><li>ሀብቶች ለዕቃዎቹ በተለያየ መጠን ከተስማሙ ወጪው ይጨምራል። PPF ኮንኬቭ ኩርባ ይሆናል።</li><li>ስለዚህ መንስኤው ልዩ ሙያ ያላቸው ሀብቶች ናቸው።</li><li>መልስ፦ አማራጭ C።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>C. ሀብቶች ልዩ ሙያ ያላቸው (specialized) ናቸው፤ ሁሉም ለሁሉም ሥራ እኩል አይስማሙም።</b> ልዩ ሙያ ያላቸው ሀብቶች የዕድል ወጪን ይጨምራሉ፤ ይህም PPF ወደ ውጭ እንዲጠማዘዝ ያደርጋል።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>A. ሀብቶች ፍጹም ተለዋጭ (perfectly substitutable) ናቸው።</b> ስህተት ነው። ፍጹም ተለዋጭ ሀብቶች ቋሚ ወጪ ይሰጣሉ። ይህ ቀጥተኛ መስመር PPF ያደርጋል።</li><li><b>B. ሀብቶች ፍጹም ተደጋጋፊ (perfect complements) ናቸው።</b> ስህተት ነው። ፍጹም ተደጋጋፊ ማለት ግብአቶች በቋሚ ምጣኔ ይጠቀማሉ ማለት ነው። የሚጨምር የዕድል ወጪን አያስረዳም።</li><li><b>D. ምርት ሲጨምር ቴክኖሎጂ ይሻሻላል።</b> ስህተት ነው። የተሻለ ቴክኖሎጂ መላውን PPF ወደ ውጭ ያሸጋግራል። የጥምዘዛውን ቅርጽ አያስረዳም።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ PPF ለምን ኮንኬቭ እንደሆነ ይፈትናል። የፈተና ምክር፦ ኮንኬቭ PPF ማለት የሚጨምር የዕድል ወጪ ማለት ነው። መንስኤው ልዩ ሙያ ያላቸው ሀብቶች ናቸው።</p>"
+  },
+  {
+   "id": 13,
+   "q": "<p>7. If a student decides to spend an evening studying for an exam instead of going to a party, the opportunity cost of studying is:</p>",
+   "o": [
+    "The amount of money spent on books and materials",
+    "The knowledge gained from studying",
+    "The recreation and fun missed at the party",
+    "The time spent on the exam preparation"
+   ],
+   "options": [
+    "The amount of money spent on books and materials",
+    "The knowledge gained from studying",
+    "The recreation and fun missed at the party",
+    "The time spent on the exam preparation"
+   ],
+   "a": 2,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>A student studies instead of going to a party. What is the opportunity cost?</p><p><b>🧠 Concepts from zero</b></p><ul><li>Opportunity cost is the next best choice you give up.</li><li>The student has two choices: study or go to the party. She picks study.</li><li>So the thing given up is the party. Its fun is the cost.</li><li>Benefits of the chosen choice, like knowledge, are not costs.</li><li>Money spent on books is a cost of studying. But it is not the choice given up.</li><li>Time is the resource we spend. The cost is the best use we gave up.</li></ul><p><b>🔢 Working, step by step</b></p><ol><li>Given: The choices are study or party. The student chooses study.</li><li>Rule: Opportunity cost is the best alternative given up.</li><li>Alternative given up: the party.</li><li>Cost: the fun and recreation missed.</li><li>Answer: Option C.</li></ol><p><b>✅ Correct answer</b></p><p><b>C. The recreation and fun missed at the party</b> The party was the next best choice she gave up.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>A. The amount of money spent on books and materials</b> is wrong. Money for books is a direct cost. It is not the alternative she gave up.</li><li><b>B. The knowledge gained from studying</b> is wrong. Knowledge is the benefit of studying. A benefit is not a cost.</li><li><b>D. The time spent on the exam preparation</b> is wrong. Time is what she spends. The cost is the best other use of it, which is the party.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests opportunity cost in daily life. Exam tip: Ask 'What is my next best choice that I give up?'</p>",
+   "q_am": "<p>7. አንድ ተማሪ ድግስ ከመሄድ ይልቅ አንድ ምሽት ለፈተና ለማጥናት ቢወስን የማጥናቱ የዕድል ወጪ፦</p>",
+   "options_am": [
+    "ለመጻሕፍትና ለማቴሪያሎች የወጣው ገንዘብ",
+    "ከጥናቱ የተገኘው ዕውቀት",
+    "በድግሱ ላይ የጠፋው መዝናኛና ደስታ",
+    "ለፈተና ዝግጅት የዋለው ጊዜ"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>አንድ ተማሪ ድግስ ከመሄድ ይልቅ ለፈተና ለማጥናት ይወስናል። የማጥናቱ የዕድል ወጪ ምንድን ነው?</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>የዕድል ወጪ የምንተወው ቀጣዩ ምርጥ ምርጫ ነው።</li><li>ተማሪዋ ሁለት ምርጫ አሏት፦ ማጥናት ወይም ድግስ መሄድ። ማጥናትን ትመርጣለች።</li><li>ስለዚህ የተተወው ድግሱ ነው። የድግሱ ደስታ ወጪው ነው።</li><li>የተመረጠው ምርጫ ጥቅሞች፣ ለምሳሌ ዕውቀት፣ ወጪ አይደሉም።</li><li>ለመጻሕፍት የወጣ ገንዘብ የማጥናት ወጪ ነው። ግን የተተወው ምርጫ አይደለም።</li><li>ጊዜ የምናወጣው ሀብት ነው። ወጪው የተተወው ምርጥ ሌላ አጠቃቀም ነው።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><ol><li>የተሰጠው፦ ምርጫዎቹ ማጥናት ወይም ድግስ ናቸው። ተማሪዋ ማጥናትን ትመርጣለች።</li><li>ሕጉ፦ የዕድል ወጪ የተተወው ምርጥ አማራጭ ነው።</li><li>የተተወው አማራጭ፦ ድግሱ።</li><li>ወጪው፦ የጠፋው መዝናኛና ደስታ።</li><li>መልስ፦ አማራጭ C።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>C. በድግሱ ላይ የጠፋው መዝናኛና ደስታ</b> ድግሱ እሷ የተወችው ቀጣዩ ምርጥ ምርጫ ነው።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>A. ለመጻሕፍትና ለማቴሪያሎች የወጣው ገንዘብ</b> ስህተት ነው። ለመጻሕፍት የወጣ ገንዘብ ቀጥተኛ ወጪ ነው። እሷ የተወችው አማራጭ አይደለም።</li><li><b>B. ከጥናቱ የተገኘው ዕውቀት</b> ስህተት ነው። ዕውቀት የማጥናት ጥቅም ነው። ጥቅም ወጪ አይደለም።</li><li><b>D. ለፈተና ዝግጅት የዋለው ጊዜ</b> ስህተት ነው። ጊዜ የምታወጣው ነው። ወጪው ከጊዜው የተተወው ምርጥ ሌላ አጠቃቀም ሲሆን እሱም ድግሱ ነው።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ የዕድል ወጪን በዕለት ተዕለት ኑሮ ይፈትናል። የፈተና ምክር፦ 'የምተወው ቀጣዩ ምርጥ ምርጫ ምንድን ነው?' ብለህ ጠይቅ።</p>"
+  },
+  {
+   "id": 14,
+   "q": "<p>8. If the price of good increases by 10% and the price elasticity of demand is 2.5, how much is the change in demand?</p>",
+   "o": [
+    "20%",
+    "40%",
+    "30%",
+    "25%"
+   ],
+   "options": [
+    "20%",
+    "40%",
+    "30%",
+    "25%"
+   ],
+   "a": 3,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Price rises 10%. Price elasticity of demand is 2.5. By how much does quantity demanded change?</p><p><b>🧠 Concepts from zero</b></p><ul><li>⚠️ Hard concept: Price elasticity of demand (Ed) measures how buyers react to price.</li><li>Formula: Ed = % change in quantity demanded ÷ % change in price.</li><li>Ed is usually quoted without its minus sign. The real change moves the opposite way to price.</li><li>Ed above 1 means elastic. Here 2.5 means buyers react strongly.</li><li>The question says 'change in demand'. It means the change in quantity demanded.</li><li>Example: A sandwich price rises 10%. With Ed = 2.5, sales fall 25%.</li></ul><p><b>🔢 Working, step by step</b></p><ol><li>Given: % change in price = 10%. Ed = 2.5.</li><li>Formula: Ed = %ΔQd ÷ %ΔP. So %ΔQd = Ed × %ΔP.</li><li>Substitute: %ΔQd = 2.5 × 10%.</li><li>Compute: 2.5 × 10 = 25, so 25%.</li><li>Direction: Price rises, so quantity demanded falls by 25%.</li><li>Check: 25 ÷ 10 = 2.5, which matches Ed.</li><li>Answer: 25%.</li></ol><p><b>✅ Correct answer</b></p><p><b>D. 25%</b> Multiplying 2.5 by 10% gives a 25% change in quantity demanded.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>A. 20%</b> is wrong. A student drops the .5 and uses 2. Then 2 × 10 = 20.</li><li><b>B. 40%</b> is wrong. A student uses a wrong multiplier of 4. The multiplier must be the elasticity, 2.5.</li><li><b>C. 30%</b> is wrong. A student rounds 2.5 up to 3. The exact value 2.5 must be used.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests the elasticity formula. Exam tip: Multiply the elasticity by the price change to find the quantity change.</p>",
+   "q_am": "<p>8. የአንድ ዕቃ ዋጋ በ10% ቢጨምር እና የፍላጎት የዋጋ ተጣጣፊነቱ (price elasticity of demand) 2.5 ቢሆን፣ የፍላጎት ለውጡ ስንት ነው?</p>",
+   "options_am": [
+    "20%",
+    "40%",
+    "30%",
+    "25%"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>ዋጋ በ10% ይጨምራል። የፍላጎት የዋጋ ተጣጣፊነት 2.5 ነው። ተፈላጊ ብዛት በምን ያህል ይለወጣል?</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>⚠️ ከባድ ጽንሰ ሐሳብ (Hard concept)፦ የፍላጎት የዋጋ ተጣጣፊነት (Price elasticity of demand፣ Ed) የገዢዎችን ለዋጋ ምላሽ ይለካል።</li><li>ቀመር፦ Ed = የተፈላጊ ብዛት መቶኛ ለውጥ ÷ የዋጋ መቶኛ ለውጥ።</li><li>Ed ብዙውን ጊዜ ያለ አሉታዊ ምልክት ይነገራል። እውነተኛው ለውጥ ከዋጋው ተቃራኒ አቅጣጫ ይሄዳል።</li><li>Ed ከ1 በላይ ሲሆን ተጣጣፊ (elastic) ነው። እዚህ 2.5 ገዢዎች በጠንካራ ሁኔታ ምላሽ ይሰጣሉ ማለት ነው።</li><li>ጥያቄው 'የፍላጎት ለውጥ' ይላል። ትርጉሙ የተፈላጊ ብዛት (quantity demanded) ለውጥ ነው።</li><li>ምሳሌ፦ የሳንድዊች ዋጋ በ10% ይጨምራል። Ed = 2.5 ከሆነ ሽያጩ በ25% ይቀንሳል።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><ol><li>የተሰጠው፦ የዋጋ መቶኛ ለውጥ = 10%። Ed = 2.5።</li><li>ቀመር፦ Ed = %ΔQd ÷ %ΔP። ስለዚህ %ΔQd = Ed × %ΔP።</li><li>ማስገባት፦ %ΔQd = 2.5 × 10%።</li><li>ማስላት፦ 2.5 × 10 = 25፤ ስለዚህ 25%።</li><li>አቅጣጫ፦ ዋጋ ይጨምራል፤ ስለዚህ ተፈላጊ ብዛት በ25% ይቀንሳል።</li><li>ማረጋገጫ፦ 25 ÷ 10 = 2.5፤ ከEd ጋር ይስማማል።</li><li>መልስ፦ 25%።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>D. 25%</b> 2.5ን በ10% ማባዛት የተፈላጊ ብዛት ለውጥ 25% እንደሆነ ይሰጣል።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>A. 20%</b> ስህተት ነው። ተማሪው .5ን ትቶ 2 ይጠቀማል። ከዚያ 2 × 10 = 20 ይሆናል።</li><li><b>B. 40%</b> ስህተት ነው። ተማሪው የተሳሳተ ማባዣ 4 ይጠቀማል። ማባዣው ተጣጣፊነቱ 2.5 መሆን አለበት።</li><li><b>C. 30%</b> ስህተት ነው። ተማሪው 2.5ን ወደ 3 ያሳድጋል። ትክክለኛው እሴት 2.5 መጠቀም አለበት።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ የተጣጣፊነት ቀመርን ይፈትናል። የፈተና ምክር፦ የብዛት ለውጡን ለማግኘት ተጣጣፊነቱን በዋጋ ለውጡ አባዛ።</p>"
+  },
+  {
+   "id": 15,
+   "q": "<p>9. Suppose that Almaz is in a position to run a large investment somewhere in Ethiopia, the labor force is intended to comprise about 80% of the entire input, the decision she made is associated with the question of?</p>",
+   "o": [
+    "How to produce",
+    "For whom to produce",
+    "What to produce",
+    "None"
+   ],
+   "options": [
+    "How to produce",
+    "For whom to produce",
+    "What to produce",
+    "None"
+   ],
+   "a": 0,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Almaz chooses labor to be 80% of inputs. Which basic economic question is this?</p><p><b>🧠 Concepts from zero</b></p><ul><li>Every economy answers three basic questions: What, How, and For whom to produce.</li><li>What to produce means which goods to make. Example: shoes or cement.</li><li>How to produce means which method and mix of inputs to use. It can be labor-heavy or machine-heavy.</li><li>For whom to produce means who receives the output.</li><li>Choosing labor as 80% of inputs is choosing a labor-intensive method. That is a How decision.</li></ul><p><b>🔢 Working, step by step</b></p><ol><li>Given: Almaz decides labor is 80% of all inputs.</li><li>Ask: Is she choosing a good, a method, or a buyer?</li><li>She is choosing the input mix. That is the production method.</li><li>So the question is How to produce.</li><li>Answer: Option A.</li></ol><p><b>✅ Correct answer</b></p><p><b>A. How to produce</b> Choosing the input mix is choosing the production method.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>B. For whom to produce</b> is wrong. 'For whom' is about who gets the output. The labor share says nothing about buyers.</li><li><b>C. What to produce</b> is wrong. 'What' is about which good to make. The labor share does not name any good.</li><li><b>D. None</b> is wrong. 'None' is wrong because the labor share fits one of the three questions.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests the three basic economic questions. Exam tip: Inputs or technique means How to produce.</p>",
+   "q_am": "<p>9. አልማዝ በኢትዮጵያ ውስጥ ትልቅ ኢንቨስትመንት ለማካሄድ ብትችል፣ የሠራተኛ ኃይሉ ከጠቅላላው ግብአት 80% ያህል እንዲሆን ብታስብ፣ ያደረገችው ውሳኔ የሚዛመደው ከየትኛው ጥያቄ ጋር ነው?</p>",
+   "options_am": [
+    "እንዴት ማምረት (How to produce)",
+    "ለማን ማምረት (For whom to produce)",
+    "ምን ማምረት (What to produce)",
+    "ምንም (None)"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>አልማዝ ከጠቅላላ ግብአት 80% ጉልበት እንዲሆን ወስናለች። ይህ የትኛው መሠረታዊ የኢኮኖሚ ጥያቄ ነው?</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>እያንዳንዱ ኢኮኖሚ ሦስት መሠረታዊ ጥያቄዎችን ይመልሳል፦ ምን፣ እንዴት፣ ለማን ማምረት።</li><li>ምን ማምረት (What) የትኞቹን ዕቃዎች እንደምናመርት ነው። ለምሳሌ ጫማ ወይም ሲሚንቶ።</li><li>እንዴት ማምረት (How) የትኛውን ዘዴና የግብአት ድብልቅ እንደምንጠቀም ነው። ጉልበት የበዛበት ወይም ማሽን የበዛበት ሊሆን ይችላል።</li><li>ለማን ማምረት (For whom) ምርቱ ለማን እንደሚደርስ ነው።</li><li>ጉልበትን 80% ግብአት ማድረግ ጉልበት-ተኮር (labor-intensive) ዘዴ መምረጥ ነው። ይህ 'እንዴት' የሚለው ውሳኔ ነው።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><ol><li>የተሰጠው፦ አልማዝ ጉልበት ከጠቅላላ ግብአት 80% እንዲሆን ወስናለች።</li><li>ጠይቅ፦ ዕቃ እየመረጠች ነው፣ ዘዴ ነው፣ ወይስ ገዢ?</li><li>የምትመርጠው የግብአት ድብልቅን ነው። ይህ የአመራረት ዘዴ ነው።</li><li>ስለዚህ ጥያቄው እንዴት ማምረት ነው።</li><li>መልስ፦ አማራጭ A።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>A. እንዴት ማምረት (How to produce)</b> የግብአት ድብልቅን መምረጥ የአመራረት ዘዴን መምረጥ ነው።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>B. ለማን ማምረት (For whom to produce)</b> ስህተት ነው። 'ለማን' ምርቱ ለማን እንደሚደርስ ነው። የጉልበት ድርሻ ስለ ገዢዎች ምንም አይናገርም።</li><li><b>C. ምን ማምረት (What to produce)</b> ስህተት ነው። 'ምን' የትኛውን ዕቃ እንደምናመርት ነው። የጉልበት ድርሻ ምንም ዕቃ አይጠቅስም።</li><li><b>D. ምንም (None)</b> ስህተት ነው። 'ምንም' ስህተት ነው፤ ምክንያቱም የጉልበት ድርሻ ከሦስቱ ጥያቄዎች ከአንዱ ጋር ይስማማል።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ ሦስቱን መሠረታዊ የኢኮኖሚ ጥያቄዎች ይፈትናል። የፈተና ምክር፦ ግብአት ወይም ቴክኒክ ሲነገር 'እንዴት ማምረት' ነው።</p>"
+  },
+  {
+   "id": 16,
+   "q": "<p>10. Which of the following correctly describes elastic demand?</p>",
+   "o": [
+    "Quantity demanded is completely unresponsive to price",
+    "Percentage change in quantity demanded is less than percentage change in price",
+    "Percentage change in quantity demanded is greater than percentage change in price",
+    "Quantity demanded remains constant at all prices"
+   ],
+   "options": [
+    "Quantity demanded is completely unresponsive to price",
+    "Percentage change in quantity demanded is less than percentage change in price",
+    "Percentage change in quantity demanded is greater than percentage change in price",
+    "Quantity demanded remains constant at all prices"
+   ],
+   "a": 2,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Which statement correctly describes elastic demand?</p><p><b>🧠 Concepts from zero</b></p><ul><li>Elasticity of demand compares two percent changes: quantity demanded and price.</li><li>⚠️ Hard concept: Elastic demand means Ed is greater than 1.</li><li>Here the percent change in quantity is bigger than the percent change in price.</li><li>Inelastic demand means Ed is less than 1. Quantity changes by a smaller percent than price.</li><li>Perfectly inelastic demand means Ed is 0. Quantity does not change at all.</li><li>Example: Price rises 10% and quantity falls 30%. Demand is elastic.</li></ul><p><b>🔢 Working, step by step</b></p><p>No calculation is needed. Follow these thinking steps.</p><ol><li>Ask: Which statement compares the two percent changes correctly?</li><li>Rule: Elastic means %ΔQd is greater than %ΔP.</li><li>Check each option against this rule.</li><li>Only option C matches.</li><li>Answer: Option C.</li></ol><p><b>✅ Correct answer</b></p><p><b>C. Percentage change in quantity demanded is greater than percentage change in price</b> Quantity reacts by a bigger percent than price does.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>A. Quantity demanded is completely unresponsive to price</b> is wrong. This is perfectly inelastic demand, where Ed equals 0.</li><li><b>B. Percentage change in quantity demanded is less than percentage change in price</b> is wrong. A smaller quantity change than price change describes inelastic demand.</li><li><b>D. Quantity demanded remains constant at all prices</b> is wrong. A fixed quantity at all prices is also perfectly inelastic demand.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests the meaning of elastic demand. Exam tip: Elastic means quantity reacts more than price.</p>",
+   "q_am": "<p>10. ከሚከተሉት ውስጥ ተጣጣፊ ፍላጎትን (elastic demand) በትክክል የሚገልጸው የቱ ነው?</p>",
+   "options_am": [
+    "ተፈላጊ ብዛት ለዋጋ ፈጽሞ ምላሽ አይሰጥም።",
+    "የተፈላጊ ብዛት መቶኛ ለውጥ ከዋጋ መቶኛ ለውጥ ያነሰ ነው።",
+    "የተፈላጊ ብዛት መቶኛ ለውጥ ከዋጋ መቶኛ ለውጥ ይበልጣል።",
+    "ተፈላጊ ብዛት በሁሉም ዋጋዎች ቋሚ ሆኖ ይቆያል።"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>ተጣጣፊ ፍላጎትን (elastic demand) በትክክል የሚገልጸው የትኛው አባባል ነው?</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>የፍላጎት ተጣጣፊነት ሁለት መቶኛ ለውጦችን ያነጻጽራል፦ የተፈላጊ ብዛትና የዋጋ።</li><li>⚠️ ከባድ ጽንሰ ሐሳብ (Hard concept)፦ ተጣጣፊ ፍላጎት ማለት Ed ከ1 ይበልጣል ማለት ነው።</li><li>እዚህ የብዛት መቶኛ ለውጥ ከዋጋ መቶኛ ለውጥ ይበልጣል።</li><li>ተጣጣፊ ያልሆነ ፍላጎት (inelastic) ማለት Ed ከ1 ያንሳል ማለት ነው። ብዛቱ ከዋጋው ያነሰ መቶኛ ይለወጣል።</li><li>ፍጹም ተጣጣፊ ያልሆነ ፍላጎት (perfectly inelastic) Ed = 0 ነው። ብዛቱ ጨርሶ አይለወጥም።</li><li>ምሳሌ፦ ዋጋ በ10% ይጨምራል፤ ብዛት በ30% ይቀንሳል። ፍላጎቱ ተጣጣፊ ነው።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><p>ስሌት አያስፈልግም። እነዚህን የአስተሳሰብ ደረጃዎች ተከተል።</p><ol><li>ጠይቅ፦ የትኛው አባባል ሁለቱን መቶኛ ለውጦች በትክክል ያነጻጽራል?</li><li>ሕጉ፦ ተጣጣፊ ማለት %ΔQd ከ%ΔP ይበልጣል ማለት ነው።</li><li>እያንዳንዱን አማራጭ በዚህ ሕግ ፈትሽ።</li><li>የሚስማማው አማራጭ C ብቻ ነው።</li><li>መልስ፦ አማራጭ C።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>C. የተፈላጊ ብዛት መቶኛ ለውጥ ከዋጋ መቶኛ ለውጥ ይበልጣል።</b> ብዛቱ ከዋጋው የበለጠ መቶኛ ምላሽ ይሰጣል።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>A. ተፈላጊ ብዛት ለዋጋ ፈጽሞ ምላሽ አይሰጥም።</b> ስህተት ነው። ይህ ፍጹም ተጣጣፊ ያልሆነ ፍላጎት ነው፤ Ed = 0።</li><li><b>B. የተፈላጊ ብዛት መቶኛ ለውጥ ከዋጋ መቶኛ ለውጥ ያነሰ ነው።</b> ስህተት ነው። ከዋጋ ለውጥ ያነሰ የብዛት ለውጥ ተጣጣፊ ያልሆነ (inelastic) ፍላጎትን ይገልጻል።</li><li><b>D. ተፈላጊ ብዛት በሁሉም ዋጋዎች ቋሚ ሆኖ ይቆያል።</b> ስህተት ነው። በሁሉም ዋጋዎች ቋሚ ብዛት እንዲሁ ፍጹም ተጣጣፊ ያልሆነ ፍላጎት ነው።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ የተጣጣፊ ፍላጎትን ትርጉም ይፈትናል። የፈተና ምክር፦ ተጣጣፊ ማለት ብዛቱ ከዋጋው በላይ ምላሽ ይሰጣል ማለት ነው።</p>"
+  },
+  {
+   "id": 17,
+   "q": "<p>11. Microeconomics is concerned with:</p>",
+   "o": [
+    "Some individual segment of the economic issues",
+    "The entire economic system",
+    "Reducing national unemployment and inflation rates",
+    "What causes changes in overall level of economic activity?"
+   ],
+   "options": [
+    "Some individual segment of the economic issues",
+    "The entire economic system",
+    "Reducing national unemployment and inflation rates",
+    "What causes changes in overall level of economic activity?"
+   ],
+   "a": 0,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>What does microeconomics study?</p><p><b>🧠 Concepts from zero</b></p><ul><li>Microeconomics studies small units. These are households, firms, and single markets.</li><li>Example: The price of teff in Bahir Dar market. Or how one café sets its output.</li><li>Macroeconomics studies the whole economy. It covers GDP, inflation, unemployment, and growth.</li><li>Options B, C, and D are all about the whole economy.</li></ul><p><b>🔢 Working, step by step</b></p><ol><li>Ask: Is the topic one part of the economy or the whole economy?</li><li>A: One part. This is micro.</li><li>B, C, D: The whole economy. This is macro.</li><li>Answer: Option A.</li></ol><p><b>✅ Correct answer</b></p><p><b>A. Some individual segment of the economic issues</b> Microeconomics studies individual parts of the economy.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>B. The entire economic system</b> is wrong. The entire economic system is the macro view.</li><li><b>C. Reducing national unemployment and inflation rates</b> is wrong. National unemployment and inflation are macro problems.</li><li><b>D. What causes changes in overall level of economic activity?</b> is wrong. The overall level of economic activity is also a macro topic.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests micro versus macro. Exam tip: Micro means small units. Macro means the whole economy.</p>",
+   "q_am": "<p>11. ማይክሮ ኢኮኖሚክስ (Microeconomics) የሚመለከተው፦</p>",
+   "options_am": [
+    "የአንዳንድ የኢኮኖሚ ጉዳዮች የግል ክፍል",
+    "መላው የኢኮኖሚ ሥርዓት",
+    "የሀገር አቀፍ ሥራ አጥነትንና የዋጋ ንረትን መቀነስ",
+    "አጠቃላይ የኢኮኖሚ እንቅስቃሴ ደረጃ ለውጥ መንስኤ ምንድን ነው?"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>ማይክሮ ኢኮኖሚክስ (Microeconomics) ምን ያጠናል?</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>ማይክሮ ኢኮኖሚክስ ትናንሽ ክፍሎችን ያጠናል። እነሱም ቤተሰቦች፣ ድርጅቶችና የነጠላ ገበያዎች ናቸው።</li><li>ምሳሌ፦ በባሕር ዳር ገበያ የጤፍ ዋጋ። ወይም አንድ ካፌ ምርቱን እንዴት እንደሚወስን።</li><li>ማክሮ ኢኮኖሚክስ (Macroeconomics) መላውን ኢኮኖሚ ያጠናል። ጠቅላላ ምርት (GDP)፣ የዋጋ ንረት፣ ሥራ አጥነትና ዕድገትን ይሸፍናል።</li><li>አማራጮች B፣ C እና D ሁሉም ስለ መላው ኢኮኖሚ ናቸው።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><ol><li>ጠይቅ፦ ርዕሱ የኢኮኖሚው አንድ ክፍል ነው ወይስ መላው ኢኮኖሚ?</li><li>A፦ አንድ ክፍል። ይህ ማይክሮ ነው።</li><li>B፣ C፣ D፦ መላው ኢኮኖሚ። ይህ ማክሮ ነው።</li><li>መልስ፦ አማራጭ A።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>A. የአንዳንድ የኢኮኖሚ ጉዳዮች የግል ክፍል</b> ማይክሮ ኢኮኖሚክስ የኢኮኖሚውን የግል ክፍሎች ያጠናል።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>B. መላው የኢኮኖሚ ሥርዓት</b> ስህተት ነው። መላው የኢኮኖሚ ሥርዓት የማክሮ እይታ ነው።</li><li><b>C. የሀገር አቀፍ ሥራ አጥነትንና የዋጋ ንረትን መቀነስ</b> ስህተት ነው። ሀገር አቀፍ ሥራ አጥነትና የዋጋ ንረት የማክሮ ችግሮች ናቸው።</li><li><b>D. አጠቃላይ የኢኮኖሚ እንቅስቃሴ ደረጃ ለውጥ መንስኤ ምንድን ነው?</b> ስህተት ነው። አጠቃላይ የኢኮኖሚ እንቅስቃሴ ደረጃም የማክሮ ርዕስ ነው።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ ማይክሮንና ማክሮን መለየት ይፈትናል። የፈተና ምክር፦ ማይክሮ ማለት ትናንሽ ክፍሎች። ማክሮ ማለት መላው ኢኮኖሚ።</p>"
+  },
+  {
+   "id": 18,
+   "q": "<p>12. Of the following one is true about circular flow of an economic activity?</p>",
+   "o": [
+    "In product market consumers are seller of factors.",
+    "In factor market households are seller and owner of goods and service.",
+    "In resource market firms are buyer of factors of production.",
+    "In product market firms are the buyer of goods and service."
+   ],
+   "options": [
+    "In product market consumers are seller of factors.",
+    "In factor market households are seller and owner of goods and service.",
+    "In resource market firms are buyer of factors of production.",
+    "In product market firms are the buyer of goods and service."
+   ],
+   "a": 2,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Which statement about the circular flow of economic activity is true?</p><p><b>🧠 Concepts from zero</b></p><ul><li>The circular flow has two sectors: households and firms.</li><li>It has two markets: the product market and the factor (resource) market.</li><li>Product market: Firms sell goods and services. Households buy them.</li><li>Factor market: Households sell factors of production. Firms buy them.</li><li>Factors are labor, land, capital, and entrepreneurship. Household members own them.</li><li>Example: A student works in a café. She sells labor in the factor market. She buys coffee in the product market.</li><li>The factor market is also called the resource market.</li></ul><p><b>🔢 Working, step by step</b></p><ol><li>Ask: In each market, who buys and who sells?</li><li>Product market: Households buy. Firms sell.</li><li>Factor or resource market: Households sell. Firms buy.</li><li>Match each option with these facts.</li><li>Only option C fits. Answer: Option C.</li></ol><p><b>✅ Correct answer</b></p><p><b>C. In resource market firms are buyer of factors of production.</b> In the resource market, firms buy the factors that households sell.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>A. In product market consumers are seller of factors.</b> is wrong. In the product market, consumers are buyers. They are not sellers of factors.</li><li><b>B. In factor market households are seller and owner of goods and service.</b> is wrong. In the factor market, households sell factors, not goods and services. Firms sell goods and services.</li><li><b>D. In product market firms are the buyer of goods and service.</b> is wrong. In the product market, firms are sellers. Households are the buyers.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests the roles in the circular flow. Exam tip: Product market means firms sell. Factor market means households sell.</p>",
+   "q_am": "<p>12. ስለ ኢኮኖሚያዊ እንቅስቃሴ ዑደታዊ ፍሰት (circular flow) ከሚከተሉት ውስጥ እውነት የሆነው አንዱ የቱ ነው?</p>",
+   "options_am": [
+    "በምርት ገበያ (product market) ሸማቾች የምርት ምክንያቶች ሻጮች ናቸው።",
+    "በምክንያት ገበያ (factor market) ቤተሰቦች የሸቀጦችና የአገልግሎቶች ሻጭና ባለቤት ናቸው።",
+    "በሀብት ገበያ (resource market) ድርጅቶች የምርት ምክንያቶች ገዢዎች ናቸው።",
+    "በምርት ገበያ (product market) ድርጅቶች የሸቀጦችና የአገልግሎቶች ገዢዎች ናቸው።"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>ስለ ኢኮኖሚያዊ እንቅስቃሴ ዑደታዊ ፍሰት (Circular flow) የትኛው አባባል እውነት ነው?</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>ዑደታዊ ፍሰቱ ሁለት ዘርፎች አሉት፦ ቤተሰቦችና ድርጅቶች።</li><li>ሁለት ገበያዎች አሉት፦ የምርት ገበያ (product market) እና የምክንያት ወይም የሀብት ገበያ (factor/resource market)።</li><li>የምርት ገበያ፦ ድርጅቶች ዕቃና አገልግሎት ይሸጣሉ። ቤተሰቦች ይገዛሉ።</li><li>የምክንያት ገበያ፦ ቤተሰቦች የምርት ምክንያቶችን (factors of production) ይሸጣሉ። ድርጅቶች ይገዛሉ።</li><li>የምርት ምክንያቶች ጉልበት፣ መሬት፣ ካፒታልና ሥራ ፈጣሪነት ናቸው። የቤተሰብ አባላት ባለቤቶቻቸው ናቸው።</li><li>ምሳሌ፦ አንዲት ተማሪ በካፌ ትሠራለች። ጉልበቷን በምክንያት ገበያ ትሸጣለች። ቡና በምርት ገበያ ትገዛለች።</li><li>የምክንያት ገበያ የሀብት ገበያ (resource market) ተብሎም ይጠራል።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><ol><li>ጠይቅ፦ በእያንዳንዱ ገበያ ማን ይገዛል፣ ማን ይሸጣል?</li><li>የምርት ገበያ፦ ቤተሰቦች ይገዛሉ። ድርጅቶች ይሸጣሉ።</li><li>የምክንያት ወይም የሀብት ገበያ፦ ቤተሰቦች ይሸጣሉ። ድርጅቶች ይገዛሉ።</li><li>እያንዳንዱን አማራጭ ከእነዚህ እውነታዎች ጋር አመሳስል።</li><li>የሚስማማው C ብቻ ነው። መልስ፦ አማራጭ C።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>C. በሀብት ገበያ (resource market) ድርጅቶች የምርት ምክንያቶች ገዢዎች ናቸው።</b> በሀብት ገበያ ድርጅቶች ቤተሰቦች የሚሸጡትን የምርት ምክንያቶች ይገዛሉ።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>A. በምርት ገበያ (product market) ሸማቾች የምርት ምክንያቶች ሻጮች ናቸው።</b> ስህተት ነው። በምርት ገበያ ሸማቾች ገዢዎች ናቸው። የምርት ምክንያቶች ሻጮች አይደሉም።</li><li><b>B. በምክንያት ገበያ (factor market) ቤተሰቦች የሸቀጦችና የአገልግሎቶች ሻጭና ባለቤት ናቸው።</b> ስህተት ነው። በምክንያት ገበያ ቤተሰቦች የሚሸጡት የምርት ምክንያቶችን ነው፤ ዕቃና አገልግሎትን አይደለም። ዕቃና አገልግሎት የሚሸጡት ድርጅቶች ናቸው።</li><li><b>D. በምርት ገበያ (product market) ድርጅቶች የሸቀጦችና የአገልግሎቶች ገዢዎች ናቸው።</b> ስህተት ነው። በምርት ገበያ ድርጅቶች ሻጮች ናቸው። ቤተሰቦች ገዢዎች ናቸው።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ በዑደታዊ ፍሰቱ ውስጥ ያሉ ሚናዎችን ይፈትናል። የፈተና ምክር፦ የምርት ገበያ ማለት ድርጅቶች ይሸጣሉ። የምክንያት ገበያ ማለት ቤተሰቦች ይሸጣሉ።</p>"
+  },
+  {
+   "id": 19,
+   "q": "<p><b>PART III: WORKOUT: ATTEMPT THE FOLLOWING QUESTIONS (PUT YOUR FINAL ANSWER/S ONLY)</b></p><p>1. Consider the demand schedule given below and answer the questions that follow.</p><table border='1' cellpadding='4' style='border-collapse:collapse'><tr><th>Combinations</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr><tr><td>Price/Kg</td><td>12</td><td>10</td><td>8</td><td>6</td><td>4</td><td>2</td></tr><tr><td>Quantity demand/week</td><td>8</td><td>10</td><td>12</td><td>14</td><td>16</td><td>18</td></tr></table><p>A. Formulate the demand function from the above demand schedule (2.5 pt.)</p>",
+   "o": [
+    "Qd = 20 - P",
+    "Qd = 20 + P",
+    "Qd = 8 - P",
+    "Qd = 20 - 2P"
+   ],
+   "options": [
+    "Qd = 20 - P",
+    "Qd = 20 + P",
+    "Qd = 8 - P",
+    "Qd = 20 - 2P"
+   ],
+   "a": 0,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Find the equation Qd = a + bP that fits every row of the schedule.</p><p><b>🧠 Concepts from zero</b></p><ul><li>A demand function is an equation linking quantity demanded (Qd) to price (P).</li><li>A straight-line form is Qd = a + bP. Here a is the intercept and b is the slope.</li><li>The slope b = change in Qd ÷ change in P. By the law of demand, b is negative.</li><li>The intercept a is the quantity demanded when the price is zero.</li><li>Example: If each 2 birr fall in price adds 2 kg, the slope is -1.</li><li>The inverse demand function writes price on its own. Here it is P = 20 - Q. It is the same line.</li></ul><p><b>🔢 Working, step by step</b></p><ol><li>Given: Six points (P, Qd) are in the table. The first is (12, 8). The last is (2, 18).</li><li>Formula: Qd = a + bP, with b = ΔQd ÷ ΔP.</li><li>Slope: Take A to B. ΔQd = 10 - 8 = 2. ΔP = 10 - 12 = -2. So b = 2 ÷ (-2) = -1.</li><li>Check slope: B to C gives (12 - 10) ÷ (8 - 10) = -1. The slope is constant.</li><li>Intercept: Use point A. 8 = a + (-1)(12). So a = 8 + 12 = 20.</li><li>Function: Qd = 20 - P.</li><li>Check: P = 6 gives Qd = 14. P = 2 gives Qd = 18. Both match.</li><li>Answer: Qd = 20 - P.</li></ol><p><b>✅ Correct answer</b></p><p><b>A. Qd = 20 - P</b> The slope is -1, the intercept is 20, and all six rows fit.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>B. Qd = 20 + P</b> is wrong. A student gets the slope sign wrong. Price up would raise demand, and P = 12 gives 32, not 8.</li><li><b>C. Qd = 8 - P</b> is wrong. A student uses the first quantity, 8, as the intercept. Then P = 12 gives -4.</li><li><b>D. Qd = 20 - 2P</b> is wrong. A student uses ΔQd alone as the slope and forgets to divide by ΔP. Then P = 12 gives -4, not 8.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests building a linear demand function from a schedule. Exam tip: Find the slope first. Then use one point to find the intercept.</p>",
+   "q_am": "<p><b>ክፍል 3፦ ሥራ (Workout)፦ የሚከተሉትን ጥያቄዎች ይሥሩ (የመጨረሻ መልስ/መልሶችን ብቻ ይጻፉ)።</b></p><p>1. ከዚህ በታች የተሰጠውን የፍላጎት ሰንጠረዥ (demand schedule) ተመልክታችሁ ተከታዮቹን ጥያቄዎች መልሱ።</p><table border='1' cellpadding='4' style='border-collapse:collapse'><tr><th>ጥምረቶች (Combinations)</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr><tr><td>ዋጋ/ኪ.ግ (Price/Kg)</td><td>12</td><td>10</td><td>8</td><td>6</td><td>4</td><td>2</td></tr><tr><td>ሳምንታዊ ተፈላጊ ብዛት (Quantity demand/week)</td><td>8</td><td>10</td><td>12</td><td>14</td><td>16</td><td>18</td></tr></table><p>A. ከላይ ከተሰጠው የፍላጎት ሰንጠረዥ የፍላጎት ተግባር (demand function) ቅረጹ (2.5 ነጥብ)።</p>",
+   "options_am": [
+    "Qd = 20 - P",
+    "Qd = 20 + P",
+    "Qd = 8 - P",
+    "Qd = 20 - 2P"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>የሰንጠረዡን ሁሉንም ረድፎች የሚያሟላ Qd = a + bP የሚለውን ቀመር አግኝ።</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>የፍላጎት ተግባር (Demand function) ተፈላጊ ብዛትን (Qd) ከዋጋ (P) ጋር የሚያገናኝ ቀመር ነው።</li><li>ቀጥተኛ መስመር ቅርጹ Qd = a + bP ነው። a መነሻ ነጥብ (intercept)፣ b ተዳፋት (slope) ነው።</li><li>ተዳፋት b = የQd ለውጥ ÷ የP ለውጥ። በፍላጎት ሕግ መሠረት b አሉታዊ ነው።</li><li>a ዋጋው ዜሮ ሲሆን ያለው ተፈላጊ ብዛት ነው።</li><li>ምሳሌ፦ ዋጋ በ2 ብር ሲቀንስ 2 ኪ.ግ ከጨመረ ተዳፋቱ -1 ነው።</li><li>የተገላቢጦሽ የፍላጎት ተግባር (inverse demand function) ዋጋን ብቻውን ይጽፋል። እዚህ P = 20 - Q ነው። ተመሳሳይ መስመር ነው።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><ol><li>የተሰጠው፦ ነጥቦች (P, Qd) (12, 8)፣ (10, 10)፣ (8, 12)፣ (6, 14)፣ (4, 16)፣ (2, 18) ናቸው።</li><li>ቀመር፦ Qd = a + bP፣ b = ΔQd ÷ ΔP።</li><li>ተዳፋት፦ ከA ወደ B ውሰድ። ΔQd = 10 - 8 = 2። ΔP = 10 - 12 = -2። ስለዚህ b = 2 ÷ (-2) = -1።</li><li>ተዳፋቱን አረጋግጥ፦ ከB ወደ C (12 - 10) ÷ (8 - 10) = -1 ይሰጣል። ተዳፋቱ ቋሚ ነው።</li><li>መነሻ ነጥብ፦ ነጥብ Aን ተጠቀም። 8 = a + (-1)(12)። ስለዚህ a = 8 + 12 = 20።</li><li>ተግባሩ፦ Qd = 20 - P።</li><li>ማረጋገጫ፦ P = 6 ሲሆን Qd = 14። P = 2 ሲሆን Qd = 18። ሁለቱም ይስማማሉ።</li><li>መልስ፦ Qd = 20 - P።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>A. Qd = 20 - P</b> ተዳፋቱ -1፣ መነሻ ነጥቡ 20 ነው፤ ስድስቱም ረድፎች ይስማማሉ።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>B. Qd = 20 + P</b> ስህተት ነው። ተማሪው የተዳፋቱን ምልክት ይሳሳታል። ዋጋ ሲጨምር ፍላጎት ይጨምራል ማለት ነው፤ P = 12 ሲሆን 32 ይሰጣል እንጂ 8 አይደለም።</li><li><b>C. Qd = 8 - P</b> ስህተት ነው። ተማሪው የመጀመሪያውን ብዛት 8 እንደ መነሻ ነጥብ ይወስዳል። P = 12 ሲሆን -4 ይሰጣል።</li><li><b>D. Qd = 20 - 2P</b> ስህተት ነው። ተማሪው ΔQd ብቻውን እንደ ተዳፋት ይወስዳል፤ በΔP ማካፈሉን ይረሳል። P = 12 ሲሆን 8 ሳይሆን -4 ይሰጣል።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ ከሰንጠረዥ ቀጥተኛ የፍላጎት ተግባር መገንባትን ይፈትናል። የፈተና ምክር፦ መጀመሪያ ተዳፋቱን አግኝ። ከዚያ አንድ ነጥብ ተጠቅመህ መነሻ ነጥቡን አግኝ።</p>"
+  },
+  {
+   "id": 20,
+   "q": "<p>B. If there are 50 identical buyers in this market, [unclear] the market demand function (1 pt.)</p><p>[Demand schedule from Question 1]</p><table border='1' cellpadding='4' style='border-collapse:collapse'><tr><th>Combinations</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr><tr><td>Price/Kg</td><td>12</td><td>10</td><td>8</td><td>6</td><td>4</td><td>2</td></tr><tr><td>Quantity demand/week</td><td>8</td><td>10</td><td>12</td><td>14</td><td>16</td><td>18</td></tr></table>",
+   "o": [
+    "QD = 1000 - 50P",
+    "QD = 20 - 50P",
+    "QD = 70 - P",
+    "QD = 1000 - P"
+   ],
+   "options": [
+    "QD = 1000 - 50P",
+    "QD = 20 - 50P",
+    "QD = 70 - P",
+    "QD = 1000 - P"
+   ],
+   "a": 0,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Find the market demand when 50 identical buyers each follow Qd = 20 - P.</p><p><b>🧠 Concepts from zero</b></p><ul><li>Market demand is the sum of all buyers' demands at each price.</li><li>Identical buyers have the same demand function. So we multiply one buyer's demand by the number of buyers.</li><li>Formula: QD = N × qd. Here N is the number of buyers.</li><li>Multiply the whole function. Multiply the intercept and the slope.</li><li>Example: At 12 birr, one buyer wants 8 kg. Fifty buyers want 400 kg.</li></ul><p><b>🔢 Working, step by step</b></p><ol><li>Given: One buyer's demand is qd = 20 - P. The number of buyers is N = 50.</li><li>Formula: Market demand QD = N × qd.</li><li>Substitute: QD = 50 × (20 - P).</li><li>Compute: 50 × 20 = 1000 and 50 × P = 50P. So QD = 1000 - 50P.</li><li>Check: At P = 12, one buyer wants 8. Fifty buyers want 400.</li><li>Check again: 1000 - 50(12) = 1000 - 600 = 400. It matches.</li><li>Answer: QD = 1000 - 50P.</li></ol><p><b>✅ Correct answer</b></p><p><b>A. QD = 1000 - 50P</b> Fifty times the whole function gives 1000 - 50P.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>B. QD = 20 - 50P</b> is wrong. A student multiplies only the price term. The intercept must also be multiplied. P = 12 gives -580.</li><li><b>C. QD = 70 - P</b> is wrong. A student adds 50 instead of multiplying. P = 12 gives 58, not 400.</li><li><b>D. QD = 1000 - P</b> is wrong. A student multiplies only the intercept. P = 12 gives 988, not 400.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests how to build market demand from identical buyers. Exam tip: Multiply the whole individual function by the number of buyers.</p>",
+   "q_am": "<p>B. በዚህ ገበያ ውስጥ 50 ተመሳሳይ (identical) ገዢዎች ቢኖሩ፣ [unclear] የገበያውን የፍላጎት ተግባር (1 ነጥብ)</p><p>[ከጥያቄ 1 የተወሰደ የፍላጎት ሰንጠረዥ]</p><table border='1' cellpadding='4' style='border-collapse:collapse'><tr><th>ጥምረቶች (Combinations)</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr><tr><td>ዋጋ/ኪ.ግ (Price/Kg)</td><td>12</td><td>10</td><td>8</td><td>6</td><td>4</td><td>2</td></tr><tr><td>ሳምንታዊ ተፈላጊ ብዛት (Quantity demand/week)</td><td>8</td><td>10</td><td>12</td><td>14</td><td>16</td><td>18</td></tr></table>",
+   "options_am": [
+    "QD = 1000 - 50P",
+    "QD = 20 - 50P",
+    "QD = 70 - P",
+    "QD = 1000 - P"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>እያንዳንዳቸው Qd = 20 - P የሚከተሉ 50 ተመሳሳይ ገዢዎች ሲኖሩ የገበያ ፍላጎቱን አግኝ።</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>የገበያ ፍላጎት (Market demand) በእያንዳንዱ ዋጋ የሁሉም ገዢዎች ፍላጎት ድምር ነው።</li><li>ተመሳሳይ ገዢዎች (identical buyers) ተመሳሳይ የፍላጎት ተግባር አላቸው። ስለዚህ የአንድ ገዢን ፍላጎት በገዢዎች ቁጥር እናባዛለን።</li><li>ቀመር፦ QD = N × qd። N የገዢዎች ቁጥር ነው።</li><li>ሙሉውን ተግባር አባዛ። መነሻ ነጥቡንም ተዳፋቱንም አባዛ።</li><li>ምሳሌ፦ በ12 ብር አንድ ገዢ 8 ኪ.ግ ይፈልጋል። ሃምሳ ገዢዎች 400 ኪ.ግ ይፈልጋሉ።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><ol><li>የተሰጠው፦ የአንድ ገዢ ፍላጎት qd = 20 - P ነው። የገዢዎች ቁጥር N = 50 ነው።</li><li>ቀመር፦ የገበያ ፍላጎት QD = N × qd።</li><li>ማስገባት፦ QD = 50 × (20 - P)።</li><li>ማስላት፦ 50 × 20 = 1000 እና 50 × P = 50P። ስለዚህ QD = 1000 - 50P።</li><li>ማረጋገጫ፦ P = 12 ሲሆን አንድ ገዢ 8 ይፈልጋል። ሃምሳ ገዢዎች 400 ይፈልጋሉ።</li><li>እንደገና አረጋግጥ፦ 1000 - 50(12) = 1000 - 600 = 400። ይስማማል።</li><li>መልስ፦ QD = 1000 - 50P።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>A. QD = 1000 - 50P</b> ሙሉውን ተግባር በ50 ማባዛት 1000 - 50P ይሰጣል።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>B. QD = 20 - 50P</b> ስህተት ነው። ተማሪው የዋጋውን ክፍል ብቻ ያባዛል። መነሻ ነጥቡም መባዛት አለበት። P = 12 ሲሆን -580 ይሰጣል።</li><li><b>C. QD = 70 - P</b> ስህተት ነው። ተማሪው ከማባዛት ይልቅ 50ን ይደምራል። P = 12 ሲሆን 58 ይሰጣል እንጂ 400 አይደለም።</li><li><b>D. QD = 1000 - P</b> ስህተት ነው። ተማሪው መነሻ ነጥቡን ብቻ ያባዛል። P = 12 ሲሆን 988 ይሰጣል እንጂ 400 አይደለም።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ ከተመሳሳይ ገዢዎች የገበያ ፍላጎት መገንባትን ይፈትናል። የፈተና ምክር፦ ሙሉውን የግለሰብ ተግባር በገዢዎች ቁጥር አባዛ።</p>"
+  },
+  {
+   "id": 21,
+   "q": "<p>2. Consider the following production combinations of a hypothetical country and answer the subsequent question.</p><table border='1' cellpadding='4' style='border-collapse:collapse'><tr><th>Combination of output</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr><tr><td>Automobile (Number)</td><td>0</td><td>50</td><td>100</td><td>150</td><td>200</td><td>250</td></tr><tr><td>Wheat (Metric ton)</td><td>600</td><td>520</td><td>420</td><td>310</td><td>130 [unclear]</td><td>0</td></tr></table><p>A. Calculate the opportunity cost of producing one more metric ton of wheat when moving from production combination D to C and interpret the result (2.5 pt.)</p>",
+   "o": [
+    "0.45 automobile - the country gives up about 0.45 automobile to produce one more metric ton of wheat",
+    "2.2 automobiles - the country gives up 2.2 automobiles to produce one more metric ton of wheat",
+    "2.2 metric tons of wheat - the country gives up 2.2 metric tons of wheat to produce one more automobile",
+    "50 automobiles - the country gives up 50 automobiles to produce one more metric ton of wheat"
+   ],
+   "options": [
+    "0.45 automobile - the country gives up about 0.45 automobile to produce one more metric ton of wheat",
+    "2.2 automobiles - the country gives up 2.2 automobiles to produce one more metric ton of wheat",
+    "2.2 metric tons of wheat - the country gives up 2.2 metric tons of wheat to produce one more automobile",
+    "50 automobiles - the country gives up 50 automobiles to produce one more metric ton of wheat"
+   ],
+   "a": 0,
+   "explain": "<p><b>🎯 What is the question asking?</b></p><p>Go from D to C. Find the automobile cost of one more ton of wheat.</p><p><b>🧠 Concepts from zero</b></p><ul><li>A production combination shows how many units of each good the country makes.</li><li>Opportunity cost of a good is the amount of the other good given up.</li><li>Opportunity cost of wheat = automobiles given up ÷ extra wheat gained.</li><li>⚠️ Hard concept: Divide by the good you gain. The gained good goes at the bottom.</li><li>Example: Give up 10 shirts to get 20 kg of flour. Each kilogram costs 0.5 shirt.</li><li>Interpret the answer in words. Say how much of the other good is lost per one extra unit.</li></ul><p><b>🔢 Working, step by step</b></p><ol><li>Given: D = 150 automobiles and 310 tons of wheat. C = 100 automobiles and 420 tons.</li><li>Formula: OC of wheat = (automobiles given up) ÷ (extra wheat).</li><li>Step 1: Extra wheat = 420 - 310 = 110 tons.</li><li>Step 2: Automobiles given up = 150 - 100 = 50 automobiles.</li><li>Step 3: OC = 50 ÷ 110 = 0.4545, about 0.45 automobile per ton.</li><li>Check: 110 × 0.4545 is about 50. It matches.</li><li>Meaning: The country gives up about 0.45 automobile for each extra ton of wheat.</li><li>Answer: About 0.45 automobile per metric ton of wheat.</li></ol><p><b>✅ Correct answer</b></p><p><b>A. 0.45 automobile - the country gives up about 0.45 automobile to produce one more metric ton of wheat</b> Fifty automobiles are given up for 110 extra tons, which is 0.45 per ton.</p><p><b>❌ Why each wrong option is wrong</b></p><ul><li><b>B. 2.2 automobiles - the country gives up 2.2 automobiles to produce one more metric ton of wheat</b> is wrong. A student flips the ratio: 110 ÷ 50 = 2.2. That is wheat lost per extra automobile, not automobiles lost per ton of wheat.</li><li><b>C. 2.2 metric tons of wheat - the country gives up 2.2 metric tons of wheat to produce one more automobile</b> is wrong. This is the cost of one automobile in wheat when moving the other way. The question asks for the cost of wheat.</li><li><b>D. 50 automobiles - the country gives up 50 automobiles to produce one more metric ton of wheat</b> is wrong. A student forgets to divide by the 110 extra tons. 50 is the total loss, not the cost of one ton.</li></ul><p><b>📌 Conclusion</b></p><p>This question tests opportunity cost along a PPF. Exam tip: Opportunity cost equals the loss of one good divided by the gain of the other.</p>",
+   "q_am": "<p>2. የአንድ ምናባዊ (hypothetical) ሀገር የሚከተሉትን የምርት ጥምረቶች ተመልክታችሁ ቀጣዩን ጥያቄ መልሱ።</p><table border='1' cellpadding='4' style='border-collapse:collapse'><tr><th>የምርት ጥምረት (Combination of output)</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr><tr><td>አውቶሞቢል (ቁጥር)</td><td>0</td><td>50</td><td>100</td><td>150</td><td>200</td><td>250</td></tr><tr><td>ስንዴ (ሜትሪክ ቶን)</td><td>600</td><td>520</td><td>420</td><td>310</td><td>130 [unclear]</td><td>0</td></tr></table><p>A. ከምርት ጥምረት D ወደ C ሲሄድ አንድ ተጨማሪ ሜትሪክ ቶን ስንዴ ለማምረት የሚወጣውን የዕድል ወጪ አስሉ፤ ውጤቱንም ተርጉሙ (2.5 ነጥብ)።</p>",
+   "options_am": [
+    "0.45 አውቶሞቢል - ሀገሪቱ አንድ ተጨማሪ ሜትሪክ ቶን ስንዴ ለማምረት ወደ 0.45 አውቶሞቢል ትተዋለች",
+    "2.2 አውቶሞቢሎች - ሀገሪቱ አንድ ተጨማሪ ሜትሪክ ቶን ስንዴ ለማምረት 2.2 አውቶሞቢሎችን ትተዋለች",
+    "2.2 ሜትሪክ ቶን ስንዴ - ሀገሪቱ አንድ ተጨማሪ አውቶሞቢል ለማምረት 2.2 ሜትሪክ ቶን ስንዴ ትተዋለች",
+    "50 አውቶሞቢሎች - ሀገሪቱ አንድ ተጨማሪ ሜትሪክ ቶን ስንዴ ለማምረት 50 አውቶሞቢሎችን ትተዋለች"
+   ],
+   "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b></p><p>ከD ወደ C ስንሄድ አንድ ተጨማሪ ቶን ስንዴ ለማምረት የሚከፈለውን ወጪ በአውቶሞቢል አግኝ።</p><p><b>🧠 ጽንሰ ሐሳቦች ከመሠረታቸው</b></p><ul><li>የምርት ጥምረት አንድ ሀገር ከእያንዳንዱ ዕቃ ስንት ክፍል እንደምታመርት ያሳያል።</li><li>የአንድ ዕቃ የዕድል ወጪ የሚተው የሌላው ዕቃ መጠን ነው።</li><li>የስንዴ የዕድል ወጪ = የተተዉ አውቶሞቢሎች ÷ የተገኘ ተጨማሪ ስንዴ።</li><li>⚠️ ከባድ ጽንሰ ሐሳብ (Hard concept)፦ በምታገኘው ዕቃ አካፍል። የተገኘው ዕቃ ከታች ይቀመጣል።</li><li>ምሳሌ፦ 20 ኪ.ግ ዱቄት ለማግኘት 10 ሸሚዝ ትተዋለህ። እያንዳንዱ ኪሎ 0.5 ሸሚዝ ያስወጣል።</li><li>መልሱን በቃላት ተርጉም። ለአንድ ተጨማሪ ክፍል ከሌላው ዕቃ ምን ያህል እንደሚጠፋ ተናገር።</li></ul><p><b>🔢 ሥራው ደረጃ በደረጃ</b></p><ol><li>የተሰጠው፦ D = 150 አውቶሞቢል እና 310 ቶን ስንዴ። C = 100 አውቶሞቢል እና 420 ቶን።</li><li>ቀመር፦ የስንዴ የዕድል ወጪ = (የተተዉ አውቶሞቢሎች) ÷ (ተጨማሪ ስንዴ)።</li><li>ደረጃ 1፦ ተጨማሪ ስንዴ = 420 - 310 = 110 ቶን።</li><li>ደረጃ 2፦ የተተዉ አውቶሞቢሎች = 150 - 100 = 50 አውቶሞቢል።</li><li>ደረጃ 3፦ የዕድል ወጪ = 50 ÷ 110 = 0.4545፣ ማለትም በቶን ወደ 0.45 አውቶሞቢል።</li><li>ማረጋገጫ፦ 110 × 0.4545 ወደ 50 ይጠጋል። ይስማማል።</li><li>ትርጉም፦ ሀገሪቱ ለእያንዳንዱ ተጨማሪ ቶን ስንዴ ወደ 0.45 አውቶሞቢል ትተዋለች።</li><li>መልስ፦ ለአንድ ሜትሪክ ቶን ስንዴ ወደ 0.45 አውቶሞቢል።</li></ol><p><b>✅ ትክክለኛ መልስ</b></p><p><b>A. 0.45 አውቶሞቢል - ሀገሪቱ አንድ ተጨማሪ ሜትሪክ ቶን ስንዴ ለማምረት ወደ 0.45 አውቶሞቢል ትተዋለች</b> ለ110 ተጨማሪ ቶን 50 አውቶሞቢሎች ይተዋሉ፤ ይህም በቶን 0.45 ነው።</p><p><b>❌ እያንዳንዱ የተሳሳተ አማራጭ ለምን ስህተት ነው</b></p><ul><li><b>B. 2.2 አውቶሞቢሎች - ሀገሪቱ አንድ ተጨማሪ ሜትሪክ ቶን ስንዴ ለማምረት 2.2 አውቶሞቢሎችን ትተዋለች</b> ስህተት ነው። ተማሪው ሬሾውን ይገለብጣል፦ 110 ÷ 50 = 2.2። ይህ ለአንድ ተጨማሪ አውቶሞቢል የሚጠፋ ስንዴ ነው እንጂ ለአንድ ቶን ስንዴ የሚጠፋ አውቶሞቢል አይደለም።</li><li><b>C. 2.2 ሜትሪክ ቶን ስንዴ - ሀገሪቱ አንድ ተጨማሪ አውቶሞቢል ለማምረት 2.2 ሜትሪክ ቶን ስንዴ ትተዋለች</b> ስህተት ነው። ይህ በተቃራኒ አቅጣጫ ሲሄዱ የአንድ አውቶሞቢል ወጪ በስንዴ ነው። ጥያቄው የስንዴን ወጪ ነው የሚጠይቀው።</li><li><b>D. 50 አውቶሞቢሎች - ሀገሪቱ አንድ ተጨማሪ ሜትሪክ ቶን ስንዴ ለማምረት 50 አውቶሞቢሎችን ትተዋለች</b> ስህተት ነው። ተማሪው በ110 ተጨማሪ ቶን ማካፈል ይረሳል። 50 ጠቅላላ ኪሳራ ነው እንጂ የአንድ ቶን ወጪ አይደለም።</li></ul><p><b>📌 መደምደሚያ</b></p><p>ይህ ጥያቄ በPPF ላይ የዕድል ወጪን ይፈትናል። የፈተና ምክር፦ የዕድል ወጪ የአንዱ ዕቃ ኪሳራ በሌላው ዕቃ ትርፍ ሲካፈል ነው።</p>"
+  }
+ ]
+}
