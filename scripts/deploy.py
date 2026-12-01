@@ -10,7 +10,7 @@ import urllib.error as ue
 U = os.environ["U"].rstrip("/")
 K = os.environ["K"]
 
-EX = ("questions", "quiz", "mid", "final", "mock")
+EX = ("questions", "quiz", "mid", "final", "mock", "test")
 FREE_Q = 10
 
 
@@ -274,7 +274,7 @@ for f, c in loaded:
     if "chapters" in c:
         continue
 
-    if c.get("exam") in ("mid", "final"):
+    if c.get("exam") in ("mid", "final", "test"):
         sub = get_subject(resolve_key(f, c, True))
         sub.setdefault("_exams", []).append((f, c))
         continue
@@ -352,7 +352,7 @@ for key, sub in subjects.items():
 
         kind = e["exam"]
         year = str(e["year"])
-        label = "Mid Exam" if kind == "mid" else "Final Exam"
+        label = {"mid": "Mid Exam", "final": "Final Exam", "test": "Past Test"}[kind]
         title = e.get("title") or "%s %s" % (label, year)
         sig = (kind, year, title)
 
@@ -532,7 +532,7 @@ for (y, s, name), sub in subjects.items():
             if it.get("title_am"):
                 base["title_am"] = it["title_am"]
 
-            if it["kind"] in ("mid", "final"):
+            if it["kind"] in ("mid", "final", "test"):
                 rows.append(
                     dict(
                         base,
