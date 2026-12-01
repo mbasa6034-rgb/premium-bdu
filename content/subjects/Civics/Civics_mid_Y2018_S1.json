@@ -1,0 +1,458 @@
+{
+  "exam": "mid",
+  "course": "Civics and Ethical Education",
+  "year": 2018,
+  "semester": 1,
+  "title": "Mid Exam 2018 E.C. Semester 1 – Civics and Ethical Education (Bahir Dar University)",
+  "title_am": "የመካከለኛ ፈተና 2018 ዓ.ም. ሴሚስተር 1 – ሲቪክስና ሥነ ምግባር ትምህርት (ባሕር ዳር ዩኒቨርሲቲ)",
+  "items": [
+    {
+      "id": 1,
+      "q": "Subjectivism recognizes the social nature of morality.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "q_am": "Subjectivism የሥነ ምግባርን ማኅበራዊ ባህሪ ይቀበላል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks whether subjectivism explains morality as social.</p><p><b>🧠 Concepts from zero:</b> Subjectivism says moral judgments depend on a person's feelings or attitudes. It focuses on the individual, not society as a whole. For example, one student may call an action wrong while another calls it right.</p><p><b>🔢 Working:</b> Compare the theory's focus with the statement. Subjectivism focuses on individual attitudes. The statement says it recognizes morality's social nature. These ideas do not match.</p><p><b>✅ Correct answer: False.</b> Subjectivism does not primarily explain morality as a social code.</p><p><b>❌ Why the other option is wrong:</b> True confuses individual moral attitudes with shared social rules.</p><p><b>📌 Conclusion:</b> Remember: subjectivism emphasizes personal attitudes. Exam tip: distinguish individual views from social moral standards.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b> Subjectivism ሥነ ምግባርን እንደ ማኅበራዊ ነገር ይመለከታል ወይ?</p><p><b>🧠 ጽንሰ ሐሳብ:</b> Subjectivism የሥነ ምግባር ፍርድ በግለሰብ ስሜትና አመለካከት ላይ እንደሚመሠረት ይናገራል። ማኅበረሰቡ በጋራ የሚያምነውን ሕግ በዋናነት አያብራራም።</p><p><b>🔢 ማብራሪያ:</b> ጥያቄው ማኅበራዊ ባህሪን ይጠቅሳል፤ ንድፈ ሐሳቡ ግን በግለሰብ አመለካከት ላይ ያተኩራል።</p><p><b>✅ ትክክለኛ መልስ: False (ሐሰት).</b></p><p><b>❌ ሌላው ምርጫ:</b> True የሚለው የግለሰብን አመለካከት ከማኅበራዊ ደንብ ጋር ያቀላቅላል።</p><p><b>📌 ዋና ሐሳብ:</b> Subjectivism = የግለሰብ አመለካከት። በፈተና ጊዜ individual እና social የሚሉትን ለይ።</p>"
+    },
+    {
+      "id": 2,
+      "q": "Actions that are freely chosen are open to moral judgment.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "q_am": "በነፃ ፈቃድ የተመረጡ ድርጊቶች ለሥነ ምግባር ፍርድ የሚቀርቡ ናቸው።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks whether a freely chosen action can be judged as right or wrong.</p><p><b>🧠 Concepts from zero:</b> Moral judgment evaluates an action as good, bad, right, or wrong. Freedom matters because responsibility usually requires some control over the choice. For example, choosing to return a lost wallet can be praised.</p><p><b>🔢 Working:</b> The person freely chooses the action. The person can understand and control the choice. Therefore, moral evaluation can apply.</p><p><b>✅ Correct answer: True.</b> Freely chosen actions can carry moral responsibility.</p><p><b>❌ Why the other option is wrong:</b> False ignores the link between free choice and responsibility.</p><p><b>📌 Conclusion:</b> Moral judgment commonly applies to voluntary actions. Exam tip: check whether the person had choice and control.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው:</b> በነፃ ፈቃድ የተፈጸመ ድርጊት ትክክል ወይም ስህተት ተብሎ ሊመዘን ይችላል?</p><p><b>🧠 ጽንሰ ሐሳብ:</b> Moral judgment ማለት ድርጊትን መልካም፣ መጥፎ፣ ትክክል ወይም ስህተት ብሎ መገምገም ነው። ሰውየው በራሱ ፈቃድ ሲመርጥ ለውሳኔው ተጠያቂ ሊሆን ይችላል።</p><p><b>🔢 ማብራሪያ:</b> ሰውየው ምርጫ አለው፣ ድርጊቱንም በቁጥጥሩ ሥር ያደርጋል። ስለዚህ ሊመዘን ይችላል።</p><p><b>✅ መልስ: True (እውነት).</b> በፈቃድ የተደረገ ድርጊት የሥነ ምግባር ኃላፊነት ሊኖረው ይችላል።</p><p><b>❌ ሐሰት የሚለው:</b> ነፃ ምርጫንና ተጠያቂነትን የሚያገናኘውን ሐሳብ ይተዋል።</p><p><b>📌 ዋና ሐሳብ:</b> ነፃ ምርጫ ከሥነ ምግባር ተጠያቂነት ጋር ይያያዛል።</p>"
+    },
+    {
+      "id": 3,
+      "q": "Morality is the code of conduct while ethics is the study of that code.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "q_am": "Morality የምግባር መመሪያ ሲሆን Ethics ደግሞ የዚያን መመሪያ ጥናት ነው።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks whether morality and ethics have these different meanings.</p><p><b>🧠 Concepts from zero:</b> Morality refers to standards of right and wrong that guide conduct. Ethics is the systematic study of moral values and principles. For example, a rule against cheating is a moral standard; studying why cheating is wrong is ethics.</p><p><b>🔢 Working:</b> Compare both definitions. Morality is the code or standards. Ethics studies and examines those standards. The statement matches this distinction.</p><p><b>✅ Correct answer: True.</b> The statement gives the common introductory distinction.</p><p><b>❌ Why the other option is wrong:</b> False rejects the distinction between moral rules and their philosophical study.</p><p><b>📌 Conclusion:</b> Morality guides conduct; ethics studies moral conduct. Exam tip: remember “rules” versus “study of rules.”</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው:</b> Morality እና Ethics በዚህ መንገድ ይለያያሉ?</p><p><b>🧠 ጽንሰ ሐሳብ:</b> Morality ሰዎች ትክክልና ስህተት ለመለየት የሚከተሏቸው የምግባር መርሆች ናቸው። Ethics ደግሞ እነዚህን መርሆች በምክንያት የሚያጠና የፍልስፍና ዘርፍ ነው።</p><p><b>🔢 ማብራሪያ:</b> ማጭበርበር አይፈቀድም የሚለው Morality ነው። ለምን እንደማይፈቀድ ማጥናት Ethics ነው።</p><p><b>✅ መልስ: True (እውነት).</b> ሁለቱን በትክክል ይለያል።</p><p><b>❌ ሐሰት:</b> የምግባር ደንብንና የደንቡን ጥናት አንድ እንደሆኑ ይቆጥራል።</p><p><b>📌 ዋና ሐሳብ:</b> Morality = የምግባር መርሆች፤ Ethics = የእነዚህ መርሆች ጥናት።</p>"
+    },
+    {
+      "id": 4,
+      "q": "According to Bentham, propinquity is related to the strength of the pleasure.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "q_am": "በBentham መሠረት propinquity ከደስታ ጥንካሬ ጋር ይያያዛል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks whether propinquity measures how strong a pleasure is.</p><p><b>🧠 Concepts from zero:</b> Jeremy Bentham's utilitarian calculus considers features of pleasure and pain. Intensity means strength. Propinquity, also called remoteness, means how soon or how far away a pleasure is. For example, a reward today is nearer than a reward next year.</p><p><b>🔢 Working:</b> Match each term to its meaning. Strength = intensity. Nearness in time = propinquity. Therefore, the statement mixes two different features.</p><p><b>✅ Correct answer: False.</b> Propinquity concerns nearness, not strength.</p><p><b>❌ Why the other option is wrong:</b> True confuses propinquity with intensity.</p><p><b>📌 Conclusion:</b> Intensity is strength; propinquity is nearness. Exam tip: learn Bentham's pleasure-calculus terms separately.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው:</b> Propinquity የደስታን ጥንካሬ ይለካል?</p><p><b>🧠 ⚠️ Hard concept:</b> Jeremy Bentham ደስታና ሕመምን ለመመዘን በተለያዩ መለኪያዎች ይጠቀማል። Intensity የደስታ ጥንካሬ ነው። Propinquity ግን ደስታው ምን ያህል በቅርብ ጊዜ እንደሚደርስ ያመለክታል። ዛሬ የሚገኝ ሽልማት ከአንድ ዓመት በኋላ ከሚገኝ ይልቅ ቅርብ ነው።</p><p><b>🔢 ማብራሪያ:</b> ጥንካሬ Intensity ነው፤ ቅርበት Propinquity ነው። ሁለቱ የተለያዩ መለኪያዎች ናቸው።</p><p><b>✅ መልስ: False (ሐሰት).</b> Propinquity ጥንካሬን አይደለም፣ ቅርበትን ይመለከታል።</p><p><b>❌ True:</b> Propinquityን ከIntensity ጋር ያቀላቅላል።</p><p><b>📌 ዋና ሐሳብ:</b> Intensity = ጥንካሬ፤ Propinquity = ቅርበት።</p>"
+    },
+    {
+      "id": 5,
+      "q": "The statement ‘the society believes that abortion is wrong’ explains non-normative ethics.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "q_am": "‘ማኅበረሰቡ ፅንስ ማስወረድ ስህተት ነው ብሎ ያምናል’ የሚለው አባባል non-normative ethicsን ያብራራል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks whether reporting what a society believes is non-normative ethics.</p><p><b>🧠 Concepts from zero:</b> Normative ethics asks what people ought to do. Descriptive ethics reports what people or groups actually believe. Non-normative ethics includes descriptive study and meta-ethics. The sentence reports a society's belief; it does not itself tell everyone what they ought to believe.</p><p><b>🔢 Working:</b> Identify the sentence's purpose. It describes a social belief. It does not prescribe a moral rule. This is descriptive, non-normative ethics.</p><p><b>✅ Correct answer: True.</b> The statement describes a belief held by a society.</p><p><b>❌ Why the other option is wrong:</b> False overlooks the descriptive nature of the statement.</p><p><b>📌 Conclusion:</b> Descriptive ethics reports beliefs; normative ethics recommends standards. Exam tip: look for “believes” versus “should.”</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው:</b> ማኅበረሰብ ምን እንደሚያምን መግለጽ non-normative ethics ነው?</p><p><b>🧠 ⚠️ Hard concept:</b> Descriptive ethics ሰዎች በተግባር ምን እንደሚያምኑ ይገልጻል። Normative ethics ግን ሰዎች ምን ማድረግ እንዳለባቸው ይመረምራል። Non-normative ethics ውስጥ descriptive ethics እና meta-ethics ይካተታሉ።</p><p><b>🔢 ማብራሪያ:</b> አረፍተ ነገሩ የማኅበረሰቡን እምነት ብቻ ይገልጻል፤ ሁሉም ምን ማድረግ እንዳለበት አያዝም።</p><p><b>✅ መልስ: True (እውነት).</b> ይህ ገላጭ ጥናት ነው።</p><p><b>❌ False:</b> “ያምናል” የሚለው ገላጭ ቃል መሆኑን ይዘነጋል።</p><p><b>📌 ዋና ሐሳብ:</b> Descriptive = ምን እንደሚያምኑ፤ Normative = ምን ማድረግ እንዳለባቸው።</p>"
+    },
+    {
+      "id": 6,
+      "q": "According to Kant, the right motive of actions is",
+      "o": [
+        "Self-interest",
+        "Direct inclination",
+        "Duty",
+        "All"
+      ],
+      "options": [
+        "Self-interest",
+        "Direct inclination",
+        "Duty",
+        "All"
+      ],
+      "a": 2,
+      "q_am": "እንደ Kant የድርጊት ትክክለኛ ዓላማ ምንድን ነው?",
+      "options_am": [
+        "የግል ጥቅም",
+        "ቀጥተኛ ፍላጎት",
+        "ግዴታ",
+        "ሁሉም"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It tests your understanding of deontological ethics.</p><p><b>🧠 Concepts from zero:</b> Kant argues that a morally worthy action is done from duty, not merely from personal gain or desire.</p><p><b>🔢 Working, step by step:</b> Identify the key term in the question. Recall its definition. Compare each option with that definition. The matching option is the answer.</p><p><b>✅ Correct answer: C. Duty</b> Kant argues that a morally worthy action is done from duty, not merely from personal gain or desire.</p><p><b>❌ Why each wrong option is wrong:</b></p><ul><li><b>A. Self-interest:</b> Self-interest is personal benefit, not Kant's moral motive.</li><li><b>B. Direct inclination:</b> Direct inclination is desire or feeling, not duty.</li><li><b>D. All:</b> All is wrong because the first two are not Kant's correct motive.</li></ul><p><b>📌 Conclusion:</b> The key concept is Deontological ethics. Exam tip: define the central term before choosing an option.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b> ጥያቄው Deontological ethics የሚለውን ጽንሰ ሐሳብ ይፈትሻል።</p><p><b>🧠 ከመሠረቱ:</b> እንደ Kant የሞራል እሴት ያለው ድርጊት ከግዴታ ስሜት መነሳት አለበት። ሰው ጥቅም ለማግኘት ወይም ፍላጎቱን ለማርካት ብቻ ሲል ካደረገው የሞራል መሠረቱ ይለያል።</p><p><b>🔢 ደረጃ በደረጃ:</b> በጥያቄው ያለውን ቁልፍ ቃል ለይ። ትርጉሙን አስታውስ። ከዚያ ምርጫዎቹን ከትርጉሙ ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: C. Duty</b> እንደ Kant የሞራል እሴት ያለው ድርጊት ከግዴታ ስሜት መነሳት አለበት። ሰው ጥቅም ለማግኘት ወይም ፍላጎቱን ለማርካት ብቻ ሲል ካደረገው የሞራል መሠረቱ ይለያል።</p><p><b>❌ የተሳሳቱ ምርጫዎች:</b></p><ul><li><b>A. Self-interest:</b> Self-interest is personal benefit, not Kant's moral motive.</li><li><b>B. Direct inclination:</b> Direct inclination is desire or feeling, not duty.</li><li><b>D. All:</b> All is wrong because the first two are not Kant's correct motive.</li></ul><p><b>📌 መደምደሚያ:</b> ዋናውን ጽንሰ ሐሳብ አስታውስ። በፈተና ጊዜ ከመምረጥህ በፊት ቃሉን በራስህ አብራራ።</p>"
+    },
+    {
+      "id": 7,
+      "q": "For Socrates, moral vice in both character and action is best explained by:",
+      "o": [
+        "Weakness of will and failure to follow reason",
+        "Being ignorant of what is truly good and action based on it",
+        "Excessive desire and uncontrolled emotion",
+        "Disobedience to moral law and doing action"
+      ],
+      "options": [
+        "Weakness of will and failure to follow reason",
+        "Being ignorant of what is truly good and action based on it",
+        "Excessive desire and uncontrolled emotion",
+        "Disobedience to moral law and doing action"
+      ],
+      "a": 1,
+      "q_am": "ለSocrates በባህሪና በድርጊት የሚታይ የሞራል ጉድለት በተሻለ ሁኔታ በምን ይገለጻል?",
+      "options_am": [
+        "የፈቃድ ድክመትና ምክንያትን አለመከተል",
+        "እውነተኛውን መልካም ነገር አለማወቅና በዚያ መሠረት መሥራት",
+        "ከመጠን ያለፈ ፍላጎትና ያልተቆጣጠረ ስሜት",
+        "የሞራል ሕግን አለመታዘዝና ድርጊት መፈጸም"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It tests your understanding of socratic intellectualism.</p><p><b>🧠 Concepts from zero:</b> Socrates links wrongdoing to ignorance of the good. If people truly understand what is good, knowledge guides their action.</p><p><b>🔢 Working, step by step:</b> Identify the key term in the question. Recall its definition. Compare each option with that definition. The matching option is the answer.</p><p><b>✅ Correct answer: B. Being ignorant of what is truly good and action based on it</b> Socrates links wrongdoing to ignorance of the good. If people truly understand what is good, knowledge guides their action.</p><p><b>❌ Why each wrong option is wrong:</b></p><ul><li><b>A. Weakness of will and failure to follow reason:</b> This describes weakness of will, not Socrates' main explanation.</li><li><b>C. Excessive desire and uncontrolled emotion:</b> Desire and emotion are not the central explanation in this Socratic account.</li><li><b>D. Disobedience to moral law and doing action:</b> This is not the explanation emphasized by Socrates here.</li></ul><p><b>📌 Conclusion:</b> The key concept is Socratic intellectualism. Exam tip: define the central term before choosing an option.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b> ጥያቄው Socratic intellectualism የሚለውን ጽንሰ ሐሳብ ይፈትሻል።</p><p><b>🧠 ከመሠረቱ:</b> ለSocrates ሰው መጥፎ ድርጊት የሚፈጽመው እውነተኛውን መልካም ነገር በትክክል ስላላወቀ ነው። እውቀት ሰውን ወደ ትክክለኛ ድርጊት ይመራል።</p><p><b>🔢 ደረጃ በደረጃ:</b> በጥያቄው ያለውን ቁልፍ ቃል ለይ። ትርጉሙን አስታውስ። ከዚያ ምርጫዎቹን ከትርጉሙ ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: B. Being ignorant of what is truly good and action based on it</b> ለSocrates ሰው መጥፎ ድርጊት የሚፈጽመው እውነተኛውን መልካም ነገር በትክክል ስላላወቀ ነው። እውቀት ሰውን ወደ ትክክለኛ ድርጊት ይመራል።</p><p><b>❌ የተሳሳቱ ምርጫዎች:</b></p><ul><li><b>A. Weakness of will and failure to follow reason:</b> This describes weakness of will, not Socrates' main explanation.</li><li><b>C. Excessive desire and uncontrolled emotion:</b> Desire and emotion are not the central explanation in this Socratic account.</li><li><b>D. Disobedience to moral law and doing action:</b> This is not the explanation emphasized by Socrates here.</li></ul><p><b>📌 መደምደሚያ:</b> ዋናውን ጽንሰ ሐሳብ አስታውስ። በፈተና ጊዜ ከመምረጥህ በፊት ቃሉን በራስህ አብራራ።</p>"
+    },
+    {
+      "id": 8,
+      "q": "A moral theory that describes whatever it may look like and whatever we may think it is, no human action is done for any reason other than the sake of the agent.",
+      "o": [
+        "Ethical egoism",
+        "Ethical altruism",
+        "Psychological egoism",
+        "Social hedonism"
+      ],
+      "options": [
+        "Ethical egoism",
+        "Ethical altruism",
+        "Psychological egoism",
+        "Social hedonism"
+      ],
+      "a": 2,
+      "q_am": "ምንም ይመስል ምንም ብናስብ፣ ሰው ሁሉንም ድርጊት ለራሱ ጥቅም ብቻ ያደርጋል የሚለው ንድፈ ሐሳብ የትኛው ነው?",
+      "options_am": [
+        "Ethical egoism",
+        "Ethical altruism",
+        "Psychological egoism",
+        "Social hedonism"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It tests your understanding of psychological egoism.</p><p><b>🧠 Concepts from zero:</b> Psychological egoism makes a descriptive claim: people are ultimately motivated by self-interest. Ethical egoism instead says they ought to pursue it.</p><p><b>🔢 Working, step by step:</b> Identify the key term in the question. Recall its definition. Compare each option with that definition. The matching option is the answer.</p><p><b>✅ Correct answer: C. Psychological egoism</b> Psychological egoism makes a descriptive claim: people are ultimately motivated by self-interest. Ethical egoism instead says they ought to pursue it.</p><p><b>❌ Why each wrong option is wrong:</b></p><ul><li><b>A. Ethical egoism:</b> Ethical egoism says people ought to pursue self-interest; this question describes actual motivation.</li><li><b>B. Ethical altruism:</b> Altruism centers another person's good, not the agent's own interest.</li><li><b>D. Social hedonism:</b> Social hedonism concerns pleasure in a social context, not this claim.</li></ul><p><b>📌 Conclusion:</b> The key concept is Psychological egoism. Exam tip: define the central term before choosing an option.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b> ጥያቄው Psychological egoism የሚለውን ጽንሰ ሐሳብ ይፈትሻል።</p><p><b>🧠 ከመሠረቱ:</b> Psychological egoism ሰዎች በእውነቱ የሚነሳሱት በራሳቸው ጥቅም ነው የሚል ገላጭ አቋም ነው። Ethical egoism ግን ሰዎች የራሳቸውን ጥቅም መከተል አለባቸው ይላል።</p><p><b>🔢 ደረጃ በደረጃ:</b> በጥያቄው ያለውን ቁልፍ ቃል ለይ። ትርጉሙን አስታውስ። ከዚያ ምርጫዎቹን ከትርጉሙ ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: C. Psychological egoism</b> Psychological egoism ሰዎች በእውነቱ የሚነሳሱት በራሳቸው ጥቅም ነው የሚል ገላጭ አቋም ነው። Ethical egoism ግን ሰዎች የራሳቸውን ጥቅም መከተል አለባቸው ይላል።</p><p><b>❌ የተሳሳቱ ምርጫዎች:</b></p><ul><li><b>A. Ethical egoism:</b> Ethical egoism says people ought to pursue self-interest; this question describes actual motivation.</li><li><b>B. Ethical altruism:</b> Altruism centers another person's good, not the agent's own interest.</li><li><b>D. Social hedonism:</b> Social hedonism concerns pleasure in a social context, not this claim.</li></ul><p><b>📌 መደምደሚያ:</b> ዋናውን ጽንሰ ሐሳብ አስታውስ። በፈተና ጊዜ ከመምረጥህ በፊት ቃሉን በራስህ አብራራ።</p>"
+    },
+    {
+      "id": 9,
+      "q": "Moral intuitionists argue that some moral truths are known through:",
+      "o": [
+        "self-evidence",
+        "legal reasoning",
+        "empirical observation",
+        "cultural agreement"
+      ],
+      "options": [
+        "self-evidence",
+        "legal reasoning",
+        "empirical observation",
+        "cultural agreement"
+      ],
+      "a": 0,
+      "q_am": "አንዳንድ የሞራል እውነቶች በምን እንደሚታወቁ የሞራል intuitionists ይከራከራሉ?",
+      "options_am": [
+        "በራሳቸው ግልጽነት",
+        "በሕጋዊ ምክንያት",
+        "በተግባራዊ ምልከታ",
+        "በባህላዊ ስምምነት"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It tests your understanding of moral intuitionism.</p><p><b>🧠 Concepts from zero:</b> Intuitionists hold that some basic moral truths can be recognized directly, without proving them through observation or law.</p><p><b>🔢 Working, step by step:</b> Identify the key term in the question. Recall its definition. Compare each option with that definition. The matching option is the answer.</p><p><b>✅ Correct answer: A. self-evidence</b> Intuitionists hold that some basic moral truths can be recognized directly, without proving them through observation or law.</p><p><b>❌ Why each wrong option is wrong:</b></p><ul><li><b>B. legal reasoning:</b> Law does not establish the basic moral truths in this view.</li><li><b>C. empirical observation:</b> Empirical observation relies on experience, not direct moral intuition.</li><li><b>D. cultural agreement:</b> Cultural agreement is not the same as self-evidence.</li></ul><p><b>📌 Conclusion:</b> The key concept is Moral intuitionism. Exam tip: define the central term before choosing an option.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b> ጥያቄው Moral intuitionism የሚለውን ጽንሰ ሐሳብ ይፈትሻል።</p><p><b>🧠 ከመሠረቱ:</b> Moral intuitionism አንዳንድ መሠረታዊ የሞራል እውነቶች በቀጥታ ሊታወቁ ይችላሉ ይላል። ሁሉንም በሙከራ ወይም በሕግ ማረጋገጥ አያስፈልግም።</p><p><b>🔢 ደረጃ በደረጃ:</b> በጥያቄው ያለውን ቁልፍ ቃል ለይ። ትርጉሙን አስታውስ። ከዚያ ምርጫዎቹን ከትርጉሙ ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: A. self-evidence</b> Moral intuitionism አንዳንድ መሠረታዊ የሞራል እውነቶች በቀጥታ ሊታወቁ ይችላሉ ይላል። ሁሉንም በሙከራ ወይም በሕግ ማረጋገጥ አያስፈልግም።</p><p><b>❌ የተሳሳቱ ምርጫዎች:</b></p><ul><li><b>B. legal reasoning:</b> Law does not establish the basic moral truths in this view.</li><li><b>C. empirical observation:</b> Empirical observation relies on experience, not direct moral intuition.</li><li><b>D. cultural agreement:</b> Cultural agreement is not the same as self-evidence.</li></ul><p><b>📌 መደምደሚያ:</b> ዋናውን ጽንሰ ሐሳብ አስታውስ። በፈተና ጊዜ ከመምረጥህ በፊት ቃሉን በራስህ አብራራ።</p>"
+    },
+    {
+      "id": 10,
+      "q": "Which one is the most cited definition of civic education?",
+      "o": [
+        "It is a discipline which studies about the rights and duties of citizens in a state",
+        "It is the process of helping young people learn to use the skills, knowledge and attitudes.",
+        "It is a way of learning for effective participation in a democratic process.",
+        "It is the knowledge designed to encourage students to participate actively in democratic life."
+      ],
+      "options": [
+        "It is a discipline which studies about the rights and duties of citizens in a state",
+        "It is the process of helping young people learn to use the skills, knowledge and attitudes.",
+        "It is a way of learning for effective participation in a democratic process.",
+        "It is the knowledge designed to encourage students to participate actively in democratic life."
+      ],
+      "a": 1,
+      "q_am": "በብዛት የሚጠቀሰው የcivic education ትርጉም የትኛው ነው?",
+      "options_am": [
+        "በአንድ መንግሥት ውስጥ የዜጎችን መብትና ግዴታ የሚያጠና ዘርፍ ነው",
+        "ወጣቶች ክህሎትን፣ እውቀትንና አመለካከትን መጠቀም እንዲማሩ የሚረዳ ሂደት ነው",
+        "በዴሞክራሲያዊ ሂደት ውጤታማ ተሳትፎን የሚያስችል የመማር መንገድ ነው",
+        "ተማሪዎች በዴሞክራሲያዊ ሕይወት በንቃት እንዲሳተፉ የሚያበረታታ እውቀት ነው"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It tests your understanding of civic education definition.</p><p><b>🧠 Concepts from zero:</b> This option describes civic education as a learning process that develops usable civic skills, knowledge, and attitudes.</p><p><b>🔢 Working, step by step:</b> Identify the key term in the question. Recall its definition. Compare each option with that definition. The matching option is the answer.</p><p><b>✅ Correct answer: B. It is the process of helping young people learn to use the skills, knowledge and attitudes.</b> This option describes civic education as a learning process that develops usable civic skills, knowledge, and attitudes.</p><p><b>❌ Why each wrong option is wrong:</b></p><ul><li><b>A. It is a discipline which studies about the rights and duties of citizens in a state:</b> This is a narrower description of a subject area, not the broad learning-process definition used here.</li><li><b>C. It is a way of learning for effective participation in a democratic process.:</b> This describes an important aim, but not the most cited process definition in this paper's framing.</li><li><b>D. It is the knowledge designed to encourage students to participate actively in democratic life.:</b> This describes a purpose or outcome rather than the broad process definition.</li></ul><p><b>📌 Conclusion:</b> The key concept is Civic education definition. Exam tip: define the central term before choosing an option.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b> ጥያቄው Civic education definition የሚለውን ጽንሰ ሐሳብ ይፈትሻል።</p><p><b>🧠 ከመሠረቱ:</b> ይህ ምርጫ civic educationን እንደ የመማር ሂደት ይገልጸዋል። ዜጎች እውቀት፣ ክህሎትና ተገቢ አመለካከት እንዲያዳብሩ ይረዳል።</p><p><b>🔢 ደረጃ በደረጃ:</b> በጥያቄው ያለውን ቁልፍ ቃል ለይ። ትርጉሙን አስታውስ። ከዚያ ምርጫዎቹን ከትርጉሙ ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: B. It is the process of helping young people learn to use the skills, knowledge and attitudes.</b> ይህ ምርጫ civic educationን እንደ የመማር ሂደት ይገልጸዋል። ዜጎች እውቀት፣ ክህሎትና ተገቢ አመለካከት እንዲያዳብሩ ይረዳል።</p><p><b>❌ የተሳሳቱ ምርጫዎች:</b></p><ul><li><b>A. It is a discipline which studies about the rights and duties of citizens in a state:</b> This is a narrower description of a subject area, not the broad learning-process definition used here.</li><li><b>C. It is a way of learning for effective participation in a democratic process.:</b> This describes an important aim, but not the most cited process definition in this paper's framing.</li><li><b>D. It is the knowledge designed to encourage students to participate actively in democratic life.:</b> This describes a purpose or outcome rather than the broad process definition.</li></ul><p><b>📌 መደምደሚያ:</b> ዋናውን ጽንሰ ሐሳብ አስታውስ። በፈተና ጊዜ ከመምረጥህ በፊት ቃሉን በራስህ አብራራ።</p>"
+    },
+    {
+      "id": 11,
+      "q": "What type of political culture is characterized by a diminished evaluative orientation toward the political system, where citizens perceive their roles as trivial and prioritize familial interests over broader civic engagement?",
+      "o": [
+        "Subject political culture",
+        "Parochial political culture",
+        "Participant political culture",
+        "None of the above"
+      ],
+      "options": [
+        "Subject political culture",
+        "Parochial political culture",
+        "Participant political culture",
+        "None of the above"
+      ],
+      "a": 1,
+      "q_am": "ዜጎች በፖለቲካ ሥርዓቱ ላይ ያላቸው ግምገማ ዝቅተኛ ሲሆን፣ ሚናቸውን አነስተኛ አድርገው ቤተሰብን ከሰፊ የዜግነት ተሳትፎ በላይ ሲያስቀድሙ የሚታየው የፖለቲካ ባህል የትኛው ነው?",
+      "options_am": [
+        "Subject political culture",
+        "Parochial political culture",
+        "Participant political culture",
+        "ከላይ ካሉት አንዳቸውም አይደሉም"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It tests your understanding of political culture types.</p><p><b>🧠 Concepts from zero:</b> Parochial political culture involves limited awareness and involvement in the national political system. Family and local concerns dominate.</p><p><b>🔢 Working, step by step:</b> Identify the key term in the question. Recall its definition. Compare each option with that definition. The matching option is the answer.</p><p><b>✅ Correct answer: B. Parochial political culture</b> Parochial political culture involves limited awareness and involvement in the national political system. Family and local concerns dominate.</p><p><b>❌ Why each wrong option is wrong:</b></p><ul><li><b>A. Subject political culture:</b> Subject culture involves citizens who are aware of the political system but have limited active participation.</li><li><b>C. Participant political culture:</b> Participant culture involves active political awareness and participation.</li><li><b>D. None of the above:</b> The description matches parochial political culture.</li></ul><p><b>📌 Conclusion:</b> The key concept is Political culture types. Exam tip: define the central term before choosing an option.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b> ጥያቄው Political culture types የሚለውን ጽንሰ ሐሳብ ይፈትሻል።</p><p><b>🧠 ከመሠረቱ:</b> Parochial political culture ማለት ሰዎች ስለ ብሔራዊ ፖለቲካ ያላቸው እውቀትና ተሳትፎ ውስን መሆን ነው። ቤተሰብና አካባቢያዊ ጉዳዮች ቅድሚያ ያገኛሉ።</p><p><b>🔢 ደረጃ በደረጃ:</b> በጥያቄው ያለውን ቁልፍ ቃል ለይ። ትርጉሙን አስታውስ። ከዚያ ምርጫዎቹን ከትርጉሙ ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: B. Parochial political culture</b> Parochial political culture ማለት ሰዎች ስለ ብሔራዊ ፖለቲካ ያላቸው እውቀትና ተሳትፎ ውስን መሆን ነው። ቤተሰብና አካባቢያዊ ጉዳዮች ቅድሚያ ያገኛሉ።</p><p><b>❌ የተሳሳቱ ምርጫዎች:</b></p><ul><li><b>A. Subject political culture:</b> Subject culture involves citizens who are aware of the political system but have limited active participation.</li><li><b>C. Participant political culture:</b> Participant culture involves active political awareness and participation.</li><li><b>D. None of the above:</b> The description matches parochial political culture.</li></ul><p><b>📌 መደምደሚያ:</b> ዋናውን ጽንሰ ሐሳብ አስታውስ። በፈተና ጊዜ ከመምረጥህ በፊት ቃሉን በራስህ አብራራ።</p>"
+    },
+    {
+      "id": 12,
+      "q": "Which sequence correctly reflects the Reasonist model of ethical decision-making?",
+      "o": [
+        "Judgment → Awareness → Behavior → Intention",
+        "Awareness → Judgment → Intention → Behavior",
+        "Awareness → Intention → Judgment → Behavior",
+        "Intuition → Judgment → Justification → Action"
+      ],
+      "options": [
+        "Judgment → Awareness → Behavior → Intention",
+        "Awareness → Judgment → Intention → Behavior",
+        "Awareness → Intention → Judgment → Behavior",
+        "Intuition → Judgment → Justification → Action"
+      ],
+      "a": 1,
+      "q_am": "የReasonist የሥነ ምግባር ውሳኔ አሰጣጥ ሞዴልን በትክክል የሚያሳየው ቅደም ተከተል የትኛው ነው?",
+      "options_am": [
+        "ፍርድ → ግንዛቤ → ባህሪ → ዓላማ",
+        "ግንዛቤ → ፍርድ → ዓላማ → ባህሪ",
+        "ግንዛቤ → ዓላማ → ፍርድ → ባህሪ",
+        "ስሜታዊ ግንዛቤ → ፍርድ → ማስረጃ → ተግባር"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It tests your understanding of ethical decision-making.</p><p><b>🧠 Concepts from zero:</b> The sequence begins by noticing the moral issue, then judging it, forming an intention, and acting.</p><p><b>🔢 Working, step by step:</b> Identify the key term in the question. Recall its definition. Compare each option with that definition. The matching option is the answer.</p><p><b>✅ Correct answer: B. Awareness → Judgment → Intention → Behavior</b> The sequence begins by noticing the moral issue, then judging it, forming an intention, and acting.</p><p><b>❌ Why each wrong option is wrong:</b></p><ul><li><b>A. Judgment → Awareness → Behavior → Intention:</b> The stages are out of order and place behavior before intention.</li><li><b>C. Awareness → Intention → Judgment → Behavior:</b> Intention comes after judgment in the stated sequence.</li><li><b>D. Intuition → Judgment → Justification → Action:</b> This is not the sequence given for the Reasonist model in this exam.</li></ul><p><b>📌 Conclusion:</b> The key concept is Ethical decision-making. Exam tip: define the central term before choosing an option.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b> ጥያቄው Ethical decision-making የሚለውን ጽንሰ ሐሳብ ይፈትሻል።</p><p><b>🧠 ከመሠረቱ:</b> በዚህ ሞዴል መጀመሪያ ሰው የሞራል ጉዳዩን ያስተውላል (Awareness)። ከዚያ ይገምግማል (Judgment)፣ ዓላማ ይወስናል (Intention)፣ በመጨረሻም ይፈጽማል (Behavior)።</p><p><b>🔢 ደረጃ በደረጃ:</b> በጥያቄው ያለውን ቁልፍ ቃል ለይ። ትርጉሙን አስታውስ። ከዚያ ምርጫዎቹን ከትርጉሙ ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: B. Awareness → Judgment → Intention → Behavior</b> በዚህ ሞዴል መጀመሪያ ሰው የሞራል ጉዳዩን ያስተውላል (Awareness)። ከዚያ ይገምግማል (Judgment)፣ ዓላማ ይወስናል (Intention)፣ በመጨረሻም ይፈጽማል (Behavior)።</p><p><b>❌ የተሳሳቱ ምርጫዎች:</b></p><ul><li><b>A. Judgment → Awareness → Behavior → Intention:</b> The stages are out of order and place behavior before intention.</li><li><b>C. Awareness → Intention → Judgment → Behavior:</b> Intention comes after judgment in the stated sequence.</li><li><b>D. Intuition → Judgment → Justification → Action:</b> This is not the sequence given for the Reasonist model in this exam.</li></ul><p><b>📌 መደምደሚያ:</b> ዋናውን ጽንሰ ሐሳብ አስታውስ። በፈተና ጊዜ ከመምረጥህ በፊት ቃሉን በራስህ አብራራ።</p>"
+    },
+    {
+      "id": 13,
+      "q": "Which ethical theory would most likely emphasize honesty as a habit formed through practice?",
+      "o": [
+        "Utilitarianism",
+        "Virtue ethics",
+        "Deontological ethics",
+        "Ethical relativism"
+      ],
+      "options": [
+        "Utilitarianism",
+        "Virtue ethics",
+        "Deontological ethics",
+        "Ethical relativism"
+      ],
+      "a": 1,
+      "q_am": "ታማኝነትን በልምምድ የሚዳብር ልማድ አድርጎ በብዛት የሚያጎላው የሥነ ምግባር ንድፈ ሐሳብ የትኛው ነው?",
+      "options_am": [
+        "Utilitarianism",
+        "Virtue ethics",
+        "Deontological ethics",
+        "Ethical relativism"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It tests your understanding of virtue ethics.</p><p><b>🧠 Concepts from zero:</b> Virtue ethics focuses on developing good character traits through repeated practice. Honesty becomes a stable habit.</p><p><b>🔢 Working, step by step:</b> Identify the key term in the question. Recall its definition. Compare each option with that definition. The matching option is the answer.</p><p><b>✅ Correct answer: B. Virtue ethics</b> Virtue ethics focuses on developing good character traits through repeated practice. Honesty becomes a stable habit.</p><p><b>❌ Why each wrong option is wrong:</b></p><ul><li><b>A. Utilitarianism:</b> Utilitarianism focuses on consequences and overall utility.</li><li><b>C. Deontological ethics:</b> Deontological ethics emphasizes duties and rules.</li><li><b>D. Ethical relativism:</b> Relativism relates moral standards to cultures or frameworks.</li></ul><p><b>📌 Conclusion:</b> The key concept is Virtue ethics. Exam tip: define the central term before choosing an option.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b> ጥያቄው Virtue ethics የሚለውን ጽንሰ ሐሳብ ይፈትሻል።</p><p><b>🧠 ከመሠረቱ:</b> Virtue ethics በመልካም ባህሪያትን በተደጋጋሚ ልምምድ ማዳበር ላይ ያተኩራል። ሰው በተደጋጋሚ እውነት ሲናገር ታማኝነት የተለመደ ባህሪ ይሆናል።</p><p><b>🔢 ደረጃ በደረጃ:</b> በጥያቄው ያለውን ቁልፍ ቃል ለይ። ትርጉሙን አስታውስ። ከዚያ ምርጫዎቹን ከትርጉሙ ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: B. Virtue ethics</b> Virtue ethics በመልካም ባህሪያትን በተደጋጋሚ ልምምድ ማዳበር ላይ ያተኩራል። ሰው በተደጋጋሚ እውነት ሲናገር ታማኝነት የተለመደ ባህሪ ይሆናል።</p><p><b>❌ የተሳሳቱ ምርጫዎች:</b></p><ul><li><b>A. Utilitarianism:</b> Utilitarianism focuses on consequences and overall utility.</li><li><b>C. Deontological ethics:</b> Deontological ethics emphasizes duties and rules.</li><li><b>D. Ethical relativism:</b> Relativism relates moral standards to cultures or frameworks.</li></ul><p><b>📌 መደምደሚያ:</b> ዋናውን ጽንሰ ሐሳብ አስታውስ። በፈተና ጊዜ ከመምረጥህ በፊት ቃሉን በራስህ አብራራ።</p>"
+    },
+    {
+      "id": 14,
+      "q": "In Plato’s postulation of ‘the tripartite theory of the soul’, the virtue of ‘appetite’ is",
+      "o": [
+        "Wisdom",
+        "Courage",
+        "Temperance",
+        "All"
+      ],
+      "options": [
+        "Wisdom",
+        "Courage",
+        "Temperance",
+        "All"
+      ],
+      "a": 2,
+      "q_am": "በPlato የ‘tripartite theory of the soul’ መሠረት ‘appetite’ የሚባለው የነፍስ ክፍል በምን በጎ ባህሪ ይመራል?",
+      "options_am": [
+        "ጥበብ",
+        "ድፍረት",
+        "ራስን መግዛት",
+        "ሁሉም"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It tests your understanding of plato's tripartite soul.</p><p><b>🧠 Concepts from zero:</b> Plato divides the soul into reason, spirit, and appetite. Temperance is the virtue that brings the parts into proper harmony and controls appetite.</p><p><b>🔢 Working, step by step:</b> Identify the key term in the question. Recall its definition. Compare each option with that definition. The matching option is the answer.</p><p><b>✅ Correct answer: C. Temperance</b> Plato divides the soul into reason, spirit, and appetite. Temperance is the virtue that brings the parts into proper harmony and controls appetite.</p><p><b>❌ Why each wrong option is wrong:</b></p><ul><li><b>A. Wisdom:</b> Wisdom is associated with reason, not appetite.</li><li><b>B. Courage:</b> Courage is associated with the spirited part, not appetite.</li><li><b>D. All:</b> All is wrong because wisdom and courage are not the virtue assigned to appetite here.</li></ul><p><b>📌 Conclusion:</b> The key concept is Plato's tripartite soul. Exam tip: define the central term before choosing an option.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b> ጥያቄው Plato's tripartite soul የሚለውን ጽንሰ ሐሳብ ይፈትሻል።</p><p><b>🧠 ከመሠረቱ:</b> Plato ነፍስን Reason፣ Spirit እና Appetite ብሎ በሦስት ይከፍላል። Temperance ማለት ራስን መግዛትና ፍላጎትን በመጠን መቆጣጠር ነው። ይህ በተለይ Appetiteን ከመጠን እንዳያልፍ ይቆጣጠራል።</p><p><b>🔢 ደረጃ በደረጃ:</b> በጥያቄው ያለውን ቁልፍ ቃል ለይ። ትርጉሙን አስታውስ። ከዚያ ምርጫዎቹን ከትርጉሙ ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: C. Temperance</b> Plato ነፍስን Reason፣ Spirit እና Appetite ብሎ በሦስት ይከፍላል። Temperance ማለት ራስን መግዛትና ፍላጎትን በመጠን መቆጣጠር ነው። ይህ በተለይ Appetiteን ከመጠን እንዳያልፍ ይቆጣጠራል።</p><p><b>❌ የተሳሳቱ ምርጫዎች:</b></p><ul><li><b>A. Wisdom:</b> Wisdom is associated with reason, not appetite.</li><li><b>B. Courage:</b> Courage is associated with the spirited part, not appetite.</li><li><b>D. All:</b> All is wrong because wisdom and courage are not the virtue assigned to appetite here.</li></ul><p><b>📌 መደምደሚያ:</b> ዋናውን ጽንሰ ሐሳብ አስታውስ። በፈተና ጊዜ ከመምረጥህ በፊት ቃሉን በራስህ አብራራ።</p>"
+    },
+    {
+      "id": 15,
+      "q": "_______________ explains analyzing the situation to determine the appropriate course of action.",
+      "o": [
+        "Intention",
+        "Awareness",
+        "Judgment",
+        "Behavior"
+      ],
+      "options": [
+        "Intention",
+        "Awareness",
+        "Judgment",
+        "Behavior"
+      ],
+      "a": 2,
+      "q_am": "ሁኔታውን በመተንተን ተገቢውን የድርጊት መንገድ መወሰንን የሚያብራራው የትኛው ነው?",
+      "options_am": [
+        "ዓላማ",
+        "ግንዛቤ",
+        "ፍርድ/ግምገማ",
+        "ባህሪ"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It tests your understanding of ethical decision-making stages.</p><p><b>🧠 Concepts from zero:</b> Judgment is the stage where a person evaluates the situation and decides what action is morally appropriate.</p><p><b>🔢 Working, step by step:</b> Identify the key term in the question. Recall its definition. Compare each option with that definition. The matching option is the answer.</p><p><b>✅ Correct answer: C. Judgment</b> Judgment is the stage where a person evaluates the situation and decides what action is morally appropriate.</p><p><b>❌ Why each wrong option is wrong:</b></p><ul><li><b>A. Intention:</b> Intention is the commitment or plan to act.</li><li><b>B. Awareness:</b> Awareness is noticing the moral issue, not evaluating the response.</li><li><b>D. Behavior:</b> Behavior is the action carried out after intention.</li></ul><p><b>📌 Conclusion:</b> The key concept is Ethical decision-making stages. Exam tip: define the central term before choosing an option.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b> ጥያቄው Ethical decision-making stages የሚለውን ጽንሰ ሐሳብ ይፈትሻል።</p><p><b>🧠 ከመሠረቱ:</b> Judgment ማለት ሁኔታውን መመርመርና የትኛው ድርጊት ተገቢ እንደሆነ መወሰን ነው። Awareness ጉዳዩን ማስተዋል ብቻ ነው።</p><p><b>🔢 ደረጃ በደረጃ:</b> በጥያቄው ያለውን ቁልፍ ቃል ለይ። ትርጉሙን አስታውስ። ከዚያ ምርጫዎቹን ከትርጉሙ ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: C. Judgment</b> Judgment ማለት ሁኔታውን መመርመርና የትኛው ድርጊት ተገቢ እንደሆነ መወሰን ነው። Awareness ጉዳዩን ማስተዋል ብቻ ነው።</p><p><b>❌ የተሳሳቱ ምርጫዎች:</b></p><ul><li><b>A. Intention:</b> Intention is the commitment or plan to act.</li><li><b>B. Awareness:</b> Awareness is noticing the moral issue, not evaluating the response.</li><li><b>D. Behavior:</b> Behavior is the action carried out after intention.</li></ul><p><b>📌 መደምደሚያ:</b> ዋናውን ጽንሰ ሐሳብ አስታውስ። በፈተና ጊዜ ከመምረጥህ በፊት ቃሉን በራስህ አብራራ።</p>"
+    },
+    {
+      "id": 16,
+      "q": "Which one is true about Aristotle’s virtue ethics?",
+      "o": [
+        "Virtue evades excess and deficiency",
+        "Virtue is justice",
+        "Extremes are virtues",
+        "Virtue is the knowledge of good and bad"
+      ],
+      "options": [
+        "Virtue evades excess and deficiency",
+        "Virtue is justice",
+        "Extremes are virtues",
+        "Virtue is the knowledge of good and bad"
+      ],
+      "a": 0,
+      "q_am": "ስለ Aristotle የVirtue ethics ከሚከተሉት ውስጥ እውነት የሆነው የትኛው ነው?",
+      "options_am": [
+        "በጎ ባህሪ ከመጠን ማለፍንና ከመጠን ማነስን ይርቃል",
+        "በጎ ባህሪ ፍትሕ ብቻ ነው",
+        "ጽንፎች በጎ ባህሪያት ናቸው",
+        "በጎ ባህሪ መልካምና መጥፎን ማወቅ ብቻ ነው"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It tests your understanding of aristotle's doctrine of the mean.</p><p><b>🧠 Concepts from zero:</b> Aristotle describes virtue as a mean between excess and deficiency, relative to the person and situation.</p><p><b>🔢 Working, step by step:</b> Identify the key term in the question. Recall its definition. Compare each option with that definition. The matching option is the answer.</p><p><b>✅ Correct answer: A. Virtue evades excess and deficiency</b> Aristotle describes virtue as a mean between excess and deficiency, relative to the person and situation.</p><p><b>❌ Why each wrong option is wrong:</b></p><ul><li><b>B. Virtue is justice:</b> Justice is a virtue, but this option is too narrow as the general account.</li><li><b>C. Extremes are virtues:</b> Aristotle does not treat extremes as virtues.</li><li><b>D. Virtue is the knowledge of good and bad:</b> This is closer to an intellectual account and misses Aristotle's doctrine of the mean.</li></ul><p><b>📌 Conclusion:</b> The key concept is Aristotle's doctrine of the mean. Exam tip: define the central term before choosing an option.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b> ጥያቄው Aristotle's doctrine of the mean የሚለውን ጽንሰ ሐሳብ ይፈትሻል።</p><p><b>🧠 ከመሠረቱ:</b> Aristotle በጎ ባህሪን ከሁለት ጽንፎች መካከል ያለ መጠነኛ ሁኔታ አድርጎ ያብራራል። ከመጠን በላይ መሆንም ሆነ ከመጠን ማነስ ችግር ነው።</p><p><b>🔢 ደረጃ በደረጃ:</b> በጥያቄው ያለውን ቁልፍ ቃል ለይ። ትርጉሙን አስታውስ። ከዚያ ምርጫዎቹን ከትርጉሙ ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: A. Virtue evades excess and deficiency</b> Aristotle በጎ ባህሪን ከሁለት ጽንፎች መካከል ያለ መጠነኛ ሁኔታ አድርጎ ያብራራል። ከመጠን በላይ መሆንም ሆነ ከመጠን ማነስ ችግር ነው።</p><p><b>❌ የተሳሳቱ ምርጫዎች:</b></p><ul><li><b>B. Virtue is justice:</b> Justice is a virtue, but this option is too narrow as the general account.</li><li><b>C. Extremes are virtues:</b> Aristotle does not treat extremes as virtues.</li><li><b>D. Virtue is the knowledge of good and bad:</b> This is closer to an intellectual account and misses Aristotle's doctrine of the mean.</li></ul><p><b>📌 መደምደሚያ:</b> ዋናውን ጽንሰ ሐሳብ አስታውስ። በፈተና ጊዜ ከመምረጥህ በፊት ቃሉን በራስህ አብራራ።</p>"
+    },
+    {
+      "id": 17,
+      "q": "Meta-ethics investigates the meaning of the following terms, except;",
+      "o": [
+        "Right",
+        "Bad",
+        "Duty",
+        "None"
+      ],
+      "options": [
+        "Right",
+        "Bad",
+        "Duty",
+        "None"
+      ],
+      "a": 3,
+      "q_am": "Meta-ethics ከሚከተሉት ቃላት ትርጉም ውስጥ የማያጠናው የትኛው ነው?",
+      "options_am": [
+        "Right",
+        "Bad",
+        "Duty",
+        "አንዳቸውም አይደሉም"
+      ],
+      "explain": "<p><b>🎯 What is the question asking?</b> It tests your understanding of meta-ethics.</p><p><b>🧠 Concepts from zero:</b> Meta-ethics examines the meaning and status of moral language and concepts. Right, bad, and duty are all moral terms, so none is excluded.</p><p><b>🔢 Working, step by step:</b> Identify the key term in the question. Recall its definition. Compare each option with that definition. The matching option is the answer.</p><p><b>✅ Correct answer: D. None</b> Meta-ethics examines the meaning and status of moral language and concepts. Right, bad, and duty are all moral terms, so none is excluded.</p><p><b>❌ Why each wrong option is wrong:</b></p><ul><li><b>A. Right:</b> Right is a moral term studied by meta-ethics.</li><li><b>B. Bad:</b> Bad is a moral term studied by meta-ethics.</li><li><b>C. Duty:</b> Duty is a moral term studied by meta-ethics.</li></ul><p><b>📌 Conclusion:</b> The key concept is Meta-ethics. Exam tip: define the central term before choosing an option.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው ምን ይጠይቃል?</b> ጥያቄው Meta-ethics የሚለውን ጽንሰ ሐሳብ ይፈትሻል።</p><p><b>🧠 ከመሠረቱ:</b> Meta-ethics የሞራል ቃላትንና ጽንሰ ሐሳቦችን ትርጉም ይመረምራል። Right፣ Bad እና Duty ሁሉም የሞራል ቃላት ናቸው። ስለዚህ ከእነሱ ውስጥ የማይመረመር የለም።</p><p><b>🔢 ደረጃ በደረጃ:</b> በጥያቄው ያለውን ቁልፍ ቃል ለይ። ትርጉሙን አስታውስ። ከዚያ ምርጫዎቹን ከትርጉሙ ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: D. None</b> Meta-ethics የሞራል ቃላትንና ጽንሰ ሐሳቦችን ትርጉም ይመረምራል። Right፣ Bad እና Duty ሁሉም የሞራል ቃላት ናቸው። ስለዚህ ከእነሱ ውስጥ የማይመረመር የለም።</p><p><b>❌ የተሳሳቱ ምርጫዎች:</b></p><ul><li><b>A. Right:</b> Right is a moral term studied by meta-ethics.</li><li><b>B. Bad:</b> Bad is a moral term studied by meta-ethics.</li><li><b>C. Duty:</b> Duty is a moral term studied by meta-ethics.</li></ul><p><b>📌 መደምደሚያ:</b> ዋናውን ጽንሰ ሐሳብ አስታውስ። በፈተና ጊዜ ከመምረጥህ በፊት ቃሉን በራስህ አብራራ።</p>"
+    },
+    {
+      "id": 18,
+      "q": "_______________ refers to a human being who act intentionally, have the capacity to choose, and make decisions consciously.",
+      "o": [],
+      "options": [],
+      "a": 0,
+      "answer": "Moral agent",
+      "q_am": "ሆን ብሎ የሚሠራ፣ የመምረጥ ችሎታ ያለውና በንቃተ ህሊና ውሳኔ የሚያደርግ ሰውን የሚገልጸው ቃል ምንድን ነው?",
+      "options_am": [],
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to supply the correct ethical term or thinker.</p><p><b>🧠 Concepts from zero:</b> Moral agent means a person capable of intentional action, choice, and conscious decision-making.</p><p><b>🔢 Working:</b> Identify the defining clues in the sentence. Match those clues to the term or philosopher studied in ethics.</p><p><b>✅ Correct answer: Moral agent.</b> Moral agent means a person capable of intentional action, choice, and conscious decision-making.</p><p><b>❌ Common mistakes:</b> Do not confuse a moral agent with an ordinary observer; justice with equality in every situation; or Mill with Bentham.</p><p><b>📌 Conclusion:</b> Learn the definition and its key identifying words. Exam tip: memorize one short clue for each term or philosopher.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው:</b> ትክክለኛውን የሥነ ምግባር ቃል ወይም አሳቢ ማሟላት ነው።</p><p><b>🧠 ጽንሰ ሐሳብ:</b> Moral agent ማለት ሆን ብሎ ድርጊት ማድረግ፣ መምረጥና በንቃተ ህሊና ውሳኔ መስጠት የሚችል ሰው ነው።</p><p><b>🔢 ማብራሪያ:</b> በአረፍተ ነገሩ ያሉትን ዋና መግለጫዎች ለይ። ከተማርካቸው ቃላትና አሳቢዎች ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: Moral agent.</b> Moral agent ማለት ሆን ብሎ ድርጊት ማድረግ፣ መምረጥና በንቃተ ህሊና ውሳኔ መስጠት የሚችል ሰው ነው።</p><p><b>❌ የተለመዱ ስህተቶች:</b> Moral agentን ከተመልካች፣ Justiceን ከሁሉም ሁኔታ እኩልነት፣ Millን ከBentham ጋር አትቀላቅል።</p><p><b>📌 ዋና ሐሳብ:</b> ትርጉሙንና የሚለየውን ቁልፍ ቃል አስታውስ።</p>"
+    },
+    {
+      "id": 19,
+      "q": "_______________ means giving each person his/ her due or what he/ she deserves.",
+      "o": [],
+      "options": [],
+      "a": 0,
+      "answer": "Justice",
+      "q_am": "ለእያንዳንዱ ሰው የሚገባውን ወይም የሚገባውን ድርሻ መስጠት ምን ይባላል?",
+      "options_am": [],
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to supply the correct ethical term or thinker.</p><p><b>🧠 Concepts from zero:</b> Justice means treating people fairly and giving each person what is due to them.</p><p><b>🔢 Working:</b> Identify the defining clues in the sentence. Match those clues to the term or philosopher studied in ethics.</p><p><b>✅ Correct answer: Justice.</b> Justice means treating people fairly and giving each person what is due to them.</p><p><b>❌ Common mistakes:</b> Do not confuse a moral agent with an ordinary observer; justice with equality in every situation; or Mill with Bentham.</p><p><b>📌 Conclusion:</b> Learn the definition and its key identifying words. Exam tip: memorize one short clue for each term or philosopher.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው:</b> ትክክለኛውን የሥነ ምግባር ቃል ወይም አሳቢ ማሟላት ነው።</p><p><b>🧠 ጽንሰ ሐሳብ:</b> Justice (ፍትሕ) ማለት ሰዎችን በፍትሐዊነት መያዝና ለእያንዳንዱ የሚገባውን መስጠት ነው።</p><p><b>🔢 ማብራሪያ:</b> በአረፍተ ነገሩ ያሉትን ዋና መግለጫዎች ለይ። ከተማርካቸው ቃላትና አሳቢዎች ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: Justice.</b> Justice (ፍትሕ) ማለት ሰዎችን በፍትሐዊነት መያዝና ለእያንዳንዱ የሚገባውን መስጠት ነው።</p><p><b>❌ የተለመዱ ስህተቶች:</b> Moral agentን ከተመልካች፣ Justiceን ከሁሉም ሁኔታ እኩልነት፣ Millን ከBentham ጋር አትቀላቅል።</p><p><b>📌 ዋና ሐሳብ:</b> ትርጉሙንና የሚለየውን ቁልፍ ቃል አስታውስ።</p>"
+    },
+    {
+      "id": 20,
+      "q": "_______________ is a thinker who emphasized the quality rather than the quantity of pleasure.",
+      "o": [],
+      "options": [],
+      "a": 0,
+      "answer": "John Stuart Mill",
+      "q_am": "ከደስታ ብዛት ይልቅ ጥራትን ያጎላ አሳቢ ማን ነው?",
+      "options_am": [],
+      "explain": "<p><b>🎯 What is the question asking?</b> It asks you to supply the correct ethical term or thinker.</p><p><b>🧠 Concepts from zero:</b> John Stuart Mill distinguished higher and lower pleasures. He argued that the quality of pleasure matters, not only its amount.</p><p><b>🔢 Working:</b> Identify the defining clues in the sentence. Match those clues to the term or philosopher studied in ethics.</p><p><b>✅ Correct answer: John Stuart Mill.</b> John Stuart Mill distinguished higher and lower pleasures. He argued that the quality of pleasure matters, not only its amount.</p><p><b>❌ Common mistakes:</b> Do not confuse a moral agent with an ordinary observer; justice with equality in every situation; or Mill with Bentham.</p><p><b>📌 Conclusion:</b> Learn the definition and its key identifying words. Exam tip: memorize one short clue for each term or philosopher.</p>",
+      "explain_am": "<p><b>🎯 ጥያቄው:</b> ትክክለኛውን የሥነ ምግባር ቃል ወይም አሳቢ ማሟላት ነው።</p><p><b>🧠 ጽንሰ ሐሳብ:</b> John Stuart Mill ከፍተኛና ዝቅተኛ ደስታዎችን ለይቶ አብራርቷል። የደስታ ብዛት ብቻ ሳይሆን ጥራቱም አስፈላጊ ነው ብሏል።</p><p><b>🔢 ማብራሪያ:</b> በአረፍተ ነገሩ ያሉትን ዋና መግለጫዎች ለይ። ከተማርካቸው ቃላትና አሳቢዎች ጋር አወዳድር።</p><p><b>✅ ትክክለኛ መልስ: John Stuart Mill.</b> John Stuart Mill ከፍተኛና ዝቅተኛ ደስታዎችን ለይቶ አብራርቷል። የደስታ ብዛት ብቻ ሳይሆን ጥራቱም አስፈላጊ ነው ብሏል።</p><p><b>❌ የተለመዱ ስህተቶች:</b> Moral agentን ከተመልካች፣ Justiceን ከሁሉም ሁኔታ እኩልነት፣ Millን ከBentham ጋር አትቀላቅል።</p><p><b>📌 ዋና ሐሳብ:</b> ትርጉሙንና የሚለየውን ቁልፍ ቃል አስታውስ።</p>"
+    }
+  ]
+}
