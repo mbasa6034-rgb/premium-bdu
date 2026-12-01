@@ -35,10 +35,16 @@
       "social": 6
     },
     {
+       "slug": "Civics",
+       "name": "Civics and Ethical Education"
+       "natural": 7
+    },
+    {
       "slug": "physical-fitness",
       "name": "Physical Fitness",
-      "natural": 7
+      "natural": 8
     },
+
     {
       "slug": "entrepreneurship",
       "name": "Entrepreneurship",
