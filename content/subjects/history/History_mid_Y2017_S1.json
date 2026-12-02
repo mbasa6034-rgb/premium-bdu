@@ -1,0 +1,676 @@
+{
+  "exam": "mid",
+  "course": "History of Ethiopia and the Horn",
+  "year": 2017,
+  "year_level": 1,
+  "semester": 1,
+  "title": "Mid-Term Exam 2017 E.C. – History of Ethiopia and the Horn (Bahir Dar University, Year 1, Semester 1)",
+  "title_am": "የ2017 ዓ.ም. አጋማሽ ፈተና – የኢትዮጵያና የአፍሪካ ቀንድ ታሪክ (ባሕር ዳር ዩኒቨርሲቲ፣ 1ኛ ዓመት፣ 1ኛ ሴሚስተር)",
+  "items": [
+    {
+      "id": 1,
+      "q": "Despite its political decline, Aksum's legacy continued to influence the later Ethiopian states through its script, religious traditions, and administrative practices.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Whether Aksum's influence continued after its political power weakened.</p><h3>🧠 Concepts from zero</h3><p>A legacy is something passed from an earlier society to later generations. Aksum used Ge'ez writing, developed Christian traditions, and built political institutions.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Read the whole statement.</li><li>Identify its main historical claim.</li><li>Compare that claim with the known historical evidence.</li><li>Decide whether the complete statement is correct.</li></ol><h3>✅ Correct answer: True</h3><p>Aksum's political power declined, but its cultural and religious influence continued. Later Ethiopian states inherited important parts of its written, religious, and royal traditions.</p><h3>❌ Why the other answer is wrong</h3><p>False is not correct because the statement agrees with the historical evidence.</p><h3>📌 Conclusion and exam tip</h3><p>Focus on the exact claim, not only one familiar word. Aksum's political decline did not erase its cultural legacy.</p>",
+      "q_am": "አክሱም በፖለቲካ ኃይሉ ቢዳከምም ቋንቋው፣ ሃይማኖቱና የአስተዳደር ባህሉ በኋለኞቹ የኢትዮጵያ መንግሥታት ላይ ያሳደረውን ተፅዕኖ ይመለከታል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው ምን ይፈትሻል?</h3><p>አክሱም በፖለቲካ ኃይሉ ቢዳከምም ቋንቋው፣ ሃይማኖቱና የአስተዳደር ባህሉ በኋለኞቹ የኢትዮጵያ መንግሥታት ላይ ያሳደረውን ተፅዕኖ ይመለከታል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Legacy (ውርስ) ማለት አንድ ማኅበረሰብ ለቀጣይ ትውልድ የሚያስተላልፈው ባህል፣ እውቀትና ተቋም ነው።</p><h3>🔢 ደረጃ በደረጃ</h3><p>መጀመሪያ ሙሉ ዓረፍተ ነገሩን አንብብ። ከዚያ ዋናውን ታሪካዊ ሐሳብ ለይ። በመጨረሻ ከታሪካዊ ማስረጃ ጋር አወዳድር።</p><h3>✅ ትክክለኛ መልስ: True</h3><p>የአክሱም መንግሥት የፖለቲካ ኃይሉ ቢቀንስም የግዕዝ ፊደል፣ የክርስትና ባህልና የንጉሥነት ሥርዓት በኋለኞቹ ዘመናት ቀጥለዋል።</p><h3>❌ ሌላው ምርጫ ለምን ተሳሳተ?</h3><p>ሐሰት ማለት ትክክለኛውን ታሪካዊ ማስረጃ ይክዳል።</p><h3>📌 መደምደሚያ</h3><p>በፈተና ውስጥ የመንግሥት ውድቀትን ከባህላዊ ተፅዕኖ መጥፋት ጋር አትደባልቅ።</p>"
+    },
+    {
+      "id": 2,
+      "q": "The coinage system of Aksum included minting gold, silver, and bronze coins which facilitated both domestic and international trade.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Which metals Aksum used for coins and what the coins helped it do.</p><h3>🧠 Concepts from zero</h3><p>Coinage means producing official money from metal. Aksumite rulers issued gold, silver, and bronze coins. Coins made payments and trade easier.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Read the whole statement.</li><li>Identify its main historical claim.</li><li>Compare that claim with the known historical evidence.</li><li>Decide whether the complete statement is correct.</li></ol><h3>✅ Correct answer: True</h3><p>The statement is correct: Aksum produced coins in three metals. Different values helped local exchange and long-distance commerce.</p><h3>❌ Why the other answer is wrong</h3><p>False is not correct because the statement agrees with the historical evidence.</p><h3>📌 Conclusion and exam tip</h3><p>Focus on the exact claim, not only one familiar word. Aksumite coins are important archaeological evidence of its economy and royal authority.</p>",
+      "q_am": "የአክሱም ሳንቲሞች ከወርቅ፣ ከብርና ከነሐስ መሠራታቸውን እና ለንግድ መርዳታቸውን ይጠይቃል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው ምን ይፈትሻል?</h3><p>የአክሱም ሳንቲሞች ከወርቅ፣ ከብርና ከነሐስ መሠራታቸውን እና ለንግድ መርዳታቸውን ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Coinage (የሳንቲም ሥርዓት) ማለት መንግሥት በሕጋዊ መንገድ ገንዘብ ማምረት ነው።</p><h3>🔢 ደረጃ በደረጃ</h3><p>መጀመሪያ ሙሉ ዓረፍተ ነገሩን አንብብ። ከዚያ ዋናውን ታሪካዊ ሐሳብ ለይ። በመጨረሻ ከታሪካዊ ማስረጃ ጋር አወዳድር።</p><h3>✅ ትክክለኛ መልስ: True</h3><p>አክሱም የተለያዩ ዋጋ ያላቸውን የወርቅ፣ የብርና የነሐስ ሳንቲሞች ያመርት ነበር። ይህ በአገር ውስጥና ከውጭ አገር ጋር የሚደረግ ንግድን አቀላጥፏል።</p><h3>❌ ሌላው ምርጫ ለምን ተሳሳተ?</h3><p>ሐሰት ማለት ትክክለኛውን ታሪካዊ ማስረጃ ይክዳል።</p><h3>📌 መደምደሚያ</h3><p>የአክሱም ሳንቲም ማምረት የኢኮኖሚ እድገትንና የንጉሥ ሥልጣንን ያሳያል።</p>"
+    },
+    {
+      "id": 3,
+      "q": "During its peak, the Aksumite Empire extended its territory only within the modern boundaries of northern Ethiopia and Eritrea, never reaching beyond the Ethiopian plateau.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Whether Aksum remained only inside today's northern Ethiopia and Eritrea.</p><h3>🧠 Concepts from zero</h3><p>An empire can control lands beyond its central homeland. Aksum had Red Sea connections and, at its height, exercised power across the sea in parts of South Arabia.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Read the whole statement.</li><li>Identify its main historical claim.</li><li>Compare that claim with the known historical evidence.</li><li>Decide whether the complete statement is correct.</li></ol><h3>✅ Correct answer: False</h3><p>The word 'only' makes the statement incorrect. Aksum's influence and military activity extended beyond the Ethiopian plateau, including across the Red Sea.</p><h3>❌ Why the other answer is wrong</h3><p>True is not correct because: Aksum's reach was wider than the modern borders of northern Ethiopia and Eritrea.</p><h3>📌 Conclusion and exam tip</h3><p>Focus on the exact claim, not only one familiar word. Remember the corrected historical fact: Aksum's reach was wider than the modern borders of northern Ethiopia and Eritrea.</p>",
+      "q_am": "በአክሱም ከፍተኛ ኃይል ዘመን የግዛቱ ወሰን በዛሬው ሰሜን ኢትዮጵያና ኤርትራ ብቻ እንደተገደበ ይጠይቃል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው ምን ይፈትሻል?</h3><p>በአክሱም ከፍተኛ ኃይል ዘመን የግዛቱ ወሰን በዛሬው ሰሜን ኢትዮጵያና ኤርትራ ብቻ እንደተገደበ ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Empire (ኢምፓየር) ማለት ከአንድ ክልል በላይ ብዙ ሕዝቦችንና ግዛቶችን የሚቆጣጠር ኃይለኛ መንግሥት ነው።</p><h3>🔢 ደረጃ በደረጃ</h3><p>መጀመሪያ ሙሉ ዓረፍተ ነገሩን አንብብ። ከዚያ ዋናውን ታሪካዊ ሐሳብ ለይ። በመጨረሻ ከታሪካዊ ማስረጃ ጋር አወዳድር።</p><h3>✅ ትክክለኛ መልስ: False</h3><p>አክሱም ከቀይ ባሕር በላይ በደቡብ አረቢያ ክፍሎች ላይም ተፅዕኖና ቁጥጥር ነበረው። ስለዚህ 'only' የሚለው ቃል ሐሰት ያደርገዋል።</p><h3>❌ ሌላው ምርጫ ለምን ተሳሳተ?</h3><p>Aksum's reach was wider than the modern borders of northern Ethiopia and Eritrea.</p><h3>📌 መደምደሚያ</h3><p>የአክሱምን ግዛት ሲያስታውሱ የቀይ ባሕርን ማዶ ያለውን ተፅዕኖ አትርሱ።</p>"
+    },
+    {
+      "id": 4,
+      "q": "The conversion of King Ezana to Christianity was significantly influenced by the Syrian brothers Aedesius and Fremenatius.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Who helped introduce Christianity at the Aksumite royal court.</p><h3>🧠 Concepts from zero</h3><p>The commonly used historical name is Frumentius, not 'Fremenatius'. Frumentius and Aedesius were Christian youths associated with the Aksumite court. Frumentius later became the first bishop of Aksum.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Read the whole statement.</li><li>Identify its main historical claim.</li><li>Compare that claim with the known historical evidence.</li><li>Decide whether the complete statement is correct.</li></ol><h3>✅ Correct answer: True</h3><p>The intended historical reference is to Aedesius and Frumentius. Frumentius influenced Ezana and helped establish the church. The paper spells Frumentius as 'Fremenatius'; the standard spelling is Frumentius.</p><h3>❌ Why the other answer is wrong</h3><p>False is not correct because the statement agrees with the historical evidence.</p><h3>📌 Conclusion and exam tip</h3><p>Focus on the exact claim, not only one familiar word. The spelling in the paper appears to be a typographical error; learn the name Frumentius.</p>",
+      "q_am": "የንጉሥ ኢዛናን ወደ ክርስትና መቀየር ያበረታቱትን ሰዎች ይጠይቃል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው ምን ይፈትሻል?</h3><p>የንጉሥ ኢዛናን ወደ ክርስትና መቀየር ያበረታቱትን ሰዎች ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>በአክሱም የክርስትና መግቢያ ታሪክ ውስጥ ፍሩሜንቲየስ (Frumentius) ትልቅ ሚና ነበረው። ከአዴሲየስ (Aedesius) ጋር በንጉሣዊ ቤተ መንግሥት ውስጥ ነበሩ።</p><h3>🔢 ደረጃ በደረጃ</h3><p>መጀመሪያ ሙሉ ዓረፍተ ነገሩን አንብብ። ከዚያ ዋናውን ታሪካዊ ሐሳብ ለይ። በመጨረሻ ከታሪካዊ ማስረጃ ጋር አወዳድር።</p><h3>✅ ትክክለኛ መልስ: True</h3><p>የፈተናው 'Fremenatius' የሚለው አጻጻፍ ስህተት ይመስላል፤ ትክክለኛው የታሪክ ስም Frumentius ነው። እሱ በኢዛና ዘመን ክርስትና እንዲስፋፋ አግዟል።</p><h3>❌ ሌላው ምርጫ ለምን ተሳሳተ?</h3><p>ሐሰት ማለት ትክክለኛውን ታሪካዊ ማስረጃ ይክዳል።</p><h3>📌 መደምደሚያ</h3><p>የሰው ስም ሲያጠኑ ትክክለኛውን አጻጻፍና የታሪካዊ ሚናውን አብረው ያስታውሱ።</p>"
+    },
+    {
+      "id": 5,
+      "q": "King Armah of Aksum welcomed the Muslim refugees and provided them asylum, but later repatriated them under pressure from the Quraysh rulers.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Whether King Armah later returned the early Muslim refugees to Quraysh.</p>\n<h3>🧠 Concepts from zero</h3><p>Asylum means protection in another ruler's territory. Early Muslims migrated to Aksum to escape persecution in Mecca.</p>\n<h3>🔢 Step by step</h3><ol><li>Read the whole statement.</li><li>Identify its main historical claim.</li><li>Compare the claim with historical evidence.</li><li>Judge the complete statement, not just one phrase.</li></ol>\n<h3>✅ Correct answer: False</h3><p>The refugees were welcomed and protected. The traditional account does not say that Armah later handed them back to Quraysh.</p>\n<h3>❌ Why the other answer is wrong</h3><p>The statement is false because the ruler is remembered for protecting the refugees, not returning them.</p>\n<h3>📌 Exam tip</h3><p>Check every part of a True/False statement. One incorrect important detail can make the whole statement false.</p>",
+      "q_am": "ንጉሥ አርማህ ስደተኞቹን ተቀብሎ በኋላ ለቁረይሾች መመለሱን ይጠይቃል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው ምን ይጠይቃል?</h3><p>ንጉሥ አርማህ ስደተኞቹን ተቀብሎ በኋላ ለቁረይሾች መመለሱን ይጠይቃል።</p>\n<h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Asylum (ጥገኝነት) ማለት በሌላ ግዛት ውስጥ ጥበቃ ማግኘት ነው። የታሪክ ትውፊቱ አርማህ ሙስሊም ስደተኞችን እንደጠበቀ ይገልጻል፤ አሳልፎ አልሰጣቸውም።</p>\n<h3>🔢 ደረጃ በደረጃ</h3><p>ሙሉ ዓረፍተ ነገሩን አንብብ፤ ዋናውን ሐሳብ ለይ፤ ከታሪካዊ ማስረጃ ጋር አወዳድር፤ ከዚያ እውነት ወይም ሐሰት ብለህ ወስን።</p>\n<h3>✅ ትክክለኛ መልስ: False</h3><p>The refugees were welcomed and protected. The traditional account does not say that Armah later handed them back to Quraysh.</p>\n<h3>❌ ሌላው ለምን ተሳሳተ?</h3><p>The statement is false because the ruler is remembered for protecting the refugees, not returning them.</p>\n<h3>📌 የፈተና ምክር</h3><p>በእውነት/ሐሰት ጥያቄ ውስጥ አንድ የተሳሳተ ዋና ዝርዝር ሙሉ መግለጫውን ሐሰት ሊያደርገው ይችላል።</p>"
+    },
+    {
+      "id": 6,
+      "q": "The spread of Islam in the Horn of Africa was primarily achieved through military conquest and forced conversions.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Whether conquest and forced conversion were the main ways Islam spread in the Horn.</p>\n<h3>🧠 Concepts from zero</h3><p>Religion can spread through trade, migration, teaching, settlement, and political expansion. Muslim merchants and communities used regional trade networks.</p>\n<h3>🔢 Step by step</h3><ol><li>Read the whole statement.</li><li>Identify its main historical claim.</li><li>Compare the claim with historical evidence.</li><li>Judge the complete statement, not just one phrase.</li></ol>\n<h3>✅ Correct answer: False</h3><p>Trade, migration, settlement, and peaceful contact were important channels. The statement wrongly presents forced conversion and conquest as the primary explanation.</p>\n<h3>❌ Why the other answer is wrong</h3><p>Islam in the Horn spread through several routes, including commerce and migration, not mainly forced conversion.</p>\n<h3>📌 Exam tip</h3><p>Check every part of a True/False statement. One incorrect important detail can make the whole statement false.</p>",
+      "q_am": "በአፍሪካ ቀንድ እስልምና በወረራና በግዳጅ ብቻ እንደተስፋፋ ይጠይቃል።",
+      "options_am": [
+        "እውነት",
+        "ሐሰት"
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው ምን ይጠይቃል?</h3><p>በአፍሪካ ቀንድ እስልምና በወረራና በግዳጅ ብቻ እንደተስፋፋ ይጠይቃል።</p>\n<h3>🧠 መሠረታዊ ግንዛቤ</h3><p>እስልምና በንግድ፣ በስደት፣ በሰፈራና በማኅበራዊ ግንኙነት ተስፋፋ። በግዳጅ መቀየር ብቻ ነበር ማለት ትክክል አይደለም።</p>\n<h3>🔢 ደረጃ በደረጃ</h3><p>ሙሉ ዓረፍተ ነገሩን አንብብ፤ ዋናውን ሐሳብ ለይ፤ ከታሪካዊ ማስረጃ ጋር አወዳድር፤ ከዚያ እውነት ወይም ሐሰት ብለህ ወስን።</p>\n<h3>✅ ትክክለኛ መልስ: False</h3><p>Trade, migration, settlement, and peaceful contact were important channels. The statement wrongly presents forced conversion and conquest as the primary explanation.</p>\n<h3>❌ ሌላው ለምን ተሳሳተ?</h3><p>Islam in the Horn spread through several routes, including commerce and migration, not mainly forced conversion.</p>\n<h3>📌 የፈተና ምክር</h3><p>በእውነት/ሐሰት ጥያቄ ውስጥ አንድ የተሳሳተ ዋና ዝርዝር ሙሉ መግለጫውን ሐሰት ሊያደርገው ይችላል።</p>"
+    },
+    {
+      "id": 7,
+      "q": "Which one of the following points is necessarily correct about primary sources? Primary sources are sources that:",
+      "o": [
+        "more accurate and reliable than secondary sources.",
+        "the sole and the main tools of securing key information to reconstruct or study the past",
+        "surviving traces of the past that are available to historians today",
+        "far remote both in time and space from the event being studied",
+        "All of the above"
+      ],
+      "options": [
+        "more accurate and reliable than secondary sources.",
+        "the sole and the main tools of securing key information to reconstruct or study the past",
+        "surviving traces of the past that are available to historians today",
+        "far remote both in time and space from the event being studied",
+        "All of the above"
+      ],
+      "a": 2,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>What feature defines a primary source?</p><h3>🧠 Concepts from zero</h3><p>Primary sources are original traces connected to the period being studied. Examples include letters, coins, tools, buildings, and records. They are not automatically reliable.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Identify the source's direct connection to the period.</li><li>Remember that historians also use secondary sources.</li><li>Choose the option giving the core definition.</li></ol><h3>✅ Correct answer: C. surviving traces of the past that are available to historians today</h3><p>A primary source is a surviving trace of the past available to historians.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. more accurate and reliable than secondary sources. — Primary sources may be biased or mistaken; they are not always more reliable.</li><li>B. the sole and the main tools of securing key information to reconstruct or study the past — Historians use secondary sources and other evidence too.</li><li>D. far remote both in time and space from the event being studied — A primary source can be made during the event, so it need not be remote.</li><li>E. All of the above — A, B, and D are not necessarily correct.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Primary means directly connected to the period, not automatically accurate.</p>",
+      "q_am": "Primary Source ምን ማለት እንደሆነ ይጠይቃል።",
+      "options_am": [
+        "more accurate and reliable than secondary sources.",
+        "the sole and the main tools of securing key information to reconstruct or study the past",
+        "surviving traces of the past that are available to historians today",
+        "far remote both in time and space from the event being studied",
+        "All of the above"
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>Primary Source ምን ማለት እንደሆነ ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Primary Source (ዋና ምንጭ) ከሚጠናው ዘመን ጋር ቀጥተኛ ግንኙነት ያለው ማስረጃ ነው፤ ለምሳሌ ሳንቲም፣ ደብዳቤ፣ መሣሪያ ወይም ሕንፃ። ሁሉም ዋና ምንጮች ታማኝ ናቸው ማለት አይደለም።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Identify the source's direct connection to the period. Remember that historians also use secondary sources. Choose the option giving the core definition.</p><h3>✅ ትክክለኛ መልስ: C. surviving traces of the past that are available to historians today</h3><p>A primary source is a surviving trace of the past available to historians.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. Primary sources may be biased or mistaken; they are not always more reliable.</li><li>B. Historians use secondary sources and other evidence too.</li><li>D. A primary source can be made during the event, so it need not be remote.</li><li>E. A, B, and D are not necessarily correct.</li></ul><h3>📌 የፈተና ምክር</h3><p>Primary means directly connected to the period, not automatically accurate.</p>"
+    },
+    {
+      "id": 8,
+      "q": "Which port served as an important gateway for the introduction of Islam into the interior of Ethiopia, particularly into Shewa, Wollo, and Hararghe?",
+      "o": [
+        "Dahlak",
+        "Zeila",
+        "Brava",
+        "Moqadishu"
+      ],
+      "options": [
+        "Dahlak",
+        "Zeila",
+        "Brava",
+        "Moqadishu"
+      ],
+      "a": 1,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Name the port linked with the spread of Islam into inland Ethiopia.</p><h3>🧠 Concepts from zero</h3><p>Ports connect coastal trade to inland routes. Zeila on the Gulf of Aden was an important gateway toward eastern and central Ethiopia.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Locate Shewa, Wollo, and Hararghe in the inland region.</li><li>Recall the trade routes connecting them with the Gulf of Aden.</li><li>Match the route with Zeila.</li></ol><h3>✅ Correct answer: B. Zeila</h3><p>Zeila was an important coastal gateway for routes into inland Ethiopia.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. Dahlak — Dahlak was a Red Sea island port, not the best match for this inland route.</li><li>C. Brava — Brava was a southern Somali coast trading town.</li><li>D. Moqadishu — Mogadishu was a major Indian Ocean port, but not the port identified here.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Connect Zeila with inland routes toward Shewa, Wollo, and Hararghe.</p>",
+      "q_am": "ወደ ሸዋ፣ ወሎና ሐረርጌ እስልምና ለመግባት ዋና መግቢያ የነበረውን ወደብ ይጠይቃል።",
+      "options_am": [
+        "Dahlak",
+        "Zeila",
+        "Brava",
+        "Moqadishu"
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>ወደ ሸዋ፣ ወሎና ሐረርጌ እስልምና ለመግባት ዋና መግቢያ የነበረውን ወደብ ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Zeila (ዘይላ) በባሕር ዳርቻ ያለ የንግድ መግቢያ ሲሆን ወደ ምሥራቅና መካከለኛ ኢትዮጵያ የሚያገናኝ መንገድ ነበር።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Locate Shewa, Wollo, and Hararghe in the inland region. Recall the trade routes connecting them with the Gulf of Aden. Match the route with Zeila.</p><h3>✅ ትክክለኛ መልስ: B. Zeila</h3><p>Zeila was an important coastal gateway for routes into inland Ethiopia.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. Dahlak was a Red Sea island port, not the best match for this inland route.</li><li>C. Brava was a southern Somali coast trading town.</li><li>D. Mogadishu was a major Indian Ocean port, but not the port identified here.</li></ul><h3>📌 የፈተና ምክር</h3><p>Connect Zeila with inland routes toward Shewa, Wollo, and Hararghe.</p>"
+    },
+    {
+      "id": 9,
+      "q": "Identify the wrong statement about the history of Christianity in Ethiopia and the Horn?",
+      "o": [
+        "It became state religion initially during the reign of king Kaleb",
+        "It brought about impressive historical buildings with sophisticated art and architectural style.",
+        "It was spread to the mass of Aksumite population mainly during the latter parts of the 5th C AD",
+        "It became centre and repository of various manuscripts and precious objects of art."
+      ],
+      "options": [
+        "It became state religion initially during the reign of king Kaleb",
+        "It brought about impressive historical buildings with sophisticated art and architectural style.",
+        "It was spread to the mass of Aksumite population mainly during the latter parts of the 5th C AD",
+        "It became centre and repository of various manuscripts and precious objects of art."
+      ],
+      "a": 0,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Find the wrong ruler named for Christianity's initial adoption as state religion.</p><h3>🧠 Concepts from zero</h3><p>Christianity was adopted by the Aksumite ruler Ezana in the fourth century. Later missionaries helped spread it among the wider population.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Ezana belongs to the fourth century.</li><li>Kaleb ruled in the sixth century, later than Ezana.</li><li>Therefore, A incorrectly assigns the initial adoption to Kaleb.</li></ol><h3>✅ Correct answer: A. It became state religion initially during the reign of king Kaleb</h3><p>The wrong statement is A. The initial royal adoption is associated with King Ezana, not King Kaleb.</p><h3>❌ Why each other option is wrong</h3><ul><li>B. It brought about impressive historical buildings with sophisticated art and architectural style. — Christianity inspired important religious buildings and art.</li><li>C. It was spread to the mass of Aksumite population mainly during the latter parts of the 5th C AD — Wider conversion among the population is associated with later fifth-century missionary activity.</li><li>D. It became centre and repository of various manuscripts and precious objects of art. — Monasteries and churches preserved manuscripts and works of art.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Keep Ezana's fourth-century reign separate from Kaleb's sixth-century reign.</p>",
+      "q_am": "በኢትዮጵያና በአፍሪካ ቀንድ የክርስትና ታሪክ ውስጥ የተሳሳተውን መግለጫ ይለያል።",
+      "options_am": [
+        "It became state religion initially during the reign of king Kaleb",
+        "It brought about impressive historical buildings with sophisticated art and architectural style.",
+        "It was spread to the mass of Aksumite population mainly during the latter parts of the 5th C AD",
+        "It became centre and repository of various manuscripts and precious objects of art."
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>በኢትዮጵያና በአፍሪካ ቀንድ የክርስትና ታሪክ ውስጥ የተሳሳተውን መግለጫ ይለያል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>ክርስትና በአክሱም የመንግሥት ሃይማኖት ሆኖ መታወቁ ከንጉሥ ኢዛና የ4ኛው ክፍለ ዘመን ዘመን ጋር ይያያዛል። ከዚያ በኋላ ሚስዮናውያን ለሕዝቡ ማስፋፋት አግዘዋል።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Ezana belongs to the fourth century. Kaleb ruled in the sixth century, later than Ezana. Therefore, A incorrectly assigns the initial adoption to Kaleb.</p><h3>✅ ትክክለኛ መልስ: A. It became state religion initially during the reign of king Kaleb</h3><p>The wrong statement is A. The initial royal adoption is associated with King Ezana, not King Kaleb.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>B. Christianity inspired important religious buildings and art.</li><li>C. Wider conversion among the population is associated with later fifth-century missionary activity.</li><li>D. Monasteries and churches preserved manuscripts and works of art.</li></ul><h3>📌 የፈተና ምክር</h3><p>Keep Ezana's fourth-century reign separate from Kaleb's sixth-century reign.</p>"
+    },
+    {
+      "id": 10,
+      "q": "Which of the following statements best captures the concept of \"continuities\" in history?",
+      "o": [
+        "All human practices have remained unchanged through time.",
+        "Certain elements of human life may persist over long periods, despite changes.",
+        "Every aspect of society changes completely over time.",
+        "Continuities are irrelevant to the study of history."
+      ],
+      "options": [
+        "All human practices have remained unchanged through time.",
+        "Certain elements of human life may persist over long periods, despite changes.",
+        "Every aspect of society changes completely over time.",
+        "Continuities are irrelevant to the study of history."
+      ],
+      "a": 1,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Understand the meaning of continuity in history.</p><h3>🧠 Concepts from zero</h3><p>Continuity means that some features persist over time, even while other features change.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Some social practices change.</li><li>Other customs, languages, or institutions may continue.</li><li>Choose the option that allows both continuity and change.</li></ol><h3>✅ Correct answer: B. Certain elements of human life may persist over long periods, despite changes.</h3><p>Some elements of human life persist over long periods despite changes.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. All human practices have remained unchanged through time. — This wrongly says everything stays unchanged.</li><li>C. Every aspect of society changes completely over time. — This wrongly says everything changes completely.</li><li>D. Continuities are irrelevant to the study of history. — Continuity is important for understanding historical development.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Continuity does not mean no change; it means some things last through change.</p>",
+      "q_am": "በታሪክ ውስጥ Continuity የሚለውን ጽንሰ ሐሳብ ይጠይቃል።",
+      "options_am": [
+        "All human practices have remained unchanged through time.",
+        "Certain elements of human life may persist over long periods, despite changes.",
+        "Every aspect of society changes completely over time.",
+        "Continuities are irrelevant to the study of history."
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>በታሪክ ውስጥ Continuity የሚለውን ጽንሰ ሐሳብ ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Continuity (ቀጣይነት) ማለት አንዳንድ ነገሮች በጊዜ ሲቀጥሉ ሌሎች ነገሮች መለወጣቸው ነው።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Some social practices change. Other customs, languages, or institutions may continue. Choose the option that allows both continuity and change.</p><h3>✅ ትክክለኛ መልስ: B. Certain elements of human life may persist over long periods, despite changes.</h3><p>Some elements of human life persist over long periods despite changes.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. This wrongly says everything stays unchanged.</li><li>C. This wrongly says everything changes completely.</li><li>D. Continuity is important for understanding historical development.</li></ul><h3>📌 የፈተና ምክር</h3><p>Continuity does not mean no change; it means some things last through change.</p>"
+    },
+    {
+      "id": 11,
+      "q": "Which of the following best defines \"history\" in the academic sense?",
+      "o": [
+        "A mere collection of stories and legends from the past.",
+        "The preservation of ancient ruins and artifacts.",
+        "A systematic and organized study of past human experiences.",
+        "A philosophical reflection on past civilizations."
+      ],
+      "options": [
+        "A mere collection of stories and legends from the past.",
+        "The preservation of ancient ruins and artifacts.",
+        "A systematic and organized study of past human experiences.",
+        "A philosophical reflection on past civilizations."
+      ],
+      "a": 2,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Choose the academic definition of history.</p><h3>🧠 Concepts from zero</h3><p>History systematically studies past human experiences through evidence, source criticism, and interpretation.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Find evidence about past people.</li><li>Evaluate and interpret the evidence.</li><li>Organize it into an explanation of past human experiences.</li></ol><h3>✅ Correct answer: C. A systematic and organized study of past human experiences.</h3><p>Option C gives the academic definition of history.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. A mere collection of stories and legends from the past. — History is more than collecting stories and legends.</li><li>B. The preservation of ancient ruins and artifacts. — Preserving artifacts is heritage work, not the full definition.</li><li>D. A philosophical reflection on past civilizations. — Philosophical reflection alone is not the full academic definition.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Remember the phrase 'systematic study of past human experiences'.</p>",
+      "q_am": "History በአካዳሚክ ደረጃ ምን ማለት እንደሆነ ይጠይቃል።",
+      "options_am": [
+        "A mere collection of stories and legends from the past.",
+        "The preservation of ancient ruins and artifacts.",
+        "A systematic and organized study of past human experiences.",
+        "A philosophical reflection on past civilizations."
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>History በአካዳሚክ ደረጃ ምን ማለት እንደሆነ ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>History (ታሪክ) ማለት ያለፉ የሰው ልጆች ሕይወትንና ልምድን በማስረጃ ላይ ተመስርቶ በሥርዓት ማጥናት ነው።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Find evidence about past people. Evaluate and interpret the evidence. Organize it into an explanation of past human experiences.</p><h3>✅ ትክክለኛ መልስ: C. A systematic and organized study of past human experiences.</h3><p>Option C gives the academic definition of history.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. History is more than collecting stories and legends.</li><li>B. Preserving artifacts is heritage work, not the full definition.</li><li>D. Philosophical reflection alone is not the full academic definition.</li></ul><h3>📌 የፈተና ምክር</h3><p>Remember the phrase 'systematic study of past human experiences'.</p>"
+    },
+    {
+      "id": 12,
+      "q": "How historical knowledge is crucial for understanding current global issues?",
+      "o": [
+        "It provides entertainment through past stories.",
+        "It offers philosophical perspectives detached from current realities.",
+        "It stresses that without understanding the past, it is difficult to make sense of present-day issues.",
+        "It focuses only on glorifying past civilizations."
+      ],
+      "options": [
+        "It provides entertainment through past stories.",
+        "It offers philosophical perspectives detached from current realities.",
+        "It stresses that without understanding the past, it is difficult to make sense of present-day issues.",
+        "It focuses only on glorifying past civilizations."
+      ],
+      "a": 2,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Explain why the past helps us understand present global issues.</p><h3>🧠 Concepts from zero</h3><p>Current conflicts, borders, institutions, and economic systems often have historical roots.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Identify a current issue.</li><li>Ask which earlier events helped create it.</li><li>Use history to explain its causes and context.</li></ol><h3>✅ Correct answer: C. It stresses that without understanding the past, it is difficult to make sense of present-day issues.</h3><p>Historical knowledge helps explain the roots of present-day issues.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. It provides entertainment through past stories. — Entertainment is not the central value.</li><li>B. It offers philosophical perspectives detached from current realities. — History is connected to current realities.</li><li>D. It focuses only on glorifying past civilizations. — History studies achievements and problems, not only glory.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Connect past causes with present conditions.</p>",
+      "q_am": "የታሪክ እውቀት የዛሬን ዓለም አቀፍ ጉዳዮች ለመረዳት ለምን እንደሚረዳ ይጠይቃል።",
+      "options_am": [
+        "It provides entertainment through past stories.",
+        "It offers philosophical perspectives detached from current realities.",
+        "It stresses that without understanding the past, it is difficult to make sense of present-day issues.",
+        "It focuses only on glorifying past civilizations."
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>የታሪክ እውቀት የዛሬን ዓለም አቀፍ ጉዳዮች ለመረዳት ለምን እንደሚረዳ ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>የዛሬ ችግሮች ብዙ ጊዜ የቀድሞ ምክንያቶች አሏቸው። የድንበር ግጭት፣ የኢኮኖሚ ልዩነትና የፖለቲካ ሁኔታ ታሪካዊ መነሻ ሊኖራቸው ይችላል።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Identify a current issue. Ask which earlier events helped create it. Use history to explain its causes and context.</p><h3>✅ ትክክለኛ መልስ: C. It stresses that without understanding the past, it is difficult to make sense of present-day issues.</h3><p>Historical knowledge helps explain the roots of present-day issues.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. Entertainment is not the central value.</li><li>B. History is connected to current realities.</li><li>D. History studies achievements and problems, not only glory.</li></ul><h3>📌 የፈተና ምክር</h3><p>Connect past causes with present conditions.</p>"
+    },
+    {
+      "id": 13,
+      "q": "Which of the following best describes how history contributes to critical thinking?",
+      "o": [
+        "It develops skills in evaluating sources, evidence, and competing interpretations.",
+        "It encourages acceptance of one dominant narrative.",
+        "It helps to memorize key dates and events.",
+        "It promotes unquestioned loyalty to cultural traditions."
+      ],
+      "options": [
+        "It develops skills in evaluating sources, evidence, and competing interpretations.",
+        "It encourages acceptance of one dominant narrative.",
+        "It helps to memorize key dates and events.",
+        "It promotes unquestioned loyalty to cultural traditions."
+      ],
+      "a": 0,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Identify how history develops critical thinking.</p><h3>🧠 Concepts from zero</h3><p>Critical thinking means checking claims, evaluating evidence, and comparing interpretations.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Compare accounts of an event.</li><li>Check who produced each source and why.</li><li>Decide which interpretation is best supported.</li></ol><h3>✅ Correct answer: A. It develops skills in evaluating sources, evidence, and competing interpretations.</h3><p>Option A describes evidence evaluation and comparison.</p><h3>❌ Why each other option is wrong</h3><ul><li>B. It encourages acceptance of one dominant narrative. — Accepting one account without question is not critical thinking.</li><li>C. It helps to memorize key dates and events. — Memorizing dates alone is not critical thinking.</li><li>D. It promotes unquestioned loyalty to cultural traditions. — Unquestioned loyalty discourages evaluation.</li></ul><h3>📌 Conclusion and exam tip</h3><p>History develops analysis, not memorization alone.</p>",
+      "q_am": "ታሪክ የCritical Thinking ክህሎትን እንዴት እንደሚያዳብር ይጠይቃል።",
+      "options_am": [
+        "It develops skills in evaluating sources, evidence, and competing interpretations.",
+        "It encourages acceptance of one dominant narrative.",
+        "It helps to memorize key dates and events.",
+        "It promotes unquestioned loyalty to cultural traditions."
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>ታሪክ የCritical Thinking ክህሎትን እንዴት እንደሚያዳብር ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Critical Thinking (ሂሳዊ አስተሳሰብ) ማለት ማስረጃን መፈተሽ፣ ምንጮችን መገምገምና የተለያዩ ሐሳቦችን ማወዳደር ነው።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Compare accounts of an event. Check who produced each source and why. Decide which interpretation is best supported.</p><h3>✅ ትክክለኛ መልስ: A. It develops skills in evaluating sources, evidence, and competing interpretations.</h3><p>Option A describes evidence evaluation and comparison.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>B. Accepting one account without question is not critical thinking.</li><li>C. Memorizing dates alone is not critical thinking.</li><li>D. Unquestioned loyalty discourages evaluation.</li></ul><h3>📌 የፈተና ምክር</h3><p>History develops analysis, not memorization alone.</p>"
+    },
+    {
+      "id": 14,
+      "q": "One of the following factors cannot explain the reason for the rise of ancient states and complex societies in the Northern part of Ethiopian and the Horn.",
+      "o": [
+        "The location of the region in relation to the Red Sea Indian ocean world",
+        "The presence of sedentary society based on long evolved agricultural ways of life",
+        "The rise and spread of long distance trade interactions with the ancient neighboring states",
+        "The emergence of strong Christian and Islamic culture and values in the region",
+        "None of the above"
+      ],
+      "options": [
+        "The location of the region in relation to the Red Sea Indian ocean world",
+        "The presence of sedentary society based on long evolved agricultural ways of life",
+        "The rise and spread of long distance trade interactions with the ancient neighboring states",
+        "The emergence of strong Christian and Islamic culture and values in the region",
+        "None of the above"
+      ],
+      "a": 3,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Choose the factor that cannot explain the earliest rise of ancient states.</p><h3>🧠 Concepts from zero</h3><p>Geography, settled agriculture, and trade helped early states grow. Christianity and Islam became influential later.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Red Sea location supported contact and commerce.</li><li>Agriculture supported permanent settlements and larger populations.</li><li>Long-distance trade created wealth and political links.</li><li>Christianity and Islam spread after early state formation had begun.</li></ol><h3>✅ Correct answer: D. The emergence of strong Christian and Islamic culture and values in the region</h3><p>Option D is the exception because these religions emerged later than the earliest state formation.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. The location of the region in relation to the Red Sea Indian ocean world — The region's location supported trade.</li><li>B. The presence of sedentary society based on long evolved agricultural ways of life — Farming supported settled life.</li><li>C. The rise and spread of long distance trade interactions with the ancient neighboring states — Trade supported wealth and state development.</li><li>E. None of the above — D is an exception, so 'None' is not correct.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Separate early state-building factors from later religious developments.</p>",
+      "q_am": "በሰሜን ኢትዮጵያና በአፍሪካ ቀንድ የጥንት መንግሥታትን ሊያብራራ የማይችለውን ምክንያት ይፈልጋል።",
+      "options_am": [
+        "The location of the region in relation to the Red Sea Indian ocean world",
+        "The presence of sedentary society based on long evolved agricultural ways of life",
+        "The rise and spread of long distance trade interactions with the ancient neighboring states",
+        "The emergence of strong Christian and Islamic culture and values in the region",
+        "None of the above"
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>በሰሜን ኢትዮጵያና በአፍሪካ ቀንድ የጥንት መንግሥታትን ሊያብራራ የማይችለውን ምክንያት ይፈልጋል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>የጥንት መንግሥታት እድገት ከጂኦግራፊያዊ አቀማመጥ፣ ከግብርና፣ ከቋሚ ሰፈራና ከረጅም ርቀት ንግድ ጋር ይያያዛል። ክርስትናና እስልምና ግን በኋላ ተስፋፉ።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Red Sea location supported contact and commerce. Agriculture supported permanent settlements and larger populations. Long-distance trade created wealth and political links. Christianity and Islam spread after early state formation had begun.</p><h3>✅ ትክክለኛ መልስ: D. The emergence of strong Christian and Islamic culture and values in the region</h3><p>Option D is the exception because these religions emerged later than the earliest state formation.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. The region's location supported trade.</li><li>B. Farming supported settled life.</li><li>C. Trade supported wealth and state development.</li><li>E. D is an exception, so 'None' is not correct.</li></ul><h3>📌 የፈተና ምክር</h3><p>Separate early state-building factors from later religious developments.</p>"
+    },
+    {
+      "id": 15,
+      "q": "Which statement best reflects the relationship between historical methods and creative writing?",
+      "o": [
+        "Historians must use their imagination to create entertaining versions of past events.",
+        "Historical writing requires no structure since the past speaks for itself.",
+        "Unlike novelists, historians base their work on verifiable evidence.",
+        "Historians invent events when no records exist."
+      ],
+      "options": [
+        "Historians must use their imagination to create entertaining versions of past events.",
+        "Historical writing requires no structure since the past speaks for itself.",
+        "Unlike novelists, historians base their work on verifiable evidence.",
+        "Historians invent events when no records exist."
+      ],
+      "a": 2,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Distinguish historical writing from fiction.</p><h3>🧠 Concepts from zero</h3><p>Novelists may invent events. Historians must support factual claims with evidence, even when interpreting incomplete records.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Ask a historical question.</li><li>Examine documents, objects, and oral evidence.</li><li>Write a structured account supported by verifiable sources.</li></ol><h3>✅ Correct answer: C. Unlike novelists, historians base their work on verifiable evidence.</h3><p>Historians base their work on verifiable evidence.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. Historians must use their imagination to create entertaining versions of past events. — Entertainment and imagination cannot replace evidence.</li><li>B. Historical writing requires no structure since the past speaks for itself. — Historical writing needs structure and argument.</li><li>D. Historians invent events when no records exist. — Historians must not invent events when records are missing.</li></ul><h3>📌 Conclusion and exam tip</h3><p>A historian interprets evidence; a novelist may invent a story.</p>",
+      "q_am": "የታሪክ ዘዴና የፈጠራ ጽሑፍ ግንኙነትን ይጠይቃል።",
+      "options_am": [
+        "Historians must use their imagination to create entertaining versions of past events.",
+        "Historical writing requires no structure since the past speaks for itself.",
+        "Unlike novelists, historians base their work on verifiable evidence.",
+        "Historians invent events when no records exist."
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>የታሪክ ዘዴና የፈጠራ ጽሑፍ ግንኙነትን ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Historical Writing (ታሪካዊ ጽሑፍ) በማስረጃ ላይ መመስረት አለበት። የልብ ወለድ ጸሐፊ ክስተት ሊፈጥር ይችላል፤ ታሪክ ጸሐፊ ግን የሚጽፈውን በማስረጃ ያረጋግጣል።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Ask a historical question. Examine documents, objects, and oral evidence. Write a structured account supported by verifiable sources.</p><h3>✅ ትክክለኛ መልስ: C. Unlike novelists, historians base their work on verifiable evidence.</h3><p>Historians base their work on verifiable evidence.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. Entertainment and imagination cannot replace evidence.</li><li>B. Historical writing needs structure and argument.</li><li>D. Historians must not invent events when records are missing.</li></ul><h3>📌 የፈተና ምክር</h3><p>A historian interprets evidence; a novelist may invent a story.</p>"
+    },
+    {
+      "id": 16,
+      "q": "According to its scientific or academic definition, history cannot be described as the discipline that",
+      "o": [
+        "involves thorough examination and substantiation of sources about the past",
+        "studies about present day human environment interactions",
+        "deals with the diverse aspects of the human past in time and space",
+        "Refers to the systematic study and organized knowledge of the past",
+        "None"
+      ],
+      "options": [
+        "involves thorough examination and substantiation of sources about the past",
+        "studies about present day human environment interactions",
+        "deals with the diverse aspects of the human past in time and space",
+        "Refers to the systematic study and organized knowledge of the past",
+        "None"
+      ],
+      "a": 1,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Find the description that does not define academic history.</p><h3>🧠 Concepts from zero</h3><p>History studies the human past through evidence. Present-day human-environment interaction is more closely associated with geography and environmental studies.</p><h3>🔢 Step-by-step understanding</h3><ol><li>A examines past sources.</li><li>C studies human experiences across time and space.</li><li>D describes organized knowledge of the past.</li><li>B focuses on present-day interactions, so it is the exception.</li></ol><h3>✅ Correct answer: B. studies about present day human environment interactions</h3><p>Option B is the exception.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. involves thorough examination and substantiation of sources about the past — Source examination is central to history.</li><li>C. deals with the diverse aspects of the human past in time and space — Human experiences across time and space are historical subjects.</li><li>D. Refers to the systematic study and organized knowledge of the past — Systematic study of the past defines history.</li><li>E. None — One option is clearly outside the definition.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Watch the time focus: history mainly investigates the human past.</p>",
+      "q_am": "በአካዳሚክ ትርጉም ታሪክ ሊባል የማይችለውን ይጠይቃል።",
+      "options_am": [
+        "involves thorough examination and substantiation of sources about the past",
+        "studies about present day human environment interactions",
+        "deals with the diverse aspects of the human past in time and space",
+        "Refers to the systematic study and organized knowledge of the past",
+        "None"
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>በአካዳሚክ ትርጉም ታሪክ ሊባል የማይችለውን ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>ታሪክ ያለፈውን የሰው ሕይወት በማስረጃ ያጠናል። የዛሬ ሰውና አካባቢ ግንኙነትን ማጥናት ግን ከጂኦግራፊ ጋር ይበልጥ ይያያዛል።</p><h3>🔢 ደረጃ በደረጃ</h3><p>A examines past sources. C studies human experiences across time and space. D describes organized knowledge of the past. B focuses on present-day interactions, so it is the exception.</p><h3>✅ ትክክለኛ መልስ: B. studies about present day human environment interactions</h3><p>Option B is the exception.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. Source examination is central to history.</li><li>C. Human experiences across time and space are historical subjects.</li><li>D. Systematic study of the past defines history.</li><li>E. One option is clearly outside the definition.</li></ul><h3>📌 የፈተና ምክር</h3><p>Watch the time focus: history mainly investigates the human past.</p>"
+    },
+    {
+      "id": 17,
+      "q": "Which of the following best explains \"why no historical work can be considered final\"?",
+      "o": [
+        "Historians often forget to include important details.",
+        "Secondary sources are always biased and unreliable.",
+        "New sources may emerge that offer fresh evidence or alternative perspectives.",
+        "All historical records are eventually destroyed or lost."
+      ],
+      "options": [
+        "Historians often forget to include important details.",
+        "Secondary sources are always biased and unreliable.",
+        "New sources may emerge that offer fresh evidence or alternative perspectives.",
+        "All historical records are eventually destroyed or lost."
+      ],
+      "a": 2,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Explain why historical interpretations can change.</p><h3>🧠 Concepts from zero</h3><p>New documents, archaeological finds, and research methods can add evidence or new perspectives.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Historians interpret currently available evidence.</li><li>A new source may later be discovered.</li><li>That source may change or improve an earlier interpretation.</li></ol><h3>✅ Correct answer: C. New sources may emerge that offer fresh evidence or alternative perspectives.</h3><p>New sources may provide fresh evidence or alternative perspectives.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. Historians often forget to include important details. — The issue is not simply historians forgetting details.</li><li>B. Secondary sources are always biased and unreliable. — Secondary sources are not always unreliable; they must be evaluated.</li><li>D. All historical records are eventually destroyed or lost. — Many records survive, and not all are lost.</li></ul><h3>📌 Conclusion and exam tip</h3><p>New evidence can revise old interpretations.</p>",
+      "q_am": "ምንም ታሪካዊ ጥናት ለምን የመጨረሻ ሊሆን እንደማይችል ይጠይቃል።",
+      "options_am": [
+        "Historians often forget to include important details.",
+        "Secondary sources are always biased and unreliable.",
+        "New sources may emerge that offer fresh evidence or alternative perspectives.",
+        "All historical records are eventually destroyed or lost."
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>ምንም ታሪካዊ ጥናት ለምን የመጨረሻ ሊሆን እንደማይችል ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>አዲስ ሰነድ፣ የአርኪኦሎጂ ግኝት ወይም አዲስ የምርምር ዘዴ ሲገኝ የቀድሞው ታሪካዊ ትርጓሜ ሊሻሻል ይችላል።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Historians interpret currently available evidence. A new source may later be discovered. That source may change or improve an earlier interpretation.</p><h3>✅ ትክክለኛ መልስ: C. New sources may emerge that offer fresh evidence or alternative perspectives.</h3><p>New sources may provide fresh evidence or alternative perspectives.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. The issue is not simply historians forgetting details.</li><li>B. Secondary sources are not always unreliable; they must be evaluated.</li><li>D. Many records survive, and not all are lost.</li></ul><h3>📌 የፈተና ምክር</h3><p>New evidence can revise old interpretations.</p>"
+    },
+    {
+      "id": 18,
+      "q": "Which of the following best describes the evolution of historiography as an academic discipline?",
+      "o": [
+        "Historiography began in ancient Greece and spread globally without any transformations.",
+        "Historiography, as a formal academic discipline, emerged in the late 19th Century, primarily in Europe and later in other regions.",
+        "The discipline of historiography was fully established in Ethiopia and the Horn by the 7th Century A.D.",
+        "Historiography was first established by Ethiopian scholars long before the development of European traditions."
+      ],
+      "options": [
+        "Historiography began in ancient Greece and spread globally without any transformations.",
+        "Historiography, as a formal academic discipline, emerged in the late 19th Century, primarily in Europe and later in other regions.",
+        "The discipline of historiography was fully established in Ethiopia and the Horn by the 7th Century A.D.",
+        "Historiography was first established by Ethiopian scholars long before the development of European traditions."
+      ],
+      "a": 1,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Choose the statement about historiography's development as a formal academic discipline.</p><h3>🧠 Concepts from zero</h3><p>Historiography studies how history is written and interpreted. Historical writing is ancient, while modern professional history developed formal methods and institutions especially in nineteenth-century Europe.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Separate ancient historical writing from the modern academic discipline.</li><li>Remember the growth of universities and professional methods in the nineteenth century.</li><li>The field later developed in other regions.</li></ol><h3>✅ Correct answer: B. Historiography, as a formal academic discipline, emerged in the late 19th Century, primarily in Europe and later in other regions.</h3><p>Option B best describes the emergence of modern historiography as a formal discipline.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. Historiography began in ancient Greece and spread globally without any transformations. — Historical writing changed over time.</li><li>C. The discipline of historiography was fully established in Ethiopia and the Horn by the 7th Century A.D. — This incorrectly places a modern academic discipline fully in seventh-century Ethiopia.</li><li>D. Historiography was first established by Ethiopian scholars long before the development of European traditions. — This makes an unsupported claim about where the formal discipline began.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Distinguish historical writing from modern historiography as a profession.</p>",
+      "q_am": "Historiography እንደ አካዳሚክ ዘርፍ እድገትን ይጠይቃል።",
+      "options_am": [
+        "Historiography began in ancient Greece and spread globally without any transformations.",
+        "Historiography, as a formal academic discipline, emerged in the late 19th Century, primarily in Europe and later in other regions.",
+        "The discipline of historiography was fully established in Ethiopia and the Horn by the 7th Century A.D.",
+        "Historiography was first established by Ethiopian scholars long before the development of European traditions."
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>Historiography እንደ አካዳሚክ ዘርፍ እድገትን ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Historiography (የታሪክ አጻጻፍ ጥናት) ታሪክ እንዴት እንደተጻፈና እንደተተረጎመ ያጠናል። የታሪክ ጽሑፍ ከጥንት ጀምሮ ነበር፤ ዘመናዊ የሙያ ዘርፍ ግን በ19ኛው ክፍለ ዘመን በአውሮፓ ተቋማዊ መልክ አገኘ።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Separate ancient historical writing from the modern academic discipline. Remember the growth of universities and professional methods in the nineteenth century. The field later developed in other regions.</p><h3>✅ ትክክለኛ መልስ: B. Historiography, as a formal academic discipline, emerged in the late 19th Century, primarily in Europe and later in other regions.</h3><p>Option B best describes the emergence of modern historiography as a formal discipline.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. Historical writing changed over time.</li><li>C. This incorrectly places a modern academic discipline fully in seventh-century Ethiopia.</li><li>D. This makes an unsupported claim about where the formal discipline began.</li></ul><h3>📌 የፈተና ምክር</h3><p>Distinguish historical writing from modern historiography as a profession.</p>"
+    },
+    {
+      "id": 19,
+      "q": "How did early Ethiopian historical writing contribute to our understanding of the country's past?",
+      "o": [
+        "It provided detailed accounts of every event in Ethiopian history.",
+        "It was primarily religious in nature, but it also included valuable insights into Ethiopia's past, including kingship and territorial expansion.",
+        "It mainly focused on the biographies of saints and their miracles.",
+        "It described Ethiopia's military campaigns without focusing on religious matters."
+      ],
+      "options": [
+        "It provided detailed accounts of every event in Ethiopian history.",
+        "It was primarily religious in nature, but it also included valuable insights into Ethiopia's past, including kingship and territorial expansion.",
+        "It mainly focused on the biographies of saints and their miracles.",
+        "It described Ethiopia's military campaigns without focusing on religious matters."
+      ],
+      "a": 1,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Understand what early Ethiopian historical writings recorded.</p><h3>🧠 Concepts from zero</h3><p>Many early texts were religious, but chronicles and royal lists also preserve information about rulers, succession, wars, and territorial expansion.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Monasteries and churches preserved many texts.</li><li>Their purpose was often religious.</li><li>They can still provide political and social historical information.</li></ol><h3>✅ Correct answer: B. It was primarily religious in nature, but it also included valuable insights into Ethiopia's past, including kingship and territorial expansion.</h3><p>Option B balances their religious character with their historical value.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. It provided detailed accounts of every event in Ethiopian history. — They did not record every event.</li><li>C. It mainly focused on the biographies of saints and their miracles. — Saints' lives were important, but writing was not limited to them.</li><li>D. It described Ethiopia's military campaigns without focusing on religious matters. — This wrongly removes the religious context.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Remember both the religious purpose and the historical information.</p>",
+      "q_am": "የጥንት የኢትዮጵያ ታሪካዊ ጽሑፎች ለታሪክ ግንዛቤ ያደረጉትን አስተዋፅኦ ይጠይቃል።",
+      "options_am": [
+        "It provided detailed accounts of every event in Ethiopian history.",
+        "It was primarily religious in nature, but it also included valuable insights into Ethiopia's past, including kingship and territorial expansion.",
+        "It mainly focused on the biographies of saints and their miracles.",
+        "It described Ethiopia's military campaigns without focusing on religious matters."
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>የጥንት የኢትዮጵያ ታሪካዊ ጽሑፎች ለታሪክ ግንዛቤ ያደረጉትን አስተዋፅኦ ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>የጥንት ጽሑፎች ብዙውን ጊዜ ሃይማኖታዊ ነበሩ። ነገር ግን ስለ ነገሥታት፣ የዙፋን ተተኪነት፣ ጦርነትና የግዛት መስፋፋት ጠቃሚ መረጃዎችንም ይዘዋል።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Monasteries and churches preserved many texts. Their purpose was often religious. They can still provide political and social historical information.</p><h3>✅ ትክክለኛ መልስ: B. It was primarily religious in nature, but it also included valuable insights into Ethiopia's past, including kingship and territorial expansion.</h3><p>Option B balances their religious character with their historical value.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. They did not record every event.</li><li>C. Saints' lives were important, but writing was not limited to them.</li><li>D. This wrongly removes the religious context.</li></ul><h3>📌 የፈተና ምክር</h3><p>Remember both the religious purpose and the historical information.</p>"
+    },
+    {
+      "id": 20,
+      "q": "Which of the following is true regarding the \"Periplus of the Erythrean Sea\"?",
+      "o": [
+        "It was the first known written reference to the history of Ethiopia and the Horn.",
+        "It was written by a Greek historian in the 6th Century A.D",
+        "It was a manuscript discovered in the 13th Century A.D.",
+        "It was a religious document written by Ethiopian Orthodox Church scholars."
+      ],
+      "options": [
+        "It was the first known written reference to the history of Ethiopia and the Horn.",
+        "It was written by a Greek historian in the 6th Century A.D",
+        "It was a manuscript discovered in the 13th Century A.D.",
+        "It was a religious document written by Ethiopian Orthodox Church scholars."
+      ],
+      "a": 0,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Identify the Periplus and its importance.</p><h3>🧠 Concepts from zero</h3><p>The Periplus is an ancient Greek-language guide to Red Sea and Indian Ocean ports and trade. It mentions Adulis and regional commerce.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Place the text in the ancient period, around the first century AD.</li><li>Read it as a trade and geographical account.</li><li>Recognize its value as an early written source for the region.</li></ol><h3>✅ Correct answer: A. It was the first known written reference to the history of Ethiopia and the Horn.</h3><p>Option A is the best answer among the given alternatives.</p><h3>❌ Why each other option is wrong</h3><ul><li>B. It was written by a Greek historian in the 6th Century A.D — It is much earlier than the sixth century.</li><li>C. It was a manuscript discovered in the 13th Century A.D. — It is an ancient work, not a thirteenth-century discovery as stated.</li><li>D. It was a religious document written by Ethiopian Orthodox Church scholars. — It is a commercial-geographical account, not an Ethiopian Orthodox religious text.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Remember the Periplus as an ancient account of Red Sea trade.</p>",
+      "q_am": "Periplus of the Erythrean Sea ስለ ምን ዓይነት ጽሑፍ እንደሆነ ይጠይቃል።",
+      "options_am": [
+        "It was the first known written reference to the history of Ethiopia and the Horn.",
+        "It was written by a Greek historian in the 6th Century A.D",
+        "It was a manuscript discovered in the 13th Century A.D.",
+        "It was a religious document written by Ethiopian Orthodox Church scholars."
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>Periplus of the Erythrean Sea ስለ ምን ዓይነት ጽሑፍ እንደሆነ ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Periplus በጥንታዊ ግሪክኛ የተጻፈ ስለ ቀይ ባሕርና ሕንድ ውቅያኖስ ወደቦችና ንግድ የሚገልጽ ጽሑፍ ነው። ስለ አዱሊስና ስለ ክልሉ ንግድ መረጃ ይሰጣል።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Place the text in the ancient period, around the first century AD. Read it as a trade and geographical account. Recognize its value as an early written source for the region.</p><h3>✅ ትክክለኛ መልስ: A. It was the first known written reference to the history of Ethiopia and the Horn.</h3><p>Option A is the best answer among the given alternatives.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>B. It is much earlier than the sixth century.</li><li>C. It is an ancient work, not a thirteenth-century discovery as stated.</li><li>D. It is a commercial-geographical account, not an Ethiopian Orthodox religious text.</li></ul><h3>📌 የፈተና ምክር</h3><p>Remember the Periplus as an ancient account of Red Sea trade.</p>"
+    },
+    {
+      "id": 21,
+      "q": "During its apogee of power, Aksum was successful to attain one of the following developments except:",
+      "o": [
+        "erecting long stelae or obelisks some of which are still standing",
+        "control of territories and states beyond Africa or the African littoral",
+        "possessing the technology and art of minting gold, silver and bronze coins of its own",
+        "Creating major naval and trading power in the world",
+        "None of the above"
+      ],
+      "options": [
+        "erecting long stelae or obelisks some of which are still standing",
+        "control of territories and states beyond Africa or the African littoral",
+        "possessing the technology and art of minting gold, silver and bronze coins of its own",
+        "Creating major naval and trading power in the world",
+        "None of the above"
+      ],
+      "a": 4,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Decide whether any listed achievement was not reached by Aksum at its height.</p><h3>🧠 Concepts from zero</h3><p>Apogee means the peak of power. Aksum is known for monumental stelae, its own coinage, influence across the Red Sea, and major maritime trade.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Check the surviving stelae.</li><li>Remember Aksumite coinage in gold, silver, and bronze.</li><li>Remember Aksum's influence in South Arabia and trade through Adulis.</li><li>All four listed developments describe recognized features of Aksum's power.</li></ol><h3>✅ Correct answer: E. None of the above</h3><p>Option E is the intended answer: none of A–D is an exception.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. erecting long stelae or obelisks some of which are still standing — Aksum erected monumental stelae.</li><li>B. control of territories and states beyond Africa or the African littoral — Aksum extended influence across the Red Sea into parts of South Arabia.</li><li>C. possessing the technology and art of minting gold, silver and bronze coins of its own — Aksum minted its own gold, silver, and bronze coins.</li><li>D. Creating major naval and trading power in the world — Aksum was a major Red Sea trading power.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Apogee means peak. Revise monuments, coins, overseas influence, and trade together.</p>",
+      "q_am": "በከፍተኛ የኃይል ዘመኑ አክሱም ካደረጋቸው ስኬቶች ውስጥ ያልነበረውን ይጠይቃል።",
+      "options_am": [
+        "erecting long stelae or obelisks some of which are still standing",
+        "control of territories and states beyond Africa or the African littoral",
+        "possessing the technology and art of minting gold, silver and bronze coins of its own",
+        "Creating major naval and trading power in the world",
+        "None of the above"
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>በከፍተኛ የኃይል ዘመኑ አክሱም ካደረጋቸው ስኬቶች ውስጥ ያልነበረውን ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Apogee (ከፍተኛ ጫፍ) ማለት የመንግሥት ኃይል ከፍተኛ የደረሰበት ዘመን ነው። አክሱም ሐውልት አቆመ፣ ሳንቲም አመረተ፣ ከቀይ ባሕር ማዶ ተፅዕኖ አሳደረ፣ በባሕር ንግድም ታወቀ።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Check the surviving stelae. Remember Aksumite coinage in gold, silver, and bronze. Remember Aksum's influence in South Arabia and trade through Adulis. All four listed developments describe recognized features of Aksum's power.</p><h3>✅ ትክክለኛ መልስ: E. None of the above</h3><p>Option E is the intended answer: none of A–D is an exception.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. Aksum erected monumental stelae.</li><li>B. Aksum extended influence across the Red Sea into parts of South Arabia.</li><li>C. Aksum minted its own gold, silver, and bronze coins.</li><li>D. Aksum was a major Red Sea trading power.</li></ul><h3>📌 የፈተና ምክር</h3><p>Apogee means peak. Revise monuments, coins, overseas influence, and trade together.</p>"
+    },
+    {
+      "id": 22,
+      "q": "What was a key feature of the writings found in Ethiopian monasteries from the 7th century onward?",
+      "o": [
+        "They were primarily written in Arabic, focusing on the development of Islam.",
+        "They provided detailed economic records of trade and agriculture.",
+        "They were religious in nature, with manuscripts like the list of medieval kings and their history.",
+        "They were primarily written in modern languages like Amharic and focused on daily life."
+      ],
+      "options": [
+        "They were primarily written in Arabic, focusing on the development of Islam.",
+        "They provided detailed economic records of trade and agriculture.",
+        "They were religious in nature, with manuscripts like the list of medieval kings and their history.",
+        "They were primarily written in modern languages like Amharic and focused on daily life."
+      ],
+      "a": 2,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Identify the main character of manuscripts preserved in Ethiopian monasteries.</p><h3>🧠 Concepts from zero</h3><p>Monasteries preserved religious texts, often in Ge'ez. Some manuscripts also recorded royal lists and histories.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Monks copied and preserved religious works.</li><li>Some texts also included royal and historical records.</li><li>Religious content was the main feature.</li></ol><h3>✅ Correct answer: C. They were religious in nature, with manuscripts like the list of medieval kings and their history.</h3><p>Option C best describes the religious nature and historical value of monastic writings.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. They were primarily written in Arabic, focusing on the development of Islam. — They were not primarily Arabic works about Islam.</li><li>B. They provided detailed economic records of trade and agriculture. — Economic records were not the defining feature.</li><li>D. They were primarily written in modern languages like Amharic and focused on daily life. — Many texts were in Ge'ez, not modern Amharic.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Remember monasteries as centres of religious learning and manuscript preservation.</p>",
+      "q_am": "ከ7ኛው ክፍለ ዘመን ጀምሮ በገዳማት የተገኙ ጽሑፎች ዋና ባህሪ ምን እንደነበር ይጠይቃል።",
+      "options_am": [
+        "They were primarily written in Arabic, focusing on the development of Islam.",
+        "They provided detailed economic records of trade and agriculture.",
+        "They were religious in nature, with manuscripts like the list of medieval kings and their history.",
+        "They were primarily written in modern languages like Amharic and focused on daily life."
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>ከ7ኛው ክፍለ ዘመን ጀምሮ በገዳማት የተገኙ ጽሑፎች ዋና ባህሪ ምን እንደነበር ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>ገዳማት የትምህርትና የመጻሕፍት ጥበቃ ማዕከላት ነበሩ። ብዙ ጽሑፎች ሃይማኖታዊ ነበሩ፤ አንዳንዶቹም የነገሥታት ዝርዝርና የመንግሥታት ታሪክ ይዘዋል።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Monks copied and preserved religious works. Some texts also included royal and historical records. Religious content was the main feature.</p><h3>✅ ትክክለኛ መልስ: C. They were religious in nature, with manuscripts like the list of medieval kings and their history.</h3><p>Option C best describes the religious nature and historical value of monastic writings.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. They were not primarily Arabic works about Islam.</li><li>B. Economic records were not the defining feature.</li><li>D. Many texts were in Ge'ez, not modern Amharic.</li></ul><h3>📌 የፈተና ምክር</h3><p>Remember monasteries as centres of religious learning and manuscript preservation.</p>"
+    },
+    {
+      "id": 23,
+      "q": "Which one of the following ancient civilization influenced Damat's culture?",
+      "o": [
+        "Romans",
+        "Greeks",
+        "Egyptians",
+        "Sabeans"
+      ],
+      "options": [
+        "Romans",
+        "Greeks",
+        "Egyptians",
+        "Sabeans"
+      ],
+      "a": 3,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Identify the ancient civilization that strongly influenced D'mt.</p><h3>🧠 Concepts from zero</h3><p>D'mt was an ancient state in the northern Horn. Its culture shows strong South Arabian connections, including Sabaean influence.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Locate D'mt in the northern Horn.</li><li>Recall the Red Sea connection with South Arabia.</li><li>Identify the Sabaeans as an important cultural influence.</li></ol><h3>✅ Correct answer: D. Sabeans</h3><p>The Sabaeans are the best answer.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. Romans — Roman influence is not the main link asked here.</li><li>B. Greeks — Greek influence existed in the wider ancient world, but is not the best answer.</li><li>C. Egyptians — Egypt had regional contacts, but Sabaean influence is the specific connection.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Connect D'mt with South Arabia and the Sabaeans.</p>",
+      "q_am": "የዳማትን ባህል የተፅዕኖ ያደረገውን ጥንታዊ ሥልጣኔ ይጠይቃል።",
+      "options_am": [
+        "Romans",
+        "Greeks",
+        "Egyptians",
+        "Sabeans"
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>የዳማትን ባህል የተፅዕኖ ያደረገውን ጥንታዊ ሥልጣኔ ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>ዳማት በሰሜን ኢትዮጵያና ኤርትራ አካባቢ የነበረ ጥንታዊ መንግሥት ነው። ከቀይ ባሕር ማዶ ከደቡብ አረቢያ ጋር ጠንካራ ግንኙነት ነበረው።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Locate D'mt in the northern Horn. Recall the Red Sea connection with South Arabia. Identify the Sabaeans as an important cultural influence.</p><h3>✅ ትክክለኛ መልስ: D. Sabeans</h3><p>The Sabaeans are the best answer.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. Roman influence is not the main link asked here.</li><li>B. Greek influence existed in the wider ancient world, but is not the best answer.</li><li>C. Egypt had regional contacts, but Sabaean influence is the specific connection.</li></ul><h3>📌 የፈተና ምክር</h3><p>Connect D'mt with South Arabia and the Sabaeans.</p>"
+    },
+    {
+      "id": 24,
+      "q": "Which one of the following Egyptian pharaoh is most famous for conducting expeditions to punt?",
+      "o": [
+        "Asosi",
+        "Sahure",
+        "Akhenaten",
+        "Hatshepsut"
+      ],
+      "options": [
+        "Asosi",
+        "Sahure",
+        "Akhenaten",
+        "Hatshepsut"
+      ],
+      "a": 3,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Name the Egyptian pharaoh famous for expeditions to Punt.</p><h3>🧠 Concepts from zero</h3><p>Punt was an ancient trading region. Hatshepsut's famous expedition is shown in reliefs at her temple at Deir el-Bahri.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Punt was known through trade in valuable goods.</li><li>Hatshepsut ruled during Egypt's Eighteenth Dynasty.</li><li>Her expedition is especially famous in Egyptian records.</li></ol><h3>✅ Correct answer: D. Hatshepsut</h3><p>Hatshepsut is most famously associated with the celebrated Punt expedition.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. Asosi — Asosi is not the pharaoh associated with the famous expedition.</li><li>B. Sahure — Sahure had earlier Punt connections, but Hatshepsut is the best-known answer.</li><li>C. Akhenaten — Akhenaten is best known for religious reforms.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Link Hatshepsut with Punt and Deir el-Bahri.</p>",
+      "q_am": "ወደ ፑንት ጉዞዎችን በማድረግ የታወቀችውን የግብፅ ፈርዖን ይጠይቃል።",
+      "options_am": [
+        "Asosi",
+        "Sahure",
+        "Akhenaten",
+        "Hatshepsut"
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>ወደ ፑንት ጉዞዎችን በማድረግ የታወቀችውን የግብፅ ፈርዖን ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Punt ከጥንት ግብፅ ጋር የንግድ ግንኙነት የነበረው ክልል ነው። Hatshepsut ወደዚያ ያደረገችው ታዋቂ ጉዞ በDeir el-Bahri ቤተ መቅደስ ላይ በሥዕል ተመዝግቧል።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Punt was known through trade in valuable goods. Hatshepsut ruled during Egypt's Eighteenth Dynasty. Her expedition is especially famous in Egyptian records.</p><h3>✅ ትክክለኛ መልስ: D. Hatshepsut</h3><p>Hatshepsut is most famously associated with the celebrated Punt expedition.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. Asosi is not the pharaoh associated with the famous expedition.</li><li>B. Sahure had earlier Punt connections, but Hatshepsut is the best-known answer.</li><li>C. Akhenaten is best known for religious reforms.</li></ul><h3>📌 የፈተና ምክር</h3><p>Link Hatshepsut with Punt and Deir el-Bahri.</p>"
+    },
+    {
+      "id": 25,
+      "q": "Which one of the following is not the main factor for the decline of Aksum in the 8th C?",
+      "o": [
+        "Environmental degradation and decline in agricultural production.",
+        "Rebellion of Bejja People and Yodit",
+        "The conquest of Red Sea and Adulis by Arabs.",
+        "The invasion of the lucrative ports by Europeans."
+      ],
+      "options": [
+        "Environmental degradation and decline in agricultural production.",
+        "Rebellion of Bejja People and Yodit",
+        "The conquest of Red Sea and Adulis by Arabs.",
+        "The invasion of the lucrative ports by Europeans."
+      ],
+      "a": 3,
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Choose the factor that was not a main cause of Aksum's eighth-century decline.</p><h3>🧠 Concepts from zero</h3><p>Aksum's decline had several causes, including environmental and agricultural pressure, political-military challenges, and loss of Red Sea trade access.</p><h3>🔢 Step-by-step understanding</h3><ol><li>Environmental decline could reduce farming output.</li><li>Beja resistance and the tradition of Yodit are linked with accounts of political pressure.</li><li>Arab expansion affected Red Sea routes and Adulis.</li><li>European invasions of ports belong to a much later period.</li></ol><h3>✅ Correct answer: D. The invasion of the lucrative ports by Europeans.</h3><p>Option D is not a main cause of the eighth-century decline.</p><h3>❌ Why each other option is wrong</h3><ul><li>A. Environmental degradation and decline in agricultural production. — Environmental and agricultural pressure are commonly discussed contributing factors.</li><li>B. Rebellion of Bejja People and Yodit — Beja resistance and Yodit are associated with accounts of Aksum's weakening.</li><li>C. The conquest of Red Sea and Adulis by Arabs. — Arab control affected Red Sea trade and Adulis.</li></ul><h3>📌 Conclusion and exam tip</h3><p>Use chronology: reject explanations belonging to a much later period.</p>",
+      "q_am": "በ8ኛው ክፍለ ዘመን የአክሱም ውድቀት ዋና ምክንያት ያልነበረውን ይጠይቃል።",
+      "options_am": [
+        "Environmental degradation and decline in agricultural production.",
+        "Rebellion of Bejja People and Yodit",
+        "The conquest of Red Sea and Adulis by Arabs.",
+        "The invasion of the lucrative ports by Europeans."
+      ],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>በ8ኛው ክፍለ ዘመን የአክሱም ውድቀት ዋና ምክንያት ያልነበረውን ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>የአክሱም ውድቀት ከአካባቢ መበላሸት፣ ከግብርና ምርት መቀነስ፣ ከፖለቲካዊ ተቃውሞና ከቀይ ባሕር ንግድ መዳከም ጋር ይያያዛል። የአውሮፓውያን ወረራ ግን ከዚያ በኋላ የተከሰተ ነው።</p><h3>🔢 ደረጃ በደረጃ</h3><p>Environmental decline could reduce farming output. Beja resistance and the tradition of Yodit are linked with accounts of political pressure. Arab expansion affected Red Sea routes and Adulis. European invasions of ports belong to a much later period.</p><h3>✅ ትክክለኛ መልስ: D. The invasion of the lucrative ports by Europeans.</h3><p>Option D is not a main cause of the eighth-century decline.</p><h3>❌ ሌሎች ምርጫዎች</h3><ul><li>A. Environmental and agricultural pressure are commonly discussed contributing factors.</li><li>B. Beja resistance and Yodit are associated with accounts of Aksum's weakening.</li><li>C. Arab control affected Red Sea trade and Adulis.</li></ul><h3>📌 የፈተና ምክር</h3><p>Use chronology: reject explanations belonging to a much later period.</p>"
+    },
+    {
+      "id": 26,
+      "type": "short_answer",
+      "q": "What were the main reasons that led King Lalibela to construct the Rock-hewn churches during the 12th Century?",
+      "o": [],
+      "options": [],
+      "a": -1,
+      "answer": "King Lalibela is traditionally associated with creating a sacred centre representing Jerusalem in Ethiopia. The churches supported Christian worship and pilgrimage, especially when travel to Jerusalem was difficult. The complex also expressed the religious commitment and political legitimacy of the Zagwe dynasty.",
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Why did King Lalibela support churches carved from solid rock?</p><h3>🧠 Concepts from zero</h3><p>Rock-hewn means carved from natural rock. Pilgrimage is a journey to a holy place. Jerusalem was a major sacred destination for Christians.</p><h3>🔢 Step by step</h3><ol><li>Christianity was deeply established in the Ethiopian highlands.</li><li>Jerusalem was an important Christian pilgrimage destination.</li><li>Travel there could be difficult or unsafe.</li><li>Lalibela supported a sacred complex symbolically connected with Jerusalem.</li><li>The churches served worshippers and expressed Zagwe religious and political authority.</li></ol><h3>✅ Model answer</h3><p>To create a sacred centre representing Jerusalem, support Christian worship and pilgrimage, and strengthen the religious identity and legitimacy of the Zagwe dynasty.</p><h3>📌 Exam tip</h3><p>Include Jerusalem symbolism, worship and pilgrimage, and Zagwe authority.</p>",
+      "q_am": "በ12ኛው ክፍለ ዘመን ንጉሥ ላሊበላ የድንጋይ ውስጥ የተቆረጡ ቤተ ክርስቲያናትን እንዲገነቡ ያነሳሱት ዋና ምክንያቶች ምን ነበሩ?",
+      "options_am": [],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>ላሊበላ ቤተ ክርስቲያናቱን ለምን እንዲገነቡ እንዳደረገ ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Rock-hewn ማለት ከተፈጥሮ ድንጋይ ውስጥ በመቆፈርና በመቅረጽ የተሠራ ማለት ነው። Pilgrimage (የሃይማኖት ጉዞ) ወደ ቅዱስ ቦታ መጓዝ ነው።</p><h3>🔢 ደረጃ በደረጃ</h3><ol><li>ክርስትና በኢትዮጵያ ከፍተኛ ቦታ ነበረው።</li><li>ኢየሩሳሌም ለክርስቲያኖች ቅዱስ ቦታ ነበረች።</li><li>ወደዚያ መጓዝ አንዳንድ ጊዜ አስቸጋሪ ነበር።</li><li>ላሊበላ በኢትዮጵያ ውስጥ ኢየሩሳሌምን በምሳሌ የሚወክል ቅዱስ ማዕከል ለመፍጠር አገዘ።</li><li>ቤተ ክርስቲያናቱ ለአምልኮና ለሐጅ ጉዞ አገለገሉ፤ የዛግዌንም ሥልጣን አሳዩ።</li></ol><h3>✅ የሞዴል መልስ</h3><p>ኢየሩሳሌምን በምሳሌ የሚወክል ቅዱስ ማዕከል ለመፍጠር፣ የክርስቲያን አምልኮንና ሐጅን ለማበረታታት፣ የዛግዌን ሃይማኖታዊና ፖለቲካዊ ሥልጣን ለማጠናከር።</p><h3>📌 የፈተና ምክር</h3><p>ሶስቱን ነጥቦች አትርሳ፦ ኢየሩሳሌም፣ አምልኮና ሐጅ፣ የዛግዌ ሥልጣን።</p>"
+    },
+    {
+      "id": 27,
+      "type": "short_answer",
+      "q": "List the major developments during the Neolithic period?",
+      "o": [],
+      "options": [],
+      "a": -1,
+      "answer": "Major developments included farming and food production; domestication of plants and animals; permanent villages and settled life; polished stone tools; pottery and food storage; weaving and crafts; population growth; and more complex social organization. These developments occurred at different times in different regions.",
+      "explain": "<h3>🎯 What is the question asking?</h3><p>List the major changes that distinguish the Neolithic period.</p><h3>🧠 Concepts from zero</h3><p>Neolithic means New Stone Age. It is associated with polished stone tools and major changes in food production and settlement.</p><h3>🔢 Chronological understanding</h3><ol><li>People increasingly grew crops.</li><li>They domesticated useful plants and animals.</li><li>Farming encouraged more permanent villages.</li><li>Polished stone tools supported farming and building.</li><li>Pottery helped people cook and store food.</li><li>Weaving and other crafts developed.</li><li>Food surpluses and settled life supported population growth and more complex social organization.</li></ol><h3>✅ Model answer</h3><p>Farming, domestication, permanent settlements, polished stone tools, pottery, food storage, weaving and crafts, population growth, and social complexity.</p><h3>📌 Exam tip</h3><p>Organize from food production to settled life, tools, crafts, and social change.</p>",
+      "q_am": "በNeolithic ዘመን የተከሰቱትን ዋና ዋና እድገቶች ዘርዝር።",
+      "options_am": [],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>የኒዮሊቲክ ዘመንን የሚለዩ ዋና ለውጦችን እንድትዘረዝር ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Neolithic (አዲስ የድንጋይ ዘመን) የተለሰለሱ የድንጋይ መሣሪያዎችና በምግብ ማምረት የታየ ትልቅ ለውጥ ያለበት ዘመን ነው።</p><h3>🔢 በቅደም ተከተል</h3><ol><li>ግብርናና ሰብል ማምረት ተስፋፋ።</li><li>እንስሳትና እፅዋት ማላመድ ተጀመረ።</li><li>ቋሚ መንደሮች ተቋቋሙ።</li><li>የተለሰለሱ የድንጋይ መሣሪያዎች ተሻሻሉ።</li><li>ሸክላ ዕቃዎች ለማብሰልና ለማከማቸት አገለገሉ።</li><li>ሽመናና ሌሎች የእጅ ሙያዎች አደጉ።</li><li>የምግብ ትርፍና ቋሚ ኑሮ የሕዝብ ብዛትንና ማኅበራዊ ውስብስብነትን አሳደጉ።</li></ol><h3>✅ የሞዴል መልስ</h3><p>ግብርና፣ የእንስሳትና እፅዋት ማላመድ፣ ቋሚ ሰፈራ፣ የተለሰለሱ መሣሪያዎች፣ ሸክላ፣ ምግብ ማከማቻ፣ ሽመና፣ የሕዝብ እድገትና የማኅበራዊ ድርጅት መወሳሰብ።</p><h3>📌 የፈተና ምክር</h3><p>ከግብርና ጀምር፤ ከዚያ ሰፈራ፣ መሣሪያ፣ ሙያና ማኅበራዊ ለውጥን ጻፍ።</p>"
+    },
+    {
+      "id": 28,
+      "type": "short_answer",
+      "q": "Compare and contrast the state of Aksum and Zagwe dynasty?",
+      "o": [],
+      "options": [],
+      "a": -1,
+      "answer": "Similarities: Both were important Christian states in the Ethiopian highlands and left major cultural and religious legacies. Differences: Aksum developed earlier, centred on Aksum, and became a major Red Sea trading power through Adulis. It is known for coinage, inscriptions, and monumental stelae. The Zagwe dynasty ruled in the medieval period, with its centre at Roha (Lalibela), and is especially remembered for the rock-hewn churches and Christian pilgrimage complex.",
+      "explain": "<h3>🎯 What is the question asking?</h3><p>Compare similarities and differences between two Christian states from different periods.</p><h3>🧠 Concepts from zero</h3><p>A state is an organized political community. A dynasty is a line of rulers. Compare means show similarities; contrast means show differences.</p><h3>🔢 Step-by-step comparison</h3><ol><li><b>Time:</b> Aksum developed in antiquity; Zagwe ruled in the medieval period before 1270.</li><li><b>Centre:</b> Aksum's centre was Aksum. Zagwe's centre was Roha, later known as Lalibela.</li><li><b>Religion:</b> Both supported Christianity.</li><li><b>Economy:</b> Aksum was strongly connected to Red Sea trade through Adulis and minted coins.</li><li><b>Architecture:</b> Aksum is famous for stelae and stone buildings; Zagwe is famous for Lalibela's rock-hewn churches.</li><li><b>Legacy:</b> Both shaped Ethiopian religious and cultural history.</li></ol><h3>✅ Model answer</h3><p>Both were Christian states. Aksum was earlier and became a major Red Sea trading power, known for coins, inscriptions, and stelae. Zagwe was a medieval highland dynasty centred on Roha/Lalibela, famous for its rock-hewn churches and pilgrimage tradition.</p><h3>📌 Exam tip</h3><p>Compare period, centre, religion, economy, and architecture.</p>",
+      "q_am": "የአክሱምን መንግሥትና የዛግዌን ሥርወ መንግሥት አወዳድር፤ ተመሳሳይነታቸውንና ልዩነታቸውን ግለጽ።",
+      "options_am": [],
+      "explain_am": "<h3>🎯 ጥያቄው</h3><p>የሁለቱን መንግሥታት ተመሳሳይነትና ልዩነት እንድታብራራ ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>State (መንግሥት) የተደራጀ ፖለቲካዊ ማኅበረሰብ ነው። Dynasty (ሥርወ መንግሥት) በአንድ የገዢ ዘር የሚተላለፍ ንግሥና ነው።</p><h3>🔢 ደረጃ በደረጃ ንጽጽር</h3><ol><li><b>ዘመን:</b> አክሱም በጥንት ዘመን ነበር፤ ዛግዌ በመካከለኛው ዘመን ገዛ።</li><li><b>ማዕከል:</b> የአክሱም ማዕከል አክሱም ከተማ ነበር፤ የዛግዌ ማዕከል ሮሃ/ላሊበላ ነበር።</li><li><b>ሃይማኖት:</b> ሁለቱም ክርስትናን ደግፈዋል።</li><li><b>ኢኮኖሚ:</b> አክሱም በአዱሊስ በኩል ከቀይ ባሕር ንግድ ጋር ተያይዞ ሳንቲም ያመርት ነበር።</li><li><b>ሕንፃ:</b> አክሱም በሐውልቶች ይታወቃል፤ ዛግዌ በላሊበላ የድንጋይ ውስጥ በተቆረጡ ቤተ ክርስቲያናት ይታወቃል።</li><li><b>ውርስ:</b> ሁለቱም በኢትዮጵያ ሃይማኖትና ባህል ላይ ተፅዕኖ አሳድረዋል።</li></ol><h3>✅ የሞዴል መልስ</h3><p>ሁለቱም የክርስትና መንግሥታት ነበሩ። አክሱም ቀደም ብሎ የተነሳ ሲሆን በቀይ ባሕር ንግድ፣ በሳንቲምና በሐውልት ይታወቃል። ዛግዌ በሮሃ/ላሊበላ ማዕከል ያደረገ የመካከለኛው ዘመን ሥርወ መንግሥት ሲሆን በድንጋይ ውስጥ በተቆረጡ ቤተ ክርስቲያናት ይታወቃል።</p><h3>📌 የፈተና ምክር</h3><p>ዘመን፣ ማዕከል፣ ሃይማኖት፣ ኢኮኖሚና ሕንፃ በሚሉ ነጥቦች አወዳድር።</p>"
+    }
+  ]
+}
