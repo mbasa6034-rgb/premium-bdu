@@ -1,6 +1,6 @@
 {
   "exam": "mid",
-  "course": "History",
+  "course": "History of Ethiopia and the Horn",
   "year": 2017,
   "year_level": 1,
   "semester": 1,
@@ -637,39 +637,84 @@
       "id": 26,
       "type": "short_answer",
       "q": "What were the main reasons that led King Lalibela to construct the Rock-hewn churches during the 12th Century?",
-      "o": [],
-      "options": [],
-      "a": -1,
+      "o": [
+        "To create an Ethiopian sacred centre representing Jerusalem, support Christian worship and pilgrimage, and strengthen Zagwe religious authority.",
+        "To move the capital of the Aksumite kingdom to the Red Sea coast and control overseas trade.",
+        "To establish a military fortress against the early Portuguese and Ottoman armies.",
+        "To replace Christianity with Islam and encourage trade with the Arabian Peninsula."
+      ],
+      "options": [
+        "To create an Ethiopian sacred centre representing Jerusalem, support Christian worship and pilgrimage, and strengthen Zagwe religious authority.",
+        "To move the capital of the Aksumite kingdom to the Red Sea coast and control overseas trade.",
+        "To establish a military fortress against the early Portuguese and Ottoman armies.",
+        "To replace Christianity with Islam and encourage trade with the Arabian Peninsula."
+      ],
+      "a": 0,
       "answer": "King Lalibela is traditionally associated with creating a sacred centre representing Jerusalem in Ethiopia. The churches supported Christian worship and pilgrimage, especially when travel to Jerusalem was difficult. The complex also expressed the religious commitment and political legitimacy of the Zagwe dynasty.",
       "explain": "<h3>🎯 What is the question asking?</h3><p>Why did King Lalibela support churches carved from solid rock?</p><h3>🧠 Concepts from zero</h3><p>Rock-hewn means carved from natural rock. Pilgrimage is a journey to a holy place. Jerusalem was a major sacred destination for Christians.</p><h3>🔢 Step by step</h3><ol><li>Christianity was deeply established in the Ethiopian highlands.</li><li>Jerusalem was an important Christian pilgrimage destination.</li><li>Travel there could be difficult or unsafe.</li><li>Lalibela supported a sacred complex symbolically connected with Jerusalem.</li><li>The churches served worshippers and expressed Zagwe religious and political authority.</li></ol><h3>✅ Model answer</h3><p>To create a sacred centre representing Jerusalem, support Christian worship and pilgrimage, and strengthen the religious identity and legitimacy of the Zagwe dynasty.</p><h3>📌 Exam tip</h3><p>Include Jerusalem symbolism, worship and pilgrimage, and Zagwe authority.</p>",
       "q_am": "በ12ኛው ክፍለ ዘመን ንጉሥ ላሊበላ የድንጋይ ውስጥ የተቆረጡ ቤተ ክርስቲያናትን እንዲገነቡ ያነሳሱት ዋና ምክንያቶች ምን ነበሩ?",
-      "options_am": [],
+      "options_am": [
+        "ኢየሩሳሌምን በምሳሌ የሚወክል ቅዱስ ማዕከል ለመፍጠር፣ አምልኮንና ሐጅን ለማበረታታት፣ የዛግዌን ሃይማኖታዊ ሥልጣን ለማጠናከር።",
+        "የአክሱምን ዋና ከተማ ወደ ቀይ ባሕር ዳርቻ ለማዛወርና የባሕር ንግድን ለመቆጣጠር።",
+        "በፖርቱጋልና በኦቶማን ጦር ላይ ወታደራዊ ምሽግ ለመገንባት።",
+        "ክርስትናን በእስልምና ለመተካትና ከዓረብ አገሮች ጋር ንግድን ለማበረታታት።"
+      ],
       "explain_am": "<h3>🎯 ጥያቄው</h3><p>ላሊበላ ቤተ ክርስቲያናቱን ለምን እንዲገነቡ እንዳደረገ ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Rock-hewn ማለት ከተፈጥሮ ድንጋይ ውስጥ በመቆፈርና በመቅረጽ የተሠራ ማለት ነው። Pilgrimage (የሃይማኖት ጉዞ) ወደ ቅዱስ ቦታ መጓዝ ነው።</p><h3>🔢 ደረጃ በደረጃ</h3><ol><li>ክርስትና በኢትዮጵያ ከፍተኛ ቦታ ነበረው።</li><li>ኢየሩሳሌም ለክርስቲያኖች ቅዱስ ቦታ ነበረች።</li><li>ወደዚያ መጓዝ አንዳንድ ጊዜ አስቸጋሪ ነበር።</li><li>ላሊበላ በኢትዮጵያ ውስጥ ኢየሩሳሌምን በምሳሌ የሚወክል ቅዱስ ማዕከል ለመፍጠር አገዘ።</li><li>ቤተ ክርስቲያናቱ ለአምልኮና ለሐጅ ጉዞ አገለገሉ፤ የዛግዌንም ሥልጣን አሳዩ።</li></ol><h3>✅ የሞዴል መልስ</h3><p>ኢየሩሳሌምን በምሳሌ የሚወክል ቅዱስ ማዕከል ለመፍጠር፣ የክርስቲያን አምልኮንና ሐጅን ለማበረታታት፣ የዛግዌን ሃይማኖታዊና ፖለቲካዊ ሥልጣን ለማጠናከር።</p><h3>📌 የፈተና ምክር</h3><p>ሶስቱን ነጥቦች አትርሳ፦ ኢየሩሳሌም፣ አምልኮና ሐጅ፣ የዛግዌ ሥልጣን።</p>"
     },
     {
       "id": 27,
       "type": "short_answer",
       "q": "List the major developments during the Neolithic period?",
-      "o": [],
-      "options": [],
-      "a": -1,
+      "o": [
+        "The invention of iron weapons, large-scale factories, coin minting, and modern written government.",
+        "Farming, domestication of plants and animals, permanent settlements, polished stone tools, pottery, food storage, weaving, and more complex communities.",
+        "The beginning of industrial production, steam power, and urban factories.",
+        "The development of long-distance ocean navigation and modern nation-states."
+      ],
+      "options": [
+        "The invention of iron weapons, large-scale factories, coin minting, and modern written government.",
+        "Farming, domestication of plants and animals, permanent settlements, polished stone tools, pottery, food storage, weaving, and more complex communities.",
+        "The beginning of industrial production, steam power, and urban factories.",
+        "The development of long-distance ocean navigation and modern nation-states."
+      ],
+      "a": 1,
       "answer": "Major developments included farming and food production; domestication of plants and animals; permanent villages and settled life; polished stone tools; pottery and food storage; weaving and crafts; population growth; and more complex social organization. These developments occurred at different times in different regions.",
       "explain": "<h3>🎯 What is the question asking?</h3><p>List the major changes that distinguish the Neolithic period.</p><h3>🧠 Concepts from zero</h3><p>Neolithic means New Stone Age. It is associated with polished stone tools and major changes in food production and settlement.</p><h3>🔢 Chronological understanding</h3><ol><li>People increasingly grew crops.</li><li>They domesticated useful plants and animals.</li><li>Farming encouraged more permanent villages.</li><li>Polished stone tools supported farming and building.</li><li>Pottery helped people cook and store food.</li><li>Weaving and other crafts developed.</li><li>Food surpluses and settled life supported population growth and more complex social organization.</li></ol><h3>✅ Model answer</h3><p>Farming, domestication, permanent settlements, polished stone tools, pottery, food storage, weaving and crafts, population growth, and social complexity.</p><h3>📌 Exam tip</h3><p>Organize from food production to settled life, tools, crafts, and social change.</p>",
       "q_am": "በNeolithic ዘመን የተከሰቱትን ዋና ዋና እድገቶች ዘርዝር።",
-      "options_am": [],
+      "options_am": [
+        "የብረት ጦር መሣሪያ፣ ፋብሪካ፣ ሳንቲም ማተምና ዘመናዊ መንግሥት መጀመር።",
+        "ግብርና፣ የእፅዋትና እንስሳት ማላመድ፣ ቋሚ ሰፈራ፣ የተለሰለሱ የድንጋይ መሣሪያዎች፣ ሸክላ፣ ምግብ ማከማቸት፣ ሽመናና የማኅበረሰብ መወሳሰብ።",
+        "የኢንዱስትሪ ምርት፣ የእንፋሎት ኃይልና የከተማ ፋብሪካዎች መጀመር።",
+        "የረጅም ርቀት ውቅያኖስ ጉዞና ዘመናዊ ብሔራዊ መንግሥታት መፈጠር።"
+      ],
       "explain_am": "<h3>🎯 ጥያቄው</h3><p>የኒዮሊቲክ ዘመንን የሚለዩ ዋና ለውጦችን እንድትዘረዝር ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>Neolithic (አዲስ የድንጋይ ዘመን) የተለሰለሱ የድንጋይ መሣሪያዎችና በምግብ ማምረት የታየ ትልቅ ለውጥ ያለበት ዘመን ነው።</p><h3>🔢 በቅደም ተከተል</h3><ol><li>ግብርናና ሰብል ማምረት ተስፋፋ።</li><li>እንስሳትና እፅዋት ማላመድ ተጀመረ።</li><li>ቋሚ መንደሮች ተቋቋሙ።</li><li>የተለሰለሱ የድንጋይ መሣሪያዎች ተሻሻሉ።</li><li>ሸክላ ዕቃዎች ለማብሰልና ለማከማቸት አገለገሉ።</li><li>ሽመናና ሌሎች የእጅ ሙያዎች አደጉ።</li><li>የምግብ ትርፍና ቋሚ ኑሮ የሕዝብ ብዛትንና ማኅበራዊ ውስብስብነትን አሳደጉ።</li></ol><h3>✅ የሞዴል መልስ</h3><p>ግብርና፣ የእንስሳትና እፅዋት ማላመድ፣ ቋሚ ሰፈራ፣ የተለሰለሱ መሣሪያዎች፣ ሸክላ፣ ምግብ ማከማቻ፣ ሽመና፣ የሕዝብ እድገትና የማኅበራዊ ድርጅት መወሳሰብ።</p><h3>📌 የፈተና ምክር</h3><p>ከግብርና ጀምር፤ ከዚያ ሰፈራ፣ መሣሪያ፣ ሙያና ማኅበራዊ ለውጥን ጻፍ።</p>"
     },
     {
       "id": 28,
       "type": "short_answer",
       "q": "Compare and contrast the state of Aksum and Zagwe dynasty?",
-      "o": [],
-      "options": [],
-      "a": -1,
+      "o": [
+        "Aksum and Zagwe were both Islamic trading states; Aksum was centred at Lalibela, while Zagwe controlled Adulis.",
+        "Aksum was a medieval dynasty known mainly for rock-hewn churches, while Zagwe was an ancient empire known for gold coins and Red Sea trade.",
+        "Both were Christian states; Aksum was earlier and known for Red Sea trade, coinage, inscriptions, and stelae, while Zagwe was a later medieval dynasty known especially for the rock-hewn churches at Lalibela.",
+        "Aksum and Zagwe existed at the same time and had identical capitals, economies, and architecture."
+      ],
+      "options": [
+        "Aksum and Zagwe were both Islamic trading states; Aksum was centred at Lalibela, while Zagwe controlled Adulis.",
+        "Aksum was a medieval dynasty known mainly for rock-hewn churches, while Zagwe was an ancient empire known for gold coins and Red Sea trade.",
+        "Both were Christian states; Aksum was earlier and known for Red Sea trade, coinage, inscriptions, and stelae, while Zagwe was a later medieval dynasty known especially for the rock-hewn churches at Lalibela.",
+        "Aksum and Zagwe existed at the same time and had identical capitals, economies, and architecture."
+      ],
+      "a": 2,
       "answer": "Similarities: Both were important Christian states in the Ethiopian highlands and left major cultural and religious legacies. Differences: Aksum developed earlier, centred on Aksum, and became a major Red Sea trading power through Adulis. It is known for coinage, inscriptions, and monumental stelae. The Zagwe dynasty ruled in the medieval period, with its centre at Roha (Lalibela), and is especially remembered for the rock-hewn churches and Christian pilgrimage complex.",
       "explain": "<h3>🎯 What is the question asking?</h3><p>Compare similarities and differences between two Christian states from different periods.</p><h3>🧠 Concepts from zero</h3><p>A state is an organized political community. A dynasty is a line of rulers. Compare means show similarities; contrast means show differences.</p><h3>🔢 Step-by-step comparison</h3><ol><li><b>Time:</b> Aksum developed in antiquity; Zagwe ruled in the medieval period before 1270.</li><li><b>Centre:</b> Aksum's centre was Aksum. Zagwe's centre was Roha, later known as Lalibela.</li><li><b>Religion:</b> Both supported Christianity.</li><li><b>Economy:</b> Aksum was strongly connected to Red Sea trade through Adulis and minted coins.</li><li><b>Architecture:</b> Aksum is famous for stelae and stone buildings; Zagwe is famous for Lalibela's rock-hewn churches.</li><li><b>Legacy:</b> Both shaped Ethiopian religious and cultural history.</li></ol><h3>✅ Model answer</h3><p>Both were Christian states. Aksum was earlier and became a major Red Sea trading power, known for coins, inscriptions, and stelae. Zagwe was a medieval highland dynasty centred on Roha/Lalibela, famous for its rock-hewn churches and pilgrimage tradition.</p><h3>📌 Exam tip</h3><p>Compare period, centre, religion, economy, and architecture.</p>",
       "q_am": "የአክሱምን መንግሥትና የዛግዌን ሥርወ መንግሥት አወዳድር፤ ተመሳሳይነታቸውንና ልዩነታቸውን ግለጽ።",
-      "options_am": [],
+      "options_am": [
+        "አክሱምና ዛግዌ ሁለቱም የእስልምና ንግድ መንግሥታት ነበሩ፤ አክሱም ላሊበላ ላይ ማዕከል ነበረው።",
+        "አክሱም በድንጋይ ቤተ ክርስቲያናት የሚታወቅ የመካከለኛው ዘመን ሥርወ መንግሥት ነበር፤ ዛግዌ ግን በሳንቲምና በቀይ ባሕር ንግድ የሚታወቅ ጥንታዊ መንግሥት ነበር።",
+        "ሁለቱም የክርስትና መንግሥታት ነበሩ፤ አክሱም ቀደም ብሎ በቀይ ባሕር ንግድ፣ በሳንቲም፣ በጽሑፎችና በሐውልቶች ይታወቃል፤ ዛግዌ በኋላ በላሊበላ የድንጋይ ቤተ ክርስቲያናት ይታወቃል።",
+        "አክሱምና ዛግዌ በአንድ ጊዜ ነበሩ፤ ዋና ከተማቸው፣ ኢኮኖሚያቸውና ሕንፃቸውም አንድ ነበር።"
+      ],
       "explain_am": "<h3>🎯 ጥያቄው</h3><p>የሁለቱን መንግሥታት ተመሳሳይነትና ልዩነት እንድታብራራ ይጠይቃል።</p><h3>🧠 መሠረታዊ ግንዛቤ</h3><p>State (መንግሥት) የተደራጀ ፖለቲካዊ ማኅበረሰብ ነው። Dynasty (ሥርወ መንግሥት) በአንድ የገዢ ዘር የሚተላለፍ ንግሥና ነው።</p><h3>🔢 ደረጃ በደረጃ ንጽጽር</h3><ol><li><b>ዘመን:</b> አክሱም በጥንት ዘመን ነበር፤ ዛግዌ በመካከለኛው ዘመን ገዛ።</li><li><b>ማዕከል:</b> የአክሱም ማዕከል አክሱም ከተማ ነበር፤ የዛግዌ ማዕከል ሮሃ/ላሊበላ ነበር።</li><li><b>ሃይማኖት:</b> ሁለቱም ክርስትናን ደግፈዋል።</li><li><b>ኢኮኖሚ:</b> አክሱም በአዱሊስ በኩል ከቀይ ባሕር ንግድ ጋር ተያይዞ ሳንቲም ያመርት ነበር።</li><li><b>ሕንፃ:</b> አክሱም በሐውልቶች ይታወቃል፤ ዛግዌ በላሊበላ የድንጋይ ውስጥ በተቆረጡ ቤተ ክርስቲያናት ይታወቃል።</li><li><b>ውርስ:</b> ሁለቱም በኢትዮጵያ ሃይማኖትና ባህል ላይ ተፅዕኖ አሳድረዋል።</li></ol><h3>✅ የሞዴል መልስ</h3><p>ሁለቱም የክርስትና መንግሥታት ነበሩ። አክሱም ቀደም ብሎ የተነሳ ሲሆን በቀይ ባሕር ንግድ፣ በሳንቲምና በሐውልት ይታወቃል። ዛግዌ በሮሃ/ላሊበላ ማዕከል ያደረገ የመካከለኛው ዘመን ሥርወ መንግሥት ሲሆን በድንጋይ ውስጥ በተቆረጡ ቤተ ክርስቲያናት ይታወቃል።</p><h3>📌 የፈተና ምክር</h3><p>ዘመን፣ ማዕከል፣ ሃይማኖት፣ ኢኮኖሚና ሕንፃ በሚሉ ነጥቦች አወዳድር።</p>"
     }
   ]
