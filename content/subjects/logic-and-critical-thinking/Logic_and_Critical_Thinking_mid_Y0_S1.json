@@ -1,0 +1,655 @@
+{
+  "exam": "mid",
+  "course": "Logic and Critical Thinking",
+  "year": 0,
+  "semester": 1,
+  "title": "Mid Exam Year Unknown – Logic and Critical Thinking (Bahir Dar University)",
+  "title_am": "የማዕከላዊ ፈተና ዓመት ያልታወቀ – ሎጂክና ክሪቲካል ቲንኪንግ (ባሕር ዳር ዩኒቨርሲቲ)",
+  "items": [
+    {
+      "id": 1,
+      "type": "true_false",
+      "q": "In a moral discourse, normative ethics gets popularity with analytic tradition of philosophy.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>Normative ethics asks which actions and principles are morally right. Meta-ethics asks what moral words and judgments mean. The statement overstates the link between normative ethics and the analytic tradition.</b>.</p><h4>🧠 Concepts from zero</h4><p><b>Normative ethics asks which actions and principles are morally right. Meta-ethics asks what moral words and judgments mean. The statement overstates the link between normative ethics and the analytic tradition.</b>: The statement links normative ethics with the analytic tradition. The paper's intended distinction is that analytic philosophy is especially associated with analysis of meaning, language, and moral concepts; meta-ethics, rather than normative ethics, is its characteristic focus in this contrast. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>Normative ethics asks which actions and principles are morally right. Meta-ethics asks what moral words and judgments mean. The statement overstates the link between normative ethics and the analytic tradition.</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>False</b>. The statement links normative ethics with the analytic tradition. The paper's intended distinction is that analytic philosophy is especially associated with analysis of meaning, language, and moral concepts; meta-ethics, rather than normative ethics, is its characteristic focus in this contrast.</p><h4>❌ Why each wrong option is wrong</h4><p><b>True</b> is incorrect because it reverses the statement's evaluation. Compare the claim with the definition above.</p><h4>📌 Main concept</h4><p>The central idea is <b>Normative ethics asks which actions and principles are morally right. Meta-ethics asks what moral words and judgments mean. The statement overstates the link between normative ethics and the analytic tradition.</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "In a moral discourse, normative ethics gets popularity with analytic tradition of philosophy.",
+      "options_am": [
+        "True",
+        "False"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 2,
+      "type": "true_false",
+      "q": "In a valid argument, one can't accept the premise/s and deny the conclusion without contradiction.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>Validity concerns the connection between premises and conclusion, not whether the premises are actually true.</b>.</p><h4>🧠 Concepts from zero</h4><p><b>Validity concerns the connection between premises and conclusion, not whether the premises are actually true.</b>: This is the definition of deductive validity. If all premises are accepted as true, the conclusion must follow. Accepting the premises while rejecting the conclusion would conflict with the argument's logical form. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>Validity concerns the connection between premises and conclusion, not whether the premises are actually true.</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>True</b>. This is the definition of deductive validity. If all premises are accepted as true, the conclusion must follow. Accepting the premises while rejecting the conclusion would conflict with the argument's logical form.</p><h4>❌ Why each wrong option is wrong</h4><p><b>False</b> is incorrect because it reverses the statement's evaluation. Compare the claim with the definition above.</p><h4>📌 Main concept</h4><p>The central idea is <b>Validity concerns the connection between premises and conclusion, not whether the premises are actually true.</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "In a valid argument, one can't accept the premise/s and deny the conclusion without contradiction.",
+      "options_am": [
+        "True",
+        "False"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 3,
+      "type": "true_false",
+      "q": "Proving a claim to be true, in essence, is the hallmark of an argument.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>The key sign of an argument is that reasons are offered in support of a claim.</b>.</p><h4>🧠 Concepts from zero</h4><p><b>The key sign of an argument is that reasons are offered in support of a claim.</b>: An argument offers reasons (premises) to support a claim (conclusion). Its purpose is to give support for accepting the conclusion. An explanation, by contrast, helps us understand why or how something happened. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>The key sign of an argument is that reasons are offered in support of a claim.</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>True</b>. An argument offers reasons (premises) to support a claim (conclusion). Its purpose is to give support for accepting the conclusion. An explanation, by contrast, helps us understand why or how something happened.</p><h4>❌ Why each wrong option is wrong</h4><p><b>False</b> is incorrect because it reverses the statement's evaluation. Compare the claim with the definition above.</p><h4>📌 Main concept</h4><p>The central idea is <b>The key sign of an argument is that reasons are offered in support of a claim.</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Proving a claim to be true, in essence, is the hallmark of an argument.",
+      "options_am": [
+        "True",
+        "False"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 4,
+      "type": "true_false",
+      "q": "In recognizing arguments, explicit inferential claim is more important than implicit one.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>An argument can contain an implicit conclusion or an unstated connection. Do not judge only by indicator words.</b>.</p><h4>🧠 Concepts from zero</h4><p><b>An argument can contain an implicit conclusion or an unstated connection. Do not judge only by indicator words.</b>: An inferential claim may be stated openly or left unstated. Neither form is automatically more important. We must examine the context and determine whether the passage presents one claim as support for another. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>An argument can contain an implicit conclusion or an unstated connection. Do not judge only by indicator words.</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>False</b>. An inferential claim may be stated openly or left unstated. Neither form is automatically more important. We must examine the context and determine whether the passage presents one claim as support for another.</p><h4>❌ Why each wrong option is wrong</h4><p><b>True</b> is incorrect because it reverses the statement's evaluation. Compare the claim with the definition above.</p><h4>📌 Main concept</h4><p>The central idea is <b>An argument can contain an implicit conclusion or an unstated connection. Do not judge only by indicator words.</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "In recognizing arguments, explicit inferential claim is more important than implicit one.",
+      "options_am": [
+        "True",
+        "False"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 5,
+      "type": "true_false",
+      "q": "In determining the quality of an argument, it is not necessary that the alleged evidence to be factual.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>Validity alone checks logical form. Soundness also requires true premises.</b>.</p><h4>🧠 Concepts from zero</h4><p><b>Validity alone checks logical form. Soundness also requires true premises.</b>: Evidence matters when evaluating an argument. For a sound deductive argument, the reasoning must be valid and its premises must be true. Therefore, factual support is important to argument quality. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>Validity alone checks logical form. Soundness also requires true premises.</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>False</b>. Evidence matters when evaluating an argument. For a sound deductive argument, the reasoning must be valid and its premises must be true. Therefore, factual support is important to argument quality.</p><h4>❌ Why each wrong option is wrong</h4><p><b>True</b> is incorrect because it reverses the statement's evaluation. Compare the claim with the definition above.</p><h4>📌 Main concept</h4><p>The central idea is <b>Validity alone checks logical form. Soundness also requires true premises.</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "In determining the quality of an argument, it is not necessary that the alleged evidence to be factual.",
+      "options_am": [
+        "True",
+        "False"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "q": "Which one of the following sentences is not a statement?",
+      "o": [
+        "A. A valid argument can have a false conclusion.",
+        "B. This sentence is false.",
+        "C. Eternal happiness is the most important purpose in life.",
+        "D. Philosophy can't help to solve pressing problems of our days."
+      ],
+      "options": [
+        "A. A valid argument can have a false conclusion.",
+        "B. This sentence is false.",
+        "C. Eternal happiness is the most important purpose in life.",
+        "D. Philosophy can't help to solve pressing problems of our days."
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>statement; truth value; self-reference</b>.</p><h4>🧠 Concepts from zero</h4><p><b>statement; truth value; self-reference</b>: A statement is a sentence that can be true or false. Option B creates a self-referential paradox: if it is true, it is false; if false, it is true. The other options express claims that can be assessed as true or false. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>statement; truth value; self-reference</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>B. This sentence is false.</b>. A statement is a sentence that can be true or false. Option B creates a self-referential paradox: if it is true, it is false; if false, it is true. The other options express claims that can be assessed as true or false.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. A valid argument can have a false conclusion.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>C. Eternal happiness is the most important purpose in life.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. Philosophy can't help to solve pressing problems of our days.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>statement; truth value; self-reference</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Which one of the following sentences is not a statement?",
+      "options_am": [
+        "A. A valid argument can have a false conclusion.",
+        "B. This sentence is false.",
+        "C. Eternal happiness is the most important purpose in life.",
+        "D. Philosophy can't help to solve pressing problems of our days."
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "q": "One of the following is not among the basic features of philosophy?",
+      "o": [
+        "A. Asking fundamental questions",
+        "B. Systemic approach",
+        "C. Trivial reflection",
+        "D. Dispelling ignorance"
+      ],
+      "options": [
+        "A. Asking fundamental questions",
+        "B. Systemic approach",
+        "C. Trivial reflection",
+        "D. Dispelling ignorance"
+      ],
+      "a": 2,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>fundamental questions; systematic thinking; critical reflection</b>.</p><h4>🧠 Concepts from zero</h4><p><b>fundamental questions; systematic thinking; critical reflection</b>: Philosophy examines basic questions through careful, systematic and critical thought. Trivial reflection is not a defining feature; philosophical reflection aims at important and fundamental issues. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>fundamental questions; systematic thinking; critical reflection</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>C. Trivial reflection</b>. Philosophy examines basic questions through careful, systematic and critical thought. Trivial reflection is not a defining feature; philosophical reflection aims at important and fundamental issues.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. Asking fundamental questions</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>B. Systemic approach</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. Dispelling ignorance</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>fundamental questions; systematic thinking; critical reflection</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "One of the following is not among the basic features of philosophy?",
+      "options_am": [
+        "A. Asking fundamental questions",
+        "B. Systemic approach",
+        "C. Trivial reflection",
+        "D. Dispelling ignorance"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "q": "Which one of the following statements is correct?",
+      "o": [
+        "A. Some arguments have factual claim.",
+        "B. The role of a conclusion in an argumentative passage is to prove the premise/s.",
+        "C. It is possible to draw two and above conclusions from just same premises.",
+        "D. Having a premise and a conclusion is necessary, but not sufficient condition for a given passage to be argumentative."
+      ],
+      "options": [
+        "A. Some arguments have factual claim.",
+        "B. The role of a conclusion in an argumentative passage is to prove the premise/s.",
+        "C. It is possible to draw two and above conclusions from just same premises.",
+        "D. Having a premise and a conclusion is necessary, but not sufficient condition for a given passage to be argumentative."
+      ],
+      "a": 3,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>premise; conclusion; argument versus explanation</b>.</p><h4>🧠 Concepts from zero</h4><p><b>premise; conclusion; argument versus explanation</b>: A passage may contain a premise and a conclusion but still be an explanation rather than an argument. To be argumentative, the premises must be presented as reasons supporting the conclusion. Thus having both parts is necessary, but their support relationship is also needed. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>premise; conclusion; argument versus explanation</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>D. Having a premise and a conclusion is necessary, but not sufficient condition for a given passage to be argumentative.</b>. A passage may contain a premise and a conclusion but still be an explanation rather than an argument. To be argumentative, the premises must be presented as reasons supporting the conclusion. Thus having both parts is necessary, but their support relationship is also needed.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. Some arguments have factual claim.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>B. The role of a conclusion in an argumentative passage is to prove the premise/s.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>C. It is possible to draw two and above conclusions from just same premises.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>premise; conclusion; argument versus explanation</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Which one of the following statements is correct?",
+      "options_am": [
+        "A. Some arguments have factual claim.",
+        "B. The role of a conclusion in an argumentative passage is to prove the premise/s.",
+        "C. It is possible to draw two and above conclusions from just same premises.",
+        "D. Having a premise and a conclusion is necessary, but not sufficient condition for a given passage to be argumentative."
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "q": "Which one of the following is not premise indicator?",
+      "o": [
+        "A. Given that",
+        "B. Moreover",
+        "C. Secondly",
+        "D. Clearly"
+      ],
+      "options": [
+        "A. Given that",
+        "B. Moreover",
+        "C. Secondly",
+        "D. Clearly"
+      ],
+      "a": 2,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>premise indicators; ordering words</b>.</p><h4>🧠 Concepts from zero</h4><p><b>premise indicators; ordering words</b>: A premise indicator introduces a reason or supporting evidence. 'Given that' commonly introduces a premise. 'Moreover' adds support. 'Secondly' mainly orders points; it does not by itself show that the following claim is a premise. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>premise indicators; ordering words</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>C. Secondly</b>. A premise indicator introduces a reason or supporting evidence. 'Given that' commonly introduces a premise. 'Moreover' adds support. 'Secondly' mainly orders points; it does not by itself show that the following claim is a premise.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. Given that</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>B. Moreover</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. Clearly</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>premise indicators; ordering words</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Which one of the following is not premise indicator?",
+      "options_am": [
+        "A. Given that",
+        "B. Moreover",
+        "C. Secondly",
+        "D. Clearly"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "q": "Which one of the following passages is argumentative?",
+      "o": [
+        "A. As Plato is Philosopher, he is from Greece.",
+        "B. I was late to class because I couldn't find a taxi.",
+        "C. This class began in January and end in May.",
+        "D. I think, therefore I am."
+      ],
+      "options": [
+        "A. As Plato is Philosopher, he is from Greece.",
+        "B. I was late to class because I couldn't find a taxi.",
+        "C. This class began in January and end in May.",
+        "D. I think, therefore I am."
+      ],
+      "a": 3,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>argument; explanation; conclusion indicator</b>.</p><h4>🧠 Concepts from zero</h4><p><b>argument; explanation; conclusion indicator</b>: An argument gives a reason for accepting a conclusion. 'I think, therefore I am' presents thinking as support for the claim that the thinker exists. The other passages are an explanation, a causal explanation, or a simple report in this context. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>argument; explanation; conclusion indicator</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>D. I think, therefore I am.</b>. An argument gives a reason for accepting a conclusion. 'I think, therefore I am' presents thinking as support for the claim that the thinker exists. The other passages are an explanation, a causal explanation, or a simple report in this context.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. As Plato is Philosopher, he is from Greece.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>B. I was late to class because I couldn't find a taxi.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>C. This class began in January and end in May.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>argument; explanation; conclusion indicator</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Which one of the following passages is argumentative?",
+      "options_am": [
+        "A. As Plato is Philosopher, he is from Greece.",
+        "B. I was late to class because I couldn't find a taxi.",
+        "C. This class began in January and end in May.",
+        "D. I think, therefore I am."
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "q": "Being argumentative is ______ condition for a given passage to have a premise/s & conclusion.",
+      "o": [
+        "A. Both necessary and sufficient",
+        "B. Neither necessary nor sufficient",
+        "C. Sufficient",
+        "D. Necessary"
+      ],
+      "options": [
+        "A. Both necessary and sufficient",
+        "B. Neither necessary nor sufficient",
+        "C. Sufficient",
+        "D. Necessary"
+      ],
+      "a": 3,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>necessary condition; sufficient condition</b>.</p><h4>🧠 Concepts from zero</h4><p><b>necessary condition; sufficient condition</b>: An argumentative passage has premises and a conclusion, so being argumentative requires them. But merely finding a premise-like sentence and a conclusion-like sentence does not prove that one supports the other. Therefore, it is necessary, not sufficient, in this question's distinction. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>necessary condition; sufficient condition</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>D. Necessary</b>. An argumentative passage has premises and a conclusion, so being argumentative requires them. But merely finding a premise-like sentence and a conclusion-like sentence does not prove that one supports the other. Therefore, it is necessary, not sufficient, in this question's distinction.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. Both necessary and sufficient</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>B. Neither necessary nor sufficient</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>C. Sufficient</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>necessary condition; sufficient condition</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Being argumentative is ______ condition for a given passage to have a premise/s & conclusion.",
+      "options_am": [
+        "A. Both necessary and sufficient",
+        "B. Neither necessary nor sufficient",
+        "C. Sufficient",
+        "D. Necessary"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "q": "\"All philosophers are humans. All philosophers are critical thinkers. So, all critical thinkers are humans.\" This argument is:",
+      "o": [
+        "A. Valid, sound",
+        "B. Valid, unsound",
+        "C. Invalid, unsound",
+        "D. Strong, cogent"
+      ],
+      "options": [
+        "A. Valid, sound",
+        "B. Valid, unsound",
+        "C. Invalid, unsound",
+        "D. Strong, cogent"
+      ],
+      "a": 2,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>deductive validity; middle term; soundness</b>.</p><h4>🧠 Concepts from zero</h4><p><b>deductive validity; middle term; soundness</b>: The premises say that philosophers belong to both groups. They do not say that every critical thinker is a philosopher. The conclusion reverses the relationship and is not guaranteed. The argument is invalid; therefore it cannot be sound. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>deductive validity; middle term; soundness</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>C. Invalid, unsound</b>. The premises say that philosophers belong to both groups. They do not say that every critical thinker is a philosopher. The conclusion reverses the relationship and is not guaranteed. The argument is invalid; therefore it cannot be sound.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. Valid, sound</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>B. Valid, unsound</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. Strong, cogent</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>deductive validity; middle term; soundness</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "\"All philosophers are humans. All philosophers are critical thinkers. So, all critical thinkers are humans.\" This argument is:",
+      "options_am": [
+        "A. Valid, sound",
+        "B. Valid, unsound",
+        "C. Invalid, unsound",
+        "D. Strong, cogent"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "q": "Which one is ODD?",
+      "o": [
+        "A. Truth of statements strongly affects validity of an argument.",
+        "B. All sound arguments are inferentially valid, but not necessarily factually correct.",
+        "C. A deductive argument cannot be both valid and unsound.",
+        "D. If the premises of a valid argument are true, then the conclusion is always true."
+      ],
+      "options": [
+        "A. Truth of statements strongly affects validity of an argument.",
+        "B. All sound arguments are inferentially valid, but not necessarily factually correct.",
+        "C. A deductive argument cannot be both valid and unsound.",
+        "D. If the premises of a valid argument are true, then the conclusion is always true."
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>validity; soundness; factual truth</b>.</p><h4>🧠 Concepts from zero</h4><p><b>validity; soundness; factual truth</b>: Validity is about logical structure, not the actual truth of the statements. A valid argument can have false premises. If its premises are true, however, its conclusion must be true. The question's wording is imperfect because option C can also be read as false: a valid argument may be unsound when a premise is false. Treat this item as ambiguous in the source paper. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>validity; soundness; factual truth</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>A. Truth of statements strongly affects validity of an argument.</b>. Validity is about logical structure, not the actual truth of the statements. A valid argument can have false premises. If its premises are true, however, its conclusion must be true. The question's wording is imperfect because option C can also be read as false: a valid argument may be unsound when a premise is false. Treat this item as ambiguous in the source paper.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>B. All sound arguments are inferentially valid, but not necessarily factually correct.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>C. A deductive argument cannot be both valid and unsound.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. If the premises of a valid argument are true, then the conclusion is always true.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>validity; soundness; factual truth</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Which one is ODD?",
+      "options_am": [
+        "A. Truth of statements strongly affects validity of an argument.",
+        "B. All sound arguments are inferentially valid, but not necessarily factually correct.",
+        "C. A deductive argument cannot be both valid and unsound.",
+        "D. If the premises of a valid argument are true, then the conclusion is always true."
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "q": "“Because triangle A is congruent with triangle B, and triangle A is isosceles, it follows that triangle B is isosceles.” This argument can be an example for:",
+      "o": [
+        "A. Deductive argument from mathematics",
+        "B. Analogical reasoning",
+        "C. Deductive argument based on definition",
+        "D. Inductive argument from statics"
+      ],
+      "options": [
+        "A. Deductive argument from mathematics",
+        "B. Analogical reasoning",
+        "C. Deductive argument based on definition",
+        "D. Inductive argument from statics"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>analogy; congruence; corresponding properties</b>.</p><h4>🧠 Concepts from zero</h4><p><b>analogy; congruence; corresponding properties</b>: The reasoning transfers a property from triangle A to triangle B because the two triangles are congruent. Congruent triangles have the same corresponding side lengths and angles. This is reasoning by analogy between two matching cases. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>analogy; congruence; corresponding properties</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>B. Analogical reasoning</b>. The reasoning transfers a property from triangle A to triangle B because the two triangles are congruent. Congruent triangles have the same corresponding side lengths and angles. This is reasoning by analogy between two matching cases.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. Deductive argument from mathematics</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>C. Deductive argument based on definition</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. Inductive argument from statics</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>analogy; congruence; corresponding properties</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "“Because triangle A is congruent with triangle B, and triangle A is isosceles, it follows that triangle B is isosceles.” This argument can be an example for:",
+      "options_am": [
+        "A. Deductive argument from mathematics",
+        "B. Analogical reasoning",
+        "C. Deductive argument based on definition",
+        "D. Inductive argument from statics"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "q": "\"If it is raining, then the ground is wet. The ground is wet. So, it is raining.\" It is:",
+      "o": [
+        "A. Valid",
+        "B. Invalid",
+        "C. Strong",
+        "D. Weak"
+      ],
+      "options": [
+        "A. Valid",
+        "B. Invalid",
+        "C. Strong",
+        "D. Weak"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>conditional statement; affirming the consequent</b>.</p><h4>🧠 Concepts from zero</h4><p><b>conditional statement; affirming the consequent</b>: The first sentence says rain is one possible cause of wet ground. Wet ground can also result from washing, a leaking pipe, or irrigation. The conclusion does not necessarily follow. This is the fallacy of affirming the consequent. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>conditional statement; affirming the consequent</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>B. Invalid</b>. The first sentence says rain is one possible cause of wet ground. Wet ground can also result from washing, a leaking pipe, or irrigation. The conclusion does not necessarily follow. This is the fallacy of affirming the consequent.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. Valid</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>C. Strong</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. Weak</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>conditional statement; affirming the consequent</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "\"If it is raining, then the ground is wet. The ground is wet. So, it is raining.\" It is:",
+      "options_am": [
+        "A. Valid",
+        "B. Invalid",
+        "C. Strong",
+        "D. Weak"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "q": "Identify the question which is not philosophical",
+      "o": [
+        "A. Do all animals have equal intrinsic worth?",
+        "B. Why do people think the way they think?",
+        "C. Is the preservation of life the highest good?",
+        "D. Do rich people have the duty to assist the poor?"
+      ],
+      "options": [
+        "A. Do all animals have equal intrinsic worth?",
+        "B. Why do people think the way they think?",
+        "C. Is the preservation of life the highest good?",
+        "D. Do rich people have the duty to assist the poor?"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>philosophical ethics; empirical psychology</b>.</p><h4>🧠 Concepts from zero</h4><p><b>philosophical ethics; empirical psychology</b>: Option B asks for an explanation of how human thinking works. It is mainly an empirical psychology question. The other options ask ethical questions about value, the good, and moral duties. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>philosophical ethics; empirical psychology</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>B. Why do people think the way they think?</b>. Option B asks for an explanation of how human thinking works. It is mainly an empirical psychology question. The other options ask ethical questions about value, the good, and moral duties.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. Do all animals have equal intrinsic worth?</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>C. Is the preservation of life the highest good?</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. Do rich people have the duty to assist the poor?</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>philosophical ethics; empirical psychology</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Identify the question which is not philosophical",
+      "options_am": [
+        "A. Do all animals have equal intrinsic worth?",
+        "B. Why do people think the way they think?",
+        "C. Is the preservation of life the highest good?",
+        "D. Do rich people have the duty to assist the poor?"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 17,
+      "type": "mcq",
+      "q": "Which one is ODD?",
+      "o": [
+        "A. Emotivism",
+        "B. Naturalism",
+        "C. Ethical realism",
+        "D. Existentialism"
+      ],
+      "options": [
+        "A. Emotivism",
+        "B. Naturalism",
+        "C. Ethical realism",
+        "D. Existentialism"
+      ],
+      "a": 3,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>meta-ethics; ethical theory; existentialism</b>.</p><h4>🧠 Concepts from zero</h4><p><b>meta-ethics; ethical theory; existentialism</b>: Emotivism, naturalism, and ethical realism are positions or theories discussed in ethics and meta-ethics. Existentialism is a broader philosophical movement concerned with existence, freedom, and human choice. It is the odd one in this group. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>meta-ethics; ethical theory; existentialism</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>D. Existentialism</b>. Emotivism, naturalism, and ethical realism are positions or theories discussed in ethics and meta-ethics. Existentialism is a broader philosophical movement concerned with existence, freedom, and human choice. It is the odd one in this group.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. Emotivism</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>B. Naturalism</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>C. Ethical realism</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>meta-ethics; ethical theory; existentialism</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Which one is ODD?",
+      "options_am": [
+        "A. Emotivism",
+        "B. Naturalism",
+        "C. Ethical realism",
+        "D. Existentialism"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "q": "Which statement downplay the importance of Learning Logic?",
+      "o": [
+        "A. The belief that emotional intelligence is more important than analytical thinking.",
+        "B. The idea that logic can help to clarify intricate issues in discussion.",
+        "C. The view that structured reasoning can enhance problem solving skills.",
+        "D. The view that logic is decisive for philosophical inquiry."
+      ],
+      "options": [
+        "A. The belief that emotional intelligence is more important than analytical thinking.",
+        "B. The idea that logic can help to clarify intricate issues in discussion.",
+        "C. The view that structured reasoning can enhance problem solving skills.",
+        "D. The view that logic is decisive for philosophical inquiry."
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>logic; analytical thinking; problem solving</b>.</p><h4>🧠 Concepts from zero</h4><p><b>logic; analytical thinking; problem solving</b>: Option A downplays logic by placing emotional intelligence above analytical thinking. The other options describe benefits of logic: clearer discussion, structured problem-solving, and philosophical reasoning. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>logic; analytical thinking; problem solving</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>A. The belief that emotional intelligence is more important than analytical thinking.</b>. Option A downplays logic by placing emotional intelligence above analytical thinking. The other options describe benefits of logic: clearer discussion, structured problem-solving, and philosophical reasoning.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>B. The idea that logic can help to clarify intricate issues in discussion.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>C. The view that structured reasoning can enhance problem solving skills.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. The view that logic is decisive for philosophical inquiry.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>logic; analytical thinking; problem solving</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Which statement downplay the importance of Learning Logic?",
+      "options_am": [
+        "A. The belief that emotional intelligence is more important than analytical thinking.",
+        "B. The idea that logic can help to clarify intricate issues in discussion.",
+        "C. The view that structured reasoning can enhance problem solving skills.",
+        "D. The view that logic is decisive for philosophical inquiry."
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "q": "Which one of the following is incorrect about philosophy?",
+      "o": [
+        "A. Possible to delineate the term philosophy by referring to its etymological definition.",
+        "B. Has a holistic feature since it lacks its own specific subject.",
+        "C. Known for investigating superfluous human concern.",
+        "D. Rational to define philosophy with references to its working definition."
+      ],
+      "options": [
+        "A. Possible to delineate the term philosophy by referring to its etymological definition.",
+        "B. Has a holistic feature since it lacks its own specific subject.",
+        "C. Known for investigating superfluous human concern.",
+        "D. Rational to define philosophy with references to its working definition."
+      ],
+      "a": 2,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>etymology; holistic approach; fundamental questions</b>.</p><h4>🧠 Concepts from zero</h4><p><b>etymology; holistic approach; fundamental questions</b>: Philosophy investigates fundamental questions about reality, knowledge, value, reason, and human life. Calling these concerns 'superfluous' misrepresents the subject. The other options describe common ways of characterizing philosophy. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>etymology; holistic approach; fundamental questions</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>C. Known for investigating superfluous human concern.</b>. Philosophy investigates fundamental questions about reality, knowledge, value, reason, and human life. Calling these concerns 'superfluous' misrepresents the subject. The other options describe common ways of characterizing philosophy.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. Possible to delineate the term philosophy by referring to its etymological definition.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>B. Has a holistic feature since it lacks its own specific subject.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. Rational to define philosophy with references to its working definition.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>etymology; holistic approach; fundamental questions</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Which one of the following is incorrect about philosophy?",
+      "options_am": [
+        "A. Possible to delineate the term philosophy by referring to its etymological definition.",
+        "B. Has a holistic feature since it lacks its own specific subject.",
+        "C. Known for investigating superfluous human concern.",
+        "D. Rational to define philosophy with references to its working definition."
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "q": "One of the following is taken as the beginning as well as the essence of philosophy:",
+      "o": [
+        "A. Wisdom",
+        "B. Wonder",
+        "C. Question",
+        "D. Logic"
+      ],
+      "options": [
+        "A. Wisdom",
+        "B. Wonder",
+        "C. Question",
+        "D. Logic"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>wonder; philosophical inquiry</b>.</p><h4>🧠 Concepts from zero</h4><p><b>wonder; philosophical inquiry</b>: Wonder is often described as the starting point of philosophy. When people wonder about the world, life, knowledge, and existence, they begin asking deeper questions and searching for reasons. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>wonder; philosophical inquiry</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>B. Wonder</b>. Wonder is often described as the starting point of philosophy. When people wonder about the world, life, knowledge, and existence, they begin asking deeper questions and searching for reasons.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. Wisdom</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>C. Question</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. Logic</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>wonder; philosophical inquiry</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "One of the following is taken as the beginning as well as the essence of philosophy:",
+      "options_am": [
+        "A. Wisdom",
+        "B. Wonder",
+        "C. Question",
+        "D. Logic"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 21,
+      "type": "mcq",
+      "q": "Which of the following is true regarding philosophy?",
+      "o": [
+        "A. It is the oldest discipline that raises outdated questions.",
+        "B. Its questions are prone to be culture & time specific.",
+        "C. Over its history, its topics fade away from time to time.",
+        "D. Some of its topics remain intact over the centuries."
+      ],
+      "options": [
+        "A. It is the oldest discipline that raises outdated questions.",
+        "B. Its questions are prone to be culture & time specific.",
+        "C. Over its history, its topics fade away from time to time.",
+        "D. Some of its topics remain intact over the centuries."
+      ],
+      "a": 3,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>continuity of philosophical questions</b>.</p><h4>🧠 Concepts from zero</h4><p><b>continuity of philosophical questions</b>: Many philosophical questions continue across generations. Questions about truth, justice, knowledge, reality, and right action remain important even as societies change. This makes option D the best answer. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>continuity of philosophical questions</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>D. Some of its topics remain intact over the centuries.</b>. Many philosophical questions continue across generations. Questions about truth, justice, knowledge, reality, and right action remain important even as societies change. This makes option D the best answer.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. It is the oldest discipline that raises outdated questions.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>B. Its questions are prone to be culture & time specific.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>C. Over its history, its topics fade away from time to time.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>continuity of philosophical questions</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Which of the following is true regarding philosophy?",
+      "options_am": [
+        "A. It is the oldest discipline that raises outdated questions.",
+        "B. Its questions are prone to be culture & time specific.",
+        "C. Over its history, its topics fade away from time to time.",
+        "D. Some of its topics remain intact over the centuries."
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 22,
+      "type": "mcq",
+      "q": "Why do metaphysical questions are the most basic to ask? Because:",
+      "o": [
+        "A. They are the interest of most philosophers.",
+        "B. They are challenging to deal with.",
+        "C. Other philosophical questions depend on them.",
+        "D. They were preoccupied by classical thinkers."
+      ],
+      "options": [
+        "A. They are the interest of most philosophers.",
+        "B. They are challenging to deal with.",
+        "C. Other philosophical questions depend on them.",
+        "D. They were preoccupied by classical thinkers."
+      ],
+      "a": 2,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>metaphysics; reality; foundational questions</b>.</p><h4>🧠 Concepts from zero</h4><p><b>metaphysics; reality; foundational questions</b>: Metaphysics asks basic questions about what exists and what reality is like. Questions in other areas may depend on assumptions about reality, persons, causes, and the world. That is why metaphysical questions are basic. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>metaphysics; reality; foundational questions</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>C. Other philosophical questions depend on them.</b>. Metaphysics asks basic questions about what exists and what reality is like. Questions in other areas may depend on assumptions about reality, persons, causes, and the world. That is why metaphysical questions are basic.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. They are the interest of most philosophers.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>B. They are challenging to deal with.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. They were preoccupied by classical thinkers.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>metaphysics; reality; foundational questions</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Why do metaphysical questions are the most basic to ask? Because:",
+      "options_am": [
+        "A. They are the interest of most philosophers.",
+        "B. They are challenging to deal with.",
+        "C. Other philosophical questions depend on them.",
+        "D. They were preoccupied by classical thinkers."
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 23,
+      "type": "mcq",
+      "q": "Which one of the following statements is correct?",
+      "o": [
+        "A. If an argument has false conclusion, it can be valid.",
+        "B. If an argument has true statements, it must be sound.",
+        "C. Every invalid argument has false premise.",
+        "D. Every invalid argument has false conclusion."
+      ],
+      "options": [
+        "A. If an argument has false conclusion, it can be valid.",
+        "B. If an argument has true statements, it must be sound.",
+        "C. Every invalid argument has false premise.",
+        "D. Every invalid argument has false conclusion."
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>validity; true premises; soundness</b>.</p><h4>🧠 Concepts from zero</h4><p><b>validity; true premises; soundness</b>: A valid argument can have a false conclusion when at least one premise is false. Validity only means that true premises cannot lead to a false conclusion. The other choices confuse validity with truth and soundness. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>validity; true premises; soundness</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>A. If an argument has false conclusion, it can be valid.</b>. A valid argument can have a false conclusion when at least one premise is false. Validity only means that true premises cannot lead to a false conclusion. The other choices confuse validity with truth and soundness.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>B. If an argument has true statements, it must be sound.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>C. Every invalid argument has false premise.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. Every invalid argument has false conclusion.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>validity; true premises; soundness</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Which one of the following statements is correct?",
+      "options_am": [
+        "A. If an argument has false conclusion, it can be valid.",
+        "B. If an argument has true statements, it must be sound.",
+        "C. Every invalid argument has false premise.",
+        "D. Every invalid argument has false conclusion."
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 24,
+      "type": "mcq",
+      "q": "Identify a statement which depicts the difference between arguments and explanation.",
+      "o": [
+        "A. An argument has something to prove, explanation doesn't.",
+        "B. An argument appeals to facts, while an explanation appeals to reasons.",
+        "C. Knowledge is to explanation, while understanding is to arguments.",
+        "D. The explanans in explanation and the premises in arguments are accepted facts."
+      ],
+      "options": [
+        "A. An argument has something to prove, explanation doesn't.",
+        "B. An argument appeals to facts, while an explanation appeals to reasons.",
+        "C. Knowledge is to explanation, while understanding is to arguments.",
+        "D. The explanans in explanation and the premises in arguments are accepted facts."
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>argument; explanation; explanandum; explanans</b>.</p><h4>🧠 Concepts from zero</h4><p><b>argument; explanation; explanandum; explanans</b>: An argument tries to establish that a claim should be accepted. An explanation assumes something needs explaining and gives reasons why or how it happened. Thus option A captures the central difference. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>argument; explanation; explanandum; explanans</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>A. An argument has something to prove, explanation doesn't.</b>. An argument tries to establish that a claim should be accepted. An explanation assumes something needs explaining and gives reasons why or how it happened. Thus option A captures the central difference.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>B. An argument appeals to facts, while an explanation appeals to reasons.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>C. Knowledge is to explanation, while understanding is to arguments.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. The explanans in explanation and the premises in arguments are accepted facts.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>argument; explanation; explanandum; explanans</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Identify a statement which depicts the difference between arguments and explanation.",
+      "options_am": [
+        "A. An argument has something to prove, explanation doesn't.",
+        "B. An argument appeals to facts, while an explanation appeals to reasons.",
+        "C. Knowledge is to explanation, while understanding is to arguments.",
+        "D. The explanans in explanation and the premises in arguments are accepted facts."
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 25,
+      "type": "mcq",
+      "q": "Which one of the following is the concern of Meta-ethics?",
+      "o": [
+        "A. A reasoned search for ethical standards of judgment.",
+        "B. An attempt to justify specific controversial moral problems.",
+        "C. A critical study about the language used in ethical discourse.",
+        "D. A critical study of the major ethical theories about which things are good or bad."
+      ],
+      "options": [
+        "A. A reasoned search for ethical standards of judgment.",
+        "B. An attempt to justify specific controversial moral problems.",
+        "C. A critical study about the language used in ethical discourse.",
+        "D. A critical study of the major ethical theories about which things are good or bad."
+      ],
+      "a": 2,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the correct idea about <b>meta-ethics and moral language</b>.</p><h4>🧠 Concepts from zero</h4><p><b>meta-ethics and moral language</b>: Meta-ethics examines the meaning, truth, and language of moral claims. It asks what words such as 'good', 'right', and 'wrong' mean. Option A is closer to normative ethics, while B is applied ethics. 💡 Think of a student explaining an answer to a classmate. The reason must support the claim.</p><h4>🔢 Working, step by step</h4><ol><li>Read the whole statement or question.</li><li>Identify the key idea: <b>meta-ethics and moral language</b>.</li><li>Compare each choice with its definition.</li><li>Reject choices that confuse related ideas.</li></ol><h4>✅ Why the correct answer is correct</h4><p><b>C. A critical study about the language used in ethical discourse.</b>. Meta-ethics examines the meaning, truth, and language of moral claims. It asks what words such as 'good', 'right', and 'wrong' mean. Option A is closer to normative ethics, while B is applied ethics.</p><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. A reasoned search for ethical standards of judgment.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>B. An attempt to justify specific controversial moral problems.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li><li><b>D. A critical study of the major ethical theories about which things are good or bad.</b> — This choice does not fit the tested concept. It confuses a related idea or makes a claim that does not follow.</li></ul><h4>📌 Main concept</h4><p>The central idea is <b>meta-ethics and moral language</b>. Check what the term means and how it is used.</p><h4>🪤 The teacher's trick</h4><p>⚠️ Watch for familiar words used in the wrong relationship. A choice may sound reasonable but fail the exact definition.</p><h4>🔁 Trick for similar questions</h4><p>Underline the key term, state its meaning simply, then test every option against that meaning.</p><h4>🆕 Similar example</h4><p><b>Example:</b> A student gives a claim and offers a relevant reason. Ask whether the reason supports the claim or merely explains it. That difference helps identify an argument. 🎓</p>",
+      "q_am": "Which one of the following is the concern of Meta-ethics?",
+      "options_am": [
+        "A. A reasoned search for ethical standards of judgment.",
+        "B. An attempt to justify specific controversial moral problems.",
+        "C. A critical study about the language used in ethical discourse.",
+        "D. A critical study of the major ethical theories about which things are good or bad."
+      ],
+      "explain_am": ""
+    }
+  ]
+}
