@@ -529,8 +529,7 @@ for (y, s, name), sub in subjects.items():
                 "title": it["title"]
             }
 
-            if it.get("title_am"):
-                base["title_am"] = it["title_am"]
+            base["title_am"] = it.get("title_am") or None
 
             if it["kind"] in ("mid", "final", "test"):
                 rows.append(
