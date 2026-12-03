@@ -1,479 +1,149 @@
-{
-  "exam": "mid",
-  "course": "Global Trend",
-  "year": 2018,
-  "title": "Mid 2018 E.C. – Global Trend (Bahir Dar University)",
-  "title_am": "የ2018 ዓ.ም. የመካከለኛ ፈተና – ዓለም አቀፍ አዝማሚያዎች (ባህር ዳር ዩኒቨርሲቲ)",
-  "items": [
-    {
-      "id": 1,
-      "q": "<p><strong>I. True/False – Question 2.</strong> Constructivist international relations differs from earlier approaches mainly because it rejects diplomacy in favour of peaceful social movements.</p>",
-      "o": [
-        "True",
-        "False"
-      ],
-      "options": [
-        "True",
-        "False"
-      ],
-      "a": 1,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>It asks whether constructivism rejects diplomacy in favour of peaceful social movements.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Constructivism explains international relations through ideas, identities, norms, and shared meanings. It does not define itself as rejecting diplomacy.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify the claim about constructivism.</li><li>Recall that constructivism studies how ideas and norms shape state behaviour.</li><li>Notice that rejecting diplomacy is not its defining feature.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>False.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) True is incorrect because constructivism does not reject diplomacy in favour of social movements.</li></ul>",
-      "q_am": "<p><strong>I. እውነት/ሐሰት – ጥያቄ 2።</strong> ኮንስትራክቲቪስት የዓለም አቀፍ ግንኙነት ከቀደሙት አቀራረቦች የሚለየው ዲፕሎማሲን በመተው ሰላማዊ ማህበራዊ እንቅስቃሴዎችን ስለሚመርጥ ነው።</p>",
-      "options_am": [
-        "እውነት",
-        "ሐሰት"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ኮንስትራክቲቪዝም ዲፕሎማሲን ትቶ ሰላማዊ ማህበራዊ እንቅስቃሴዎችን ይመርጣል ወይ ብሎ ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ኮንስትራክቲቪዝም ዓለም አቀፍ ግንኙነቶችን በሀሳቦች፣ ማንነቶች፣ ደንቦችና የጋራ ትርጉሞች ያብራራል። ዲፕሎማሲን መቃወም የቲዎሪው መለያ አይደለም።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>ስለ ኮንስትራክቲቪዝም የቀረበውን አባባል ይለዩ።</li><li>ሀሳቦችና ደንቦች የመንግሥታትን ባህሪ እንደሚቀርጹ ያስታውሱ።</li><li>ዲፕሎማሲን መተው የቲዎሪው ዋና መለያ እንዳልሆነ ይመልከቱ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ሐሰት።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) እውነት አይሆንም፤ ኮንስትራክቲቪዝም ዲፕሎማሲን በማህበራዊ እንቅስቃሴ እንዲተካ አይጠይቅም።</li></ul>"
-    },
-    {
-      "id": 2,
-      "q": "<p><strong>I. True/False – Question 3.</strong> Constructivism rejects materialist approaches to politics, focusing instead on social norms, values, and ideas that shape international relations.</p>",
-      "o": [
-        "True",
-        "False"
-      ],
-      "options": [
-        "True",
-        "False"
-      ],
-      "a": 0,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question tests the central focus of constructivism.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Constructivism explains international politics through shared ideas, norms, identities, and values, not only material power.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify the theory: constructivism.</li><li>Recall its key concepts: norms, ideas, identity, and values.</li><li>Compare these with the statement.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The statement correctly describes constructivism.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>False is incorrect because the statement matches the theory's central emphasis.</li></ul>",
-      "q_am": "<p><strong>I. True/False – ጥያቄ 3።</strong> ኮንስትራክቲቪዝም በፖለቲካ ውስጥ ቁሳዊ አቀራረቦችን በመተው ዓለም አቀፍ ግንኙነቶችን በሚቀርጹ ማህበራዊ ደንቦች፣ እሴቶችና ሀሳቦች ላይ ያተኩራል።</p>",
-      "options_am": [
-        "እውነት",
-        "ሐሰት"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው የኮንስትራክቲቪዝምን ዋና ትኩረት እየፈተነ ነው።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ኮንስትራክቲቪዝም ዓለም አቀፍ ፖለቲካን በጋራ ሀሳቦች፣ ደንቦች፣ ማንነቶችና እሴቶች ያብራራል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>ቲዎሪውን ለዩ፦ ኮንስትራክቲቪዝም።</li><li>ዋና ጽንሰ ሀሳቦቹን ያስታውሱ፦ ደንቦች፣ ሀሳቦች፣ ማንነትና እሴቶች።</li><li>እነዚህን ከአረፍተ ነገሩ ጋር ያነጻጽሩ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>አረፍተ ነገሩ ኮንስትራክቲቪዝምን በትክክል ይገልጻል።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>ሐሰት የሚለው አይሆንም፤ ምክንያቱም አረፍተ ነገሩ የቲዎሪውን ዋና ሀሳብ ይዟል።</li></ul>"
-    },
-    {
-      "id": 3,
-      "q": "<p><strong>I. True/False – Question 4.</strong> According to Hans Morgenthau, morality should be a primary consideration in international politics and policymaking.</p>",
-      "o": [
-        "True",
-        "False"
-      ],
-      "options": [
-        "True",
-        "False"
-      ],
-      "a": 1,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks whether Morgenthau puts morality above national interest.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Morgenthau is a classical realist. He argues that political leaders should understand politics through national interest defined in terms of power. Moral principles cannot simply be applied to state action without considering consequences.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Recognize Morgenthau as a classical realist.</li><li>Recall the central guide: national interest and power.</li><li>Compare this with the claim that morality is the primary consideration.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>False. The statement overstates the priority Morgenthau gives to morality.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>True is incorrect because classical realism does not make morality the primary guide to foreign policy.</li></ul>",
-      "q_am": "<p><strong>I. True/False – ጥያቄ 4።</strong> እንደ ሃንስ ሞርገንታው አመለካከት፣ ሥነ ምግባር በዓለም አቀፍ ፖለቲካና በፖሊሲ አወጣጥ ውስጥ ቀዳሚ ግምት መሆን አለበት።</p>",
-      "options_am": [
-        "እውነት",
-        "ሐሰት"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው ሞርገንታው ሥነ ምግባርን ከብሔራዊ ጥቅም በላይ እንደሚያስቀድም እየጠየቀ ነው።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ሞርገንታው የክላሲካል ሪያሊስት ነው። ፖለቲካን በሥልጣን እና በብሔራዊ ጥቅም መሠረት ማየት እንዳለበት ያስተምራል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>ሞርገንታው ክላሲካል ሪያሊስት መሆኑን ይለዩ።</li><li>ዋናውን መርህ ያስታውሱ፦ ብሔራዊ ጥቅምና ሥልጣን።</li><li>ይህንን ሥነ ምግባር ቀዳሚ ነው ከሚለው አባባል ጋር ያነጻጽሩ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ሐሰት ነው። አረፍተ ነገሩ ለሥነ ምግባር የሰጠውን ቅድሚያ ከመጠን በላይ ያቀርባል።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>እውነት አይሆንም፤ ክላሲካል ሪያሊዝም ሥነ ምግባርን የውጭ ፖሊሲ ዋና መመሪያ አያደርገውም።</li></ul>"
-    },
-    {
-      "id": 4,
-      "q": "<p><strong>I. True/False – Question 5.</strong> Niccolò Machiavelli emphasized the importance of national interest in political affairs.</p>",
-      "o": [
-        "True",
-        "False"
-      ],
-      "options": [
-        "True",
-        "False"
-      ],
-      "a": 0,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question checks Machiavelli's practical view of politics.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Machiavelli is associated with political realism and the practical pursuit of the state's interests and security.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify the thinker: Niccolò Machiavelli.</li><li>Recall his practical, power-conscious approach to politics.</li><li>Check whether the statement fits that approach.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>True. The statement is consistent with Machiavelli's political thought.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>False is incorrect because Machiavelli's political writing stresses practical state interests and power.</li></ul>",
-      "q_am": "<p><strong>I. True/False – ጥያቄ 5።</strong> ኒኮሎ ማኪያቬሊ በፖለቲካዊ ጉዳዮች ውስጥ የብሔራዊ ጥቅምን አስፈላጊነት አጉልቶ አሳይቷል።</p>",
-      "options_am": [
-        "እውነት",
-        "ሐሰት"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው የማኪያቬሊን ተግባራዊ የፖለቲካ አመለካከት ይፈትሻል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ማኪያቬሊ ከፖለቲካዊ ሪያሊዝም ጋር ይያያዛል፤ የመንግሥትን ጥቅምና ደህንነት በተግባር ማስጠበቅን ያጎላል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>አሳቢውን ይለዩ፦ ኒኮሎ ማኪያቬሊ።</li><li>ተግባራዊና ሥልጣንን የሚመለከት የፖለቲካ አቀራረቡን ያስታውሱ።</li><li>አረፍተ ነገሩ ከዚህ አቀራረብ ጋር ይስማማ እንደሆነ ይመርምሩ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>እውነት ነው። አረፍተ ነገሩ ከማኪያቬሊ የፖለቲካ አስተሳሰብ ጋር ይስማማል።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>ሐሰት አይሆንም፤ የማኪያቬሊ ጽሑፎች የመንግሥትን ተግባራዊ ጥቅምና ሥልጣን ያጎላሉ።</li></ul>"
-    },
-    {
-      "id": 5,
-      "q": "<p><strong>II. Multiple Choice – Question 1.</strong> International organizations, including the United Nations, work to promote the interests of the global business class. This view is associated with which theory of International Relations (IR)?</p>",
-      "o": [
-        "Realism",
-        "Structuralism",
-        "Liberalism",
-        "Idealism"
-      ],
-      "options": [
-        "Realism",
-        "Structuralism",
-        "Liberalism",
-        "Idealism"
-      ],
-      "a": 1,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks which theory sees international institutions as serving dominant global economic interests.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Structuralist approaches examine global capitalism, economic structures, and class interests in international relations.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Focus on the phrase “global business class.”</li><li>Connect class and global economic structures with structuralism.</li><li>Eliminate theories that focus mainly on state power or cooperation.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Structuralism is the best answer.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Realism focuses mainly on states, power, and security.</li><li>C) Liberalism emphasizes cooperation and institutions, not necessarily class domination.</li><li>D) Idealism emphasizes moral principles and peaceful cooperation.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 1።</strong> የተባበሩት መንግሥታትን ጨምሮ ዓለም አቀፍ ድርጅቶች የዓለም ንግድ መደብን ጥቅም ለማስጠበቅ ይሠራሉ የሚለው አመለካከት ከየትኛው የዓለም አቀፍ ግንኙነት ቲዎሪ ጋር ይያያዛል?</p>",
-      "options_am": [
-        "ሪያሊዝም",
-        "ስትራክቸራሊዝም",
-        "ሊበራሊዝም",
-        "አይዲያሊዝም"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው ዓለም አቀፍ ተቋማትን የዓለም ኢኮኖሚ ኃያላን ጥቅም እንደሚያገለግሉ የሚመለከተውን ቲዎሪ ይፈልጋል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ስትራክቸራሊዝም ዓለም አቀፍ ካፒታሊዝምን፣ የኢኮኖሚ መዋቅሮችንና የመደብ ጥቅሞችን ይመረምራል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>“ዓለም አቀፍ የንግድ መደብ” በሚለው ሐረግ ላይ ያተኩሩ።</li><li>የመደብንና የኢኮኖሚ መዋቅርን ከስትራክቸራሊዝም ጋር ያገናኙ።</li><li>በዋናነት በመንግሥት ሥልጣን ወይም ትብብር ላይ የሚያተኩሩትን ያስወግዱ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ትክክለኛው መልስ ስትራክቸራሊዝም ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) ሪያሊዝም በመንግሥታት፣ በሥልጣንና በደህንነት ላይ ያተኩራል።</li><li>C) ሊበራሊዝም ትብብርንና ተቋማትን ያጎላል፤ የመደብ የበላይነትን አይደለም።</li><li>D) አይዲያሊዝም የሥነ ምግባር መርሆችንና ሰላማዊ ትብብርን ያጎላል።</li></ul>"
-    },
-    {
-      "id": 6,
-      "q": "<p><strong>II. Multiple Choice – Question 2.</strong> What do you think is the main source of anarchy in the international system?</p>",
-      "o": [
-        "The five permanent members of the UN Security Council",
-        "The Cold War and USSR–USA rivalry",
-        "Sovereignty and formal equality of states",
-        "The collapse of the League of Nations"
-      ],
-      "options": [
-        "The five permanent members of the UN Security Council",
-        "The Cold War and USSR–USA rivalry",
-        "Sovereignty and formal equality of states",
-        "The collapse of the League of Nations"
-      ],
-      "a": 2,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks why the international system is described as anarchic.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>In IR, anarchy means there is no world government with supreme authority over sovereign states.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Recall the definition of international anarchy.</li><li>Look for the option describing sovereign states without a higher central ruler.</li><li>Distinguish the system's structure from particular historical conflicts.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Sovereignty and the formal equality of states best explain the decentralized structure.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) The five permanent members are a feature of the UN, not the source of anarchy.</li><li>B) The Cold War was a rivalry within the system, not the basic source of anarchy.</li><li>D) The League's collapse was a historical event, not the defining structural cause.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 2።</strong> በዓለም አቀፍ ሥርዓት ውስጥ የአናርኪ ዋና ምንጭ ምንድን ነው?</p>",
-      "options_am": [
-        "አምስቱ ቋሚ የተባበሩት መንግሥታት የደህንነት ምክር ቤት አባላት",
-        "የቀዝቃዛው ጦርነትና የUSSR–USA ፉክክር",
-        "የመንግሥታት ሉዓላዊነትና መደበኛ እኩልነት",
-        "የመንግሥታት ሊግ መፍረስ"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው ዓለም አቀፍ ሥርዓቱ ለምን አናርኪ ተብሎ እንደሚጠራ ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>በIR ውስጥ አናርኪ ማለት በሉዓላዊ መንግሥታት ላይ ከሁሉ በላይ ሥልጣን ያለው የዓለም መንግሥት አለመኖሩ ነው።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>የዓለም አቀፍ አናርኪን ትርጉም ያስታውሱ።</li><li>ከፍተኛ ማዕከላዊ ገዢ ሳይኖር ሉዓላዊ መንግሥታት መኖራቸውን የሚገልጸውን አማራጭ ይፈልጉ።</li><li>የሥርዓቱን መዋቅር ከታሪካዊ ግጭቶች ይለዩ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>የመንግሥታት ሉዓላዊነትና መደበኛ እኩልነት የተበታተነውን መዋቅር በተሻለ ሁኔታ ያብራራሉ።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) አምስቱ ቋሚ አባላት የተባበሩት መንግሥታት መዋቅር ናቸው፤ የአናርኪ ምንጭ አይደሉም።</li><li>B) የቀዝቃዛው ጦርነት በሥርዓቱ ውስጥ የነበረ ፉክክር ነው።</li><li>D) የመንግሥታት ሊግ መፍረስ ታሪካዊ ክስተት ነው፤ የአናርኪ መሠረታዊ መዋቅራዊ ምክንያት አይደለም።</li></ul>"
-    },
-    {
-      "id": 7,
-      "q": "<p><strong>II. Multiple Choice – Question 3.</strong> The theory of IR which argues that a state partakes in international organizations only when it is in its own self-interest to do so is:</p>",
-      "o": [
-        "Post-colonialism",
-        "Idealism",
-        "Liberalism",
-        "Realism"
-      ],
-      "options": [
-        "Post-colonialism",
-        "Idealism",
-        "Liberalism",
-        "Realism"
-      ],
-      "a": 3,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks which theory treats state participation as driven by national self-interest.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Realism views states as the main actors and assumes they pursue survival, security, and national interest.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Find the key phrase: “its own self-interest.”</li><li>Recall that realism emphasizes state interests and power.</li><li>Select the theory matching that assumption.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Realism is correct.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Post-colonialism examines the continuing effects of colonialism.</li><li>B) Idealism gives greater emphasis to moral principles and peaceful cooperation.</li><li>C) Liberalism emphasizes cooperation and the possible benefits of institutions.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 3።</strong> አንድ መንግሥት በራሱ ጥቅም ሲሆን ብቻ በዓለም አቀፍ ድርጅቶች ይሳተፋል የሚለው የIR ቲዎሪ የትኛው ነው?</p>",
-      "options_am": [
-        "ድህረ ቅኝ ግዛትነት",
-        "አይዲያሊዝም",
-        "ሊበራሊዝም",
-        "ሪያሊዝም"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>የመንግሥት ተሳትፎ በራሱ ብሔራዊ ጥቅም የሚመራ ነው የሚለውን ቲዎሪ ይፈልጋል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ሪያሊዝም መንግሥታትን ዋና ተዋናዮች አድርጎ ይመለከታል፤ መንግሥታትም ሕልውናቸውን፣ ደህንነታቸውንና ብሔራዊ ጥቅማቸውን ይከታተላሉ ብሎ ያስባል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>“የራሱ ጥቅም” በሚለው ቁልፍ ሐረግ ላይ ያተኩሩ።</li><li>ሪያሊዝም የመንግሥትን ጥቅምና ሥልጣን እንደሚያጎላ ያስታውሱ።</li><li>ከዚህ ግምት ጋር የሚስማማውን ቲዎሪ ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ሪያሊዝም ትክክለኛው መልስ ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) ድህረ ቅኝ ግዛትነት የቅኝ ግዛት ተፅዕኖዎችን ይመረምራል።</li><li>B) አይዲያሊዝም የሥነ ምግባር መርሆችንና ሰላማዊ ትብብርን ያጎላል።</li><li>C) ሊበራሊዝም ትብብርንና የተቋማትን ጥቅም ያጎላል።</li></ul>"
-    },
-    {
-      "id": 8,
-      "q": "<p><strong>II. Multiple Choice – Question 4.</strong> The primary purpose of multinational corporations (MNCs) is to:</p>",
-      "o": [
-        "Make profit",
-        "Promote global human rights",
-        "Achieve global economic stability",
-        "Develop the economies of least developed countries"
-      ],
-      "options": [
-        "Make profit",
-        "Promote global human rights",
-        "Achieve global economic stability",
-        "Develop the economies of least developed countries"
-      ],
-      "a": 0,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks for the main business objective of multinational corporations.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>A corporation is a business organization. Its central purpose is generally to earn returns for its owners or shareholders.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify MNCs as business firms operating in more than one country.</li><li>Recall the basic objective of a business firm.</li><li>Choose the option that states that objective directly.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Making profit is the primary purpose.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Human rights promotion may occur, but it is not the primary business purpose.</li><li>C) Global stability may be an outcome, not the central objective.</li><li>D) Development assistance is not the basic purpose of an MNC.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 4።</strong> የብዙ አገር ኩባንያዎች (MNCs) ዋና ዓላማ ምንድን ነው?</p>",
-      "options_am": [
-        "ትርፍ ማግኘት",
-        "ዓለም አቀፍ የሰብዓዊ መብቶችን ማስተዋወቅ",
-        "ዓለም አቀፍ የኢኮኖሚ መረጋጋትን ማሳካት",
-        "ያላደጉ አገሮችን ኢኮኖሚ ማሳደግ"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው የብዙ አገር ኩባንያዎችን ዋና የንግድ ዓላማ ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ኩባንያ የንግድ ድርጅት ነው። ዋና ዓላማው በአጠቃላይ ለባለቤቶቹ ወይም ለባለአክሲዮኖቹ ትርፍ ማስገኘት ነው።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>MNC በአንድ በላይ አገር የሚሠራ ኩባንያ መሆኑን ይለዩ።</li><li>የንግድ ድርጅትን መሠረታዊ ዓላማ ያስታውሱ።</li><li>ያንን ዓላማ በቀጥታ የሚገልጸውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ትርፍ ማግኘት ዋናው ዓላማ ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>B) የሰብዓዊ መብቶችን ማስተዋወቅ ሊኖር ይችላል፤ ግን ዋና የንግድ ዓላማ አይደለም።</li><li>C) የዓለም ኢኮኖሚ መረጋጋት ውጤት ሊሆን ይችላል፤ ዋና ዓላማ አይደለም።</li><li>D) የያላደጉ አገሮችን ማሳደግ የMNC መሠረታዊ ዓላማ አይደለም።</li></ul>"
-    },
-    {
-      "id": 9,
-      "q": "<p><strong>II. Multiple Choice – Question 5.</strong> From a “state-level analysis,” Eritrea’s invasion of Ethiopia in 1998 was due to:</p>",
-      "o": [
-        "The superiority complex of the leaders of Eritrea’s ruling elite",
-        "The international community’s reluctance to denounce Eritrea’s aggression",
-        "Issayas Afeworki’s aggressive persona",
-        "Eritrea’s national political and economic drawbacks"
-      ],
-      "options": [
-        "The superiority complex of the leaders of Eritrea’s ruling elite",
-        "The international community’s reluctance to denounce Eritrea’s aggression",
-        "Issayas Afeworki’s aggressive persona",
-        "Eritrea’s national political and economic drawbacks"
-      ],
-      "a": 3,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks for an explanation at the state level, not the individual or international-system level.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Levels of analysis separate explanations: individual level focuses on leaders; state level focuses on domestic political and economic conditions; system level focuses on the international environment.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Notice the phrase “state-level analysis.”</li><li>Exclude explanations about a leader's personality, which are individual-level.</li><li>Choose the option about Eritrea's internal national political and economic conditions.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Eritrea’s national political and economic drawbacks is the state-level explanation among the listed choices.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) The ruling elite's personal superiority complex is closer to an elite or individual-focused explanation.</li><li>B) The international community's response is an international-system explanation.</li><li>C) Issayas Afeworki's personality is an individual-level explanation.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 5።</strong> ከ“የመንግሥት ደረጃ ትንተና” አንጻር፣ ኤርትራ በ1998 ኢትዮጵያን የወረረችበት ምክንያት ምን ነበር?</p>",
-      "options_am": [
-        "የኤርትራ ገዢ ልሂቃን የበላይነት ስሜት",
-        "ዓለም አቀፉ ማህበረሰብ ጥቃቱን ለመኮነን ያሳየው እምቢተኝነት",
-        "የኢሳያስ አፈወርቂ ጠበኛ ባህሪ",
-        "የኤርትራ ብሔራዊ የፖለቲካና የኢኮኖሚ ድክመቶች"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው በመንግሥት ደረጃ የሚሰጥ ማብራሪያን ይፈልጋል፤ የግለሰብ ወይም የዓለም ሥርዓት ማብራሪያ አይደለም።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>የትንተና ደረጃዎች ማብራሪያዎችን ይለያሉ፦ የግለሰብ ደረጃ መሪዎችን፣ የመንግሥት ደረጃ የውስጥ ፖለቲካዊና ኢኮኖሚያዊ ሁኔታዎችን፣ የሥርዓት ደረጃ ደግሞ ዓለም አቀፍ አካባቢን ይመለከታል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>“የመንግሥት ደረጃ ትንተና” የሚለውን ይመልከቱ።</li><li>የመሪ ባህሪን የሚጠቅሱ ማብራሪያዎች የግለሰብ ደረጃ መሆናቸውን ያስታውሱ።</li><li>የኤርትራን ውስጣዊ ፖለቲካዊና ኢኮኖሚያዊ ሁኔታ የሚጠቅሰውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ከተሰጡት አማራጮች የኤርትራ ብሔራዊ የፖለቲካና የኢኮኖሚ ድክመቶች የመንግሥት ደረጃ ማብራሪያ ናቸው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) የገዢ ልሂቃኑ የግል የበላይነት ስሜት ከግለሰብ ወይም ከልሂቃን ማብራሪያ ጋር ይቀራረባል።</li><li>B) የዓለም አቀፉ ማህበረሰብ ምላሽ የዓለም ሥርዓት ማብራሪያ ነው።</li><li>C) የኢሳያስ አፈወርቂ ባህሪ የግለሰብ ደረጃ ማብራሪያ ነው።</li></ul>"
-    },
-    {
-      "id": 10,
-      "q": "<p><strong>II. Multiple Choice – Question 6.</strong> Nationalism is best understood as:</p>",
-      "o": [
-        "Emotional attachment to national symbols and traditions",
-        "The belief that a nation should control its own political destiny",
-        "Loyalty to the state regardless of cultural identity",
-        "Cultural pride without political implications"
-      ],
-      "options": [
-        "Emotional attachment to national symbols and traditions",
-        "The belief that a nation should control its own political destiny",
-        "Loyalty to the state regardless of cultural identity",
-        "Cultural pride without political implications"
-      ],
-      "a": 1,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks for the political meaning of nationalism.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Nationalism is the belief that a nation should have the right to govern itself and determine its political future.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Look for the option linking a nation with political self-determination.</li><li>Distinguish nationalism from simple cultural pride or loyalty to an existing state.</li><li>Select the definition that includes political destiny.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The belief that a nation should control its own political destiny.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Emotional attachment to symbols is closer to national sentiment or patriotism.</li><li>C) Loyalty to an existing state describes state loyalty, not necessarily nationalism.</li><li>D) Cultural pride without politics leaves out nationalism's political dimension.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 6።</strong> ብሔርተኝነት በተሻለ ሁኔታ እንዴት ይገለጻል?</p>",
-      "options_am": [
-        "ከብሔራዊ ምልክቶችና ባህሎች ጋር ያለ ስሜታዊ ቁርኝት",
-        "አንድ ብሔር የራሱን የፖለቲካ እጣ ፈንታ መቆጣጠር አለበት የሚል እምነት",
-        "ባህላዊ ማንነትን ሳይመለከት ለመንግሥት ታማኝ መሆን",
-        "የፖለቲካ ትርጉም የሌለው ባህላዊ ኩራት"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው የብሔርተኝነትን ፖለቲካዊ ትርጉም ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ብሔርተኝነት አንድ ብሔር ራሱን የማስተዳደርና የፖለቲካ ወደፊት አቅጣጫውን የመወሰን መብት ሊኖረው ይገባል የሚል እምነት ነው።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>ብሔርን ከፖለቲካዊ ራስን መወሰን ጋር የሚያገናኘውን አማራጭ ይፈልጉ።</li><li>ብሔርተኝነትን ከባህላዊ ኩራት ወይም ከነባር መንግሥት ታማኝነት ይለዩ።</li><li>የፖለቲካ እጣ ፈንታን የሚጠቅሰውን ትርጉም ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>አንድ ብሔር የራሱን የፖለቲካ እጣ ፈንታ መቆጣጠር አለበት የሚለው እምነት ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) ከምልክቶች ጋር ያለ ስሜታዊ ቁርኝት ከብሔራዊ ስሜት ወይም ከአገር ፍቅር ጋር ይቀራረባል።</li><li>C) ለነባር መንግሥት ታማኝነት ነው፤ የብሔርተኝነትን ሙሉ ትርጉም አይይዝም።</li><li>D) ፖለቲካን ስለሚተው የብሔርተኝነትን ዋና ገጽታ ያጎድላል።</li></ul>"
-    },
-    {
-      "id": 11,
-      "q": "<p><strong>II. Multiple Choice – Question 7.</strong> The historical importance of the Treaty of Westphalia lies less in ending a war than in:</p>",
-      "o": [
-        "Institutionalizing the idea that political authority is territorially bounded",
-        "Establishing democratic governance",
-        "Promoting religious tolerance",
-        "Creating international organizations"
-      ],
-      "options": [
-        "Institutionalizing the idea that political authority is territorially bounded",
-        "Establishing democratic governance",
-        "Promoting religious tolerance",
-        "Creating international organizations"
-      ],
-      "a": 0,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks about the lasting political significance of Westphalia.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Westphalian sovereignty is associated with territorial states exercising authority within defined borders.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Focus on the idea of territorial sovereignty.</li><li>Recognize that the treaty is important in the development of the modern state system.</li><li>Choose the option about authority being bounded by territory.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Institutionalizing territorially bounded political authority.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) The treaty did not establish democratic governance.</li><li>C) Religious settlement was part of the historical context, but this is not the central state-system significance asked here.</li><li>D) It did not create modern international organizations.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 7።</strong> የዌስትፋሊያ ስምምነት ታሪካዊ አስፈላጊነት ጦርነትን ከማቆም ይልቅ በምን ላይ ይበልጥ ይመሠረታል?</p>",
-      "options_am": [
-        "የፖለቲካ ሥልጣን በግዛት ወሰን ውስጥ እንደሚገደብ ሀሳብን ማጠናከር",
-        "ዴሞክራሲያዊ አስተዳደርን ማቋቋም",
-        "የሃይማኖት መቻቻልን ማበረታታት",
-        "ዓለም አቀፍ ድርጅቶችን መፍጠር"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው የዌስትፋሊያን ዘላቂ ፖለቲካዊ አስፈላጊነት ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>የዌስትፋሊያ ሉዓላዊነት በተወሰኑ ድንበሮች ውስጥ የግዛት መንግሥታት ሥልጣን እንዲኖራቸው ከሚለው ሀሳብ ጋር ይያያዛል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>በግዛታዊ ሉዓላዊነት ሀሳብ ላይ ያተኩሩ።</li><li>ስምምነቱ በዘመናዊ የመንግሥታት ሥርዓት እድገት ውስጥ አስፈላጊ መሆኑን ያስታውሱ።</li><li>ሥልጣን በግዛት ወሰን እንደሚገደብ የሚገልጸውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>በግዛት ወሰን ውስጥ የሚገደብ የፖለቲካ ሥልጣንን ማጠናከር ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>B) ስምምነቱ ዴሞክራሲያዊ አስተዳደርን አላቋቋመም።</li><li>C) የሃይማኖት ሰፈራ በታሪካዊ አውዱ ውስጥ ቢኖርም እዚህ የተጠየቀው ዋና የመንግሥታት ሥርዓት አስፈላጊነት አይደለም።</li><li>D) ዘመናዊ ዓለም አቀፍ ድርጅቶችን አልፈጠረም።</li></ul>"
-    },
-    {
-      "id": 12,
-      "q": "<p><strong>II. Multiple Choice – Question 8.</strong> The creation of institutions such as the League of Nations and the United Nations reflects an attempt to:</p>",
-      "o": [
-        "Abolish war entirely",
-        "Replace states with global government",
-        "Manage conflict and cooperation",
-        "Enforce cultural conformity"
-      ],
-      "options": [
-        "Abolish war entirely",
-        "Replace states with global government",
-        "Manage conflict and cooperation",
-        "Enforce cultural conformity"
-      ],
-      "a": 2,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks what international institutions are intended to do.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>The League of Nations and the UN provide forums and rules for diplomacy, collective action, conflict management, and cooperation.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify the examples: the League of Nations and the UN.</li><li>Recall their role in providing platforms for states to address shared problems.</li><li>Choose the option that includes both conflict management and cooperation.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Manage conflict and cooperation.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) These institutions aim to reduce war, but they cannot guarantee that war will disappear entirely.</li><li>B) They do not replace sovereign states with a world government.</li><li>D) Enforcing one culture is not their purpose.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 8።</strong> እንደ መንግሥታት ሊግና የተባበሩት መንግሥታት ያሉ ተቋማት መፈጠር ምንን ለማድረግ የተደረገ ሙከራ ነው?</p>",
-      "options_am": [
-        "ጦርነትን ሙሉ በሙሉ ማጥፋት",
-        "መንግሥታትን በዓለም መንግሥት መተካት",
-        "ግጭትንና ትብብርን ማስተዳደር",
-        "ባህላዊ አንድነትን በግድ ማስፈጸም"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው ዓለም አቀፍ ተቋማት ምን ለማድረግ እንደተፈጠሩ ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>የመንግሥታት ሊግና የተባበሩት መንግሥታት ለዲፕሎማሲ፣ ለጋራ እርምጃ፣ ለግጭት አስተዳደርና ለትብብር መድረክና ሕጎች ይሰጣሉ።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>ምሳሌዎቹን ይለዩ፦ የመንግሥታት ሊግና የተባበሩት መንግሥታት።</li><li>ግዛቶች የጋራ ችግሮችን እንዲወያዩ መድረክ እንደሚሰጡ ያስታውሱ።</li><li>ግጭትን ማስተዳደርንና ትብብርን ሁለቱንም የሚያካትተውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ግጭትንና ትብብርን ማስተዳደር ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) ተቋማቱ ጦርነትን ለመቀነስ ይሠራሉ፤ ግን ጦርነት ፈጽሞ እንደማይኖር ዋስትና አይሰጡም።</li><li>B) ሉዓላዊ መንግሥታትን በዓለም መንግሥት አይተኩም።</li><li>D) አንድ ባህል በግድ ማስፈጸም ዓላማቸው አይደለም።</li></ul>"
-    },
-    {
-      "id": 13,
-      "q": "<p><strong>II. Multiple Choice – Question 9.</strong> An explanation of the 2008 global financial crisis that focuses on transnational actors, banking networks, and lobbying groups is best categorized as:</p>",
-      "o": [
-        "Group-level analysis",
-        "Individual-level analysis",
-        "State-centric analysis",
-        "System-level structural realism"
-      ],
-      "options": [
-        "Group-level analysis",
-        "Individual-level analysis",
-        "State-centric analysis",
-        "System-level structural realism"
-      ],
-      "a": 0,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks which level focuses on organized actors such as banks and lobbying groups.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Group-level analysis examines organizations, interest groups, networks, and collective actors rather than one leader or the whole international system.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify the actors named: transnational actors, banks, and lobby groups.</li><li>These are organized groups and networks.</li><li>Match them with the group level of analysis.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Group-level analysis.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Individual-level analysis focuses on particular people or leaders.</li><li>C) State-centric analysis focuses on states and domestic state characteristics.</li><li>D) System-level structural realism focuses on the structure of the international system.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 9።</strong> በ2008 ዓ.ም. የዓለም የፋይናንስ ቀውስን በድንበር ተሻጋሪ ተዋናዮች፣ በባንክ ኔትወርኮችና በሎቢ ቡድኖች ላይ በማተኮር የሚያብራራ አቀራረብ በየትኛው ደረጃ ይመደባል?</p>",
-      "options_am": [
-        "የቡድን ደረጃ ትንተና",
-        "የግለሰብ ደረጃ ትንተና",
-        "በመንግሥት ላይ ያተኮረ ትንተና",
-        "የሥርዓት ደረጃ መዋቅራዊ ሪያሊዝም"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው እንደ ባንኮችና የሎቢ ቡድኖች ባሉ የተደራጁ ተዋናዮች ላይ የሚያተኩረውን የትንተና ደረጃ ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>የቡድን ደረጃ ትንተና ድርጅቶችን፣ የጥቅም ቡድኖችን፣ ኔትወርኮችንና የጋራ ተዋናዮችን ይመረምራል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>የተጠቀሱትን ተዋናዮች ይለዩ፦ ድንበር ተሻጋሪ ተዋናዮች፣ ባንኮችና የሎቢ ቡድኖች።</li><li>እነዚህ የተደራጁ ቡድኖችና ኔትወርኮች ናቸው።</li><li>ከቡድን ደረጃ ትንተና ጋር ያዛምዱ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>የቡድን ደረጃ ትንተና ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>B) የግለሰብ ደረጃ ትንተና በተወሰኑ ሰዎች ወይም መሪዎች ላይ ያተኩራል።</li><li>C) በመንግሥት ላይ ያተኮረ ትንተና መንግሥታትንና የውስጥ ባህሪያቸውን ይመለከታል።</li><li>D) የሥርዓት ደረጃ መዋቅራዊ ሪያሊዝም የዓለም አቀፍ ሥርዓቱን መዋቅር ይመረምራል።</li></ul>"
-    },
-    {
-      "id": 14,
-      "q": "<p><strong>II. Multiple Choice – Question 10.</strong> Liberal internationalism differs from realism most fundamentally in its assumptions about:</p>",
-      "o": [
-        "The distribution of power",
-        "The nature of human beings",
-        "The role of ideology",
-        "The importance of territory"
-      ],
-      "options": [
-        "The distribution of power",
-        "The nature of human beings",
-        "The role of ideology",
-        "The importance of territory"
-      ],
-      "a": 1,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks for a fundamental difference in the assumptions of liberalism and realism.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Liberal traditions are generally more optimistic about human reason and the possibility of cooperation. Realists are more skeptical and emphasize conflict, competition, and insecurity.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Compare the basic view of human nature in the two traditions.</li><li>Remember liberal optimism about reason and cooperation.</li><li>Choose the option that expresses this underlying assumption.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The nature of human beings.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Both theories discuss power distribution, even if they interpret it differently.</li><li>C) Ideology matters in some contexts, but it is not the fundamental contrast asked here.</li><li>D) Territory is important to realism, but it is not the core difference in assumptions.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 10።</strong> ሊበራል ዓለም አቀፍነት ከሪያሊዝም በመሠረታዊነት የሚለየው በምን ላይ ባለው ግምት ነው?</p>",
-      "options_am": [
-        "የሥልጣን ስርጭት",
-        "የሰው ልጅ ተፈጥሮ",
-        "የርዕዮተ ዓለም ሚና",
-        "የግዛት አስፈላጊነት"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው በሊበራሊዝምና በሪያሊዝም መካከል ያለውን መሠረታዊ የግምት ልዩነት ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ሊበራሊዝም በሰው ልጅ አስተሳሰብና በትብብር እድል ላይ የበለጠ ተስፋ ያደርጋል። ሪያሊዝም ግን ግጭትን፣ ውድድርንና ደህንነት እጥረትን ያጎላል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>በሁለቱ ቲዎሪዎች የሰው ተፈጥሮ አመለካከትን ያነጻጽሩ።</li><li>ሊበራሊዝም በምክንያታዊነትና በትብብር ላይ ተስፋ እንዳለው ያስታውሱ።</li><li>ይህንን መሠረታዊ ግምት የሚገልጸውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>የሰው ልጅ ተፈጥሮ ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) ሁለቱም ቲዎሪዎች የሥልጣን ስርጭትን ይመለከታሉ።</li><li>C) ርዕዮተ ዓለም በአንዳንድ ሁኔታዎች አስፈላጊ ቢሆንም እዚህ የተጠየቀው መሠረታዊ ልዩነት አይደለም።</li><li>D) ግዛት ለሪያሊዝም አስፈላጊ ቢሆንም የግምት ዋና ልዩነት አይደለም።</li></ul>"
-    },
-    {
-      "id": 15,
-      "q": "<p><strong>II. Multiple Choice – Question 11.</strong> The constructivist claim that “anarchy is what states make of it” suggests that:</p>",
-      "o": [
-        "Anarchy is a fixed material condition",
-        "Power determines all international outcomes",
-        "Sovereignty has become irrelevant",
-        "Shared ideas and norms shape how states experience anarchy"
-      ],
-      "options": [
-        "Anarchy is a fixed material condition",
-        "Power determines all international outcomes",
-        "Sovereignty has become irrelevant",
-        "Shared ideas and norms shape how states experience anarchy"
-      ],
-      "a": 3,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks what constructivists mean by the famous statement about anarchy.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Constructivists argue that anarchy has no single unavoidable meaning. State identities, shared ideas, expectations, and norms shape relations under anarchy.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Recognize the statement as constructivist.</li><li>Recall that meanings are socially constructed, not determined only by material conditions.</li><li>Select the option about shared ideas and norms shaping state behavior.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Shared ideas and norms shape how states experience anarchy.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) This treats anarchy as fixed and purely material, which constructivism rejects.</li><li>B) This is a power-only explanation, not the constructivist argument.</li><li>C) Constructivism does not say sovereignty is irrelevant.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 11።</strong> “አናርኪ ማለት መንግሥታት እንደሚያደርጉት ነው” የሚለው የኮንስትራክቲቪስት አባባል ምንን ያመለክታል?</p>",
-      "options_am": [
-        "አናርኪ ቋሚ ቁሳዊ ሁኔታ ነው",
-        "ሥልጣን ሁሉንም ዓለም አቀፍ ውጤቶች ይወስናል",
-        "ሉዓላዊነት አሁን ትርጉም የለውም",
-        "የጋራ ሀሳቦችና ደንቦች መንግሥታት አናርኪን እንዴት እንደሚለማመዱ ይቀርጻሉ"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው ኮንስትራክቲቪስቶች በአናርኪ ላይ በሚነገረው ታዋቂ አባባል ምን ማለታቸውን ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ኮንስትራክቲቪስቶች አናርኪ አንድ ብቻ የሆነ የማይቀየር ትርጉም የለውም ይላሉ። የመንግሥታት ማንነት፣ የጋራ ሀሳቦች፣ ግምቶችና ደንቦች ግንኙነታቸውን ይቀርጻሉ።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>አባባሉ የኮንስትራክቲቪዝም መሆኑን ይለዩ።</li><li>ትርጉሞች በማህበራዊ ሁኔታ እንደሚገነቡ ያስታውሱ።</li><li>የጋራ ሀሳቦችና ደንቦች ባህሪን እንደሚቀርጹ የሚገልጸውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>የጋራ ሀሳቦችና ደንቦች መንግሥታት አናርኪን እንዴት እንደሚለማመዱ ይቀርጻሉ።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) አናርኪን ቋሚና ቁሳዊ ሁኔታ አድርጎ ይወስዳል፤ ይህ ኮንስትራክቲቪዝም የሚቃወመው ነው።</li><li>B) ይህ በሥልጣን ብቻ የሚያብራራ አቀራረብ ነው።</li><li>C) ኮንስትራክቲቪዝም ሉዓላዊነት ትርጉም የለውም አይልም።</li></ul>"
-    },
-    {
-      "id": 16,
-      "q": "<p><strong>II. Multiple Choice – Question 12.</strong> According to realism, which of the following is considered the principal actor in IR?</p>",
-      "o": [
-        "NGOs",
-        "The United Nations",
-        "The state",
-        "Multinational corporations"
-      ],
-      "options": [
-        "NGOs",
-        "The United Nations",
-        "The state",
-        "Multinational corporations"
-      ],
-      "a": 2,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks which actor realism places at the center of international relations.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Realism treats sovereign states as the primary actors because they control territory, security policy, and major instruments of power.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify the theory: realism.</li><li>Recall its state-centered view of international politics.</li><li>Choose the state rather than non-state organizations.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>The state.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) NGOs are non-state actors.</li><li>B) The UN is an international organization, not a sovereign state.</li><li>D) Multinational corporations are economic non-state actors.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 12።</strong> እንደ ሪያሊዝም አመለካከት በዓለም አቀፍ ግንኙነት ዋና ተዋናይ የሚባለው የትኛው ነው?</p>",
-      "options_am": [
-        "መንግሥታዊ ያልሆኑ ድርጅቶች",
-        "የተባበሩት መንግሥታት",
-        "መንግሥት",
-        "ብዙ አገር ኩባንያዎች"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው ሪያሊዝም በዓለም አቀፍ ግንኙነት ማዕከል የሚያደርገውን ተዋናይ ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ሪያሊዝም ሉዓላዊ መንግሥታትን ዋና ተዋናዮች አድርጎ ይመለከታል፤ ምክንያቱም ግዛትን፣ ደህንነትንና ዋና የሥልጣን መሣሪያዎችን ይቆጣጠራሉ።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>ቲዎሪውን ይለዩ፦ ሪያሊዝም።</li><li>በመንግሥት ላይ ያተኮረ አመለካከቱን ያስታውሱ።</li><li>ከመንግሥታዊ ያልሆኑ ድርጅቶች ይልቅ መንግሥትን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>መንግሥት ነው።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) NGOዎች መንግሥታዊ ያልሆኑ ተዋናዮች ናቸው።</li><li>B) UN ዓለም አቀፍ ድርጅት ነው፤ ሉዓላዊ መንግሥት አይደለም።</li><li>D) ብዙ አገር ኩባንያዎች ኢኮኖሚያዊ መንግሥታዊ ያልሆኑ ተዋናዮች ናቸው።</li></ul>"
-    },
-    {
-      "id": 17,
-      "q": "<p><strong>II. Multiple Choice – Question 13.</strong> How do critical theories in international relations primarily differ from mainstream theories?</p>",
-      "o": [
-        "They focus on military strategies",
-        "They emphasize social justice and the voices of marginalized groups",
-        "They advocate for maintaining the current powers",
-        "They dismiss the importance of economic factors"
-      ],
-      "options": [
-        "They focus on military strategies",
-        "They emphasize social justice and the voices of marginalized groups",
-        "They advocate for maintaining the current powers",
-        "They dismiss the importance of economic factors"
-      ],
-      "a": 1,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks for the distinctive concern of critical theories.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Critical theories question unequal power relations and examine how social, economic, and political structures disadvantage some groups.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Look for the words “critical theories.”</li><li>Recall their concern with inequality, domination, and emancipation.</li><li>Choose the option that highlights justice and marginalized voices.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>They emphasize social justice and the voices of marginalized groups.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A) Military strategy is more characteristic of strategic or security-focused approaches.</li><li>C) Critical theories question existing power structures rather than simply preserving them.</li><li>D) Many critical theories closely examine economic factors.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 13።</strong> በዓለም አቀፍ ግንኙነት ውስጥ ወሳኝ ቲዎሪዎች ከዋና ቲዎሪዎች በዋናነት እንዴት ይለያሉ?</p>",
-      "options_am": [
-        "በወታደራዊ ስትራቴጂዎች ላይ ያተኩራሉ",
-        "ማህበራዊ ፍትህንና የተገለሉ ቡድኖችን ድምፅ ያጎላሉ",
-        "ነባሩን የሥልጣን ሁኔታ እንዲጠበቅ ይደግፋሉ",
-        "የኢኮኖሚ ሁኔታዎችን አስፈላጊነት ይክዳሉ"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው የወሳኝ ቲዎሪዎችን ልዩ ትኩረት ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ወሳኝ ቲዎሪዎች ያልተመጣጠነ የሥልጣን ግንኙነትን ይጠይቃሉ፤ ማህበራዊ፣ ኢኮኖሚያዊና ፖለቲካዊ መዋቅሮች አንዳንድ ቡድኖችን እንዴት እንደሚጎዱ ይመረምራሉ።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>“ወሳኝ ቲዎሪዎች” የሚለውን ቃል ይመልከቱ።</li><li>ከእኩልነት እጦት፣ ከበላይነትና ከነፃነት ጥያቄ ጋር እንደሚያያዙ ያስታውሱ።</li><li>ፍትህንና የተገለሉ ሰዎችን ድምፅ የሚያጎላውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ማህበራዊ ፍትህንና የተገለሉ ቡድኖችን ድምፅ ያጎላሉ።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A) ወታደራዊ ስትራቴጂ የደህንነት ወይም የወታደራዊ አቀራረቦች ባህሪ ነው።</li><li>C) ወሳኝ ቲዎሪዎች ነባሩን የሥልጣን መዋቅር ይጠይቃሉ፤ በቀላሉ አይደግፉትም።</li><li>D) ብዙ ወሳኝ ቲዎሪዎች የኢኮኖሚ ሁኔታዎችን በጥልቀት ይመረምራሉ።</li></ul>"
-    },
-    {
-      "id": 18,
-      "q": "<p><strong>II. Multiple Choice – Question 14.</strong> Which characteristic most clearly distinguishes patriotism from nationalism?</p>",
-      "o": [
-        "Patriotism focuses on loyalty and affection toward an existing state",
-        "Patriotism emphasizes cultural homogeneity",
-        "Patriotism seeks political independence",
-        "Patriotism rejects emotional commitment"
-      ],
-      "options": [
-        "Patriotism focuses on loyalty and affection toward an existing state",
-        "Patriotism emphasizes cultural homogeneity",
-        "Patriotism seeks political independence",
-        "Patriotism rejects emotional commitment"
-      ],
-      "a": 0,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks how patriotism differs from nationalism.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Patriotism usually means affection, loyalty, and attachment to one's existing country or state. Nationalism more directly concerns the political claims of a nation.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Identify the concept: patriotism.</li><li>Recall its emphasis on affection and loyalty to one's country.</li><li>Choose the option describing loyalty to an existing state.</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>Patriotism focuses on loyalty and affection toward an existing state.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>B) Cultural homogeneity is not the defining feature of patriotism.</li><li>C) Political independence is more closely associated with some forms of nationalism.</li><li>D) Patriotism includes emotional commitment; it does not reject it.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 14።</strong> አገር ፍቅርን ከብሔርተኝነት በግልጽ ሁኔታ የሚለየው ባህሪ የትኛው ነው?</p>",
-      "options_am": [
-        "አገር ፍቅር ለነባር መንግሥት ታማኝነትንና ፍቅርን ያተኩራል",
-        "አገር ፍቅር ባህላዊ አንድነትን ያጎላል",
-        "አገር ፍቅር ፖለቲካዊ ነፃነትን ይፈልጋል",
-        "አገር ፍቅር ስሜታዊ ቁርኝትን ይክዳል"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው አገር ፍቅር ከብሔርተኝነት የሚለይበትን ሁኔታ ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>አገር ፍቅር ብዙውን ጊዜ ለአገር ወይም ለነባር መንግሥት ፍቅር፣ ታማኝነትና ቁርኝት ማለት ነው። ብሔርተኝነት ግን የብሔርን ፖለቲካዊ ጥያቄዎች ይመለከታል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>ጽንሰ ሀሳቡን ይለዩ፦ አገር ፍቅር።</li><li>ለአገር ያለውን ፍቅርና ታማኝነት እንደሚያጎላ ያስታውሱ።</li><li>ለነባር መንግሥት ታማኝነትን የሚገልጸውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>አገር ፍቅር ለነባር መንግሥት ታማኝነትንና ፍቅርን ያተኩራል።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>B) ባህላዊ አንድነት የአገር ፍቅር መለያ ባህሪ አይደለም።</li><li>C) ፖለቲካዊ ነፃነት ከአንዳንድ የብሔርተኝነት ቅርጾች ጋር ይበልጥ ይያያዛል።</li><li>D) አገር ፍቅር ስሜታዊ ቁርኝትን ያካትታል፤ አይክደውም።</li></ul>"
-    },
-    {
-      "id": 19,
-      "q": "<p><strong>II. Multiple Choice – Question 15.</strong> Studying global trends helps us to:</p>",
-      "o": [
-        "Bear social responsibilities both globally and locally",
-        "Make informed decisions",
-        "Be problem solvers and patriotic citizens",
-        "All of the above"
-      ],
-      "options": [
-        "Bear social responsibilities both globally and locally",
-        "Make informed decisions",
-        "Be problem solvers and patriotic citizens",
-        "All of the above"
-      ],
-      "a": 3,
-      "explain": "<p><strong>🎯 Step 1 – What is the question asking?</strong></p><p>The question asks for the overall benefits of studying global trends.</p><p><strong>🧠 Step 2 – The idea you need (from zero)</strong></p><p>Understanding global trends helps people understand interconnected issues, make informed choices, and act responsibly in their communities and the wider world.</p><p><strong>🔢 Step 3 – Working, step by step</strong></p><ol><li>Read each of the first three options.</li><li>Check whether each is a genuine benefit of global awareness.</li><li>Because all three are valid, select “All of the above.”</li></ol><p><strong>✅ Step 4 – The correct answer</strong></p><p>All of the above.</p><p><strong>❌ Step 5 – Why each wrong option is wrong</strong></p><ul><li>A), B), and C) are each valid benefits, so none is individually wrong; option D includes all of them.</li></ul>",
-      "q_am": "<p><strong>II. Multiple Choice – ጥያቄ 15።</strong> ዓለም አቀፍ አዝማሚያዎችን ማጥናት ምን ይረዳናል?</p>",
-      "options_am": [
-        "በዓለም አቀፍና በአካባቢያዊ ደረጃ ማህበራዊ ኃላፊነቶችን መወጣት",
-        "በመረጃ የተደገፉ ውሳኔዎችን መወሰን",
-        "ችግር ፈቺዎችና አገር ወዳድ ዜጎች መሆን",
-        "ከላይ ያሉት ሁሉ"
-      ],
-      "explain_am": "<p><strong>🎯 ደረጃ 1 – ጥያቄው ምን እየጠየቀ ነው?</strong></p><p>ጥያቄው ዓለም አቀፍ አዝማሚያዎችን ማጥናት የሚያስገኛቸውን አጠቃላይ ጥቅሞች ይጠይቃል።</p><p><strong>🧠 ደረጃ 2 – ማወቅ ያለብዎት ሀሳብ (ከመሠረቱ)</strong></p><p>ዓለም አቀፍ አዝማሚያዎችን መረዳት የተያያዙ ጉዳዮችን እንድንረዳ፣ በመረጃ የተደገፈ ውሳኔ እንድንወስንና በአካባቢያችንም ሆነ በዓለም ላይ ኃላፊነት እንድንወጣ ይረዳል።</p><p><strong>🔢 ደረጃ 3 – በደረጃ መፍታት</strong></p><ol><li>የመጀመሪያዎቹን ሦስት አማራጮች ያንብቡ።</li><li>እያንዳንዱ የዓለም አቀፍ ግንዛቤ ጥቅም መሆኑን ይመርምሩ።</li><li>ሦስቱም ትክክል ስለሆኑ “ከላይ ያሉት ሁሉ” የሚለውን ይምረጡ።</li></ol><p><strong>✅ ደረጃ 4 – ትክክለኛው መልስ</strong></p><p>ከላይ ያሉት ሁሉ።</p><p><strong>❌ ደረጃ 5 – ሌሎቹ አማራጮች ለምን ተሳስተዋል?</strong></p><ul><li>A)፣ B) እና C) ሁሉም ትክክለኛ ጥቅሞች ናቸው፤ D) ሁሉንም ያካትታል።</li></ul>"
-    }
-  ]
-}
+{"exam": "mid", "course": "Global Trends", "year": 2018, "title": "mid 2018 E.C. – Global Trends (Bahir Dar University)", "title_am": "ፈተና 2018 ዓ.ም. – ዓለም አቀፍ አዝማሚያዎች (ባሕር ዳር ዩኒቨርሲቲ)", "items": [{"id": 1, "type": "true_false", "q": "International politics is characterized of common enforcement whereby domestic politics is rests on competing legal systems.", "o": ["True", "False"], "options": ["True", "False"], "a": 1, "explain": "<h4>🎯 What is the question asking?</h4><div 
+style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Is international politics defined by common enforcement, while domestic politics rests on competing legal systems? 🤔</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Domestic politics</b> – one government and one legal system. Courts and police enforce the law. Like a school with one principal. 🎓</li><li>💡 <b>International politics</b> – no world government and no common enforcer. States are 
+equal and independent. This is called anarchy.</li><li>💡 <b>Reality</b> – so the pattern is the opposite of the statement: common enforcement exists domestically, not internationally.</li></ul><p>⚠️ <b>Hard concept:</b> Anarchy</p><div class='am' style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🇪🇹 በአማርኛ: <b>Anarchy in IR – አናርኪ</b> – በዓለም አቀፍ ግንኙነት አናርኪ (Anarchy) ማለት ሁሉንም አገሮች የሚገዛ የዓለም መንግሥት የለም ማለት ነው። ብጥብጥ ማለት አይደለም። በአገር ውስጥ ፖሊስና ፍርድ ቤት 
+ሕግ ያስፈጽማሉ፤ በአገሮች መካከል ግን ሕግ የሚያስፈጽም የጋራ አካል የለም።</div><svg viewBox='0 0 600 400' width='100%' role='img' aria-label='Domestic hierarchy versus international anarchy' stroke='currentColor' fill='none' stroke-width='2.5'><text x='150' y='30' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>DOMESTIC politics</text><text x='450' y='30' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>INTERNATIONAL politics</text><rect 
+x='80' y='55' width='140' height='45' rx='8'/><text x='150' y='84' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>GOVERNMENT</text><line x1='150' y1='100' x2='60' y2='180'/><circle cx='60' cy='200' r='20'/><text x='60' y='206' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>P</text><line x1='150' y1='100' x2='150' y2='180'/><circle cx='150' cy='200' r='20'/><text x='150' y='206' text-anchor='middle' font-size='16' fill='currentColor' 
+stroke='none'>P</text><line x1='150' y1='100' x2='240' y2='180'/><circle cx='240' cy='200' r='20'/><text x='240' y='206' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>P</text><text x='150' y='260' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>One authority + courts + police</text><text x='150' y='285' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>= common enforcement</text><circle cx='380' cy='110' r='28'/><text x='380' 
+y='116' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>State</text><circle cx='520' cy='110' r='28'/><text x='520' y='116' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>State</text><circle cx='450' cy='200' r='28'/><text x='450' y='206' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>State</text><line x1='408' y1='110' x2='492' y2='110'/><line x1='395' y1='135' x2='435' y2='175'/><line x1='505' y1='135' x2='465' 
+y2='175'/><text x='450' y='260' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>No world government</text><text x='450' y='285' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>= ANARCHY (no common enforcer)</text><text x='300' y='360' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Anarchy does not mean chaos. It means no ruler above states.</text></svg><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Domestic = one legal system with 
+enforcement.</li><li>🤔 International = no common enforcement.</li><li>🤔 The statement reverses this.</li><li>🤔 So it is False.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>False.</b> Domestic politics has common enforcement under one legal order. International politics lacks a common enforcer. The statement swaps them. ✅</div><h4>❌ Why each wrong option is 
+wrong</h4><ul><li><b>True</b> – this swaps domestic and international politics. Students pick it because they hear 'international law' and think there is a world police.</li></ul><h4>📌 Main concept</h4><p>🎓 Key difference: domestic = hierarchy and enforcement; international = anarchy, no common enforcer.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 The statement swaps the two realms. Check which 
+one has a government above everyone.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Domestic = hierarchy. International = anarchy.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> True or False: There is a world government that enforces international law.<br>✅ <b>Answer:</b> False. There is none.</div>", "q_am": "International politics is characterized of common enforcement whereby domestic 
+politics is rests on competing legal systems.", "options_am": ["True", "False"], "explain_am": ""}, {"id": 2, "type": "true_false", "q": "The democratic peace theory, which posits that democracies do not go to war with each other, for the very reason that states that shared liberal values, should have no reason for going to war against one another.", "o": ["True", "False"], "options": ["True", "False"], "a": 0, "explain": "<h4>🎯 What is the question asking?</h4><div 
+style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Does democratic peace theory say democracies do not fight each other because they share liberal values? 🕊️</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Democratic peace theory</b> – democracies rarely or never fight each other.</li><li>💡 <b>Reasons</b> – shared liberal values, accountable leaders, trade links, and respect for law.</li><li>💡 <b>Liberal roots</b> – this is a liberal theory 
+(Kant's idea of perpetual peace).</li></ul><p>⚠️ <b>Hard concept:</b> Democratic peace theory</p><div class='am' style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🇪🇹 በአማርኛ: <b>Democratic Peace Theory – የዴሞክራሲ ሰላም ንድፈ ሐሳብ</b> – የዴሞክራሲ ሰላም ንድፈ ሐሳብ (Democratic peace theory) ዴሞክራሲያዊ አገሮች እርስ በርሳቸው ጦርነት አይገጥሙም ይላል። ምክንያቱም ተመሳሳይ እሴቶችን ይጋራሉ፣ መሪዎቻቸውም ለሕዝብ ተጠያቂ ናቸው። ይህ የሊበራሊዝም (Liberalism) አስተሳሰብ ነው።</div><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 
+Recall the theory's claim.</li><li>🤔 The statement gives it correctly with its reason.</li><li>🤔 So it is True.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>True.</b> This is exactly the democratic peace claim: shared liberal values give democracies little reason to fight each other. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>False</b> – students pick it because 
+they know democracies sometimes fight wars against non-democracies. But the theory is about wars between democracies.</li></ul><h4>📌 Main concept</h4><p>🎓 Democratic peace: democracies do not fight each other (liberal theory).</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 Do not confuse 'democracies never fight' with 'democracies never fight each other'.</div><h4>🔁 Trick for similar 
+questions</h4><p>🔁 Democratic peace = peace BETWEEN democracies.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> True or False: Democratic peace theory says democracies never go to war with anyone.<br>✅ <b>Answer:</b> False. It says they do not fight each other.</div>", "q_am": "The democratic peace theory, which posits that democracies do not go to war with each other, for the very reason 
+that states that shared liberal values, should have no reason for going to war against one another.", "options_am": ["True", "False"], "explain_am": ""}, {"id": 3, "type": "true_false", "q": "The principle of collective security is a basis for realism.", "o": ["True", "False"], "options": ["True", "False"], "a": 1, "explain": "<h4>🎯 What is the question asking?</h4><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Is collective security a 
+basis of realism? 🛡️</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Collective security</b> – all states agree to act together against an aggressor. Examples: League of Nations, United Nations.</li><li>💡 <b>Realism</b> – states rely on their own power (self-help) and balance of power. They doubt others will protect them.</li><li>💡 <b>Liberalism</b> – supports collective security and international institutions.</li></ul><p>⚠️ <b>Hard concept:</b> Collective security</p><div class='am' 
+style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🇪🇹 በአማርኛ: <b>Collective Security – የጋራ ደኅንነት</b> – የጋራ ደኅንነት (Collective security) ማለት አንዱ አገር ሌላውን ሲወር ሁሉም አገሮች በአንድ ላይ ተባብረው ወራሪውን የሚቃወሙበት ሥርዓት ነው። የመንግሥታት ማኅበርና የተባበሩት መንግሥታት ምሳሌ ናቸው። ይህ የሊበራሊዝም ሐሳብ ነው፤ ሪያሊስቶች ግን በኃይል ሚዛን ይተማመናሉ።</div><svg viewBox='0 0 600 400' width='100%' role='img' aria-label='Main IR theories and their key ideas' stroke='currentColor' fill='none' stroke-width='2.5'><rect 
+x='10' y='40' width='180' height='270' rx='10' fill='#dbeafe' fill-opacity='0.45'/><text x='100' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Realism</text><text x='100' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Power</text><text x='100' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Survival</text><text x='100' y='205' text-anchor='middle' font-size='16' fill='currentColor' 
+stroke='none'>Security</text><text x='100' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Anarchy, self-help</text><rect x='210' y='40' width='180' height='270' rx='10' fill='#dcfce7' fill-opacity='0.45'/><text x='300' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Liberalism</text><text x='300' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Cooperation</text><text x='300' y='165' 
+text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Institutions</text><text x='300' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Trade, democracy</text><text x='300' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Peace possible</text><rect x='410' y='40' width='180' height='270' rx='10' fill='#fce7f3' fill-opacity='0.45'/><text x='500' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' 
+font-weight='bold'>Constructivism</text><text x='500' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Ideas</text><text x='500' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Norms, identity</text><text x='500' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Meanings</text><text x='500' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Change over time</text><text x='300' 
+y='350' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Critical theories: challenge unfair structures (equality, justice)</text></svg><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Collective security needs trust and cooperation.</li><li>🤔 That is a liberal idea.</li><li>🤔 Realists doubt it. So it is False.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 
+0'><b>False.</b> Collective security is a liberal (idealist) idea. Realism relies on self-help and balance of power. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>True</b> – students pick it because 'security' is the main concern of realists. But realists do not trust collective arrangements.</li></ul><h4>📌 Main concept</h4><p>🎓 Collective security belongs to liberalism, not realism.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid 
+#f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 The word 'security' tempts you to say realism. Check the method: collective (liberal) versus self-help (realist).</div><h4>🔁 Trick for similar questions</h4><p>🔁 Security + together = liberal. Security + alone = realist.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> Which theory supports the UN Security Council idea? A) Liberalism B) 
+Realism<br>✅ <b>Answer:</b> A) Liberalism.</div>", "q_am": "The principle of collective security is a basis for realism.", "options_am": ["True", "False"], "explain_am": ""}, {"id": 4, "type": "true_false", "q": "An issue which is domestic may get great international relevance in the international political agenda.", "o": ["True", "False"], "options": ["True", "False"], "a": 0, "explain": "<h4>🎯 What is the question asking?</h4><div style='background:#eef6ff;border-left:4px solid 
+#3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Can a domestic issue become important in international politics? 🌍</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Domestic issue</b> – a problem inside one country.</li><li>💡 <b>Internationalization</b> – when a local issue affects other countries or global values, it moves to the global agenda. Examples: refugees from a civil war, a pandemic, human rights abuse, climate change.</li><li>💡 <b>Why?</b> – globalization links countries, so 
+local problems spread. 😷</li></ul><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Think of a pandemic that starts in one country.</li><li>🤔 It spreads and becomes a global issue.</li><li>🤔 So the statement is True.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>True.</b> Domestic issues such as refugees, pandemics, or human rights can gain big international relevance. ✅</div><h4>❌ 
+Why each wrong option is wrong</h4><ul><li><b>False</b> – students pick it because they think domestic politics and international politics are separate. Today the line is blurred.</li></ul><h4>📌 Main concept</h4><p>🎓 The domestic–international divide is blurred in a globalized world.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 'May get' is a soft phrase. Soft words usually make a statement 
+True.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Local problem + cross-border effect = international issue.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> Give an example of a domestic issue that became international.<br>✅ <b>Answer:</b> A refugee crisis from civil war.</div>", "q_am": "An issue which is domestic may get great international relevance in the international political 
+agenda.", "options_am": ["True", "False"], "explain_am": ""}, {"id": 5, "type": "true_false", "q": "Constructivism suggests that international relations can change over time as ideas change.", "o": ["True", "False"], "options": ["True", "False"], "a": 0, "explain": "<h4>🎯 What is the question asking?</h4><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Does constructivism say IR changes when ideas change? 💡</div><h4>🧠 Concepts from 
+zero</h4><ul><li>💡 <b>Constructivism</b> – international politics is socially constructed. It depends on shared ideas, norms, and identities.</li><li>💡 <b>Change</b> – if ideas change, relations change. Example: colonialism was once accepted; changed ideas ended it.</li></ul><p>⚠️ <b>Hard concept:</b> Constructivism</p><div class='am' style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🇪🇹 በአማርኛ: <b>Constructivism – ኮንስትራክቲቪዝም</b> – ኮንስትራክቲቪዝም 
+(Constructivism) ዓለም አቀፍ ግንኙነት በሐሳቦች፣ ደንቦችና ማንነቶች የተሠራ ነው ይላል። ሐሳቦች ሲለወጡ ግንኙነቱም ይለወጣል። ለምሳሌ ባርነት በአንድ ወቅት የተለመደ ነበር፤ ሐሳብ ስለተለወጠ ዛሬ ተከልክሏል።</div><svg viewBox='0 0 600 400' width='100%' role='img' aria-label='Main IR theories and their key ideas' stroke='currentColor' fill='none' stroke-width='2.5'><rect x='10' y='40' width='180' height='270' rx='10' fill='#dbeafe' fill-opacity='0.45'/><text x='100' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' 
+font-weight='bold'>Realism</text><text x='100' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Power</text><text x='100' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Survival</text><text x='100' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Security</text><text x='100' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Anarchy, self-help</text><rect x='210' y='40' 
+width='180' height='270' rx='10' fill='#dcfce7' fill-opacity='0.45'/><text x='300' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Liberalism</text><text x='300' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Cooperation</text><text x='300' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Institutions</text><text x='300' y='205' text-anchor='middle' font-size='16' fill='currentColor' 
+stroke='none'>Trade, democracy</text><text x='300' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Peace possible</text><rect x='410' y='40' width='180' height='270' rx='10' fill='#fce7f3' fill-opacity='0.45'/><text x='500' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Constructivism</text><text x='500' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Ideas</text><text x='500' y='165' 
+text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Norms, identity</text><text x='500' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Meanings</text><text x='500' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Change over time</text><text x='300' y='350' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Critical theories: challenge unfair structures (equality, justice)</text></svg><h4>🔢 
+Step-by-step reasoning</h4><ol><li>🤔 Constructivism = ideas matter.</li><li>🤔 Ideas can change.</li><li>🤔 So IR can change. True.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>True.</b> Constructivism says the world is shaped by ideas and can change as ideas change. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>False</b> – students pick it because realism says the 
+world never changes (anarchy stays). That is realism, not constructivism.</li></ul><h4>📌 Main concept</h4><p>🎓 Constructivism: IR is made by ideas and can change.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 Contrast with realism: fixed structure of power. Constructivism: changeable ideas.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Ideas, norms, identity → constructivism.</p><h4>🆕 Similar 
+example</h4><div style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> Which theory says anarchy is 'what states make of it'? A) Constructivism B) Realism<br>✅ <b>Answer:</b> A) Constructivism.</div>", "q_am": "Constructivism suggests that international relations can change over time as ideas change.", "options_am": ["True", "False"], "explain_am": ""}, {"id": 6, "type": "true_false", "q": "Sovereignty and formal equality of the 
+states led to anarchy.", "o": ["True", "False"], "options": ["True", "False"], "a": 0, "explain": "<h4>🎯 What is the question asking?</h4><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Did sovereignty and equality of states lead to anarchy in IR? ⚖️</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Sovereignty</b> – each state has supreme authority inside its territory.</li><li>💡 <b>Formal equality</b> – all states are legally equal. No 
+state is above another.</li><li>💡 <b>Result</b> – no state has authority over the others, so there is no world government. That situation is anarchy.</li></ul><p>⚠️ <b>Hard concept:</b> Anarchy</p><div class='am' style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🇪🇹 በአማርኛ: <b>Anarchy in IR – አናርኪ</b> – በዓለም አቀፍ ግንኙነት አናርኪ (Anarchy) ማለት ሁሉንም አገሮች የሚገዛ የዓለም መንግሥት የለም ማለት ነው። ብጥብጥ ማለት አይደለም። በአገር ውስጥ ፖሊስና ፍርድ ቤት ሕግ ያስፈጽማሉ፤ በአገሮች መካከል ግን ሕግ 
+የሚያስፈጽም የጋራ አካል የለም።</div><svg viewBox='0 0 600 400' width='100%' role='img' aria-label='Domestic hierarchy versus international anarchy' stroke='currentColor' fill='none' stroke-width='2.5'><text x='150' y='30' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>DOMESTIC politics</text><text x='450' y='30' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>INTERNATIONAL politics</text><rect x='80' y='55' width='140' 
+height='45' rx='8'/><text x='150' y='84' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>GOVERNMENT</text><line x1='150' y1='100' x2='60' y2='180'/><circle cx='60' cy='200' r='20'/><text x='60' y='206' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>P</text><line x1='150' y1='100' x2='150' y2='180'/><circle cx='150' cy='200' r='20'/><text x='150' y='206' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>P</text><line x1='150' 
+y1='100' x2='240' y2='180'/><circle cx='240' cy='200' r='20'/><text x='240' y='206' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>P</text><text x='150' y='260' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>One authority + courts + police</text><text x='150' y='285' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>= common enforcement</text><circle cx='380' cy='110' r='28'/><text x='380' y='116' text-anchor='middle' 
+font-size='16' fill='currentColor' stroke='none'>State</text><circle cx='520' cy='110' r='28'/><text x='520' y='116' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>State</text><circle cx='450' cy='200' r='28'/><text x='450' y='206' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>State</text><line x1='408' y1='110' x2='492' y2='110'/><line x1='395' y1='135' x2='435' y2='175'/><line x1='505' y1='135' x2='465' y2='175'/><text x='450' y='260' 
+text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>No world government</text><text x='450' y='285' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>= ANARCHY (no common enforcer)</text><text x='300' y='360' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Anarchy does not mean chaos. It means no ruler above states.</text></svg><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Sovereign + equal states.</li><li>🤔 Nobody is the boss of all 
+states.</li><li>🤔 No central authority = anarchy.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>True.</b> Because every state is sovereign and equal, there is no higher authority, which produces an anarchic system. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>False</b> – students pick it because they think anarchy means chaos from weak states. But anarchy only means 
+no authority above states.</li></ul><h4>📌 Main concept</h4><p>🎓 Sovereignty + formal equality = no world authority = anarchy.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 'Anarchy' sounds negative, so students think the statement is wrong.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Anarchy = no ruler above states, not disorder.</p><h4>🆕 Similar example</h4><div 
+style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> Why is there no world government? A) States are sovereign and equal B) The UN is a government<br>✅ <b>Answer:</b> A).</div>", "q_am": "Sovereignty and formal equality of the states led to anarchy.", "options_am": ["True", "False"], "explain_am": ""}, {"id": 7, "type": "true_false", "q": "Critical approaches refer to a wide spectrum of theories that have been established in 
+response to mainstream approaches in the field, mainly liberalism and realism.", "o": ["True", "False"], "options": ["True", "False"], "a": 0, "explain": "<h4>🎯 What is the question asking?</h4><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Are critical approaches many theories that respond to mainstream liberalism and realism? 🧠</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Mainstream approaches</b> – realism and liberalism. They 
+dominated the field for a long time.</li><li>💡 <b>Critical approaches</b> – a wide range of theories challenging them: Marxism, feminism, post-colonialism, critical theory. They ask who benefits from the current order.</li><li>💡 <b>Goal</b> – often emancipation, equality, and justice.</li></ul><svg viewBox='0 0 600 400' width='100%' role='img' aria-label='Main IR theories and their key ideas' stroke='currentColor' fill='none' stroke-width='2.5'><rect x='10' y='40' width='180' height='270' 
+rx='10' fill='#dbeafe' fill-opacity='0.45'/><text x='100' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Realism</text><text x='100' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Power</text><text x='100' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Survival</text><text x='100' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Security</text><text x='100' 
+y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Anarchy, self-help</text><rect x='210' y='40' width='180' height='270' rx='10' fill='#dcfce7' fill-opacity='0.45'/><text x='300' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Liberalism</text><text x='300' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Cooperation</text><text x='300' y='165' text-anchor='middle' font-size='16' 
+fill='currentColor' stroke='none'>Institutions</text><text x='300' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Trade, democracy</text><text x='300' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Peace possible</text><rect x='410' y='40' width='180' height='270' rx='10' fill='#fce7f3' fill-opacity='0.45'/><text x='500' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' 
+font-weight='bold'>Constructivism</text><text x='500' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Ideas</text><text x='500' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Norms, identity</text><text x='500' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Meanings</text><text x='500' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Change over time</text><text x='300' 
+y='350' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Critical theories: challenge unfair structures (equality, justice)</text></svg><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Mainstream = realism and liberalism.</li><li>🤔 Critical theories came as responses.</li><li>🤔 The statement is accurate.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>True.</b> 
+Critical approaches are a broad group of theories that challenge realism and liberalism. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>False</b> – students pick it because they think critical theories are only one theory. They are many.</li></ul><h4>📌 Main concept</h4><p>🎓 Critical approaches = many theories challenging mainstream IR theories.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 
+0'>🪤 'Wide spectrum' tells you it is not one theory. Easy True.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Critical = Marxism, feminism, post-colonialism, critical theory.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> Name two critical approaches in IR.<br>✅ <b>Answer:</b> Marxism and feminism (or post-colonialism).</div>", "q_am": "Critical approaches refer to a wide spectrum of 
+theories that have been established in response to mainstream approaches in the field, mainly liberalism and realism.", "options_am": ["True", "False"], "explain_am": ""}, {"id": 8, "type": "true_false", "q": "Relative Power of the state shapes the structure of the international system.", "o": ["True", "False"], "options": ["True", "False"], "a": 0, "explain": "<h4>🎯 What is the question asking?</h4><div style='background:#eef6ff;border-left:4px solid 
+#3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Does the relative power of states shape the structure of the international system? 📊</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Relative power</b> – how strong a state is compared to others.</li><li>💡 <b>Structure (Waltz)</b> – the system is defined by the distribution of capabilities: unipolar, bipolar, or multipolar.</li><li>💡 <b>Example</b> – Cold War = two superpowers (bipolar).</li></ul><h4>🔢 Step-by-step 
+reasoning</h4><ol><li>🤔 Structure depends on how power is spread.</li><li>🤔 That depends on states' relative power.</li><li>🤔 So it is True.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>True.</b> In structural (neo)realism, the distribution of relative power among states shapes the system's structure. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>False</b> – 
+students pick it because they think structure is only about institutions or ideas.</li></ul><h4>📌 Main concept</h4><p>🎓 Structure = distribution of power (poles).</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 'Relative' is the key word: power compared to others.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Number of great powers = structure: one, two, many.</p><h4>🆕 Similar example</h4><div 
+style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> A system with two superpowers is called: A) Bipolar B) Multipolar<br>✅ <b>Answer:</b> A) Bipolar.</div>", "q_am": "Relative Power of the state shapes the structure of the international system.", "options_am": ["True", "False"], "explain_am": ""}, {"id": 9, "type": "true_false", "q": "Post-colonialism theory of IR argues “the persistence of the domination of former colonial powers 
+and their allies over the rest even after colonialism is over”.", "o": ["True", "False"], "options": ["True", "False"], "a": 0, "explain": "<h4>🎯 What is the question asking?</h4><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Is this the claim of post-colonial theory? 🌍</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Post-colonialism</b> – a critical theory. It says colonial domination continues after independence through economics, 
+culture, and global rules.</li><li>💡 <b>Neo-colonialism</b> – indirect control by former powers over politics and economy.</li></ul><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Post-colonial theory studies lasting effects of colonialism.</li><li>🤔 The statement matches this.</li><li>🤔 So it is True.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>True.</b> Post-colonial theory 
+argues that former colonial powers and allies keep dominating the rest of the world even after formal colonialism ended. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>False</b> – students pick it because they think colonialism ended and so did domination. The theory argues domination continues in new forms.</li></ul><h4>📌 Main concept</h4><p>🎓 Post-colonial theory: domination persists after colonialism.</p><h4>🪤 The teacher's trick</h4><div 
+style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 Think of 'post' as 'after, but still affected'.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Post-colonial = lasting colonial effects.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> Which theory studies the lasting effects of colonial rule? A) Post-colonialism B) Realism<br>✅ 
+<b>Answer:</b> A) Post-colonialism.</div>", "q_am": "Post-colonialism theory of IR argues “the persistence of the domination of former colonial powers and their allies over the rest even after colonialism is over”.", "options_am": ["True", "False"], "explain_am": ""}, {"id": 10, "type": "mcq", "q": "The international system is anarchic is explained as;", "o": ["The state’s involvement in the international community", "State has ultimate authority within its territorial entity", "There is world 
+government in which no shared institution/s with the right to enforce common rules", "A breakdown of law and order in a state"], "options": ["The state’s involvement in the international community", "State has ultimate authority within its territorial entity", "There is world government in which no shared institution/s with the right to enforce common rules", "A breakdown of law and order in a state"], "a": 2, "explain": "<h4>🎯 What is the question asking?</h4><div 
+style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>What does 'the international system is anarchic' mean? 🌍</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Anarchy in IR</b> – no central authority above states. No one can enforce common rules on all states.</li><li>💡 <b>Not chaos</b> – anarchy here is structure, not violence or disorder.</li><li>💡 <b>Sovereignty</b> – inside a state, the state has ultimate authority. Between states, nobody 
+does.</li></ul><p>⚠️ <b>Hard concept:</b> Anarchy</p><div class='am' style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🇪🇹 በአማርኛ: <b>Anarchy in IR – አናርኪ</b> – በዓለም አቀፍ ግንኙነት አናርኪ (Anarchy) ማለት ሁሉንም አገሮች የሚገዛ የዓለም መንግሥት የለም ማለት ነው። ብጥብጥ ማለት አይደለም። በአገር ውስጥ ፖሊስና ፍርድ ቤት ሕግ ያስፈጽማሉ፤ በአገሮች መካከል ግን ሕግ የሚያስፈጽም የጋራ አካል የለም።</div><svg viewBox='0 0 600 400' width='100%' role='img' aria-label='Domestic hierarchy versus international anarchy' 
+stroke='currentColor' fill='none' stroke-width='2.5'><text x='150' y='30' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>DOMESTIC politics</text><text x='450' y='30' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>INTERNATIONAL politics</text><rect x='80' y='55' width='140' height='45' rx='8'/><text x='150' y='84' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>GOVERNMENT</text><line 
+x1='150' y1='100' x2='60' y2='180'/><circle cx='60' cy='200' r='20'/><text x='60' y='206' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>P</text><line x1='150' y1='100' x2='150' y2='180'/><circle cx='150' cy='200' r='20'/><text x='150' y='206' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>P</text><line x1='150' y1='100' x2='240' y2='180'/><circle cx='240' cy='200' r='20'/><text x='240' y='206' text-anchor='middle' font-size='16' fill='currentColor' 
+stroke='none'>P</text><text x='150' y='260' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>One authority + courts + police</text><text x='150' y='285' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>= common enforcement</text><circle cx='380' cy='110' r='28'/><text x='380' y='116' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>State</text><circle cx='520' cy='110' r='28'/><text x='520' y='116' text-anchor='middle' 
+font-size='16' fill='currentColor' stroke='none'>State</text><circle cx='450' cy='200' r='28'/><text x='450' y='206' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>State</text><line x1='408' y1='110' x2='492' y2='110'/><line x1='395' y1='135' x2='435' y2='175'/><line x1='505' y1='135' x2='465' y2='175'/><text x='450' y='260' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>No world government</text><text x='450' y='285' text-anchor='middle' 
+font-size='16' fill='currentColor' stroke='none'>= ANARCHY (no common enforcer)</text><text x='300' y='360' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Anarchy does not mean chaos. It means no ruler above states.</text></svg><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Anarchy = no ruler above states.</li><li>🤔 So there is no shared institution with the right to enforce rules.</li></ol><h4>✅ Why the correct answer is correct</h4><div 
+style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>C</b>. It describes the lack of a higher authority that enforces common rules among states. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A</b> – this only describes states taking part in the international community. It says nothing about authority.</li><li><b>B</b> – this describes sovereignty inside a state, which is domestic politics.</li><li><b>D</b> – this is the everyday 
+meaning of anarchy (chaos inside a state). In IR theory it means something different.</li></ul><h4>📌 Main concept</h4><p>🎓 Anarchy = absence of a central authority in the international system.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 The everyday meaning of 'anarchy' (chaos) is the trap.</div><h4>🔁 Trick for similar questions</h4><p>🔁 In IR, anarchy = no world government.</p><h4>🆕 Similar 
+example</h4><div style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> Why is the international system anarchic? A) No world government B) Wars happen<br>✅ <b>Answer:</b> A) No world government.</div>", "q_am": "The international system is anarchic is explained as;", "options_am": ["The state’s involvement in the international community", "State has ultimate authority within its territorial entity", "There is world government in 
+which no shared institution/s with the right to enforce common rules", "A breakdown of law and order in a state"], "explain_am": ""}, {"id": 11, "type": "mcq", "q": "Which theory focuses on the importance of values of individuals/agents who interaction the global stage?", "o": ["Marxism", "Constructivism", "Structuralism", "Critical Theories"], "options": ["Marxism", "Constructivism", "Structuralism", "Critical Theories"], "a": 1, "explain": "<h4>🎯 What is the question asking?</h4><div 
+style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Which theory stresses the values, ideas, and identities of agents? 🎭</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Constructivism</b> – the world is made by agents' ideas, values, norms, and identities.</li><li>💡 <b>Marxism</b> – focuses on class and the economy.</li><li>💡 <b>Structuralism</b> – focuses on structures that shape behaviour.</li><li>💡 <b>Critical theories</b> – challenge 
+unfair structures and seek emancipation.</li></ul><p>⚠️ <b>Hard concept:</b> Constructivism</p><div class='am' style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🇪🇹 በአማርኛ: <b>Constructivism – ኮንስትራክቲቪዝም</b> – ኮንስትራክቲቪዝም (Constructivism) ዓለም አቀፍ ግንኙነት በሐሳቦች፣ ደንቦችና ማንነቶች የተሠራ ነው ይላል። ሐሳቦች ሲለወጡ ግንኙነቱም ይለወጣል። ለምሳሌ ባርነት በአንድ ወቅት የተለመደ ነበር፤ ሐሳብ ስለተለወጠ ዛሬ ተከልክሏል።</div><svg viewBox='0 0 600 400' width='100%' role='img' aria-label='Main IR theories and 
+their key ideas' stroke='currentColor' fill='none' stroke-width='2.5'><rect x='10' y='40' width='180' height='270' rx='10' fill='#dbeafe' fill-opacity='0.45'/><text x='100' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Realism</text><text x='100' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Power</text><text x='100' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Survival</text><text 
+x='100' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Security</text><text x='100' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Anarchy, self-help</text><rect x='210' y='40' width='180' height='270' rx='10' fill='#dcfce7' fill-opacity='0.45'/><text x='300' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Liberalism</text><text x='300' y='125' text-anchor='middle' font-size='16' 
+fill='currentColor' stroke='none'>Cooperation</text><text x='300' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Institutions</text><text x='300' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Trade, democracy</text><text x='300' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Peace possible</text><rect x='410' y='40' width='180' height='270' rx='10' fill='#fce7f3' fill-opacity='0.45'/><text x='500' 
+y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Constructivism</text><text x='500' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Ideas</text><text x='500' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Norms, identity</text><text x='500' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Meanings</text><text x='500' y='245' text-anchor='middle' font-size='16' 
+fill='currentColor' stroke='none'>Change over time</text><text x='300' y='350' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Critical theories: challenge unfair structures (equality, justice)</text></svg><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Clue: values of individuals/agents.</li><li>🤔 That is constructivism.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 
+0'><b>B. Constructivism</b>. It emphasizes agents' ideas, values, and identities. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. Marxism</b> – focuses on economic class and exploitation, not individual values.</li><li><b>C. Structuralism</b> – focuses on structure, the opposite of agent values.</li><li><b>D. Critical Theories</b> – aim at emancipation and change in unequal structures. Not mainly about agent values.</li></ul><h4>📌 Main concept</h4><p>🎓 Constructivism: ideas, 
+norms, values, and identities of agents.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 Critical theories sound like they cover everything. The clue is 'values of agents'.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Ideas/values/identity → constructivism. Class → Marxism. Structure → structuralism.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px solid 
+#8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> Which theory says identity shapes foreign policy? A) Constructivism B) Realism<br>✅ <b>Answer:</b> A) Constructivism.</div>", "q_am": "Which theory focuses on the importance of values of individuals/agents who interaction the global stage?", "options_am": ["Marxism", "Constructivism", "Structuralism", "Critical Theories"], "explain_am": ""}, {"id": 12, "type": "mcq", "q": "Realism locates its roots in the works of all except", 
+"o": ["Machiavelli", "Hobbes", "Thucydides", "Locke"], "options": ["Machiavelli", "Hobbes", "Thucydides", "Locke"], "a": 3, "explain": "<h4>🎯 What is the question asking?</h4><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Which thinker is NOT a root of realism? ⚠️ EXCEPT = pick the odd one.</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Thucydides</b> – Greek historian of the Peloponnesian War. Power drives politics.</li><li>💡 
+<b>Machiavelli</b> – author of The Prince. Rulers must use power for survival.</li><li>💡 <b>Hobbes</b> – wrote Leviathan. Life without authority is dangerous ('state of nature').</li><li>💡 <b>Locke</b> – a liberal thinker. He stressed natural rights, limited government, and cooperation.</li></ul><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Realist roots: Thucydides, Machiavelli, Hobbes.</li><li>🤔 Locke is a liberal.</li><li>🤔 So Locke is the exception.</li></ol><h4>✅ Why the correct answer 
+is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>D. Locke</b>. He is a liberal thinker, not a root of realism. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. Machiavelli</b> – a realist root. He focused on power and survival.</li><li><b>B. Hobbes</b> – a realist root. He stressed insecurity without a higher authority.</li><li><b>C. Thucydides</b> – a realist root. He showed how power shapes 
+war.</li></ul><h4>📌 Main concept</h4><p>🎓 Realist roots: Thucydides, Machiavelli, Hobbes. Liberal: Locke, Kant.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 Hobbes and Locke both used social contract ideas, so students mix them.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Hobbes = Hard (realist). Locke = Liberal.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px 
+solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> Who is NOT a realist thinker? A) Thucydides B) Kant<br>✅ <b>Answer:</b> B) Kant.</div>", "q_am": "Realism locates its roots in the works of all except", "options_am": ["Machiavelli", "Hobbes", "Thucydides", "Locke"], "explain_am": ""}, {"id": 13, "type": "mcq", "q": "Which one of the following is homogenous people governed by its own sovereign authority?", "o": ["Nation-State", "State", "Nation", "Government"], 
+"options": ["Nation-State", "State", "Nation", "Government"], "a": 0, "explain": "<h4>🎯 What is the question asking?</h4><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Which term means one people governed by its own sovereign state? 🏛️</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Nation</b> – a group of people sharing identity, language, or culture.</li><li>💡 <b>State</b> – a legal political unit with population, territory, 
+government, and sovereignty. It can include many nations.</li><li>💡 <b>Nation-state</b> – a state whose population is mainly one nation, governed by its own sovereign authority.</li><li>💡 <b>Government</b> – the institution that runs the state.</li></ul><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Key: homogenous people + own sovereign authority.</li><li>🤔 Nation + State = nation-state.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid 
+#22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>A. Nation-State</b>. It joins one nation with its own sovereign state. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>B. State</b> – a state can have many peoples (Ethiopia has many), so it is not necessarily homogenous.</li><li><b>C. Nation</b> – a people may have no sovereign authority of its own.</li><li><b>D. Government</b> – the body that runs the state; it is not a people.</li></ul><h4>📌 Main concept</h4><p>🎓 
+Nation-state = one nation + own sovereign state.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 State and nation-state look alike. 'Homogenous' is the clue.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Homogenous people + sovereignty = nation-state.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 
+0'><b>Question:</b> A group with shared culture but no state is a: A) Nation B) Government<br>✅ <b>Answer:</b> A) Nation.</div>", "q_am": "Which one of the following is homogenous people governed by its own sovereign authority?", "options_am": ["Nation-State", "State", "Nation", "Government"], "explain_am": ""}, {"id": 14, "type": "mcq", "q": "Which scenario best reflects liberalist assumptions?", "o": ["States continuously prepare for war", "Economic exploitation defines global relations", 
+"Powerful states dominate weaker ones", "Nations cooperate through institutions to avoid conflict"], "options": ["States continuously prepare for war", "Economic exploitation defines global relations", "Powerful states dominate weaker ones", "Nations cooperate through institutions to avoid conflict"], "a": 3, "explain": "<h4>🎯 What is the question asking?</h4><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Which scenario fits liberalism? 
+🤝</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Liberalism</b> – cooperation is possible. Institutions, trade, and democracy reduce conflict.</li><li>💡 <b>Realism</b> – states prepare for war and power dominates.</li><li>💡 <b>Marxism/critical</b> – economic exploitation defines relations.</li></ul><svg viewBox='0 0 600 400' width='100%' role='img' aria-label='Main IR theories and their key ideas' stroke='currentColor' fill='none' stroke-width='2.5'><rect x='10' y='40' width='180' 
+height='270' rx='10' fill='#dbeafe' fill-opacity='0.45'/><text x='100' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Realism</text><text x='100' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Power</text><text x='100' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Survival</text><text x='100' y='205' text-anchor='middle' font-size='16' fill='currentColor' 
+stroke='none'>Security</text><text x='100' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Anarchy, self-help</text><rect x='210' y='40' width='180' height='270' rx='10' fill='#dcfce7' fill-opacity='0.45'/><text x='300' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Liberalism</text><text x='300' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Cooperation</text><text x='300' y='165' 
+text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Institutions</text><text x='300' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Trade, democracy</text><text x='300' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Peace possible</text><rect x='410' y='40' width='180' height='270' rx='10' fill='#fce7f3' fill-opacity='0.45'/><text x='500' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' 
+font-weight='bold'>Constructivism</text><text x='500' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Ideas</text><text x='500' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Norms, identity</text><text x='500' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Meanings</text><text x='500' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Change over time</text><text x='300' 
+y='350' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Critical theories: challenge unfair structures (equality, justice)</text></svg><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Liberal = cooperation and institutions.</li><li>🤔 D describes cooperation through institutions.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>D</b>. Liberals believe institutions 
+help nations cooperate and avoid conflict. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A</b> – states preparing for war is a realist idea.</li><li><b>B</b> – economic exploitation is a Marxist or critical idea.</li><li><b>C</b> – the powerful dominating the weak is a realist or post-colonial idea.</li></ul><h4>📌 Main concept</h4><p>🎓 Liberalism: cooperation through institutions.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid 
+#f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 Three options describe conflict. The cooperation option is liberal.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Cooperation + institutions = liberal.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> Which institution supports the liberal view? A) United Nations B) Arms race<br>✅ <b>Answer:</b> A) United Nations.</div>", "q_am": 
+"Which scenario best reflects liberalist assumptions?", "options_am": ["States continuously prepare for war", "Economic exploitation defines global relations", "Powerful states dominate weaker ones", "Nations cooperate through institutions to avoid conflict"], "explain_am": ""}, {"id": 15, "type": "mcq", "q": "Although international relations in post-Cold War era is typically defined by global interconnectedness, the world is also witnessing a revival of nationalism. The reason?", "o": ["The 
+global expansion of liberal democracy", "The assertion of religion, culture and ethnicity in world politics.", "The growing influence of international organizations like the United Nations", "Answer is not given"], "options": ["The global expansion of liberal democracy", "The assertion of religion, culture and ethnicity in world politics.", "The growing influence of international organizations like the United Nations", "Answer is not given"], "a": 1, "explain": "<h4>🎯 What is the question 
+asking?</h4><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Why is nationalism reviving even in a connected world? 🌍</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Globalization</b> – countries are closely connected through trade, media, and technology.</li><li>💡 <b>Reaction</b> – people fear losing identity, so they assert religion, culture, and ethnicity.</li><li>💡 <b>Nationalism</b> – strong loyalty to one's nation or ethnic 
+group.</li></ul><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Globalization spreads common culture.</li><li>🤔 Some people react by defending their own identity.</li><li>🤔 So nationalism revives.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>B</b>. The assertion of religion, culture, and ethnicity in world politics explains the revival of nationalism. ✅</div><h4>❌ Why each wrong 
+option is wrong</h4><ul><li><b>A</b> – the spread of liberal democracy is a global trend, but it does not explain nationalism.</li><li><b>C</b> – the growing influence of international organizations is part of globalization, not a cause of nationalism.</li><li><b>D</b> – wrong because B gives the answer.</li></ul><h4>📌 Main concept</h4><p>🎓 Nationalism revives as identity (religion, culture, ethnicity) is asserted.</p><h4>🪤 The teacher's trick</h4><div 
+style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 'Answer is not given' tempts you when you doubt. Here B is clearly given.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Globalization → identity reaction → nationalism.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> Which factor drives a revival of nationalism? A) Cultural identity B) 
+Faster internet<br>✅ <b>Answer:</b> A) Cultural identity.</div>", "q_am": "Although international relations in post-Cold War era is typically defined by global interconnectedness, the world is also witnessing a revival of nationalism. The reason?", "options_am": ["The global expansion of liberal democracy", "The assertion of religion, culture and ethnicity in world politics.", "The growing influence of international organizations like the United Nations", "Answer is not given"], "explain_am": 
+""}, {"id": 16, "type": "mcq", "q": "Which statement best captures the main difference between realism and constructivism?", "o": ["Realism focuses on economics, constructivism on culture", "Realism ignores the state, constructivism supports it", "Realism sees power as central, constructivism sees ideas as central", "Realism is normative, constructivism is empirical"], "options": ["Realism focuses on economics, constructivism on culture", "Realism ignores the state, constructivism supports it", 
+"Realism sees power as central, constructivism sees ideas as central", "Realism is normative, constructivism is empirical"], "a": 2, "explain": "<h4>🎯 What is the question asking?</h4><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>What is the core difference between realism and constructivism? ⚖️</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Realism</b> – power and material capabilities drive politics.</li><li>💡 
+<b>Constructivism</b> – ideas, norms, and identities shape politics.</li></ul><svg viewBox='0 0 600 400' width='100%' role='img' aria-label='Main IR theories and their key ideas' stroke='currentColor' fill='none' stroke-width='2.5'><rect x='10' y='40' width='180' height='270' rx='10' fill='#dbeafe' fill-opacity='0.45'/><text x='100' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Realism</text><text x='100' y='125' text-anchor='middle' 
+font-size='16' fill='currentColor' stroke='none'>Power</text><text x='100' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Survival</text><text x='100' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Security</text><text x='100' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Anarchy, self-help</text><rect x='210' y='40' width='180' height='270' rx='10' fill='#dcfce7' fill-opacity='0.45'/><text x='300' 
+y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Liberalism</text><text x='300' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Cooperation</text><text x='300' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Institutions</text><text x='300' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Trade, democracy</text><text x='300' y='245' text-anchor='middle' 
+font-size='16' fill='currentColor' stroke='none'>Peace possible</text><rect x='410' y='40' width='180' height='270' rx='10' fill='#fce7f3' fill-opacity='0.45'/><text x='500' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Constructivism</text><text x='500' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Ideas</text><text x='500' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Norms, 
+identity</text><text x='500' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Meanings</text><text x='500' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Change over time</text><text x='300' y='350' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Critical theories: challenge unfair structures (equality, justice)</text></svg><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Realism = power. Constructivism = 
+ideas.</li><li>🤔 C says exactly this.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>C</b>. Realism puts power at the centre; constructivism puts ideas at the centre. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A</b> – realism is not mainly about economics; it is about power and security.</li><li><b>B</b> – realism is state-centric; it does not ignore the 
+state.</li><li><b>D</b> – realism is not mainly normative; constructivism is not defined as 'empirical' versus 'normative'.</li></ul><h4>📌 Main concept</h4><p>🎓 Realism: power. Constructivism: ideas.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 Options A, B, D sound academic but are inaccurate.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Power → realism; ideas → constructivism; cooperation → 
+liberalism.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> Which theory sees ideas as central? A) Constructivism B) Realism<br>✅ <b>Answer:</b> A) Constructivism.</div>", "q_am": "Which statement best captures the main difference between realism and constructivism?", "options_am": ["Realism focuses on economics, constructivism on culture", "Realism ignores the state, constructivism supports 
+it", "Realism sees power as central, constructivism sees ideas as central", "Realism is normative, constructivism is empirical"], "explain_am": ""}, {"id": 17, "type": "mcq", "q": "Which theory would most likely support changing global structures to promote equality and justice?", "o": ["Critical theories", "Liberalism", "Realism", "Constructivism"], "options": ["Critical theories", "Liberalism", "Realism", "Constructivism"], "a": 0, "explain": "<h4>🎯 What is the question asking?</h4><div 
+style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Which theory wants to change global structures for equality and justice? ✊</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Critical theories</b> – question existing structures and seek emancipation, equality, and justice (Marxism, feminism, post-colonialism).</li><li>💡 <b>Liberalism</b> – works within the current order.</li><li>💡 <b>Realism</b> – accepts power politics as it is.</li><li>💡 
+<b>Constructivism</b> – explains how ideas build the world, without a main aim of structural change.</li></ul><svg viewBox='0 0 600 400' width='100%' role='img' aria-label='Main IR theories and their key ideas' stroke='currentColor' fill='none' stroke-width='2.5'><rect x='10' y='40' width='180' height='270' rx='10' fill='#dbeafe' fill-opacity='0.45'/><text x='100' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Realism</text><text x='100' y='125' 
+text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Power</text><text x='100' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Survival</text><text x='100' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Security</text><text x='100' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Anarchy, self-help</text><rect x='210' y='40' width='180' height='270' rx='10' fill='#dcfce7' 
+fill-opacity='0.45'/><text x='300' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Liberalism</text><text x='300' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Cooperation</text><text x='300' y='165' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Institutions</text><text x='300' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Trade, democracy</text><text x='300' 
+y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Peace possible</text><rect x='410' y='40' width='180' height='270' rx='10' fill='#fce7f3' fill-opacity='0.45'/><text x='500' y='75' text-anchor='middle' font-size='16' fill='currentColor' stroke='none' font-weight='bold'>Constructivism</text><text x='500' y='125' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Ideas</text><text x='500' y='165' text-anchor='middle' font-size='16' 
+fill='currentColor' stroke='none'>Norms, identity</text><text x='500' y='205' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Meanings</text><text x='500' y='245' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Change over time</text><text x='300' y='350' text-anchor='middle' font-size='16' fill='currentColor' stroke='none'>Critical theories: challenge unfair structures (equality, justice)</text></svg><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Key: 
+changing structures + equality + justice.</li><li>🤔 That is the critical theory aim.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>A. Critical theories</b>. They challenge unfair global structures and seek change. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>B. Liberalism</b> – supports cooperation inside the present order; not radical change.</li><li><b>C. 
+Realism</b> – accepts anarchy and power politics as permanent.</li><li><b>D. Constructivism</b> – explains how ideas shape the world; it does not mainly aim at changing structures.</li></ul><h4>📌 Main concept</h4><p>🎓 Critical theories seek emancipation and structural change.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 Constructivism says things can change, so it looks right. But its aim is 
+explanation.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Equality + justice + change → critical theories.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px solid #8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> Which theory asks 'who benefits from the global order?' A) Critical theory B) Realism<br>✅ <b>Answer:</b> A) Critical theory.</div>", "q_am": "Which theory would most likely support changing global structures to promote equality and 
+justice?", "options_am": ["Critical theories", "Liberalism", "Realism", "Constructivism"], "explain_am": ""}, {"id": 18, "type": "mcq", "q": "According to realism, what is the primary goal of states?", "o": ["Economic equality", "Global governance", "Cultural exchange", "Survival and security"], "options": ["Economic equality", "Global governance", "Cultural exchange", "Survival and security"], "a": 3, "explain": "<h4>🎯 What is the question asking?</h4><div 
+style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>What do realists say states want most? 🛡️</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>Realism</b> – in an anarchic system, no one protects the state. So survival and security come first.</li><li>💡 <b>Self-help</b> – states rely on their own power to survive.</li></ul><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Anarchy means danger.</li><li>🤔 States must protect themselves.</li><li>🤔 So 
+survival and security are primary.</li></ol><h4>✅ Why the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>D. Survival and security</b>. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. Economic equality</b> – a goal of Marxist or critical views.</li><li><b>B. Global governance</b> – a liberal idea.</li><li><b>C. Cultural exchange</b> – a goal linked to constructivist or liberal 
+cooperation.</li></ul><h4>📌 Main concept</h4><p>🎓 Realism: survival and security are the primary goals.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 Other goals sound good but are not the realist's first goal.</div><h4>🔁 Trick for similar questions</h4><p>🔁 Realism = Survival + Power + Security.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px solid 
+#8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> According to realism, what do states fear in anarchy? A) Insecurity B) Poverty<br>✅ <b>Answer:</b> A) Insecurity.</div>", "q_am": "According to realism, what is the primary goal of states?", "options_am": ["Economic equality", "Global governance", "Cultural exchange", "Survival and security"], "explain_am": ""}, {"id": 19, "type": "mcq", "q": "Which non-state actor is an institution with membership of two or more states 
+whereby its activities transcend national boundaries?", "o": ["INGOs", "MNCs", "International Governmental Organizations", "None"], "options": ["INGOs", "MNCs", "International Governmental Organizations", "None"], "a": 2, "explain": "<h4>🎯 What is the question asking?</h4><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px;margin:6px 0'>Which non-state actor has states as its members? 🏛️</div><h4>🧠 Concepts from zero</h4><ul><li>💡 <b>IGOs</b> – 
+International Governmental Organizations. Members are states. Examples: UN, African Union, WTO.</li><li>💡 <b>INGOs</b> – International Non-Governmental Organizations. Private groups. Examples: Red Cross, Amnesty International.</li><li>💡 <b>MNCs</b> – Multinational Corporations. Companies working in many countries. Example: Coca-Cola. 💰</li></ul><h4>🔢 Step-by-step reasoning</h4><ol><li>🤔 Key: membership of two or more states.</li><li>🤔 Only IGOs have states as members.</li></ol><h4>✅ Why 
+the correct answer is correct</h4><div style='background:#ecfdf3;border-left:4px solid #22c55e;padding:8px;border-radius:6px;margin:6px 0'><b>C. International Governmental Organizations</b>. Their members are states, and they act beyond national borders. ✅</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A. INGOs</b> – members are private people or groups, not states.</li><li><b>B. MNCs</b> – companies owned by private owners, not an organization of states.</li><li><b>D. None</b> – 
+wrong because C fits.</li></ul><h4>📌 Main concept</h4><p>🎓 IGO = states as members. INGO = private members. MNC = company.</p><h4>🪤 The teacher's trick</h4><div style='background:#fff7e6;border-left:4px solid #f59e0b;padding:8px;border-radius:6px;margin:6px 0'>🪤 Look-alike acronyms: IGO, INGO, MNC.</div><h4>🔁 Trick for similar questions</h4><p>🔁 G = Governmental = states are members.</p><h4>🆕 Similar example</h4><div style='background:#f5f0ff;border-left:4px solid 
+#8b5cf6;padding:8px;border-radius:6px;margin:6px 0'><b>Question:</b> Is the African Union an IGO? A) Yes B) No<br>✅ <b>Answer:</b> A) Yes.</div>", "q_am": "Which non-state actor is an institution with membership of two or more states whereby its activities transcend national boundaries?", "options_am": ["INGOs", "MNCs", "International Governmental Organizations", "None"], "explain_am": ""}]}
