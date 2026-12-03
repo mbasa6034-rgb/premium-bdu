@@ -1,0 +1,425 @@
+{
+  "exam": "final",
+  "course": "Geography of Ethiopia and the Horn",
+  "year": 0,
+  "title": "Final Exam – Geography of Ethiopia and the Horn (Bahir Dar University)",
+  "title_am": "የመጨረሻ ፈተና – የኢትዮጵያና የአፍሪካ ቀንድ ጂኦግራፊ (ባሕር ዳር ዩኒቨርሲቲ)",
+  "items": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "q": "Ethiopian major rivers arrangement and drainage system mainly influenced by the topographic setup of the country. Thus, which one of the following correctly describes this idea?",
+      "o": [
+        "The outward sloping of Ethiopian topography results the development of rift valley and SE drainage system",
+        "The structural formation of Ethiopian rift valley resulted the inward sloping and in turn cause the western drainage system to drain to Mediterranean Sea",
+        "The outward sloping of SE highland and Western highland resulted in Indian ocean and Mediterranean drainage system respectively",
+        "Lake Aba is part of inland drainage system of Ethiopia where Omo-Ghibe river empty in the lake"
+      ],
+      "options": [
+        "The outward sloping of Ethiopian topography results the development of rift valley and SE drainage system",
+        "The structural formation of Ethiopian rift valley resulted the inward sloping and in turn cause the western drainage system to drain to Mediterranean Sea",
+        "The outward sloping of SE highland and Western highland resulted in Indian ocean and Mediterranean drainage system respectively",
+        "Lake Aba is part of inland drainage system of Ethiopia where Omo-Ghibe river empty in the lake"
+      ],
+      "a": 3,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>Find the correct statement about how Ethiopia's land shape (topography) affects its river systems. 🌊</p><h4>🧠 Concepts from zero</h4><p><b>Drainage systems</b> are how rivers flow. Ethiopia has outward-sloping highlands (water flows to other countries) and an inward-sloping Rift Valley (water collects in lakes). 🏞️ <b>Inland drainage</b> means rivers flow into lakes and do not reach the sea. 🏔️</p><div style='background:#fff3e0;border-left:4px solid #f97316;padding:8px;border-radius:6px;margin-bottom:10px'><b>⚠️ Hard concept: Inland Drainage</b><br><b>Inland Drainage</b> means water flows into a closed lake basin and does not reach the ocean. It evaporates or sinks. 🏜️ In Ethiopia, the Rift Valley lakes (like Lake Abaya, Lake Chamo, Lake Ziway) are inland drainage.</div><div class='am'>🇪🇹 በአማርኛ: የውስጥ የውሃ ፍሳሽ (Inland drainage) ማለት ውሃው ወደ ባህር ሳይደርስ በሐይቅ ውስጥ ብቻ የሚቀመጥበት ስርዓት ነው። ለምሳሌ የኦሞ ጊቤ ወንዝ ወደ ቱርካና ሐይቅ ይፈሳል።</div><h4>🔢 Working, step by step</h4><ol><li>Check A: Outward sloping results in Rift Valley? No, Rift Valley is formed by faulting (tension), not just sloping. ❌</li><li>Check B: Rift Valley drains to Mediterranean? No, it's an inland drainage system. ❌</li><li>Check C: SE highland drains to Indian Ocean? Yes (via Juba/Shebelle), and Western highland drains to Mediterranean (via Nile). But the phrasing is slightly off, and let's check D. 🧐</li><li>Check D: Lake Aba (Abaya) is part of the inland drainage. The Omo-Ghibe river empties into Lake Turkana, which is also an inland drainage basin. ✅</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br><b>D. Lake Aba is part of inland drainage system of Ethiopia where Omo-Ghibe river empty in the lake.</b> The Rift Valley lakes and Lake Turkana are classic examples of inland drainage where water does not reach the sea. 💡</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A:</b> The Rift Valley is a tectonic feature, not a result of outward sloping. The mistake is confusing tectonic processes with surface slopes. 🪤</li><li><b>B:</b> The Rift Valley slopes inward, but it does not drain to the Mediterranean; it drains into lakes. 🌊</li><li><b>C:</b> While the directions are roughly right, the phrasing 'Indian ocean... Mediterranean' is too simplistic and ignores the inland drainage. 🌍</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>Topography (slopes) determines drainage patterns. Inland drainage is key for the Rift Valley. 🏞️</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is mixing up the directions and destinations of rivers. Students often pick C because it sounds complex, but D is the most accurate description of an inland system. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Omo-Ghibe = Lake Turkana (Inland). Abay = Mediterranean (Nile). 🌊</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>Which river flows into an inland lake? <br><b>Answer:</b> Omo-Ghibe flows into Lake Turkana. 🏞️</div>",
+      "q_am": "Ethiopian major rivers arrangement and drainage system mainly influenced by the topographic setup of the country. Thus, which one of the following correctly describes this idea?",
+      "options_am": [
+        "The outward sloping of Ethiopian topography results the development of rift valley and SE drainage system",
+        "The structural formation of Ethiopian rift valley resulted the inward sloping and in turn cause the western drainage system to drain to Mediterranean Sea",
+        "The outward sloping of SE highland and Western highland resulted in Indian ocean and Mediterranean drainage system respectively",
+        "Lake Aba is part of inland drainage system of Ethiopia where Omo-Ghibe river empty in the lake"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "q": "Which one of the following is adaptation strategy for climate change?",
+      "o": [
+        "Landscape restoration and reforestation",
+        "Increase the use of renewable energy such as solar",
+        "Efficient means of transport implementation",
+        "Practice Energy efficiency"
+      ],
+      "options": [
+        "Landscape restoration and reforestation",
+        "Increase the use of renewable energy such as solar",
+        "Efficient means of transport implementation",
+        "Practice Energy efficiency"
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>Find the strategy that helps us <b>adapt</b> to climate change. 🌍</p><h4>🧠 Concepts from zero</h4><p><b>Adaptation</b> means adjusting to the effects of climate change (like planting trees to stop erosion or using drought-resistant crops). 🌱 <b>Mitigation</b> means reducing the causes of climate change (like using solar energy to cut emissions). ☀️</p><div style='background:#fff3e0;border-left:4px solid #f97316;padding:8px;border-radius:6px;margin-bottom:10px'><b>⚠️ Hard concept: Adaptation vs Mitigation</b><br>Adaptation is about living with the changes. Mitigation is about stopping the changes. 🌍</div><div class='am'>🇪🇹 በአማርኛ: መላመድ (Adaptation) ማለት የአየር ንብረት ለውጥን መቋቋም ነው። ለምሳሌ ዛፍ መትከል። ቅነሳ (Mitigation) ማለት የአየር ንብረት ለውጥን መንስኤዎች መቀነስ ነው። ለምሳሌ ፀሐይ ኃይልን መጠቀም።</div><h4>🔢 Working, step by step</h4><ol><li>Look at option A: Landscape restoration and reforestation. Planting trees helps absorb water, prevent soil erosion, and provide shade. This helps us cope with climate impacts. ✅</li><li>Look at option B: Renewable energy (solar). This reduces greenhouse gases. That is Mitigation. ❌</li><li>Look at option C: Efficient transport. This reduces emissions. That is Mitigation. ❌</li><li>Look at option D: Energy efficiency. This reduces emissions. That is Mitigation. ❌</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br><b>A. Landscape restoration and reforestation.</b> This is an adaptation strategy because it helps the land cope with extreme weather and erosion. 🌱</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>B:</b> Solar energy reduces emissions. It is a mitigation strategy. The mistake is confusing cutting emissions with adapting to impacts. ☀️</li><li><b>C:</b> Efficient transport is also mitigation. 🚌</li><li><b>D:</b> Energy efficiency is mitigation. 💡</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>Mitigation vs. Adaptation. 🌍</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is that B, C, and D all sound like 'good' environmental things, but they are mitigation. You must spot the one that is adaptation. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Mitigation = stop the cause (emissions). Adaptation = live with the effect (trees, irrigation). 🧠</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>Building a sea wall to stop flooding is an example of: <br><b>Answer:</b> Adaptation. 🌊</div>",
+      "q_am": "Which one of the following is adaptation strategy for climate change?",
+      "options_am": [
+        "Landscape restoration and reforestation",
+        "Increase the use of renewable energy such as solar",
+        "Efficient means of transport implementation",
+        "Practice Energy efficiency"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "q": "Which one of the following is a form of chemical degradation of soil?",
+      "o": [
+        "Reduction of the soil's organic matter",
+        "Diverse the diversity of soil fauna",
+        "Nutrient depletion",
+        "Reduction of structural pores"
+      ],
+      "options": [
+        "Reduction of the soil's organic matter",
+        "Diverse the diversity of soil fauna",
+        "Nutrient depletion",
+        "Reduction of structural pores"
+      ],
+      "a": 2,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>Identify a type of <b>chemical</b> soil degradation. 🧪</p><h4>🧠 Concepts from zero</h4><p><b>Soil degradation</b> can be physical (loss of structure), biological (loss of life), or chemical (loss of nutrients or changes in pH). 🪨 <b>Nutrient depletion</b> means the soil loses essential minerals like nitrogen and phosphorus. 🌱</p><div style='background:#fff3e0;border-left:4px solid #f97316;padding:8px;border-radius:6px;margin-bottom:10px'><b>⚠️ Hard concept: Chemical Degradation</b><br>Chemical degradation happens when the chemical balance of the soil is broken. It includes nutrient depletion, salinization, and acidification. 🧪</div><div class='am'>🇪🇹 በአማርኛ: የኬሚካል መበላሸት (Chemical degradation) ማለት የአፈር ኬሚካላዊ ሚዛን ሲዛባ ነው። ለምሳሌ አፈሩ ንጥረ ነገሮቹን ማጣት (Nutrient depletion)።</div><h4>🔢 Working, step by step</h4><ol><li>Check A: Reduction of organic matter. This is biological/chemical. But let's see. 🧐</li><li>Check B: Loss of soil fauna. This is biological degradation. 🐛</li><li>Check C: Nutrient depletion. This is purely chemical. ✅</li><li>Check D: Loss of structural pores. This is physical degradation. 🧱</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br><b>C. Nutrient depletion.</b> This is the classic example of chemical soil degradation. 🧪</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A:</b> Organic matter reduction is a mix of biological and chemical, but C is the most direct chemical degradation. 🌱</li><li><b>B:</b> This is biological degradation. 🐛</li><li><b>D:</b> This is physical degradation. 🧱</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>Types of soil degradation: Chemical, Physical, Biological. 🪨</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is giving options that mix biological and chemical terms. Nutrient depletion is purely chemical. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Chemical = Nutrients. Physical = Structure/Pores. Biological = Fauna/Organic matter. 🧠</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>Soil compaction is an example of: <br><b>Answer:</b> Physical degradation. 🧱</div>",
+      "q_am": "Which one of the following is a form of chemical degradation of soil?",
+      "options_am": [
+        "Reduction of the soil's organic matter",
+        "Diverse the diversity of soil fauna",
+        "Nutrient depletion",
+        "Reduction of structural pores"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "q": "Which of the following statement is correct about Ethiopian water resources?",
+      "o": [
+        "All Ethiopian lakes are found in the rift valley region",
+        "The first and oldest hydroelectric dam in Ethiopia is Koka dam",
+        "Awash river is part of inland river which empty in lake Turkana",
+        "Rift Valley lakes are the major sources of fish production in Ethiopia"
+      ],
+      "options": [
+        "All Ethiopian lakes are found in the rift valley region",
+        "The first and oldest hydroelectric dam in Ethiopia is Koka dam",
+        "Awash river is part of inland river which empty in lake Turkana",
+        "Rift Valley lakes are the major sources of fish production in Ethiopia"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>Find the true statement about Ethiopia's water resources. 🚰</p><h4>🧠 Concepts from zero</h4><p>Ethiopia has many rivers and lakes. <b>Koka Dam</b> is on the Awash River and is one of the oldest hydroelectric dams. 🏗️ Lake Tana is the largest lake, located in the highlands. 🏞️</p><div style='background:#fff3e0;border-left:4px solid #f97316;padding:8px;border-radius:6px;margin-bottom:10px'><b>⚠️ Hard concept: Hydroelectric Dam</b><br>A dam built to generate electricity using the force of falling water. Koka is a famous early example. 💡</div><div class='am'>🇪🇹 በአማርኛ: የሃይድሮ ኤሌክትሪክ ግድብ (Hydroelectric Dam) ማለት የውሃ ኃይልን ተጠቅሞ ኤሌክትሪክ የሚያመነጭ ግድብ ነው። ኮካ ግድብ በአዋሽ ወንዝ ላይ ይገኛል።</div><h4>🔢 Working, step by step</h4><ol><li>Check A: All lakes in Rift Valley? No, Lake Tana is in the highlands. ❌</li><li>Check B: Koka is the first and oldest hydroelectric dam. True. ✅</li><li>Check C: Awash empties into Lake Turkana? No, it ends in Lake Abbe (or disappears). Omo empties into Turkana. ❌</li><li>Check D: Rift Valley lakes are the major sources of fish? Lake Tana is a major source. ❌</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br><b>B. The first and oldest hydroelectric dam in Ethiopia is Koka dam.</b> This is a historical fact. 🏗️</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A:</b> Lake Tana is in the highlands. The mistake is generalizing. 🏞️</li><li><b>C:</b> Awash does not go to Turkana. 🌊</li><li><b>D:</b> Lake Tana is also a major fish source. 🐟</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>Ethiopian water resources. 🚰</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is giving names of rivers and lakes and swapping them. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Koka = Awash. Omo = Turkana. Awash = Abbe. 🧠</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>Which river does the Koka dam block? <br><b>Answer:</b> Awash. 🌊</div>",
+      "q_am": "Which of the following statement is correct about Ethiopian water resources?",
+      "options_am": [
+        "All Ethiopian lakes are found in the rift valley region",
+        "The first and oldest hydroelectric dam in Ethiopia is Koka dam",
+        "Awash river is part of inland river which empty in lake Turkana",
+        "Rift Valley lakes are the major sources of fish production in Ethiopia"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "q": "Why air temperature is high at low elevation areas? Because:",
+      "o": [
+        "The areas are close to the sun",
+        "Most of the atmospheric heat is received directly from the earth's surface",
+        "Common less water vapor and dust particles",
+        "Common low density of air"
+      ],
+      "options": [
+        "The areas are close to the sun",
+        "Most of the atmospheric heat is received directly from the earth's surface",
+        "Common less water vapor and dust particles",
+        "Common low density of air"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>Why is it hotter at low elevations (like lowlands) than high elevations? 🌡️</p><h4>🧠 Concepts from zero</h4><p>The sun heats the ground. The ground then heats the air. 🔥 At low elevations, the air is denser and contains more particles, so it absorbs more heat from the ground. 🌍</p><div style='background:#fff3e0;border-left:4px solid #f97316;padding:8px;border-radius:6px;margin-bottom:10px'><b>⚠️ Hard concept: Heating of the Atmosphere</b><br>The atmosphere is heated from below. The sun rays pass through the air, hit the ground, and the ground radiates heat back up. 🏔️</div><div class='am'>🇪🇹 በአማርኛ: አየሩ ከምድር ላይ ሆኖ ይሞቃል። ፀሐይ መሬቱን ሲመታ፣ መሬቱ ሙቀቱን ወደ አየር ይመልሳል። በዝቅተኛ ከፍታ ያለው አየር ጥግግት ስለሚበዛ ሙቀቱን በደንብ ይይዛል።</div><h4>🔢 Working, step by step</h4><ol><li>Option A: Close to the sun? No, the distance to the sun is the same. ❌</li><li>Option B: Heat received directly from Earth's surface. Yes, the ground heats the air. ✅</li><li>Option C: Less water vapor? No, lowlands often have more dust. ❌</li><li>Option D: Low density? No, low elevation has higher density. ❌</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br><b>B. Most of the atmospheric heat is received directly from the earth's surface.</b> This is the correct mechanism of atmospheric heating. ☀️</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A:</b> The Earth is closer to the sun in some seasons, but elevation does not change distance. 🌍</li><li><b>C:</b> Lowlands have more dust and water vapor. 💨</li><li><b>D:</b> Higher elevation has lower density, not lower elevation. 🏔️</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>Atmospheric heating comes from the ground. 🌍</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is making you think the sun directly heats the air. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Sun heats ground, ground heats air. 🧠</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>Why is it colder on a mountain top? <br><b>Answer:</b> Because the air is less dense and absorbs less heat from the ground. 🏔️</div>",
+      "q_am": "Why air temperature is high at low elevation areas? Because:",
+      "options_am": [
+        "The areas are close to the sun",
+        "Most of the atmospheric heat is received directly from the earth's surface",
+        "Common less water vapor and dust particles",
+        "Common low density of air"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "q": "Of the following which statement is wrong about dry adiabatic lapse rate?",
+      "o": [
+        "It takes place with the consequence of internal process of expansion and contraction.",
+        "Applies only to the unsaturated air.",
+        "The rate of heating and cooling is slower than wet adiabatic lapse rate.",
+        "The rate of heating and cooling is faster than wet adiabatic lapse rate."
+      ],
+      "options": [
+        "It takes place with the consequence of internal process of expansion and contraction.",
+        "Applies only to the unsaturated air.",
+        "The rate of heating and cooling is slower than wet adiabatic lapse rate.",
+        "The rate of heating and cooling is faster than wet adiabatic lapse rate."
+      ],
+      "a": 2,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>Find the <b>wrong</b> statement about the dry adiabatic lapse rate. 🕵️</p><h4>🧠 Concepts from zero</h4><p><b>Lapse rate</b> is how fast temperature changes with height. <b>Dry adiabatic</b> happens when air rises without moisture. <b>Wet adiabatic</b> happens when air is saturated and clouds form. ☁️</p><div style='background:#fff3e0;border-left:4px solid #f97316;padding:8px;border-radius:6px;margin-bottom:10px'><b>⚠️ Hard concept: Dry vs Wet Lapse Rate</b><br>Dry air cools faster (10°C per 1000m) because it doesn't have latent heat from condensation. Wet air cools slower (6°C per 1000m) because condensation releases heat. 🔥</div><div class='am'>🇪🇹 በአማርኛ: ደረቅ አየር ሲነሳ በፍጥነት ይቀዘቅዛል። እርጥብ አየር ግን በዝግታ ይቀዘቅዛል። ምክንያቱም ውሃ ሲጠጣጠር ሙቀት ይለቃል።</div><h4>🔢 Working, step by step</h4><ol><li>Check A: Expansion and contraction. True. ✅</li><li>Check B: Applies to unsaturated air. True. ✅</li><li>Check C: Dry rate is slower than wet rate? False, it is faster. ❌</li><li>Check D: Dry rate is faster than wet rate. True. ✅</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br><b>C. The rate of heating and cooling is slower than wet adiabatic lapse rate.</b> This is the wrong statement. Dry rate is faster. 🚫</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A:</b> This is a true statement. 🌬️</li><li><b>B:</b> This is a true statement. ☁️</li><li><b>D:</b> This is a true statement. 🔥</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>Dry air cools faster than wet air. 🌡️</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is swapping 'slower' and 'faster' in option C. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Dry = Fast. Wet = Slow. 🧠</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>Which cools faster, dry or wet air? <br><b>Answer:</b> Dry air. 🌬️</div>",
+      "q_am": "Of the following which statement is wrong about dry adiabatic lapse rate?",
+      "options_am": [
+        "It takes place with the consequence of internal process of expansion and contraction.",
+        "Applies only to the unsaturated air.",
+        "The rate of heating and cooling is slower than wet adiabatic lapse rate.",
+        "The rate of heating and cooling is faster than wet adiabatic lapse rate."
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "q": "Identify the false statement about autumn season of the Northern Hemisphere?",
+      "o": [
+        "The overhead sun shifts northward",
+        "The ITCZ shifts towards the equator weakening the equatorial westerly winds.",
+        "The south eastern part of the country gets rainfall from the invasion of south Easterlies from Indian Ocean",
+        "If the mean annual temperature of place 'X' in Ethiopia has 18 °C for an extended period of time, in which agro-ecological zone it will be categorized?"
+      ],
+      "options": [
+        "The overhead sun shifts northward",
+        "The ITCZ shifts towards the equator weakening the equatorial westerly winds.",
+        "The south eastern part of the country gets rainfall from the invasion of south Easterlies from Indian Ocean",
+        "If the mean annual temperature of place 'X' in Ethiopia has 18 °C for an extended period of time, in which agro-ecological zone it will be categorized?"
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>Find the <b>false</b> statement about autumn in the Northern Hemisphere. 🍂</p><h4>🧠 Concepts from zero</h4><p><b>Autumn</b> is when the sun moves south. The <b>ITCZ</b> (Inter-Tropical Convergence Zone) follows the sun. 🍂</p><h4>🔢 Working, step by step</h4><ol><li>Check A: Overhead sun shifts northward? No, in autumn it shifts south. ❌</li><li>Check B: ITCZ shifts towards the equator. True. ✅</li><li>Check C: SE part gets rain from South Easterlies. True. 🌧️</li><li>Check D: This is a question, not a statement. But it's a distractor. ❌</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br><b>A. The overhead sun shifts northward.</b> This is false because in autumn the sun shifts southward. 🚫</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>B:</b> True statement. 🌍</li><li><b>C:</b> True statement. 🌧️</li><li><b>D:</b> This is a separate question, so it is not a true/false statement. 🪤</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>Seasonal shifts of the ITCZ. 🌍</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is the word 'northward' in option A. It should be southward. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Autumn = Sun goes South. 🧠</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>In autumn, where does the sun shift? <br><b>Answer:</b> Southward. 🌍</div>",
+      "q_am": "Identify the false statement about autumn season of the Northern Hemisphere?",
+      "options_am": [
+        "The overhead sun shifts northward",
+        "The ITCZ shifts towards the equator weakening the equatorial westerly winds.",
+        "The south eastern part of the country gets rainfall from the invasion of south Easterlies from Indian Ocean",
+        "If the mean annual temperature of place 'X' in Ethiopia has 18 °C for an extended period of time, in which agro-ecological zone it will be categorized?"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "q": "Which national park is well known for Hippopotamus",
+      "o": [
+        "Abyata-Shalla Lakes National Park",
+        "Mago National Park",
+        "Semien Mountains National Park",
+        "Bale Mountains National Park"
+      ],
+      "options": [
+        "Abyata-Shalla Lakes National Park",
+        "Mago National Park",
+        "Semien Mountains National Park",
+        "Bale Mountains National Park"
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>Which park is famous for hippos? 🦛</p><h4>🧠 Concepts from zero</h4><p>Hippos live in lakes and rivers. <b>Abijatta-Shalla Lakes National Park</b> is known for its water birds and hippos. 🦛</p><h4>🔢 Working, step by step</h4><ol><li>Check A: Abijatta-Shalla has lakes and hippos. ✅</li><li>Check B: Mago is for elephants and other wildlife. ❌</li><li>Check C: Semien is for Walia Ibex. ❌</li><li>Check D: Bale is for Ethiopian Wolf. ❌</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br><b>A. Abyata-Shalla Lakes National Park.</b> It is known for its hippo population. 🦛</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>B:</b> Mago is known for other animals. 🐘</li><li><b>C:</b> Semien is for Walia Ibex. 🐐</li><li><b>D:</b> Bale is for the Ethiopian Wolf. 🐺</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>National parks and their iconic wildlife. 🦁</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is mixing up the parks and their animals. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Abijatta = Hippos. Semien = Ibex. Bale = Wolf. 🧠</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>Which park is known for Walia Ibex? <br><b>Answer:</b> Semien Mountains. 🐐</div>",
+      "q_am": "Which national park is well known for Hippopotamus",
+      "options_am": [
+        "Abyata-Shalla Lakes National Park",
+        "Mago National Park",
+        "Semien Mountains National Park",
+        "Bale Mountains National Park"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "q": "Which one of the following statement is false about the drainage basin and rivers of Ethiopia?",
+      "o": [
+        "Inland drainage systems in Ethiopia has similar drainage pattern with western drainage system",
+        "WabeShebelle river is part of Southeastern drainage basin but doesn't reach Indian Ocean",
+        "Dabus, dedesa and Jema are tributaries of Abay River",
+        "Ethiopian rivers are characterized by seasonal fluctuation."
+      ],
+      "options": [
+        "Inland drainage systems in Ethiopia has similar drainage pattern with western drainage system",
+        "WabeShebelle river is part of Southeastern drainage basin but doesn't reach Indian Ocean",
+        "Dabus, dedesa and Jema are tributaries of Abay River",
+        "Ethiopian rivers are characterized by seasonal fluctuation."
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>Find the <b>false</b> statement about Ethiopian drainage. 🕵️</p><h4>🧠 Concepts from zero</h4><p>The <b>Western drainage</b> flows outward to the Nile. The <b>Inland drainage</b> flows inward to lakes. They are different. 🔄</p><h4>🔢 Working, step by step</h4><ol><li>Check A: Inland has similar pattern to Western? No, inland is inward, western is outward. ❌</li><li>Check B: WabeShebelle doesn't reach the ocean. True. ✅</li><li>Check C: Dabus, Didesa, Jema are Abay tributaries. True. ✅</li><li>Check D: Rivers fluctuate seasonally. True. ✅</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br><b>A. Inland drainage systems... has similar drainage pattern with western drainage system.</b> This is false. They are opposite. 🚫</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>B:</b> True. WabeShebelle disappears. 🌊</li><li><b>C:</b> True. These are Abay tributaries. 🏞️</li><li><b>D:</b> True. They vary. 📉</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>Drainage patterns: Inward vs Outward. 🔄</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is saying they are 'similar' when they are opposite. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Inland = Inward. Western = Outward. 🧠</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>Does the Western drainage flow inward or outward? <br><b>Answer:</b> Outward. 🌊</div>",
+      "q_am": "Which one of the following statement is false about the drainage basin and rivers of Ethiopia?",
+      "options_am": [
+        "Inland drainage systems in Ethiopia has similar drainage pattern with western drainage system",
+        "WabeShebelle river is part of Southeastern drainage basin but doesn't reach Indian Ocean",
+        "Dabus, dedesa and Jema are tributaries of Abay River",
+        "Ethiopian rivers are characterized by seasonal fluctuation."
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "q": "The one which cannot be considered as anthropogenic causes of soil degradation?",
+      "o": [
+        "Excessive use of agrochemicals",
+        "Over extraction of ground water",
+        "Overgrazing of an area",
+        "The slope of the landscape"
+      ],
+      "options": [
+        "Excessive use of agrochemicals",
+        "Over extraction of ground water",
+        "Overgrazing of an area",
+        "The slope of the landscape"
+      ],
+      "a": 3,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>Which of these is <b>not</b> a human-caused (anthropogenic) soil degradation? 🙋‍♂️</p><h4>🧠 Concepts from zero</h4><p><b>Anthropogenic</b> means caused by humans. Overgrazing and chemicals are human activities. 🚜 The <b>slope</b> of the land is a natural feature. 🏔️</p><h4>🔢 Working, step by step</h4><ol><li>Check A: Agrochemicals are human. ✅</li><li>Check B: Groundwater extraction is human. ✅</li><li>Check C: Overgrazing is human. ✅</li><li>Check D: Slope is natural. ❌</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br><b>D. The slope of the landscape.</b> This is a natural factor, not anthropogenic. 🏔️</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A:</b> Human-caused. 🧪</li><li><b>B:</b> Human-caused. 💧</li><li><b>C:</b> Human-caused. 🐄</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>Natural vs Human causes of degradation. 🌍</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is mixing natural factors with human ones. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Anthropogenic = Human. Slope = Nature. 🧠</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>Which is a natural cause of soil degradation? <br><b>Answer:</b> Slope. 🏔️</div>",
+      "q_am": "The one which cannot be considered as anthropogenic causes of soil degradation?",
+      "options_am": [
+        "Excessive use of agrochemicals",
+        "Over extraction of ground water",
+        "Overgrazing of an area",
+        "The slope of the landscape"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 11,
+      "type": "matching",
+      "q": "Match the types of soils found in Ethiopia in column 'A' with their characteristics found in column 'B'.<br><br><b>Column 'A'</b><br>1. Xerosols<br>2. Vertisols<br>3. Nitosols<br>4. Cambisols<br>5. Fluvisols<br><br><b>Column 'B'</b><br>A. Swelling clays when wet and cracks when dry.<br>B. Deposits in depressions, lower valleys and lowlands.<br>C. Poor in soluble minerals like K, Ca and rich in non-soluble minerals Fe.<br>D. Has high silt content and low organic content.<br>E. Young, shallow and coarse textured with low water holding capacity.",
+      "o": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>Match the soil type to its description. 🪨</p><h4>🧠 Concepts from zero</h4><p><b>Vertisols</b> are black cotton soils that crack when dry. <b>Fluvisols</b> are river deposits. <b>Nitosols</b> are red clay soils. 🏞️</p><div style='background:#fff3e0;border-left:4px solid #f97316;padding:8px;border-radius:6px;margin-bottom:10px'><b>⚠️ Hard concept: Vertisols</b><br>Vertisols are heavy clay soils that swell when wet and crack when dry. 🧱</div><div class='am'>🇪🇹 በአማርኛ: ቬርቲሶል (Vertisols) ማለት ሲርጥብ የሚያብጥ ሲደርቅ የሚሰነጠቅ አፈር ነው።</div><h4>🔢 Working, step by step</h4><ol><li>1. Xerosols -> D (high silt, low organic).</li><li>2. Vertisols -> A (swelling clays). ✅</li><li>3. Nitosols -> C (poor in soluble minerals).</li><li>4. Cambisols -> E (young, shallow).</li><li>5. Fluvisols -> B (deposits in valleys).</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br>The correct match for Vertisols is A. 🧱</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>B:</b> This is Fluvisols. 🌊</li><li><b>C:</b> This is Nitosols. 🟤</li><li><b>D:</b> This is Xerosols. 🌵</li><li><b>E:</b> This is Cambisols. 🪨</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>Soil types and their properties. 🪨</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is the similar descriptions. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Vertisols = Cracking clays. 🧠</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>Which soil is best for agriculture? <br><b>Answer:</b> Fluvisols. 🌾</div>",
+      "q_am": "Match the types of soils found in Ethiopia in column 'A' with their characteristics found in column 'B'.<br><br><b>Column 'A'</b><br>1. Xerosols<br>2. Vertisols<br>3. Nitosols<br>4. Cambisols<br>5. Fluvisols<br><br><b>Column 'B'</b><br>A. Swelling clays when wet and cracks when dry.<br>B. Deposits in depressions, lower valleys and lowlands.<br>C. Poor in soluble minerals like K, Ca and rich in non-soluble minerals Fe.<br>D. Has high silt content and low organic content.<br>E. Young, shallow and coarse textured with low water holding capacity.",
+      "options_am": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "explain_am": "",
+      "match_group": "m1"
+    },
+    {
+      "id": 12,
+      "type": "matching",
+      "q": "Match the major vegetation belts of Ethiopia in column 'A' with their examples or characteristics found in column 'B'.<br><br><b>Column 'A'</b><br>1. Steppe and semi desert regions<br>2. Woodland Savanna region<br>3. Lowland Forest region<br>4. Afro-alpine region<br>5. Highland Forest<br><br><b>Column 'B'</b><br>A. Gallery (Rivervine) forests<br>B. Acacia woodland<br>C. Hagenia Abyssinica (Kosso) and Juniper procera (Tid)<br>D. Erica arborea (Asta) - ስቲ አረቄ<br>E. Mosses and lichens<br>F. Xerophytic plants",
+      "o": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "a": 5,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>Match the vegetation zone to its example. 🌳</p><h4>🧠 Concepts from zero</h4><p><b>Afro-alpine</b> is high altitude, with mosses and lichens. <b>Steppe</b> is dry, with xerophytes. 🏜️</p><div style='background:#fff3e0;border-left:4px solid #f97316;padding:8px;border-radius:6px;margin-bottom:10px'><b>⚠️ Hard concept: Xerophytes</b><br>Plants adapted to dry conditions. 🌵</div><div class='am'>🇪🇹 በአማርኛ: ዜሮፊት (Xerophytes) ማለት በደረቅ አካባቢ የሚኖሩ እፅዋት ናቸው።</div><h4>🔢 Working, step by step</h4><ol><li>1. Steppe -> F (Xerophytic plants). ✅</li><li>2. Woodland Savanna -> B (Acacia).</li><li>3. Lowland Forest -> A (Gallery).</li><li>4. Afro-alpine -> D (Erica).</li><li>5. Highland Forest -> C (Hagenia).</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br>The correct match for Steppe is F (Xerophytic plants). 🌵</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A:</b> Lowland forest. 🌳</li><li><b>B:</b> Woodland savanna. 🌳</li><li><b>C:</b> Highland forest. 🌲</li><li><b>D:</b> Afro-alpine. 🏔️</li><li><b>E:</b> Afro-alpine. 🍄</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>Vegetation zones. 🌳</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is matching the right plant to the right zone. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Steppe = Xerophytes. 🧠</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>Where do mosses grow? <br><b>Answer:</b> Afro-alpine. 🏔️</div>",
+      "q_am": "Match the major vegetation belts of Ethiopia in column 'A' with their examples or characteristics found in column 'B'.<br><br><b>Column 'A'</b><br>1. Steppe and semi desert regions<br>2. Woodland Savanna region<br>3. Lowland Forest region<br>4. Afro-alpine region<br>5. Highland Forest<br><br><b>Column 'B'</b><br>A. Gallery (Rivervine) forests<br>B. Acacia woodland<br>C. Hagenia Abyssinica (Kosso) and Juniper procera (Tid)<br>D. Erica arborea (Asta) - ስቲ አረቄ<br>E. Mosses and lichens<br>F. Xerophytic plants",
+      "options_am": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "explain_am": "",
+      "match_group": "m2"
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "q": "One of the following does not have significant effect for Ethiopia for having larger volume of ground and surface water?",
+      "o": [
+        "Its nearness to Red Sea",
+        "The presence of diverse topographical setup",
+        "Relatively the presence of higher rainfall",
+        "Its nearness to Equator"
+      ],
+      "options": [
+        "Its nearness to Red Sea",
+        "The presence of diverse topographical setup",
+        "Relatively the presence of higher rainfall",
+        "Its nearness to Equator"
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>What does <b>not</b> help Ethiopia have a lot of water? 🚰</p><h4>🧠 Concepts from zero</h4><p>Ethiopia gets water from rainfall, which is caused by its mountains (topography) and latitude (near equator). 🌍 Being near the Red Sea does not give it water. 🌊</p><h4>🔢 Working, step by step</h4><ol><li>Check A: Near Red Sea? No, it's a dry area. ❌</li><li>Check B: Diverse topography. Yes, mountains catch rain. ✅</li><li>Check C: High rainfall. Yes. ✅</li><li>Check D: Near Equator. Yes, this brings rain. ✅</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br><b>A. Its nearness to Red Sea.</b> This does not bring water. 🚫</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>B:</b> True factor. 🏔️</li><li><b>C:</b> True factor. 🌧️</li><li><b>D:</b> True factor. 🌍</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>Factors for water availability. 🚰</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is thinking the sea gives water to the land. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Water comes from rain, not the sea directly. 🌧️</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>What brings rain to Ethiopia? <br><b>Answer:</b> Topography and ITCZ. 🌧️</div>",
+      "q_am": "One of the following does not have significant effect for Ethiopia for having larger volume of ground and surface water?",
+      "options_am": [
+        "Its nearness to Red Sea",
+        "The presence of diverse topographical setup",
+        "Relatively the presence of higher rainfall",
+        "Its nearness to Equator"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "q": "Which of the following is correct about Ethiopian Rivers?",
+      "o": [
+        "The Abay River is the longest river in Ethiopia",
+        "The Baro River is the largest tributary of the Abay River",
+        "The Tekeze River is the steepest river in Ethiopia",
+        "The Genale River is the longest river in the Southeast"
+      ],
+      "options": [
+        "The Abay River is the longest river in Ethiopia",
+        "The Baro River is the largest tributary of the Abay River",
+        "The Tekeze River is the steepest river in Ethiopia",
+        "The Genale River is the longest river in the Southeast"
+      ],
+      "a": 2,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>Find the correct fact about Ethiopian rivers. 🌊</p><h4>🧠 Concepts from zero</h4><p><b>Tekeze</b> is known for its deep gorge and steepness. 🏞️</p><h4>🔢 Working, step by step</h4><ol><li>Check A: Abay is longest? It is long, but not the longest in Ethiopia. ❌</li><li>Check B: Baro is largest tributary? No, it's separate. ❌</li><li>Check C: Tekeze is steepest. True. ✅</li><li>Check D: Genale is longest in SE? Not exactly. ❌</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br><b>C. The Tekeze River is the steepest river in Ethiopia.</b> It has a deep canyon. 🏞️</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A:</b> Abay is long but not the longest. 🌊</li><li><b>B:</b> Baro is not a tributary of Abay. 🌊</li><li><b>D:</b> Genale is not the longest in the SE. 🏞️</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>River characteristics. 🌊</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is making you guess which river is the longest. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Tekeze = Steepest. 🧠</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>Which river has the deepest gorge? <br><b>Answer:</b> Tekeze. 🏞️</div>",
+      "q_am": "Which of the following is correct about Ethiopian Rivers?",
+      "options_am": [
+        "The Abay River is the longest river in Ethiopia",
+        "The Baro River is the largest tributary of the Abay River",
+        "The Tekeze River is the steepest river in Ethiopia",
+        "The Genale River is the longest river in the Southeast"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "q": "What are the major geological processes that shape the Ethiopian topography?",
+      "o": [
+        "Erosion and deposition",
+        "Tectonic activity and volcanism",
+        "Weathering and mass wasting",
+        "Glaciation and river action"
+      ],
+      "options": [
+        "Erosion and deposition",
+        "Tectonic activity and volcanism",
+        "Weathering and mass wasting",
+        "Glaciation and river action"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>What built Ethiopia's big landforms? 🏔️</p><h4>🧠 Concepts from zero</h4><p>The Rift Valley and the high mountains were formed by <b>tectonic</b> (plate movement) and <b>volcanic</b> (lava) activity. 🌋</p><h4>🔢 Working, step by step</h4><ol><li>Check A: Erosion is surface. ❌</li><li>Check B: Tectonic and volcanic. Yes. ✅</li><li>Check C: Weathering is small scale. ❌</li><li>Check D: Glaciation is minimal in Ethiopia. ❌</li></ol><div style='background:#e8f5e9;border-left:4px solid #4caf50;padding:8px;border-radius:6px;margin-bottom:10px'><b>✅ Why the correct answer is correct</b><br><b>B. Tectonic activity and volcanism.</b> These are the major forces. 🌋</div><h4>❌ Why each wrong option is wrong</h4><ul><li><b>A:</b> Surface processes. 🌊</li><li><b>C:</b> Surface processes. 🪨</li><li><b>D:</b> Not major. ❄️</li></ul><div style='background:#f3e5f5;border-left:4px solid #9c27b0;padding:8px;border-radius:6px;margin-bottom:10px'><b>📌 Main concept</b><br>Topography is shaped by internal and external forces. 🌍</div><div style='background:#fff8e1;border-left:4px solid #ffc107;padding:8px;border-radius:6px;margin-bottom:10px'><b>🪤 The teacher's trick</b><br>The trick is listing many processes. 🪤</div><div style='background:#e3f2fd;border-left:4px solid #2196f3;padding:8px;border-radius:6px;margin-bottom:10px'><b>🔁 Trick for similar questions</b><br>Rift Valley = Tectonic. 🧠</div><div style='background:#ede7f6;border-left:4px solid #673ab7;padding:8px;border-radius:6px'><b>🆕 Similar example</b><br>What formed the Rift Valley? <br><b>Answer:</b> Tectonic activity. 🌋</div>",
+      "q_am": "What are the major geological processes that shape the Ethiopian topography?",
+      "options_am": [
+        "Erosion and deposition",
+        "Tectonic activity and volcanism",
+        "Weathering and mass wasting",
+        "Glaciation and river action"
+      ],
+      "explain_am": ""
+    }
+  ]
+}
