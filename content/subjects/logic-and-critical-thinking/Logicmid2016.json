@@ -1,0 +1,501 @@
+{
+  "exam": "mid",
+  "course": "Logic and Critical Thinking",
+  "year": 2016,
+  "title": "Midterm Exam 2016 E.C. – Logic and Critical Thinking (Bahir Dar University)",
+  "title_am": "የመካከለኛ ፈተና 2016 ዓ.ም. – ሎጂክና ክሪቲካል ቲንኪንግ (ባሕር ዳር ዩኒቨርሲቲ)",
+  "items": [
+    {
+      "id": 1,
+      "type": "true_false",
+      "q": "Illustrations can be interpreted as arguments if the claim illustrated is one that almost everyone accepts as agreed with.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks if a picture or illustration can be considered a logical argument just because everyone agrees with its message. 🎯</p><h4>🧠 Concepts from zero</h4><p>🖼️ <b>Illustration:</b> A visual example that helps explain something. It is not a set of statements trying to prove a point.</p><p>🗣️ <b>Argument:</b> A set of statements where some (premises) support another (conclusion). It requires words and logical inference. 🔗</p><p>💡 Even if an illustration shows something obvious that everyone accepts, it lacks the verbal structure of premises and a conclusion. Therefore, it cannot be an argument. 🚫</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> Arguments need words and inference, not just pictures. 🖼️ ≠ 🗣️</div><h4>🔢 Step by step</h4><ol><li>Define an argument: It must have premises and a conclusion. 📝</li><li>Look at an illustration: It's a visual aid, not a statement. 🖼️</li><li>Can a picture have an inferential claim? No. ❌</li><li>Therefore, the statement is False.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>False</b>. An illustration cannot be an argument because it lacks the necessary structure of statements and inference. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>True:</b> A student might think that if a picture conveys a message, it's an argument. But logic requires statements. 🪤</li></ul><h4>📌 Main concept</h4><p>Arguments are composed of statements, not images. 📜</p><h4>🪤 The teacher's trick</h4><p>Using the phrase \"almost everyone accepts\" to make you think it's a valid point. 🪤</p><h4>🔁 Trick for similar questions</h4><p>If there are no words forming premises and a conclusion, it's not an argument. 🧠</p><h4>🆕 Similar example</h4><p><b>Question:</b> Is a stop sign an argument?<br><b>Answer:</b> No, it's a command/illustration, not an argument. 🛑</p>",
+      "q_am": "Illustrations can be interpreted as arguments if the claim illustrated is one that almost everyone accepts as agreed with.",
+      "options_am": [
+        "True",
+        "False"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 2,
+      "type": "true_false",
+      "q": "Just as we might have a sharp cut-off between valid and invalid arguments, we can also have a sharp cut-off between strong and weak arguments.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks if the line between strong and weak arguments is as clear and absolute as the line between valid and invalid arguments. 🎯</p><h4>🧠 Concepts from zero</h4><p>🧱 <b>Valid/Invalid:</b> This is a black-and-white distinction for deductive arguments. It is either 100% valid or 100% invalid. No middle ground. ⚫⚪</p><p>💪 <b>Strong/Weak:</b> This is a spectrum for inductive arguments. An argument can be very strong, slightly strong, weak, or very weak. It's a matter of degree. 🌈</p><p>💡 Because inductive strength is a matter of probability (how likely the conclusion is), there is no \"sharp cut-off\" point where it suddenly goes from strong to weak. It's a gradual scale. 📉</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> Validity is a binary (yes/no). Strength is a spectrum (more/less). ⚖️</div><h4>🔢 Step by step</h4><ol><li>Define validity: A strict logical structure. ⚫⚪</li><li>Define strength: A matter of probability. 🌈</li><li>Can you have a sharp cut-off for probability? No, it's a sliding scale. 📈</li><li>Therefore, the statement is False.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>False</b>. Unlike validity, inductive strength is a matter of degree, not a sharp cut-off. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>True:</b> A student might confuse the rules of deduction with induction. 🪤</li></ul><h4>📌 Main concept</h4><p>Deduction is absolute; induction is probabilistic. 🧠</p><h4>🪤 The teacher's trick</h4><p>Using the analogy of a \"sharp cut-off\" to trick you into applying deductive rules to inductive arguments. 🪤</p><h4>🔁 Trick for similar questions</h4><p>Valid/Invalid = Black and White. Strong/Weak = Shades of Gray. 🌗</p><h4>🆕 Similar example</h4><p><b>Question:</b> Is there a sharp line between a warm day and a hot day?<br><b>Answer:</b> No, it's a matter of degree. 🌡️</p>",
+      "q_am": "Just as we might have a sharp cut-off between valid and invalid arguments, we can also have a sharp cut-off between strong and weak arguments.",
+      "options_am": [
+        "True",
+        "False"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 3,
+      "type": "true_false",
+      "q": "Knowing the factual claims of statements is a prerequisite for determining whether an argument is deductive or inductive.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks if you need to know whether the statements in an argument are factually true before you can decide if the argument is deductive or inductive. 🎯</p><h4>🧠 Concepts from zero</h4><p>🔍 <b>Deductive vs. Inductive:</b> This depends only on the <b>structure</b> of the argument (does it aim for certainty or probability?), not on whether the facts are true in the real world. 🏗️</p><p>💡 You can tell an argument is deductive just by looking at words like \"all,\" \"must,\" or \"necessarily,\" even if the statements are completely made up (e.g., \"All unicorns are magical\"). 🦄</p><p>🚫 Therefore, knowing the facts is <b>not</b> a prerequisite. You evaluate the form first.</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> Logic is about structure, not real-world facts. 🏗️</div><h4>🔢 Step by step</h4><ol><li>Read the statement: It says knowing facts is needed to classify an argument. 🕵️</li><li>Recall the rule: Classification (deductive/inductive) depends on the inferential claim, which is structural. 🔗</li><li>Therefore, the statement is False.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>False</b>. You can determine the type of argument by looking at its logical structure and keywords, without knowing if the premises are factually true. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>True:</b> A student might think that false premises make an argument invalid or inductive. But validity is separate from truth. 🪤</li></ul><h4>📌 Main concept</h4><p>Argument classification relies on form, not truth. 🧠</p><h4>🪤 The teacher's trick</h4><p>Using the word \"prerequisite\" to make it sound like a necessary step. 🪤</p><h4>🔁 Trick for similar questions</h4><p>Structure first, truth later. 🏗️➡️🌍</p><h4>🆕 Similar example</h4><p><b>Question:</b> Can a valid argument have false premises?<br><b>Answer:</b> Yes. (e.g., All fish can fly. Nemo is a fish. Therefore Nemo can fly.) 🐟</p>",
+      "q_am": "Knowing the factual claims of statements is a prerequisite for determining whether an argument is deductive or inductive.",
+      "options_am": [
+        "True",
+        "False"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 4,
+      "type": "true_false",
+      "q": "The wisdom that philosophers seek is similar to the wisdom of the expertise or technical skills of the professional.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks if the wisdom of a philosopher is the same as the technical skills of a doctor or engineer. 🎯</p><h4>🧠 Concepts from zero</h4><p>🛠️ <b>Technical skills/expertise:</b> Knowing how to do a specific job (like fixing a car or performing surgery). 🩺</p><p>🏛️ <b>Philosophical wisdom:</b> Deep understanding of fundamental questions about life, existence, knowledge, and ethics. It's about asking \"why\" and \"what is the meaning,\" not just \"how to.\" 🤔</p><p>💡 They are very different. A great mechanic has technical skill, but not necessarily philosophical wisdom. 🚗</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> Philosophy is about profound understanding, not practical job skills. 🧠</div><h4>🔢 Step by step</h4><ol><li>Define technical skill: How to do a task. 🛠️</li><li>Define philosophical wisdom: Understanding deep truths. 🌌</li><li>Are they similar? No. ❌</li><li>Therefore, the statement is False.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>False</b>. Philosophical wisdom seeks universal truths, while professional wisdom is about specific practical expertise. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>True:</b> Some might confuse the deep thinking of an expert with philosophical thinking. 🪤</li></ul><h4>📌 Main concept</h4><p>Philosophy is distinct from practical, technical expertise. 🏛️</p><h4>🪤 The teacher's trick</h4><p>Using the word \"wisdom\" for both to confuse you. 🪤</p><h4>🔁 Trick for similar questions</h4><p>Philosophy = Wisdom of life. Professional = Wisdom of a job. 🧠</p><h4>🆕 Similar example</h4><p><b>Question:</b> Is a chef's skill in cooking the same as a philosopher's wisdom?<br><b>Answer:</b> No, they are different domains. 👨‍🍳</p>",
+      "q_am": "The wisdom that philosophers seek is similar to the wisdom of the expertise or technical skills of the professional.",
+      "options_am": [
+        "True",
+        "False"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 5,
+      "type": "true_false",
+      "q": "When conditional statements are re-expressed, they can form an argument.",
+      "o": [
+        "True",
+        "False"
+      ],
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks if rephrasing a conditional statement (an \"if-then\" sentence) automatically turns it into an argument. 🎯</p><h4>🧠 Concepts from zero</h4><p>🔀 <b>Conditional statement:</b> A single sentence like \"If it rains, the ground is wet.\" It states a relationship, but it doesn't try to prove anything. It's just one statement. 📝</p><p>🗣️ <b>Argument:</b> Needs at least two statements (premises) and a conclusion.</p><p>💡 You can rephrase a conditional, but it remains a single statement (e.g., \"The ground being wet is necessary if it rains\"). It only becomes an argument if you add a premise like \"It is raining\" and conclude \"The ground is wet.\" 🌧️</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> A conditional is just one piece of an argument, not an argument itself.</div><h4>🔢 Step by step</h4><ol><li>Look at a conditional: \"If A, then B.\" 📝</li><li>Is it an argument? No, it lacks a separate premise and conclusion structure. 🚫</li><li>Re-expressing it just changes the words, not the structure. 🔄</li><li>Therefore, the statement is False.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>False</b>. A conditional statement is a single claim, not a full argument. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>True:</b> The word \"re-expressed\" might make you think it transforms into something new. 🪤</li></ul><h4>📌 Main concept</h4><p>Arguments require multiple statements with an inferential link. 🔗</p><h4>🪤 The teacher's trick</h4><p>Using complex phrasing to hide a simple fact. 🪤</p><h4>🔁 Trick for similar questions</h4><p>One sentence alone ≠ Argument. 1️⃣ ≠ 🗣️</p><h4>🆕 Similar example</h4><p><b>Question:</b> Is \"If you study, you will pass\" an argument?<br><b>Answer:</b> No, it's just a conditional statement. 📚</p>",
+      "q_am": "When conditional statements are re-expressed, they can form an argument.",
+      "options_am": [
+        "True",
+        "False"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "q": "\"All humans are two-legged mammals. Aristotle is a human. Therefore, Aristotle is a mammal.\" Which of the following is correct about this passage?",
+      "o": [
+        "A. It is a non-argumentative passage",
+        "B. It is a deductive valid & unsound argument",
+        "C. It is inductive strong and cogent argument",
+        "D. It is deductive valid & sound argument"
+      ],
+      "options": [
+        "A. It is a non-argumentative passage",
+        "B. It is a deductive valid & unsound argument",
+        "C. It is inductive strong and cogent argument",
+        "D. It is deductive valid & sound argument"
+      ],
+      "a": 3,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to evaluate the given text based on its logical form and real-world truth. 🎯</p><h4>🧠 Concepts from zero</h4><p>🏗️ <b>Deductive:</b> The conclusion follows with absolute certainty from the premises. (All A are B, C is A, so C is B). ✅ <b>Valid</b> structure.</p><p>🌍 <b>Sound:</b> A valid argument where the premises are actually true in the real world. Humans are two-legged mammals (true). Aristotle is a human (true). Therefore, it is sound. 🏆</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> Valid Structure + True Premises = Sound Deductive Argument.</div><h4>🔢 Step by step</h4><ol><li>Identify type: It is deductive because it uses \"All\" and gives a necessary conclusion. 📉</li><li>Check validity: Yes, the structure is perfect. ✅</li><li>Check truth: Are humans two-legged mammals? Yes. Is Aristotle human? Yes. 🌍</li><li>Since it's valid and true, it is Sound.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>D. It is deductive valid & sound argument</b>. Everything checks out perfectly. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>A:</b> It is definitely an argument. 🪤</li><li><b>B:</b> The premises are true, so it's not unsound. 🤔</li><li><b>C:</b> It's deductive, not inductive. ⚠️</li></ul><h4>📌 Main concept</h4><p>To be sound, an argument needs valid logic and true facts. 🧠</p><h4>🪤 The teacher's trick</h4><p>Adding extra detail (\"two-legged\") that doesn't change the logic. 🪤</p><h4>🔁 Trick for similar questions</h4><p>Check structure first, then check facts. 🏗️➡️🌍</p><h4>🆕 Similar example</h4><p><b>Question:</b> All dogs are animals. Rex is a dog. So Rex is an animal. Is this sound?<br><b>Answer:</b> Yes, valid and true. 🐶</p>",
+      "q_am": "\"All humans are two-legged mammals. Aristotle is a human. Therefore, Aristotle is a mammal.\" Which of the following is correct about this passage?",
+      "options_am": [
+        "A. It is a non-argumentative passage",
+        "B. It is a deductive valid & unsound argument",
+        "C. It is inductive strong and cogent argument",
+        "D. It is deductive valid & sound argument"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "q": "Choose which type of inductive reasoning is used in the following argument. \"The past five times my friend borrowed my laptop, it had a software problem when he returned it to me. It's likely that if I give my laptop to my friend again, it will encounter the same problem.\"",
+      "o": [
+        "A. Argument from Prediction",
+        "B. Argument from Analogy",
+        "C. Argument from authority",
+        "D. Statistical argument"
+      ],
+      "options": [
+        "A. Argument from Prediction",
+        "B. Argument from Analogy",
+        "C. Argument from authority",
+        "D. Statistical argument"
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks what type of inductive reasoning is used when we predict the future based on past events. 🎯</p><h4>🧠 Concepts from zero</h4><p>🔮 <b>Argument from prediction:</b> Using past experiences to make a claim about what will happen in the future. 📅</p><p>💡 The argument uses five past events to predict a sixth future event. This is a classic prediction.</p><p>🧩 <b>Analogy:</b> Comparing two different things. 🗣️ <b>Authority:</b> Citing an expert. 📊 <b>Statistical:</b> Using numbers/percentages from a sample.</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> Past events predicting future outcomes = Prediction.</div><h4>🔢 Step by step</h4><ol><li>Look at the premise: \"past five times... had a software problem\". 🕰️</li><li>Look at the conclusion: \"likely that... again, it will encounter...\". 🔮</li><li>This is a prediction based on past regularity.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>A. Argument from Prediction</b>. It forecasts a future event based on a pattern. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>Analogy:</b> No comparison between two different things. 🪤</li><li><b>Authority:</b> No expert is quoted. 🤔</li><li><b>Statistical:</b> It's based on personal experience, not formal statistics. ⚠️</li></ul><h4>📌 Main concept</h4><p>Prediction arguments rely on the uniformity of nature (the future will be like the past). 🔄</p><h4>🪤 The teacher's trick</h4><p>Using a relatable everyday scenario. 🪤</p><h4>🔁 Trick for similar questions</h4><p>Past → Future = Prediction. 🧠</p><h4>🆕 Similar example</h4><p><b>Question:</b> The sun rose every day this week, so it will rise tomorrow. What argument is this?<br><b>Answer:</b> Prediction. ☀️</p>",
+      "q_am": "Choose which type of inductive reasoning is used in the following argument. \"The past five times my friend borrowed my laptop, it had a software problem when he returned it to me. It's likely that if I give my laptop to my friend again, it will encounter the same problem.\"",
+      "options_am": [
+        "A. Argument from Prediction",
+        "B. Argument from Analogy",
+        "C. Argument from authority",
+        "D. Statistical argument"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "q": "In one of the following sources of knowledge, knowledge is accepted as true because it comes from experts or has been sanctified over time as tradition:",
+      "o": [
+        "A. Rationalism",
+        "B. Revelation",
+        "C. Empiricism",
+        "D. Authority"
+      ],
+      "options": [
+        "A. Rationalism",
+        "B. Revelation",
+        "C. Empiricism",
+        "D. Authority"
+      ],
+      "a": 3,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks for the source of knowledge that relies on experts or tradition. 🎯</p><h4>🧠 Concepts from zero</h4><p>👨‍🏫 <b>Authority:</b> Accepting something as true because a respected person, book, or tradition says so. 🎓</p><p>🧠 <b>Rationalism:</b> Using logic and reason. 👁️ <b>Empiricism:</b> Using senses and observation. 🕊️ <b>Revelation:</b> Divine communication. 💡 Experts and tradition point directly to authority.</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> Expert opinion = Authority.</div><h4>🔢 Step by step</h4><ol><li>Read keywords: \"experts\" or \"tradition\". 👨‍🏫</li><li>Match to source: This is the definition of the authority source of knowledge. 📚</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>D. Authority</b>. It relies on the credibility of the source. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>Rationalism:</b> Relies on reason. 🪤</li><li><b>Revelation:</b> Relies on divine truth. 🤔</li><li><b>Empiricism:</b> Relies on experience. ⚠️</li></ul><h4>📌 Main concept</h4><p>Authority is a common, though sometimes fallible, source of knowledge. 📖</p><h4>🪤 The teacher's trick</h4><p>Listing other philosophical terms for knowledge. 🪤</p><h4>🔁 Trick for similar questions</h4><p>Experts/Tradition = Authority. 🧠</p><h4>🆕 Similar example</h4><p><b>Question:</b> \"My teacher said so, so it's true.\" What source of knowledge is this?<br><b>Answer:</b> Authority. 🧑‍🏫</p>",
+      "q_am": "In one of the following sources of knowledge, knowledge is accepted as true because it comes from experts or has been sanctified over time as tradition:",
+      "options_am": [
+        "A. Rationalism",
+        "B. Revelation",
+        "C. Empiricism",
+        "D. Authority"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "q": "________ is a highly technical philosophical discipline that investigates the meaning of ethical terms,",
+      "o": [
+        "A. Metaphysics",
+        "B. Normative ethics",
+        "C. Meta-ethics",
+        "D. Applied ethics"
+      ],
+      "options": [
+        "A. Metaphysics",
+        "B. Normative ethics",
+        "C. Meta-ethics",
+        "D. Applied ethics"
+      ],
+      "a": 2,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks for the branch of philosophy that studies the <b>meaning</b> of ethical words (like \"good\" or \"right\"). 🎯</p><h4>🧠 Concepts from zero</h4><p>🗣️ <b>Meta-ethics:</b> \"Meta\" means beyond. It analyzes the language and concepts of ethics. It asks: What does \"good\" actually mean? 🧐</p><p>⚖️ <b>Normative ethics:</b> Sets rules for right and wrong behavior. 🛠️ <b>Applied ethics:</b> Solves real-world problems (like medical ethics). 🌌 <b>Metaphysics:</b> Studies reality.</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> Meta-ethics = The meaning of the words.</div><h4>🔢 Step by step</h4><ol><li>Read keywords: \"investigates the meaning of ethical terms\". 🕵️</li><li>Match: This is the exact definition of meta-ethics.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>C. Meta-ethics</b>. It is the abstract study of ethical language. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>Normative:</b> Tells you what to do. 🪤</li><li><b>Applied:</b> Uses ethics in real life. 🤔</li><li><b>Metaphysics:</b> Not about ethics. ⚠️</li></ul><h4>📌 Main concept</h4><p>Meta-ethics analyzes the meaning; normative ethics prescribes action. 🧠</p><h4>🪤 The teacher's trick</h4><p>Using the prefix \"Meta-\" which sounds technical. 🪤</p><h4>🔁 Trick for similar questions</h4><p>Meaning of terms = Meta. 📖</p><h4>🆕 Similar example</h4><p><b>Question:</b> Asking \"What does it mean to say an action is 'wrong'?\" is what type of ethics?<br><b>Answer:</b> Meta-ethics. 🗣️</p>",
+      "q_am": "________ is a highly technical philosophical discipline that investigates the meaning of ethical terms,",
+      "options_am": [
+        "A. Metaphysics",
+        "B. Normative ethics",
+        "C. Meta-ethics",
+        "D. Applied ethics"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "q": "Philosophy as \"questioning of the apparent\" refers to:",
+      "o": [
+        "A. Denying the obviously real.",
+        "B. To go beyond the common understanding.",
+        "C. An extraordinary ability to deal with the phenomenal world.",
+        "D. All except A",
+        "E. All of the above"
+      ],
+      "options": [
+        "A. Denying the obviously real.",
+        "B. To go beyond the common understanding.",
+        "C. An extraordinary ability to deal with the phenomenal world.",
+        "D. All except A",
+        "E. All of the above"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks what it means when we say philosophy questions the \"apparent\" (what seems to be true on the surface). 🎯</p><h4>🧠 Concepts from zero</h4><p>🧐 <b>Questioning the apparent:</b> Not taking things for granted. Looking deeper than everyday common sense. 🌊</p><p>💡 Philosophy asks \"why\" and \"how\" even about things we think are obvious. It seeks deeper truths beyond the surface. 🏊‍♂️</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> Philosophy goes deeper than common understanding.</div><h4>🔢 Step by step</h4><ol><li>Look at option A: Philosophy doesn't just deny reality; it questions it. ❌</li><li>Look at option B: Going beyond common understanding fits perfectly. ✅</li><li>Look at option C: An extraordinary ability sounds more like a superpower. ❌</li><li>Option B is the best answer.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>B. To go beyond the common understanding</b>. Philosophy seeks deeper explanations. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>A:</b> Philosophy seeks truth, it doesn't just deny the real. 🪤</li><li><b>C:</b> Too vague and dramatic. 🤔</li><li><b>D, E:</b> Incorrect since A and C are wrong. ⚠️</li></ul><h4>📌 Main concept</h4><p>Philosophy challenges assumptions to find deeper truths. 🧠</p><h4>🪤 The teacher's trick</h4><p>Using confusing options to make B seem too simple. 🪤</p><h4>🔁 Trick for similar questions</h4><p>Questioning the apparent = Looking deeper. 🕵️</p><h4>🆕 Similar example</h4><p><b>Question:</b> Asking \"Is time real?\" is an example of:<br><b>Answer:</b> Questioning the apparent. ⏰</p>",
+      "q_am": "Philosophy as \"questioning of the apparent\" refers to:",
+      "options_am": [
+        "A. Denying the obviously real.",
+        "B. To go beyond the common understanding.",
+        "C. An extraordinary ability to deal with the phenomenal world.",
+        "D. All except A",
+        "E. All of the above"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "q": "Which one of the following is incorrect about argument?",
+      "o": [
+        "A. It is a mere verbal fight or quarrelsome between individuals.",
+        "B. A passage to be an argument, the first condition is to combine at least two statements.",
+        "C. A passage containing more than one statement is a guarantee to be an argument.",
+        "D. None of the above",
+        "E. A & C"
+      ],
+      "options": [
+        "A. It is a mere verbal fight or quarrelsome between individuals.",
+        "B. A passage to be an argument, the first condition is to combine at least two statements.",
+        "C. A passage containing more than one statement is a guarantee to be an argument.",
+        "D. None of the above",
+        "E. A & C"
+      ],
+      "a": 4,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to find the statements that are <b>incorrect</b> about what a logical argument is. 🎯</p><h4>🧠 Concepts from zero</h4><p>🗣️ <b>Logical Argument:</b> A structured set of statements with premises and a conclusion. It is NOT a fight. 🥊</p><p>💡 Statement A is false: An argument is logical, not a shouting match. 📢</p><p>💡 Statement C is false: Just having two sentences doesn't make an argument. They must be connected by inference (one supporting the other). 🔗</p><p>Statement B is true: You need at least two statements (premise and conclusion). ✅</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> A and C are wrong, so the answer is E (A & C).</div><h4>🔢 Step by step</h4><ol><li>Check A: Arguments are not fights. (Incorrect) ❌</li><li>Check B: Arguments need at least two statements. (Correct) ✅</li><li>Check C: Two statements alone don't guarantee an argument. (Incorrect) ❌</li><li>Since A and C are incorrect, E is the right choice.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>E. A & C</b>. Both statements describe arguments incorrectly. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>B:</b> This is actually a true statement about arguments, so it's not the answer to \"which is incorrect\". 🪤</li></ul><h4>📌 Main concept</h4><p>Arguments require logical connection, not just multiple sentences or verbal conflict. 🧠</p><h4>🪤 The teacher's trick</h4><p>Asking for the \"incorrect\" statements and including a true one (B). 🪤</p><h4>🔁 Trick for similar questions</h4><p>Read the question carefully: \"incorrect\" means you are looking for the false statements. 🧐</p><h4>🆕 Similar example</h4><p><b>Question:</b> Which is incorrect about a car? A) It has wheels. B) It flies. C) It needs fuel.<br><b>Answer:</b> B is incorrect. 🚗</p>",
+      "q_am": "Which one of the following is incorrect about argument?",
+      "options_am": [
+        "A. It is a mere verbal fight or quarrelsome between individuals.",
+        "B. A passage to be an argument, the first condition is to combine at least two statements.",
+        "C. A passage containing more than one statement is a guarantee to be an argument.",
+        "D. None of the above",
+        "E. A & C"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "q": "The argument \"All rich men are insane persons, and no philosophers are insane persons, hence philosophers are rich men,\" is:",
+      "o": [
+        "A. Inductive, Weak",
+        "B. Inductive, Strong",
+        "C. Deductive, Invalid",
+        "D. Deductive, Valid"
+      ],
+      "options": [
+        "A. Inductive, Weak",
+        "B. Inductive, Strong",
+        "C. Deductive, Invalid",
+        "D. Deductive, Valid"
+      ],
+      "a": 2,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to evaluate the structure of a categorical argument. 🎯</p><h4>🧠 Concepts from zero</h4><p>🔍 <b>Structure:</b> Premise 1: All A are B. Premise 2: No C are B. Conclusion: All C are A.</p><p>🚫 <b>Invalid:</b> The conclusion doesn't follow. Just because philosophers are not insane, and rich men are insane, it doesn't mean philosophers are rich. They could be poor. 📉</p><p>💡 This is a deductive argument (uses \"All\", \"No\"), but the logic is broken. ❌</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> Deductive form, but flawed logic. Invalid.</div><h4>🔢 Step by step</h4><ol><li>Type: Deductive (aims for certainty). 📉</li><li>Validity: Invalid. The conclusion is not guaranteed by the premises. 🚫</li><li>Therefore, Deductive, Invalid.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>C. Deductive, Invalid</b>. The premises don't support the conclusion. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>Inductive:</b> It's deductive. 🪤</li><li><b>Valid:</b> The logic is wrong. 🤔</li></ul><h4>📌 Main concept</h4><p>An argument can be deductive but still invalid if the structure is wrong. 🧠</p><h4>🪤 The teacher's trick</h4><p>Using a silly scenario to distract from the logical form. 🪤</p><h4>🔁 Trick for similar questions</h4><p>Check if the conclusion is guaranteed by the premises. 🧐</p><h4>🆕 Similar example</h4><p><b>Question:</b> All cats are mammals. No dogs are cats. Therefore, dogs are cats. Is this valid?<br><b>Answer:</b> Invalid. 🐱</p>",
+      "q_am": "The argument \"All rich men are insane persons, and no philosophers are insane persons, hence philosophers are rich men,\" is:",
+      "options_am": [
+        "A. Inductive, Weak",
+        "B. Inductive, Strong",
+        "C. Deductive, Invalid",
+        "D. Deductive, Valid"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "q": "Mr. David and his wife's book preference is usually similar. Mr. David likes reading philosophy books; therefore, probably his wife too.",
+      "o": [
+        "A. Deductive, Valid",
+        "B. Inductive, Strong",
+        "C. Inductive, Weak",
+        "D. Deductive, Invalid"
+      ],
+      "options": [
+        "A. Deductive, Valid",
+        "B. Inductive, Strong",
+        "C. Inductive, Weak",
+        "D. Deductive, Invalid"
+      ],
+      "a": 1,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to evaluate the type and strength of an argument based on a couple's preferences. 🎯</p><h4>🧠 Concepts from zero</h4><p>📈 <b>Inductive:</b> The word \"probably\" is a huge clue. It's about likelihood, not certainty. 🎲</p><p>💪 <b>Strong:</b> If the premise says they usually have similar preferences, it gives good (but not guaranteed) support that she will like it too. It's a reasonable inference. ✅</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> \"Probably\" + \"usually\" = Strong Inductive.</div><h4>🔢 Step by step</h4><ol><li>Type: \"Probably\" makes it inductive. 📈</li><li>Strength: Since their preferences are \"usually similar,\" it's highly likely she will like it. Strong. 💪</li><li>Therefore, Inductive, Strong.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>B. Inductive, Strong</b>. The evidence supports the likelihood of the conclusion. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>Deductive:</b> It's not a certainty. 🪤</li><li><b>Weak:</b> The support is actually quite good based on the premise. 🤔</li></ul><h4>📌 Main concept</h4><p>Inductive strength depends on how likely the conclusion is given the premises. 📊</p><h4>🪤 The teacher's trick</h4><p>Using real-life scenarios that are generally true. 🪤</p><h4>🔁 Trick for similar questions</h4><p>Words like \"probably\" = Inductive. Probability = Strength. 🧠</p><h4>🆕 Similar example</h4><p><b>Question:</b> The last 10 trains were on time. Probably the next one will be too. What argument is this?<br><b>Answer:</b> Inductive, Strong. 🚂</p>",
+      "q_am": "Mr. David and his wife's book preference is usually similar. Mr. David likes reading philosophy books; therefore, probably his wife too.",
+      "options_am": [
+        "A. Deductive, Valid",
+        "B. Inductive, Strong",
+        "C. Inductive, Weak",
+        "D. Deductive, Invalid"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "q": "Which of the following are all inductive arguments?",
+      "o": [
+        "A. Statistical argument, mathematical arguments, argument from authority",
+        "B. Inductive generalization, argument from definition, argument from analogy",
+        "C. Predictive argument, disjunctive syllogism, causal inference",
+        "D. Argument from authority, argument based on mathematics, inductive generalization",
+        "E. None of the above"
+      ],
+      "options": [
+        "A. Statistical argument, mathematical arguments, argument from authority",
+        "B. Inductive generalization, argument from definition, argument from analogy",
+        "C. Predictive argument, disjunctive syllogism, causal inference",
+        "D. Argument from authority, argument based on mathematics, inductive generalization",
+        "E. None of the above"
+      ],
+      "a": 4,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to find the list that contains <b>only</b> inductive arguments. 🎯</p><h4>🧠 Concepts from zero</h4><p>📈 <b>Inductive arguments:</b> Deal with probability (predictions, signs, authority, analogy, generalization, causal inference). 🎲</p><p>🧮 <b>Deductive arguments:</b> Deal with certainty (mathematics, definitions, syllogisms). 🧱</p><p>🔍 Let's check the options for any deductive arguments hidden in the lists.</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> Look for the odd one out in each list.</div><h4>🔢 Step by step</h4><ol><li><b>A:</b> Contains \"mathematical arguments\" (deductive). ❌</li><li><b>B:</b> Contains \"argument from definition\" (deductive). ❌</li><li><b>C:</b> Contains \"disjunctive syllogism\" (deductive). ❌</li><li><b>D:</b> Contains \"argument based on mathematics\" (deductive). ❌</li><li>Since all lists contain at least one deductive argument, the answer is None of the above.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>E. None of the above</b>. Every option list includes a deductive argument type. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>A, B, C, D:</b> All contain at least one deductive element, ruining the \"all inductive\" requirement. 🪤</li></ul><h4>📌 Main concept</h4><p>Deduction = Certainty. Induction = Probability. 📊</p><h4>🪤 The teacher's trick</h4><p>Hiding one deductive argument in a list of inductive ones. 🪤</p><h4>🔁 Trick for similar questions</h4><p>Read every single item in the list before deciding. 🧠</p><h4>🆕 Similar example</h4><p><b>Question:</b> Which is all deductive? A) Math, Definition B) Math, Prediction C) Analogy, Authority<br><b>Answer:</b> A. 🧮</p>",
+      "q_am": "Which of the following are all inductive arguments?",
+      "options_am": [
+        "A. Statistical argument, mathematical arguments, argument from authority",
+        "B. Inductive generalization, argument from definition, argument from analogy",
+        "C. Predictive argument, disjunctive syllogism, causal inference",
+        "D. Argument from authority, argument based on mathematics, inductive generalization",
+        "E. None of the above"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "q": "\"Geology can be divided into two major time-related disciplines: physical geology and historical geology. Physical geology is the study of the materials the planet is composed of and the present day processes that operate on the surface and within the earth's interior. Historical geology is the study of the earth's 4.6 billion year history, its formation, development, and evolution. Historical geology is the study of the earth's 4.6 billion year history, its formation, development, and evolution.\" This passage is",
+      "o": [
+        "A. Argument; conclusion: Historical geologists ... since the earth's formation.",
+        "B. Argument; conclusion: Geology can be divided ... historical geology",
+        "C. Argument; conclusion: Historical geology ... development, and evolution.",
+        "D. Non-argument."
+      ],
+      "options": [
+        "A. Argument; conclusion: Historical geologists ... since the earth's formation.",
+        "B. Argument; conclusion: Geology can be divided ... historical geology",
+        "C. Argument; conclusion: Historical geology ... development, and evolution.",
+        "D. Non-argument."
+      ],
+      "a": 3,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks if the given passage is an argument or just an informational text. 🎯</p><h4>🧠 Concepts from zero</h4><p>📖 <b>Expository passage/Non-argument:</b> Text that explains or describes something without trying to prove a point. It has no inference.</p><p>🗣️ <b>Argument:</b> Requires premises trying to prove a conclusion. 🔗</p><p>💡 This passage simply defines physical and historical geology. It gives facts, but there is no attempt to prove a conclusion from premises. It is purely informative. 📚</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> Explaining facts ≠ Arguing for a conclusion.</div><h4>🔢 Step by step</h4><ol><li>Read the text: It defines geology and its branches. 📖</li><li>Look for inference: Is it trying to prove something? No. 🚫</li><li>Therefore, it's a non-argument.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>D. Non-argument</b>. The passage is purely expository. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>A, B, C:</b> Try to force a conclusion where there isn't one. 🪤</li></ul><h4>📌 Main concept</h4><p>Not all text is an argument. Explanatory text is a non-argument. 🧠</p><h4>🪤 The teacher's trick</h4><p>Making the text look long and complex to confuse you. 🪤</p><h4>🔁 Trick for similar questions</h4><p>Ask: What is the author trying to prove? If nothing, it's not an argument. 🧐</p><h4>🆕 Similar example</h4><p><b>Question:</b> \"A car has four wheels and an engine.\" Is this an argument?<br><b>Answer:</b> No, it's a description. 🚗</p>",
+      "q_am": "\"Geology can be divided into two major time-related disciplines: physical geology and historical geology. Physical geology is the study of the materials the planet is composed of and the present day processes that operate on the surface and within the earth's interior. Historical geology is the study of the earth's 4.6 billion year history, its formation, development, and evolution. Historical geology is the study of the earth's 4.6 billion year history, its formation, development, and evolution.\" This passage is",
+      "options_am": [
+        "A. Argument; conclusion: Historical geologists ... since the earth's formation.",
+        "B. Argument; conclusion: Geology can be divided ... historical geology",
+        "C. Argument; conclusion: Historical geology ... development, and evolution.",
+        "D. Non-argument."
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "q": "\"Whatever goes up will go down. Thus, since price inflation goes up, it will go down.\" The conclusion of this argument is ________",
+      "o": [
+        "A. Price inflation will go down.",
+        "B. Whatever goes up will go down.",
+        "C. Price inflation goes up.",
+        "D. Since price inflation goes up it will go down."
+      ],
+      "options": [
+        "A. Price inflation will go down.",
+        "B. Whatever goes up will go down.",
+        "C. Price inflation goes up.",
+        "D. Since price inflation goes up it will go down."
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to identify the conclusion in a short argument. 🎯</p><h4>🧠 Concepts from zero</h4><p>🏁 <b>Conclusion:</b> The main point the argument is trying to prove. Look for indicator words like \"thus,\" \"therefore,\" or \"hence.\" 🔍</p><p>💡 The word \"Thus\" signals the conclusion. The phrase after \"Thus\" is the conclusion. 📝</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> The conclusion is what follows the indicator word.</div><h4>🔢 Step by step</h4><ol><li>Find the indicator word: \"Thus.\" 🔍</li><li>Read what follows: \"since price inflation goes up, it will go down.\"</li><li>The main claim being proven is \"it will go down\" (referring to inflation).</li><li>The best option is A.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>A. Price inflation will go down.</b> This is the main point of the argument. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>B:</b> This is the premise (general rule). 🪤</li><li><b>C:</b> This is the specific premise. 🤔</li><li><b>D:</b> This includes both. ⚠️</li></ul><h4>📌 Main concept</h4><p>Indicator words help identify the conclusion. 🧠</p><h4>🪤 The teacher's trick</h4><p>Having a \"since\" clause right before the conclusion to confuse you. 🪤</p><h4>🔁 Trick for similar questions</h4><p>\"Thus\" = Conclusion follows. 🏁</p><h4>🆕 Similar example</h4><p><b>Question:</b> It is raining, therefore the ground is wet. What is the conclusion?<br><b>Answer:</b> The ground is wet. 🌧️</p>",
+      "q_am": "\"Whatever goes up will go down. Thus, since price inflation goes up, it will go down.\" The conclusion of this argument is ________",
+      "options_am": [
+        "A. Price inflation will go down.",
+        "B. Whatever goes up will go down.",
+        "C. Price inflation goes up.",
+        "D. Since price inflation goes up it will go down."
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 17,
+      "type": "short_answer",
+      "q": "Determine whether the following arguments are best interpreted as being inductive or deductive and then evaluate whether they are valid/invalid or strong/weak (2 Points each).<br><br>1. After Sosina stopped wearing Levi jeans, she started having vision problems. Therefore, to clear up her vision problems, Sosina should go back to wearing her Levi's.<i>[Options added by app]</i>",
+      "o": [
+        "Inductive, Weak",
+        "Deductive, Invalid",
+        "Inductive, Strong",
+        "Deductive, Valid"
+      ],
+      "options": [
+        "Inductive, Weak",
+        "Deductive, Invalid",
+        "Inductive, Strong",
+        "Deductive, Valid"
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to evaluate the argument about Sosina's jeans and vision. 🎯</p><h4>🧠 Concepts from zero</h4><p>📈 <b>Inductive:</b> The argument assumes a causal link (cause and effect) based on sequence. Because one thing happened after another, it assumes the first caused the second. This is probabilistic, so it's inductive. 🎲</p><p>💪 <b>Weak:</b> The evidence is terrible. There is no logical connection between jeans and vision. It's a classic example of the \"post hoc\" fallacy (assuming correlation equals causation). 📉</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> Correlation ≠ Causation. Therefore, it's a weak inductive argument.</div><h4>🔢 Step by step</h4><ol><li>Type: It tries to infer a cause from a sequence of events. Inductive. 📈</li><li>Strength: The premise provides almost no real support for the conclusion. Weak. 💪</li><li>Therefore, Inductive, Weak.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>Inductive, Weak</b>. The premise is essentially unrelated to the conclusion. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>Deductive:</b> It's not a certainty. 🪤</li><li><b>Strong:</b> The link is absurd. 🤔</li></ul><h4>📌 Main concept</h4><p>Weak inductive arguments have premises that don't really support the conclusion. 🧠</p><h4>🪤 The teacher's trick</h4><p>Using a funny, illogical scenario to test if you can spot bad reasoning. 🪤</p><h4>🔁 Trick for similar questions</h4><p>If the conclusion relies on a coincidence, it's weak. 🧐</p><h4>🆕 Similar example</h4><p><b>Question:</b> Every time I wear my red shirt, my team wins. I should wear it today. What argument is this?<br><b>Answer:</b> Inductive, Weak. 👕</p>",
+      "q_am": "Determine whether the following arguments are best interpreted as being inductive or deductive and then evaluate whether they are valid/invalid or strong/weak (2 Points each).<br><br>1. After Sosina stopped wearing Levi jeans, she started having vision problems. Therefore, to clear up her vision problems, Sosina should go back to wearing her Levi's.<i>[Options added by app]</i>",
+      "options_am": [
+        "Inductive, Weak",
+        "Deductive, Invalid",
+        "Inductive, Strong",
+        "Deductive, Valid"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 18,
+      "type": "short_answer",
+      "q": "Determine whether the following arguments are best interpreted as being inductive or deductive and then evaluate whether they are valid/invalid or strong/weak (2 Points each).<br><br>2. Most people enjoy eating chocolate; therefore you will enjoy eating chocolate.<i>[Options added by app]</i>",
+      "o": [
+        "Inductive, Weak",
+        "Deductive, Invalid",
+        "Inductive, Strong",
+        "Deductive, Valid"
+      ],
+      "options": [
+        "Inductive, Weak",
+        "Deductive, Invalid",
+        "Inductive, Strong",
+        "Deductive, Valid"
+      ],
+      "a": 2,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to evaluate the argument about chocolate preferences. 🎯</p><h4>🧠 Concepts from zero</h4><p>📈 <b>Inductive:</b> The word \"Most\" is the key. It means a high probability, but not 100% certainty. 🎲</p><p>💪 <b>Strong:</b> If most people like chocolate, it is highly likely (but not guaranteed) that you will too. The premise provides good support for the conclusion. ✅</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> \"Most\" = High probability = Strong Inductive.</div><h4>🔢 Step by step</h4><ol><li>Type: \"Most\" indicates a generalization, making it inductive. 📈</li><li>Strength: High probability based on the premise. Strong. 💪</li><li>Therefore, Inductive, Strong.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>Inductive, Strong</b>. The premise makes the conclusion very likely. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>Deductive:</b> \"Most\" prevents it from being deductive. 🪤</li><li><b>Weak:</b> The support is actually good. 🤔</li></ul><h4>📌 Main concept</h4><p>Statistical generalizations are strong inductive arguments. 📊</p><h4>🪤 The teacher's trick</h4><p>Using personal preference to make you doubt the logic. 🪤</p><h4>🔁 Trick for similar questions</h4><p>\"Most\" = Strong. \"Some\" = Weak. 🧠</p><h4>🆕 Similar example</h4><p><b>Question:</b> Most cars in the lot are red. That car is from the lot, so it's probably red. What argument is this?<br><b>Answer:</b> Inductive, Strong. 🚗</p>",
+      "q_am": "Determine whether the following arguments are best interpreted as being inductive or deductive and then evaluate whether they are valid/invalid or strong/weak (2 Points each).<br><br>2. Most people enjoy eating chocolate; therefore you will enjoy eating chocolate.<i>[Options added by app]</i>",
+      "options_am": [
+        "Inductive, Weak",
+        "Deductive, Invalid",
+        "Inductive, Strong",
+        "Deductive, Valid"
+      ],
+      "explain_am": ""
+    },
+    {
+      "id": 19,
+      "type": "short_answer",
+      "q": "Determine whether the following arguments are best interpreted as being inductive or deductive and then evaluate whether they are valid/invalid or strong/weak (2 Points each).<br><br>3. Either our logic teacher or our Mathematics teacher is married. Our Mathematics teacher is married. So, our logic teacher is not married.<i>[Options added by app]</i>",
+      "o": [
+        "Deductive, Invalid",
+        "Deductive, Valid",
+        "Inductive, Weak",
+        "Inductive, Strong"
+      ],
+      "options": [
+        "Deductive, Invalid",
+        "Deductive, Valid",
+        "Inductive, Weak",
+        "Inductive, Strong"
+      ],
+      "a": 0,
+      "explain": "<h4>🎯 What is the question asking?</h4><p>It asks you to evaluate the logic of the \"Either...or\" argument. 🎯</p><h4>🧠 Concepts from zero</h4><p>🏗️ <b>Deductive:</b> The structure uses \"Either A or B\" and aims for a definite conclusion. 📉</p><p>🚫 <b>Invalid:</b> The argument commits a fallacy called \"affirming the disjunct.\" If it's true that A or B is married (or both!), knowing B is married doesn't rule out A being married. They could both be married. ❌</p><div style='background:#eef6ff;border-left:4px solid #3b82f6;padding:8px;border-radius:6px'><b>💡 Key idea:</b> \"Either A or B\" usually means at least one, but it doesn't mean ONLY one, unless explicitly stated.</div><h4>🔢 Step by step</h4><ol><li>Type: Deductive (aims for certainty). 📉</li><li>Validity: Invalid. The conclusion doesn't follow. 🚫</li><li>Therefore, Deductive, Invalid.</li></ol><h4>✅ Why the correct answer is correct</h4><p>The correct answer is <b>Deductive, Invalid</b>. The premises don't guarantee the conclusion. 🎯</p><h4>❌ Why wrong options are wrong</h4><ul><li><b>Valid:</b> The logic is broken. 🪤</li><li><b>Inductive:</b> It's deductive. 🤔</li></ul><h4>📌 Main concept</h4><p>Beware of \"Either...or\" fallacies. 🧠</p><h4>🪤 The teacher's trick</h4><p>Using everyday language where \"or\" sometimes implies exclusivity. 🪤</p><h4>🔁 Trick for similar questions</h4><p>If both can be true, the conclusion \"not A\" is invalid. 🧐</p><h4>🆕 Similar example</h4><p><b>Question:</b> Either John or Mary took the pen. John took it. Therefore, Mary didn't. Is this valid?<br><b>Answer:</b> Invalid, they could have both touched it. 🖊️</p>",
+      "q_am": "Determine whether the following arguments are best interpreted as being inductive or deductive and then evaluate whether they are valid/invalid or strong/weak (2 Points each).<br><br>3. Either our logic teacher or our Mathematics teacher is married. Our Mathematics teacher is married. So, our logic teacher is not married.<i>[Options added by app]</i>",
+      "options_am": [
+        "Deductive, Invalid",
+        "Deductive, Valid",
+        "Inductive, Weak",
+        "Inductive, Strong"
+      ],
+      "explain_am": ""
+    }
+  ]
+}
