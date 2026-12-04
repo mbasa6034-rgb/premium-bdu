@@ -16,7 +16,7 @@ async function api(path,method='GET',body,prefer='return=representation'){
 const files=d=>readdirSync(d).flatMap(f=>{const p=join(d,f);return statSync(p).isDirectory()?files(p):p.endsWith('.json')?[p]:[]});
 const enc=encodeURIComponent;
 const slugify=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const ok=x=>x&&x.q&&Array.isArray(x.o)&&x.o.length===4&&Number.isInteger(x.a)&&x.a>=0&&x.a<4;
+const ok=x=>x&&x.q&&Array.isArray(x.o)&&x.o.length>=2&&x.o.length<=4&&Number.isInteger(x.a)&&x.a>=0&&x.a<x.o.length;
 const clean=x=>({q:String(x.q),o:x.o.map(String),a:x.a,explain:String(x.explain||''),steps:Array.isArray(x.steps)?x.steps.map(String):undefined,level:x.level||undefined});
 
 const groups={};
