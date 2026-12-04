@@ -1,10 +1,10 @@
 {
-  "exam": "mock",
-  "course": "Global Trends",
+  "course": "Global Trend",
+  "chapter": "Chapter 1: Understanding International Relations",
   "year": 2019,
-  "title": "Mock Exam – Global Trends Chapter 1: Understanding International Relations (Bahir Dar University)",
-  "title_am": "የሞክ ፈተና – ዓለም አቀፍ አዝማሚያዎች ምዕራፍ 1፡ ዓለም አቀፍ ግንኙነትን መረዳት (ባሕር ዳር ዩኒቨርሲቲ)",
-  "items": [
+  "title": "Practice Exam – Global Trends Chapter 1: Understanding International Relations (Bahir Dar University)",
+  "title_am": "የልምምድ ፈተና – ዓለም አቀፍ አዝማሚያዎች ምዕራፍ 1፡ ዓለም አቀፍ ግንኙነትን መረዳት (ባሕር ዳር ዩኒቨርሲቲ)",
+  "practice": [
     {
       "id": 1,
       "type": "mcq",
@@ -30,8 +30,7 @@
         "A nation always has a government; a state is only a group of people with the same language.",
         "A nation is a community with shared identity and practices; a state is a territorial political entity with institutions and authority."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 2,
@@ -58,8 +57,7 @@
         "Because only a few nations are allowed to join the UN.",
         "Because the UN is made of nations that have no states."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 3,
@@ -86,8 +84,7 @@
         "The state became smaller and lost all institutions.",
         "Nationalism and the state became two enemies at war."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 4,
@@ -114,8 +111,7 @@
         "If each people could decide its own political future, the empires' map would have to be redrawn.",
         "It forced empires to join the League of Nations in 1815."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 5,
@@ -136,8 +132,7 @@
         "True",
         "False"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 6,
@@ -164,8 +159,7 @@
         "Because the Holy Roman Empire ruled all of Europe.",
         "Because Bentham coined the word in 1783, so the system changed that year."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 7,
@@ -192,8 +186,7 @@
         "Fukuyama's 'End of History'",
         "Morgenthau's 'struggle for power'"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 8,
@@ -220,8 +213,7 @@
         "Nations are formed only by a ruling class to control the people.",
         "Nations are natural historical entities that grow out of similar ethnic communities."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 9,
@@ -248,8 +240,7 @@
         "They ended the idea of nations entirely.",
         "They restored Europe's pre-revolutionary order."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 10,
@@ -276,8 +267,7 @@
         "A student walking to class on campus.",
         "A family cooking injera at home."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 11,
@@ -304,8 +294,7 @@
         "1798 – the word 'international' coined; 1919 – first use of 'international relations'",
         "1919 – the word 'international' coined; 1783 – first university chair"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 12,
@@ -332,8 +321,7 @@
         "Because only lawyers are allowed to define it.",
         "Because IR has diverse origins in law, philosophy and history, so many people define it in their own way."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 13,
@@ -360,8 +348,7 @@
         "No state can fully control its own fate or keep its people alive without contributions from foreigners.",
         "Participation in IR is a free choice made by each person."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 14,
@@ -388,8 +375,7 @@
         "Domestic and international politics are identical.",
         "Domestic: government with a monopoly on legitimate force; international: no common sovereign or universal enforcement."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 15,
@@ -416,8 +402,7 @@
         "The boundary between domestic and international issues is real but declining.",
         "Health issues are not part of politics."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 16,
@@ -444,8 +429,7 @@
         "Both Hobbes and Locke thought people are always peaceful",
         "Both Hobbes and Locke thought no society was possible"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 17,
@@ -472,8 +456,7 @@
         "Interdependence exists only between equals.",
         "Interdependence means a world government has appeared."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 18,
@@ -500,8 +483,7 @@
         "The Catholic Church and the Holy Roman Empire",
         "The Ottoman Empire and the Catholic Church"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 19,
@@ -528,8 +510,7 @@
         "At the lowest level, below feudal lords",
         "At the level of the individual citizen"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 20,
@@ -556,8 +537,7 @@
         "By asking Sweden to defend them",
         "By obeying the emperor in return for taxes"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 21,
@@ -584,8 +564,7 @@
         "It ended all wars in Europe.",
         "It split the Church, and rulers used religious conflict to reduce Rome's authority and control church lands."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 22,
@@ -612,8 +591,7 @@
         "It was mainly a contest over which state would gain hegemony in Europe, and Catholic and Protestant states sometimes fought together.",
         "It lasted from 1648 to 1678."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 23,
@@ -640,8 +618,7 @@
         "The treaty banned diplomats, so states stopped talking.",
         "States claimed sovereignty and were formally equal, with no authority above them, so no world authority existed."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 24,
@@ -668,8 +645,7 @@
         "It replaced the need for independent states.",
         "It was invented first in Africa and Asia."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 25,
@@ -696,8 +672,7 @@
         "Because colonies were already sovereign and asked for help.",
         "Because Europe had no states yet."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 26,
@@ -724,8 +699,7 @@
         "Congo",
         "Algeria"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 27,
@@ -746,8 +720,7 @@
         "True",
         "False"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 28,
@@ -774,8 +747,7 @@
         "From diplomacy to war",
         "From relations between states to relations across or beyond state borders involving many actors"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 29,
@@ -802,8 +774,7 @@
         "The capacity of an actor to make a difference",
         "The strict rules of a structure"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 30,
@@ -830,8 +801,7 @@
         "A diplomat presenting credentials",
         "A flag raised at an embassy"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 31,
@@ -858,8 +828,7 @@
         "Because states are the only actors that can write laws or trade.",
         "Because states claim sovereignty, have territory and institutions, and remain central in power and security."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 32,
@@ -886,8 +855,7 @@
         "Relations no longer exist.",
         "The label should be changed to 'domestic politics'."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 33,
@@ -914,8 +882,7 @@
         "Social media lets ideas and political agendas spread cheaply across borders with limited regulation.",
         "Social media only spreads peaceful ideas."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 34,
@@ -942,8 +909,7 @@
         "The United Nations – non-governmental organization",
         "A multinational corporation – state actor"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 35,
@@ -970,8 +936,7 @@
         "Because they ignored the state completely.",
         "Because they used only the individual level."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 36,
@@ -998,8 +963,7 @@
         "System: refugee flows and key partners; Individual: Merkel's beliefs and statements",
         "Both levels use only economic indicators"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 37,
@@ -1026,8 +990,7 @@
         "They are individual, group and state; the module adds family.",
         "They are system, culture and religion."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 38,
@@ -1054,8 +1017,7 @@
         "System",
         "Group"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 39,
@@ -1082,8 +1044,7 @@
         "Because they are not members of the UN.",
         "Because they are the only actors in the world."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 40,
@@ -1110,8 +1071,7 @@
         "How did a ministry design its foreign policy?",
         "How did the global balance of power shape state choices?"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 41,
@@ -1138,8 +1098,7 @@
         "System level; avoid switching to a leader's personality evidence without saying so",
         "State level; avoid mentioning any other states"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 42,
@@ -1166,8 +1125,7 @@
         "It always improves the answer automatically.",
         "It means evidence can be picked randomly from any level."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 43,
@@ -1194,8 +1152,7 @@
         "None, because experts are not actors",
         "Group level, because it emphasizes technocratic circles and limited democratic control over big banks"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 44,
@@ -1222,8 +1179,7 @@
         "It studies the monopoly on violence of a state.",
         "It studies only large organizations."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 45,
@@ -1250,8 +1206,7 @@
         "It has several powers competing and no alliances.",
         "It means anarchy has disappeared."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 46,
@@ -1278,8 +1233,7 @@
         "It is the most common system in history, with several powerful states competing, and not necessarily zero-sum.",
         "It always ends in a world government."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 47,
@@ -1306,8 +1260,7 @@
         "A state has a large territory.",
         "State A gets State B to do something B would not otherwise do."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 48,
@@ -1334,8 +1287,7 @@
         "It created a multipolar world immediately.",
         "It ended anarchy."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 49,
@@ -1362,8 +1314,7 @@
         "It means there is no central world government above sovereign states.",
         "It means states always fight."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 50,
@@ -1390,8 +1341,7 @@
         "Agency and structure",
         "Anarchy and hierarchy"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 51,
@@ -1418,8 +1368,7 @@
         "Because alliances create a world government.",
         "Because with no central authority, balances rely on states' own resources and can break, and valuing territory can encourage aggressive wars."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 52,
@@ -1446,8 +1395,7 @@
         "It means power determines the relative influence of actors and shapes the structure of the system, as money does in economics.",
         "It means power cannot be measured."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 53,
@@ -1474,8 +1422,7 @@
         "Democratic peace theory says only monarchies avoid war.",
         "Kant was a realist who said war is inevitable."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 54,
@@ -1502,8 +1449,7 @@
         "Treaty of Versailles (1648) → League of Nations (1945)",
         "Fourteen Points (1945) → League of Nations (1918)"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 55,
@@ -1530,8 +1476,7 @@
         "Empire, secrecy and alliances",
         "Class struggle, dependency and revolution"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 56,
@@ -1552,8 +1497,7 @@
         "True",
         "False"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 57,
@@ -1580,8 +1524,7 @@
         "Domestic system and imperial system",
         "Operating system and normative system"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 58,
@@ -1608,8 +1551,7 @@
         "It is law only inside Europe",
         "It is a religion"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 59,
@@ -1636,8 +1578,7 @@
         "The distinction between what is (fact) and what ought to be (value); it positioned utopianism against realism",
         "The distinction between war and peace; it ended realism"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 60,
@@ -1664,8 +1605,7 @@
         "The League of Nations Charter",
         "The 1948 uprisings"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 61,
@@ -1692,8 +1632,7 @@
         "Neither uses the idea of anarchy",
         "Morgenthau focuses on state attributes and behavior; Waltz focuses on the international system's structure and distribution of capabilities"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 62,
@@ -1720,8 +1659,7 @@
         "Realists say states join organizations when it serves their self-interest; liberals give organizations a role in facilitating cooperation.",
         "Both ignore organizations."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 63,
@@ -1748,8 +1686,7 @@
         "Hobbes argued that people are naturally peaceful.",
         "Hobbes was a Marxist."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 64,
@@ -1770,8 +1707,7 @@
         "True",
         "False"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 65,
@@ -1798,8 +1734,7 @@
         "Bourgeoisie and proletariat are both state leaders",
         "Bourgeoisie: soldiers; Proletariat: diplomats"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 66,
@@ -1826,8 +1761,7 @@
         "They say interdependence does not exist.",
         "They say interdependence helps all states equally."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 67,
@@ -1854,8 +1788,7 @@
         "The meaning and effects of anarchy are shaped by states' interactions, ideas and accepted norms.",
         "Anarchy always leads to war."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 68,
@@ -1882,8 +1815,7 @@
         "Post-colonialism supports Western scholars speaking for others.",
         "Post-colonialism focuses on inequality between nations or regions rather than classes and insists on including voices from other parts of the world."
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 69,
@@ -1910,8 +1842,7 @@
         "Liberals: the UN is useless; Realists: the UN is essential",
         "Marxists: states do not matter; Constructivists: only money matters"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 70,
@@ -1938,8 +1869,7 @@
         "Both: the UN has no influence",
         "Marxist critical theorists: the UN may promote business class interests and legitimize exploitation; Post-colonialists: it may reproduce privilege, noting no African or Latin American permanent members and veto power of former colonial powers"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     }
   ]
 }

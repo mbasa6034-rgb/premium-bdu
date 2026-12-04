@@ -1,10 +1,10 @@
 {
-  "exam": "mock",
-  "course": "Global Trends",
+  "course": "Global Trend",
+  "chapter": "Chapter 3: International Political Economy (IPE)",
   "year": 2019,
-  "title": "Mock Exam – Global Trends Chapter 3: International Political Economy (Bahir Dar University)",
-  "title_am": "የሞክ ፈተና – ዓለም አቀፍ አዝማሚያዎች ምዕራፍ 3፡ ዓለም አቀፍ የፖለቲካ ኢኮኖሚ (ባሕር ዳር ዩኒቨርሲቲ)",
-  "items": [
+  "title": "Practice Exam – Global Trends Chapter 3: International Political Economy (Bahir Dar University)",
+  "title_am": "የልምምድ ፈተና – ዓለም አቀፍ አዝማሚያዎች ምዕራፍ 3፡ ዓለም አቀፍ የፖለቲካ ኢኮኖሚ (ባሕር ዳር ዩኒቨርሲቲ)",
+  "practice": [
     {
       "id": 1,
       "type": "mcq",
@@ -30,8 +30,7 @@
         "Which state has the largest army?",
         "How should international trade, investment and finance be governed, and what role should the IMF, World Bank and WTO play?"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 2,
@@ -58,8 +57,7 @@
         "Because IPE has one universally agreed definition",
         "Because definitions never affect action"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 3,
@@ -86,8 +84,7 @@
         "There is a clear-cut line between economic and political activities",
         "The key relationship between them is tension, meaning adversarial"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 4,
@@ -114,8 +111,7 @@
         "Non-state actors such as TNCs/MNCs, and the fact that state–market relations can be cooperative or mutually constitutive",
         "Only the role of military alliances"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 5,
@@ -142,8 +138,7 @@
         "Because only states can sell goods",
         "Because the firm must be owned by a government"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 6,
@@ -170,8 +165,7 @@
         "State-centred: the state is the key actor; Marxist: social class is central because the state is only an appendage or instrument of the dominant class",
         "Both say the state is irrelevant"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 7,
@@ -198,8 +192,7 @@
         "Minimalist: the state bans trade; Active-state: the state allows trade",
         "Minimalist: the state only enforces contracts and protects private property; Active-state: the state plays a direct role in a much wider range of economic activity"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 8,
@@ -226,8 +219,7 @@
         "It says relations are always adversarial",
         "It says relations never change"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 9,
@@ -254,8 +246,7 @@
         "Liberalism: oldest, Friedrich List; Mercantilism: youngest, Karl Marx",
         "All three were created in the twentieth century"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 10,
@@ -282,8 +273,7 @@
         "Capitalism has no flaws left",
         "Marx was never a critic of capitalism"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 11,
@@ -310,8 +300,7 @@
         "Because mercantilists want no state",
         "Because if exports must exceed imports, buying less from others and producing everything at home looks like the safest way to keep a surplus"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 12,
@@ -338,8 +327,7 @@
         "Identifying and developing strategic and targeted industries through tax policy, subsidies, banking regulation, labor control and interest-rate management, plus a disciplinary role to ensure adequate competition",
         "Banning all exports"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 13,
@@ -366,8 +354,7 @@
         "Prices must rise to protect producers; this is protectionism",
         "Countries specialize in what they do best and trade freely, giving optimum use of land, labor, capital and entrepreneurship worldwide; this is comparative advantage"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 14,
@@ -388,8 +375,7 @@
         "True",
         "False"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 15,
@@ -416,8 +402,7 @@
         "Because production is now strongly shaped by costs, corporate and government policies and 'arbitrary' specialization, not only by what a country naturally does best",
         "Because comparative advantage was invented by TNCs"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 16,
@@ -444,8 +429,7 @@
         "Marxism, because it wants workers to own the factories",
         "Autarky, because neither region sells aircraft abroad"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 17,
@@ -472,8 +456,7 @@
         "Command economies succeeded everywhere",
         "Inequality has disappeared"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 18,
@@ -500,8 +483,7 @@
         "Marxism, as proof that capitalism produces extreme inequality",
         "Hegemonic stability theory, as proof of a lender of last resort"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 19,
@@ -528,8 +510,7 @@
         "They are random events unrelated to capitalism",
         "They prove that autarky is best"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 20,
@@ -556,8 +537,7 @@
         "Created a command economy for all states",
         "Ignored the system and protected only itself"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 21,
@@ -584,8 +564,7 @@
         "States adopted comparative advantage too quickly",
         "Britain lost the capacity to stabilize the system and the United States, the new hegemon, did not yet understand the need or benefits of taking the role"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 22,
@@ -612,8 +591,7 @@
         "It influenced the Bretton Woods institutions, which were products of American power; the US blueprint for the IMF was adopted and British interests were secondary",
         "It made them equal for all states"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 23,
@@ -640,8 +618,7 @@
         "It is irrelevant to development",
         "It permanently produces 'unequal (trade and investment) exchange', which is the Prebisch-Singer thesis"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 24,
@@ -668,8 +645,7 @@
         "Both: nothing can be done",
         "Liberals: build autarky; Structuralists: remove all barriers"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 25,
@@ -696,8 +672,7 @@
         "A bureaucratic apparatus that can implement the plan efficiently",
         "Active participation and response of the private sector, and regime legitimacy from equitably shared development results"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 26,
@@ -724,8 +699,7 @@
         "Structuralism is mercantilist; the developmental state is Marxist",
         "There is no connection to any theory"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 27,
@@ -752,8 +726,7 @@
         "X: mercantilism; Y: structuralism; Z: liberalism",
         "X: liberalism; Y: developmental state or neo-mercantilism; Z: structuralism"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 28,
@@ -780,8 +753,7 @@
         "Because when benefits are shared, the population actively joins a common national development project, making the state's guidance sustainable",
         "Because legitimacy comes from foreign aid"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 29,
@@ -802,8 +774,7 @@
         "True",
         "False"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 30,
@@ -830,8 +801,7 @@
         "A priority for catching up with the West",
         "A system where banks, not consumers, are first"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 31,
@@ -858,8 +828,7 @@
         "A system where the state plans production",
         "A liberal presumption in favor of freedom, with the state stepping in only for specific problems such as lack of competition"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 32,
@@ -886,8 +855,7 @@
         "The US system is based on religion",
         "The US follows Japanese methods"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 33,
@@ -914,8 +882,7 @@
         "Huge corporations run by managers separate from owners emerged in the late 19th century; the New Deal then shifted power away from big business through a regulatory bureaucracy and empowered labor",
         "Banks controlled industry; the New Deal removed banks"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 34,
@@ -942,8 +909,7 @@
         "The US moved to a command economy in 1980",
         "The US abandoned its market economy after WWII"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 35,
@@ -970,8 +936,7 @@
         "Both want to abolish competition",
         "Consumer advocates oppose all regulation; economists support all regulation"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 36,
@@ -998,8 +963,7 @@
         "Because Japanese corporations are committed to stakeholders such as labor and subcontractors, and German firms accept greater responsibility to society and the welfare state, whereas American business has no persistent sense of responsibility to citizens",
         "Because they do not use banks"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 37,
@@ -1026,8 +990,7 @@
         "US: one ministry; Japan: many agencies",
         "No difference"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 38,
@@ -1054,8 +1017,7 @@
         "Government procurement favoring one sector",
         "Federal support for education and R&D that improves overall performance"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 39,
@@ -1082,8 +1044,7 @@
         "Industrial policy always lowers prices; the justification is welfare",
         "It violates religion; the justification is tradition"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 40,
@@ -1110,8 +1071,7 @@
         "They accepted the advice completely",
         "They saw it as an effort to keep Japan at the low end of the economic and technological spectrum; MITI aimed to make Japan equal or superior to the West"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 41,
@@ -1138,8 +1098,7 @@
         "State assistance, regulation and protection of specific sectors to raise their international competitiveness and reach the 'commanding heights' of the global economy",
         "Support for foreign firms to take over Japanese industry"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 42,
@@ -1166,8 +1125,7 @@
         "Closing all stores, and banning labor unions",
         "Maximizing profit above all"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 43,
@@ -1194,8 +1152,7 @@
         "Consumers, shareholders and courts",
         "Government bureaucracies, the governing Liberal Democratic Party (LDP) and big business"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 44,
@@ -1222,8 +1179,7 @@
         "Free trade only, with no role for keiretsu",
         "Banning all savings"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 45,
@@ -1250,8 +1206,7 @@
         "Germany is identical to the US in every respect",
         "Germany has a command economy"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 46,
@@ -1278,8 +1233,7 @@
         "Capital, organized labor and government cooperate in managing the economy; co-determination requires equal representation of employees and management on supervisory boards",
         "Consumers elect the boards"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 47,
@@ -1306,8 +1260,7 @@
         "Banning private banks",
         "Creating a stable and favorable environment through laws that encourage savings and capital accumulation, codified law that reduces uncertainty, and a central bank, the Bundesbank, trusted as the defender of the currency against inflation"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 48,
@@ -1334,8 +1287,7 @@
         "Government ownership of all banks",
         "Central planning of output"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 49,
@@ -1362,8 +1314,7 @@
         "Liberal societies stressing consumers and market autonomy: minimal state role to correct market failures and provide public goods; collective-purpose societies: a much more intrusive state, from Japanese administrative guidance to a command economy",
         "All states are equally intrusive"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 50,
@@ -1390,8 +1341,7 @@
         "All three have identical structures",
         "Only Japan has banks"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 51,
@@ -1418,8 +1368,7 @@
         "The WTO has no rules",
         "Formal equal say can hide real power differences: major powers (US, EU, Japan) have used the WTO to frame rules for their own interests, and procedures are non-transparent"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 52,
@@ -1446,8 +1395,7 @@
         "At least two national governments mediate the exchange, each with its own interests and sovereign authority over its borders",
         "Barter is illegal"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 53,
@@ -1474,8 +1422,7 @@
         "Because autarky is a type of tax",
         "Because states have no borders"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 54,
@@ -1502,8 +1449,7 @@
         "NAFTA was a command economy",
         "Tariffs were never removed"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 55,
@@ -1530,8 +1476,7 @@
         "Only the ban is a trade barrier",
         "None is a barrier"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 56,
@@ -1558,8 +1503,7 @@
         "Mercantilists reject all states",
         "Liberals center on comparative advantage; mercantilists stress power differentials between national economies; Marxists stress class inequality and exploitation"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 57,
@@ -1580,8 +1524,7 @@
         "True",
         "False"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 58,
@@ -1608,8 +1551,7 @@
         "Because it only worked in Europe and nowhere else",
         "Because it had no members from developing countries"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 59,
@@ -1636,8 +1578,7 @@
         "Human development, agriculture and rural development, environmental protection, infrastructure, and governance",
         "Space research, tourism, sport, fashion and film"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 60,
@@ -1664,8 +1605,7 @@
         "Multinational companies are absent in the developed world",
         "The Bank governs the developed world"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 61,
@@ -1692,8 +1632,7 @@
         "A single factory producing every part inside one country",
         "A single Swedish car model built with components from factories in Slovakia, Japan, France, USA, Germany and other countries"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 62,
@@ -1720,8 +1659,7 @@
         "A drastic decrease in transport and communications costs, new and better technologies and improvements in global finance",
         "A ban on foreign investment"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 63,
@@ -1748,8 +1686,7 @@
         "The US has 1 percent",
         "Only the G-8 can be members"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 64,
@@ -1776,8 +1713,7 @@
         "A quota is a tax on exports; all members are equal",
         "A quota is a currency peg; the IMF is controlled by poor states"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 65,
@@ -1804,8 +1740,7 @@
         "Monetary: investment only; Credit: coins only",
         "They are unrelated"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 66,
@@ -1832,8 +1767,7 @@
         "The yen became stronger, because one dollar buys fewer yen, so 2,000 dollars gives about 196,000 yen instead of about 291,000",
         "The dollar became stronger"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 67,
@@ -1860,8 +1794,7 @@
         "Both are set by tariffs",
         "Floating: the value is set by market supply and demand for currencies; Fixed: the value is set or pegged by the government or central authority"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 68,
@@ -1888,8 +1821,7 @@
         "All three are criticized for having no members",
         "WTO: voting by quota; IMF: unanimity"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 69,
@@ -1916,8 +1848,7 @@
         "HST rejects the idea of leadership",
         "Liberalism praises the WTO; Marxism/structuralism or critical views criticize unequal quota power; Hegemonic Stability Theory says a leading state must stabilize the system"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 70,
@@ -1944,8 +1875,7 @@
         "They have no influence at all",
         "They should be abolished because no rules are ever useful"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     }
   ]
 }

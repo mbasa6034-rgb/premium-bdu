@@ -1,10 +1,10 @@
 {
-  "exam": "mock",
-  "course": "Global Trends",
+  "course": "Global Trend",
+  "chapter": "Chapter 2: Understanding Foreign Policy and Diplomacy",
   "year": 2019,
-  "title": "Mock Exam – Global Trends Chapter 2: Understanding Foreign Policy and Diplomacy (Bahir Dar University)",
-  "title_am": "የሞክ ፈተና – ዓለም አቀፍ አዝማሚያዎች ምዕራፍ 2፡ የውጭ ፖሊሲና ዲፕሎማሲን መረዳት (ባሕር ዳር ዩኒቨርሲቲ)",
-  "items": [
+  "title": "Practice Exam – Global Trends Chapter 2: Understanding Foreign Policy and Diplomacy (Bahir Dar University)",
+  "title_am": "የልምምድ ፈተና – ዓለም አቀፍ አዝማሚያዎች ምዕራፍ 2፡ የውጭ ፖሊሲና ዲፕሎማሲን መረዳት (ባሕር ዳር ዩኒቨርሲቲ)",
+  "practice": [
     {
       "id": 1,
       "type": "mcq",
@@ -30,8 +30,7 @@
         "The budget of the foreign ministry",
         "The reason of state used to explain and justify its actions toward other states, made of values, goals and objectives in international relations"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 2,
@@ -58,8 +57,7 @@
         "The national interest is a past event",
         "The national interest is chosen only by foreign states"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 3,
@@ -86,8 +84,7 @@
         "Both mean what the state actually does",
         "Both mean only what the law says"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 4,
@@ -114,8 +111,7 @@
         "Objective: trained decision-makers can identify the common good through reason; Subjective: interest is shaped by conflict, ambitions, ideology and competing demands",
         "Both say there is no such thing as national interest"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 5,
@@ -142,8 +138,7 @@
         "They will not be corrupted by unchecked power",
         "Loyal, trained bureaucracies can implement their decisions"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 6,
@@ -170,8 +165,7 @@
         "Because statements may be made for propaganda or public consumption and may hide real motives",
         "Because decisions are always fully rational"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 7,
@@ -198,8 +192,7 @@
         "It is identical in every state",
         "It is the product of conflicting wills, ambitions, motivations, needs and demands"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 8,
@@ -226,8 +219,7 @@
         "Ethnic/racial",
         "Foreign dependency"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 9,
@@ -254,8 +246,7 @@
         "Class-status",
         "Moral/legal"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 10,
@@ -282,8 +273,7 @@
         "Maximizing foreign aid",
         "Joining every organization"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 11,
@@ -310,8 +300,7 @@
         "Obeying every international law",
         "Carefully balancing one's needs and ambitions against those of others"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 12,
@@ -338,8 +327,7 @@
         "Law, morality and ideology are real parts of national interest, and shared global problems need cooperation and institutions",
         "National interest is always secret"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 13,
@@ -360,8 +348,7 @@
         "True",
         "False"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 14,
@@ -388,8 +375,7 @@
         "It represents only the army",
         "Parties, officials, classes and other groups may influence policy, so national interest is not always what benefits every citizen"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 15,
@@ -416,8 +402,7 @@
         "Realism: building military capability to survive in anarchy; Idealism: joining a global agreement to reduce pollution",
         "Both: ignoring security"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 16,
@@ -444,8 +429,7 @@
         "Because only realism exists",
         "Because the module has no view"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 17,
@@ -472,8 +456,7 @@
         "Open, Intelligent, Moral, Peaceful, Powerful, Patient, Brave, Equal, Calm, Fair",
         "Order, Interest, Market, Power, Profit, Policy, Border, Elite, Class, Force"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 18,
@@ -500,8 +483,7 @@
         "Official statements for public consumption may hide real motives",
         "Anarchy means chaos"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 19,
@@ -528,8 +510,7 @@
         "Foreign policy is only about war",
         "Foreign policy is only the work of ambassadors"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 20,
@@ -556,8 +537,7 @@
         "Winning every war",
         "Becoming a global actor"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 21,
@@ -584,8 +564,7 @@
         "Cost, weight and speed",
         "Value placed on the objective, time needed to achieve it, and demands it makes on other states"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 22,
@@ -612,8 +591,7 @@
         "Because other goals cannot be achieved if the state does not survive, so they must be secured first",
         "Because they are made by foreign states"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 23,
@@ -640,8 +618,7 @@
         "Joining the UN",
         "Projecting a country's interests or claims beyond its geographic borders"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 24,
@@ -668,8 +645,7 @@
         "Territorial expansion",
         "Power for its own sake"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 25,
@@ -696,8 +672,7 @@
         "They concern only trade",
         "Only powerful states may have them"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 26,
@@ -724,8 +699,7 @@
         "Because all states are war-like",
         "Because all states are peace-loving"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 27,
@@ -752,8 +726,7 @@
         "Isolationism",
         "Self-preservation"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 28,
@@ -780,8 +753,7 @@
         "Self-extension",
         "Neutrality"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 29,
@@ -808,8 +780,7 @@
         "Self-extension",
         "Unilateralism"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 30,
@@ -830,8 +801,7 @@
         "True",
         "False"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 31,
@@ -858,8 +828,7 @@
         "Instrument, as economic aid",
         "Alignment, as a general tendency to side with a state"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 32,
@@ -886,8 +855,7 @@
         "India: global; South Africa: isolationist",
         "Burma: global actor in the 1960s"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 33,
@@ -914,8 +882,7 @@
         "Because the world is interdependent",
         "Because only the UN decides"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 34,
@@ -942,8 +909,7 @@
         "They need no diplomats",
         "They can use force more easily"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 35,
@@ -970,8 +936,7 @@
         "Neutrality",
         "Non-alignment"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 36,
@@ -998,8 +963,7 @@
         "Alignment: alliance, neutrality, non-alignment; Scope: global, regional, isolationist; Modus operandi: multilateral, unilateral",
         "Scope: carrot, stick"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 37,
@@ -1026,8 +990,7 @@
         "Only ambassadors and embassies",
         "Only foreign aid and loans"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 38,
@@ -1054,8 +1017,7 @@
         "The final goal of the state",
         "A process in which actors, usually diplomats of states, engage in private and public dialogue to pursue objectives peacefully"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 39,
@@ -1082,8 +1044,7 @@
         "Diplomacy sets goals; foreign policy is only talk",
         "Foreign policy is only about trade"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 40,
@@ -1110,8 +1071,7 @@
         "Nothing would change",
         "It could be limited to conflict (war or economic sanctions) or espionage"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 41,
@@ -1138,8 +1098,7 @@
         "Older: formal, rigid, bilateral and secret through ambassadors; modern after World War I and the League of Nations: multilateral, public and summit diplomacy also developed",
         "Older diplomacy used only the internet"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 42,
@@ -1166,8 +1125,7 @@
         "Because it requires war",
         "Because it needs no proposals"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 43,
@@ -1188,8 +1146,7 @@
         "True",
         "False"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 44,
@@ -1216,8 +1173,7 @@
         "Only individuals",
         "States (as in the 1961 Vienna Convention), and also IGOs like the UN and EU and INGOs like Greenpeace"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 45,
@@ -1244,8 +1200,7 @@
         "Nuclear diplomacy replaced the UN",
         "Nuclear weapons were never discussed"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 46,
@@ -1272,8 +1227,7 @@
         "Both are rewards",
         "Both are threats"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 47,
@@ -1300,8 +1254,7 @@
         "Replace the need for all diplomacy",
         "Create economic satellites or maintain political obedience through dependence"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 48,
@@ -1328,8 +1281,7 @@
         "The sender must be poorer, and must have no army",
         "The target must genuinely need the reward or want to avoid punishment, and must not have an easily available alternative market or supply source"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 49,
@@ -1356,8 +1308,7 @@
         "They are the same",
         "Sensitivity: owning aid; Vulnerability: owning weapons"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 50,
@@ -1384,8 +1335,7 @@
         "Tariff: a tax on imports; Quota: a limit on import quantity",
         "Both: a type of aid"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 51,
@@ -1412,8 +1362,7 @@
         "Boycott: a gift; Embargo: a grant",
         "They mean exactly the same thing"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 52,
@@ -1440,8 +1389,7 @@
         "It has no strategic value",
         "It can maintain a regional status quo, protect interests such as oil routes and reduce the donor's need to station troops"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 53,
@@ -1468,8 +1416,7 @@
         "Aid is often used for donor political and economic objectives, may be tied to reforms, and some large recipients receive it because of strategic or symbolic importance",
         "Aid always ends dependency quickly"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 54,
@@ -1496,8 +1443,7 @@
         "He wanted to join the League of Nations",
         "He wanted to buy Italian colonies"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 55,
@@ -1524,8 +1470,7 @@
         "Tewodros wanted to attack France",
         "Britain asked for Ethiopian land first"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 56,
@@ -1552,8 +1497,7 @@
         "Adwa 1896 and Gundet 1875; Egypt wanted gold",
         "Gundet 1893 and Gura 1896; Egypt wanted the sea"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 57,
@@ -1580,8 +1524,7 @@
         "Egypt's victory at Gura",
         "The strategic value of the Red Sea region and Italy's foothold at Massawa in 1885"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 58,
@@ -1608,8 +1551,7 @@
         "Using only treaties",
         "Joining the League of Nations"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 59,
@@ -1636,8 +1578,7 @@
         "The Ethiopian and Italian versions had different meanings, and the Italian version suggested Ethiopia had become an Italian protectorate",
         "It ended the Battle of Adwa"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 60,
@@ -1664,8 +1605,7 @@
         "Adwa was in 1893 and abrogation in 1896",
         "Both happened in 1923"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 61,
@@ -1692,8 +1632,7 @@
         "Ethiopia colonized Italy",
         "European powers recognized Ethiopia as an independent African state and exchanged ambassadors, but boundaries remained undemarcated"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 62,
@@ -1720,8 +1659,7 @@
         "The League's collective-security system failed to take effective action against Italy",
         "Ethiopia left the League"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 63,
@@ -1748,8 +1686,7 @@
         "He wanted to end the OAU",
         "He wanted to give up Eritrea"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 64,
@@ -1776,8 +1713,7 @@
         "1952: independence; 1962: colony",
         "No difference"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 65,
@@ -1804,8 +1740,7 @@
         "It supported colonialism",
         "It left the UN"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 66,
@@ -1832,8 +1767,7 @@
         "Strongly oriented toward socialism, aiming at regime survival and territorial integrity, and dependent on Soviet and socialist-bloc aid",
         "Focused only on trade"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 67,
@@ -1860,8 +1794,7 @@
         "It surrendered the Ogaden",
         "It lacked capacity to handle both the Eritrean conflict and the Somali invasion but reversed the Somali aggression with Soviet support, which heightened US–USSR rivalry in the Horn"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 68,
@@ -1888,8 +1821,7 @@
         "It won all wars",
         "It joined the OAU for the first time"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 69,
@@ -1916,8 +1848,7 @@
         "Use only military force",
         "Give priority to solving domestic political and economic problems and building internal capability before relying heavily on external aid, loans and technical support"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     },
     {
       "id": 70,
@@ -1938,8 +1869,7 @@
         "True",
         "False"
       ],
-      "explain_am": "",
-      "kind": "mock"
+      "explain_am": ""
     }
   ]
 }
