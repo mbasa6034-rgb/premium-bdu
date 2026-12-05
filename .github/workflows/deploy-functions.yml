@@ -30,17 +30,9 @@ jobs:
         run: |
           set -e
 
-          echo "Starting BDU PREMIUM Edge Functions deployment..."
-
-          for f in submit-receipt telegram-webhook notify-events announce account ai fb-reply admin-data; do
-            echo "Deploying $f..."
-
+          for f in submit-receipt telegram-webhook notify-events announce account ai fb-reply content; do
             supabase functions deploy "$f" \
               --remote="$SUPABASE_PROJECT_ID" \
               --no-verify-jwt \
               --yes
-
-            echo "$f deployed successfully!"
           done
-
-          echo "All Edge Functions deployed successfully!"
