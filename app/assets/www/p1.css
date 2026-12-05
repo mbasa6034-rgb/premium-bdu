@@ -1,4 +1,13 @@
-#app{max-width:none}
-#hd,#mn,#nv{max-width:720px;width:100%;margin-left:auto;margin-right:auto}
-.chips:has([data-a="ys"]){display:none}
 :root{--bg:#F8F1E0;--cd:#FFFBF1;--s2:#F2E8D0;--ln:#E5D7B5;--ink:#1E1A12;--sub:#6B5F45}
+#app{max-width:none;height:100vh;height:100dvh}
+#hd,#mn,#nv{max-width:560px;width:100%;margin-left:auto;margin-right:auto;box-sizing:border-box}
+#mn{min-width:0;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+body{font-size:clamp(14px,3.9vw,16px)}
+img,svg,video,iframe{max-width:100%;height:auto}
+.cd,.li{min-width:0;overflow-wrap:anywhere}
+.bt{max-width:100%;white-space:normal;text-align:center}
+.chips{flex-wrap:wrap}
+#nv button{min-height:56px;font-size:clamp(10px,2.9vw,12px)}
+.chips:has([data-a="ys"]){display:none}
+@media (max-width:360px){#mn{padding-left:12px;padding-right:12px}.cd{padding:12px}.li{min-height:56px;padding:10px 12px}.avt{width:38px;height:38px}}
+@media (min-width:600px){body{font-size:16px}}
