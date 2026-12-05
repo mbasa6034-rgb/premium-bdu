@@ -1,0 +1,41 @@
+name: practice
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'content/subjects/**'
+permissions:
+  contents: write
+  actions: write
+jobs:
+  practice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move practice-only files out of content
+        run: |
+          mkdir -p practice-drafts
+          python3 - <<'PY'
+          import glob, json, os, shutil
+          for f in glob.glob('content/subjects/*/*.json'):
+              try:
+                  c = json.load(open(f, encoding='utf-8-sig'), strict=False)
+              except Exception:
+                  continue
+              if isinstance(c, dict) and 'practice' in c and 'items' not in c and 'exam' not in c:
+                  shutil.move(f, 'practice-drafts/' + os.path.basename(f))
+          PY
+      - run: python3 scripts/practice.py merge
+      - run: python3 scripts/validate.py
+      - name: Commit and deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A content practice-drafts
+          if ! git diff --cached --quiet; then
+            git commit -m "Merge practice exams"
+            git push
+            gh workflow run deploy-content.yml
+          fi
