@@ -38,7 +38,7 @@ A.subj=function(a){B.go('subject',{id:+a.getAttribute('data-id')})};
 A.chap=function(a){B.go('chapter',{id:+a.getAttribute('data-id')})};
 function getRows(id){return B.get('chapter_content?select=*&chapter_id=eq.'+id+'&order=part,id').then(function(r){if(S.dl[id])B.kv.set('ch:'+id,{rows:r,at:S.ver||0});return r}).catch(function(e){return B.kv.get('ch:'+id).then(function(v){if(v)return v.rows;throw e})})}
 function group(rows){var g={},o=[];rows.forEach(function(r){var k=r.kind+'|'+r.title;if(!g[k]){g[k]={kind:r.kind,title:r.title,data:{},items:[],total:0,html:''};o.push(g[k])}var d=r.data||{};if(d.items)g[k].items=g[k].items.concat(d.items);if(d.total)g[k].total=Math.max(g[k].total,d.total);if(d.html)g[k].html+=d.html;if(d.minutes)g[k].data.minutes=d.minutes});return o}
-var EX=['questions','quiz','mid','final','mock','test'];
+var EX=['practice','mid','final','test'];
 R.chapter=function(p){var ch=S.ch[p.id];if(!ch)return{h:B.empty('alert',T('err_server'))};lsset('bdu_last',{ch:ch.id});
  return getRows(ch.id).then(function(rows){var g=group(rows).filter(function(x){return x.kind!='mid'&&x.kind!='final'&&x.kind!='test'}),open=S.chOpen(ch),h='<div class="cd"><div class="row"><div><h3>'+esc(B.nm(ch))+'</h3><div class="sm">'+esc(B.nm(S.co[ch.course_id]||{}))+'</div></div><button class="ib f0" data-a="bm" data-id="'+ch.id+'" aria-label="'+esc(T('bookmark'))+'" style="'+(S.bm[ch.id]?'color:var(--gold)':'')+'">'+ic('bookmark')+'</button></div></div>';
   if(!g.length)h+=B.empty('file',T('empty_content'));

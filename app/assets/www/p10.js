@@ -107,7 +107,7 @@ A.fbq=function(a){var id=+a.getAttribute('data-id'),b=D.getElementById('fq'+id),
 B.fn('fb-reply',{id:id,reply:t}).then(function(){B.toast(L('saved','Saved'));B.refreshView()}).catch(function(){a.disabled=false;B.toast(T('err_server'))})};
 
 /* 7) Insights */
-var IK=[['final','Final','ፍጻሜ'],['mid','Midterm','መካከለኛ'],['quiz','Quiz','ጥያቄ']],IS={},CL=['#ec6aa5','#1fb386','#2f6fe0','#f0702f','#8b5cf6','#d4a017'];
+var IK=[['final','Final','ፍጻሜ'],['mid','Midterm','መካከለኛ'],['test','Test','ፈተና']],IS={},CL=['#ec6aa5','#1fb386','#2f6fe0','#f0702f','#8b5cf6','#d4a017'];
 function study(ids){return B.kv.keys().then(function(ks){var m={};(ks||[]).forEach(function(k){k=String(k);ids.forEach(function(i){if(k.indexOf('np:'+i+'|')==0)m[k]=i})});
 return Promise.all(Object.keys(m).map(function(k){return B.kv.get(k).then(function(o){return[k,m[k],(o&&o.s)||0]})})).then(function(l){
 return B.get('note_progress?select=note_key,chapter_id,seconds&chapter_id=in.('+ids.join(',')+')').catch(function(){return[]}).then(function(rs){var t={},seen={};
