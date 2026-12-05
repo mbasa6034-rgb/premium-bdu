@@ -40,9 +40,9 @@ var gb=B.get;B.get=function(u){var p=gb.apply(this,arguments),m=/^chapter_conten
  return p.catch(function(){return[]}).then(function(r){if(Array.isArray(r)&&r.length)return r;return B.fn('content',{chapter_id:id}).then(function(x){return Array.isArray(x)?x:[]}).catch(function(){return[]})})};
 var rq=R.quiz;R.quiz=function(p){if(p&&Array.isArray(p.items)&&!p.__s){p.__s=1;var it=p.items.slice();if(p.m=='practice')shuffle(it);p.items=it.map(shItem)}return rq.apply(this,arguments)};
 var rsu=R.subject;R.subject=function(p){var f=rsu.apply(this,arguments);return f&&f.then?f.then(function(r){return fixSub(r,p)}):fixSub(f,p)};
-var rsec=R.section;R.section=wrap(rsec,function(r){return r});
-var rsec2=R.section;R.section=function(p){var f=rsec2.apply(this,arguments);function fx(r){if(r&&r.h!=null&&(p.k=='notes'||p.k=='practice'))r.h=chRows(r.h);return r}return f&&f.then?f.then(fx):fx(f)};
+var rsec=R.section;R.section=function(p){var f=rsec.apply(this,arguments);function fx(r){if(r&&r.h!=null&&(p.k=='notes'||p.k=='practice'))r.h=chRows(r.h);return r}return f&&f.then?f.then(fx):fx(f)};
 var asec=A.sec;A.sec=function(a){if(a.getAttribute('data-k')=='notes')return B.go('section',{id:+a.getAttribute('data-id'),k:'notes'});return asec.apply(this,arguments)};
+var rwk=R.weak;R.weak=function(){var a=arguments;return B.get('practice_attempts?select=chapter_id&user_id=eq.'+SB.uid()+'&limit=2000').catch(function(){return[]}).then(function(at){var miss=[];at.forEach(function(x){var k=x.chapter_id;if(k&&!S.ch[k]&&miss.indexOf(k)<0)miss.push(k)});if(!miss.length)return;return B.get('chapters?select=*&id=in.('+miss.join(',')+')').catch(function(){return[]}).then(function(rows){rows.forEach(function(c){S.ch[c.id]=c;if(!S.chs.some(function(x){return x.id==c.id}))S.chs.push(c)})})}).then(function(){return rwk.apply(null,a)})};
 A.dlch=function(a){var id=+a.getAttribute('data-id'),ch=S.ch[id];if(!ch)return;
  if(S.dl[id])return B.confirm(L('remove_offline','Remove offline copy?'),B.nm(ch),L('remove','Remove'),true).then(function(y){if(y){delete S.dl[id];B.kv.del('ch:'+id);B.refreshView()}});
  if(!S.chOpen(ch))return B.toast(L('unlock_first','Unlock this subject first'));
