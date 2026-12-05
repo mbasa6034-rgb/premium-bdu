@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - 'practice-drafts/**'
       - 'content/subjects/**'
 permissions:
   contents: write
