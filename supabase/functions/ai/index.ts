@@ -77,7 +77,7 @@ serve(async (req) => {
     if (a === "approve") {
       const { data: d } = await sb.from("ai_drafts").select("*").eq("id", b.id).maybeSingle();
       if (!d || d.status !== "pending") throw new HttpErr(404, "draft");
-      const { error } = await sb.from("chapter_content").insert({ chapter_id: d.chapter_id, kind: "questions", title: "Practice (AI)", part: 0, data: { items: d.items } });
+      const { error } = await sb.from("chapter_content").insert({ chapter_id: d.chapter_id, kind: "practice", title: "Practice (AI)", part: 0, data: { items: d.items } });
       if (error) throw new Error(error.message);
       await sb.from("ai_drafts").update({ status: "approved" }).eq("id", b.id);
       const { data: cv } = await sb.from("content_version").select("version").eq("id", 1).maybeSingle();
