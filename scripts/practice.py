@@ -14,7 +14,7 @@ import glob, json, os, re, sys, html
 
 SUBJ = "content/subjects"
 DRAFTS = "practice-drafts"
-KIND, TITLE, TITLE_AM = "mock", "Practice Exam", "የልምምድ ፈተና"
+KIND, TITLE, TITLE_AM = "practice", "Practice Exam", "የልምምድ ፈተና"
 N_Q = 70
 MIN_Q = 60  # a chapter draft (all parts together) must reach this
 

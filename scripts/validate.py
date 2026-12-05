@@ -12,7 +12,7 @@ def err(message):
     E.append(message)
 
 
-EX = ("questions", "quiz", "mid", "final", "mock", "test")
+EX = ("practice", "mid", "final", "test")
 KINDS = ("notes",) + EX
 
 IMG = re.compile(

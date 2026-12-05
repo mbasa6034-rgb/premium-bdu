@@ -10,7 +10,7 @@ import urllib.error as ue
 U = os.environ["U"].rstrip("/")
 K = os.environ["K"]
 
-EX = ("questions", "quiz", "mid", "final", "mock", "test")
+EX = ("practice", "mid", "final", "test")
 FREE_Q = 10
 
 

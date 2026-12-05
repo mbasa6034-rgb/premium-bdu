@@ -43,7 +43,7 @@ for(const g of Object.values(groups)){
   const rows=[];
   if(g.notes)rows.push({chapter_id:ch.id,kind:'notes',title:'Premium notes',part:0,data:{html:g.notes}});
   if(pr.length)rows.push({chapter_id:ch.id,kind:'practice',title:'Practice exam',part:0,data:{items:pr}});
-  if(qs.length)rows.push({chapter_id:ch.id,kind:'questions',title:'Practice questions',part:0,data:{items:qs}});
+  if(qs.length)rows.push({chapter_id:ch.id,kind:'practice',title:'Practice questions',part:0,data:{items:qs}});
   if(rows.length)await api('chapter_content','POST',rows,'return=minimal');
   console.log(`OK ${g.course} > ${g.chapter}: notes ${g.notes?1:0}, practice ${pr.length}, questions ${qs.length}`);
 }
