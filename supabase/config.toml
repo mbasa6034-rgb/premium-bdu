@@ -13,3 +13,5 @@ verify_jwt = false
 verify_jwt = false
 [functions.fb-reply]
 verify_jwt = false
+[functions.admin-data]
+verify_jwt = false
