@@ -1,0 +1,1285 @@
+{
+ "course": "Civics and Ethical Education",
+ "chapter": "Chapter 2: Approaches to Ethics",
+ "no": 2,
+ "practice": [
+  {
+   "id": 1,
+   "type": "mcq",
+   "q": "Which pairing of theory and key feature is CORRECT?",
+   "o": [
+    "Teleological: outcomes decide rightness",
+    "Teleological: duty decides rightness",
+    "Deontological: outcomes decide rightness",
+    "Virtue-based: written rules decide rightness"
+   ],
+   "options": [
+    "Teleological: outcomes decide rightness",
+    "Teleological: duty decides rightness",
+    "Deontological: outcomes decide rightness",
+    "Virtue-based: written rules decide rightness"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which pair is right. 🔀</p><h4>🧠 Concepts from zero</h4><p>Teleological theories judge acts by outcomes. 🎯 Example: a bus driver judged by whether passengers arrive safely.</p><h4>🔢 Step by step</h4><ol><li>Teleological = outcomes decide.</li><li>Deontological = duty and principles decide.</li><li>Option A pairs teleological with outcomes.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. Teleological theories say outcomes decide rightness.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: Duty is the deontological feature, so the pair is swapped.</li><li>C: Outcomes are teleological, so the pair is swapped.</li><li>D: Virtue-based theories focus on character, not written rules.</li></ul><h4>📌 Main concept</h4><p>Teleological = outcomes; deontological = duty.</p><h4>🪤 The teacher's trick</h4><p>Two options swap the labels. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Outcome = teleological. Duty = deontological. 🔁</p><h4>🆕 Similar example</h4><p>Is judging a teacher by exam results teleological? Yes. 🧾</p>"
+  },
+  {
+   "id": 2,
+   "type": "true_false",
+   "q": "All three kinds of prescriptive moral theory always give the same answer to a moral question.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It checks whether the three theories always agree. 🔍</p><h4>🧠 Concepts from zero</h4><p>Different theories can reach different verdicts. ⚖️ Example: keeping a promise may conflict with saving a life.</p><h4>🔢 Step by step</h4><ol><li>The module says the theories often give different, mostly conflicting answers.</li><li>'Always the same' is therefore wrong.</li><li>So the statement is false.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. False. The theories often give different answers.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: True ignores the conflicts the module describes.</li></ul><h4>📌 Main concept</h4><p>The three theories often conflict.</p><h4>🪤 The teacher's trick</h4><p>'Always' is the trap. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Often conflicting, not always the same. 🔁</p><h4>🆕 Similar example</h4><p>Do utilitarians and Kantians always agree? No. 🧾</p>"
+  },
+  {
+   "id": 3,
+   "type": "mcq",
+   "q": "Which statement correctly describes ethical egoism?",
+   "o": [
+    "Each person always seeks his own greatest good",
+    "We ought to pursue our own greatest good",
+    "We ought to maximise happiness for everyone",
+    "We ought to obey God's commands"
+   ],
+   "options": [
+    "Each person always seeks his own greatest good",
+    "We ought to pursue our own greatest good",
+    "We ought to maximise happiness for everyone",
+    "We ought to obey God's commands"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the correct meaning of ethical egoism. 🪞</p><h4>🧠 Concepts from zero</h4><p>Ethical egoism is a norm: what we ought to do. 🧭 Example: choosing the study plan that most benefits you.</p><h4>🔢 Step by step</h4><ol><li>Ethical egoism is about what we ought to do.</li><li>Option A describes psychological egoism, a claim about human nature.</li><li>So option A is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. Ethical egoism says we ought to pursue our own greatest good.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: This describes psychological egoism, not the ought claim.</li><li>C: This is utilitarianism.</li><li>D: This is divine command theory.</li></ul><h4>📌 Main concept</h4><p>Ethical egoism is normative; psychological egoism is descriptive.</p><h4>🪤 The teacher's trick</h4><p>'Ought' versus 'is' is the key. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Ought = ethical egoism. Is = psychological. 🔁</p><h4>🆕 Similar example</h4><p>'Humans always look after themselves' is psychological egoism. 🧾</p>"
+  },
+  {
+   "id": 4,
+   "type": "short_answer",
+   "q": "Which philosopher is named with Epicurus and Hobbes as a supporter of ethical egoism? <i>[Options added by app]</i>",
+   "o": [
+    "Bentham",
+    "Kant",
+    "Nietzsche",
+    "Ross"
+   ],
+   "options": [
+    "Bentham",
+    "Kant",
+    "Nietzsche",
+    "Ross"
+   ],
+   "a": 2,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which name joins Epicurus and Hobbes. 📚</p><h4>🧠 Concepts from zero</h4><p>Egoist thinkers include Epicurus, Hobbes and Nietzsche. 🧠 Example: a student who studies only for personal gain.</p><h4>🔢 Step by step</h4><ol><li>The module names Epicurus, Hobbes and Nietzsche.</li><li>Bentham is a utilitarian.</li><li>Kant and Ross are deontologists.</li></ol><h4>✅ Why the correct answer is correct</h4><p>C. Nietzsche is named with Epicurus and Hobbes.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Bentham is a utilitarian, not an egoist.</li><li>B: Kant is a deontologist.</li><li>D: Ross is a deontologist.</li></ul><h4>📌 Main concept</h4><p>Egoist thinkers: Epicurus, Hobbes, Nietzsche.</p><h4>🪤 The teacher's trick</h4><p>Bentham sounds like a hedonist, so he is a tempting wrong answer. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Egoists: Epicurus, Hobbes, Nietzsche. 🔁</p><h4>🆕 Similar example</h4><p>Which thinker is a utilitarian? Bentham. 🧾</p>"
+  },
+  {
+   "id": 5,
+   "type": "mcq",
+   "q": "Which of these is NOT a feature of ethical egoism?",
+   "o": [
+    "It has one rule: look after yourself",
+    "It treats the Golden Rule as self-serving",
+    "It uses a three-step method of listing acts",
+    "It forbids helping others"
+   ],
+   "options": [
+    "It has one rule: look after yourself",
+    "It treats the Golden Rule as self-serving",
+    "It uses a three-step method of listing acts",
+    "It forbids helping others"
+   ],
+   "a": 3,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which feature is NOT part of egoism. 🚫</p><h4>🧠 Concepts from zero</h4><p>Egoism does not forbid helping others; help must serve you. 🤝 Example: helping a friend only because it benefits you.</p><h4>🔢 Step by step</h4><ol><li>The module says egoism only requires that any reason to help comes from self-interest.</li><li>It does not forbid helping others.</li><li>So option B is NOT a feature.</li></ol><h4>✅ Why the correct answer is correct</h4><p>D. Egoism does not forbid helping others.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: The one rule is look after yourself.</li><li>B: The module says egoism twists the Golden Rule.</li><li>C: The three-step method is listed in the module.</li></ul><h4>📌 Main concept</h4><p>Egoism allows helping, but only for self-interest.</p><h4>🪤 The teacher's trick</h4><p>The NOT question hides the correct answer in a 'forbid' trap. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Egoism: help allowed if it serves you. 🔁</p><h4>🆕 Similar example</h4><p>Does ethical egoism say never help? No. 🧾</p>"
+  },
+  {
+   "id": 6,
+   "type": "true_false",
+   "q": "According to ethical egoism, helping others is forbidden.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It checks whether egoism forbids helping. 🔍</p><h4>🧠 Concepts from zero</h4><p>Egoism allows help when it serves your own good. 🧩 Example: helping a neighbour because it pays back.</p><h4>🔢 Step by step</h4><ol><li>Egoism is about self-interest.</li><li>It does not forbid helping others.</li><li>So the statement is false.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. False. Egoism allows help that serves your own good.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: True mistakes self-interest for prohibition.</li></ul><h4>📌 Main concept</h4><p>Egoism allows help that serves self-interest.</p><h4>🪤 The teacher's trick</h4><p>Students confuse 'not required' with 'forbidden'. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Not required ≠ forbidden. 🔁</p><h4>🆕 Similar example</h4><p>Is helping a friend forbidden by egoism? No. 🧾</p>"
+  },
+  {
+   "id": 7,
+   "type": "fill_blank",
+   "q": "In Butler's terms, the egoist says self-love is the only basic principle in ______ nature. <i>[Options added by app]</i>",
+   "o": [
+    "human",
+    "animal",
+    "divine",
+    "social"
+   ],
+   "options": [
+    "human",
+    "animal",
+    "divine",
+    "social"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which nature the egoist argument concerns. 🧬</p><h4>🧠 Concepts from zero</h4><p>Psychological egoism is a claim about human nature. 🧠 Example: the view that all people act for themselves.</p><h4>🔢 Step by step</h4><ol><li>Psychological egoism is a claim about human nature.</li><li>Butler's point is about human nature.</li><li>So human fits.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. Psychological egoism concerns human nature.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: Animal nature is not the topic.</li><li>C: Divine nature is not the topic.</li><li>D: Social nature is not the topic.</li></ul><h4>📌 Main concept</h4><p>Psychological egoism is about human nature.</p><h4>🪤 The teacher's trick</h4><p>Social nature sounds plausible. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Psychological = human nature. 🔁</p><h4>🆕 Similar example</h4><p>What is psychological egoism about? Human nature. 🧾</p>"
+  },
+  {
+   "id": 8,
+   "type": "mcq",
+   "q": "Which example best shows that a desire can aim at someone else?",
+   "o": [
+    "I want money, so I work",
+    "I want my sister to pass, so I help her study",
+    "I want rest, so I sleep",
+    "I want fame, so I speak in public"
+   ],
+   "options": [
+    "I want money, so I work",
+    "I want my sister to pass, so I help her study",
+    "I want rest, so I sleep",
+    "I want fame, so I speak in public"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which example shows an other-directed desire. 🧩</p><h4>🧠 Concepts from zero</h4><p>A desire aimed at others supports psychological altruism. 💞 Example: wanting a friend's success.</p><h4>🔢 Step by step</h4><ol><li>Options A, C and D aim at the self.</li><li>Option B aims at the sister's success.</li><li>So option B is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. The desire aims at the sister's success.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: The desire aims at money for self.</li><li>C: The desire aims at self-rest.</li><li>D: The desire aims at personal fame.</li></ul><h4>📌 Main concept</h4><p>Desires can aim at others.</p><h4>🪤 The teacher's trick</h4><p>Helping someone can still be self-motivated; check the aim of the desire. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Aim at others = altruistic desire. 🔁</p><h4>🆕 Similar example</h4><p>Wanting a team to win so you cheer for it: aim at others? Yes. 🧾</p>"
+  },
+  {
+   "id": 9,
+   "type": "mcq",
+   "q": "Which statement is the motto of utilitarianism?",
+   "o": [
+    "The best action gives the greatest happiness of the few",
+    "Maximum profit for the richest is right",
+    "That action is best which procures the greatest happiness for the greatest number",
+    "Duty is always above outcomes"
+   ],
+   "options": [
+    "The best action gives the greatest happiness of the few",
+    "Maximum profit for the richest is right",
+    "That action is best which procures the greatest happiness for the greatest number",
+    "Duty is always above outcomes"
+   ],
+   "a": 2,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which line is the utilitarian motto. 📜</p><h4>🧠 Concepts from zero</h4><p>Utilitarianism judges by overall happiness for all affected. 🌍 Example: a city plan that helps most residents.</p><h4>🔢 Step by step</h4><ol><li>The motto is about the greatest happiness.</li><li>The number matters: greatest number.</li><li>Option C states the motto.</li></ol><h4>✅ Why the correct answer is correct</h4><p>C. The greatest happiness for the greatest number is the motto.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: 'Few' changes the meaning.</li><li>B: Profit for the richest is not the motto.</li><li>D: Duty above outcomes is deontology.</li></ul><h4>📌 Main concept</h4><p>Utilitarianism aims at the greatest happiness for the greatest number.</p><h4>🪤 The teacher's trick</h4><p>Option A changes one word. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Motto = greatest number. 🔁</p><h4>🆕 Similar example</h4><p>Does utilitarianism count all affected people? Yes. 🧾</p>"
+  },
+  {
+   "id": 10,
+   "type": "true_false",
+   "q": "The module says the Golden Rule can be taken literally as it is written.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It checks the status of the Golden Rule. 📖</p><h4>🧠 Concepts from zero</h4><p>The Golden Rule needs modification to work as ethics. ✏️ Example: treat others as they want, not only as you want.</p><h4>🔢 Step by step</h4><ol><li>The module says the rule cannot be taken literally.</li><li>It must be modified.</li><li>So the statement is false.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. False. The Golden Rule must be modified.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: True ignores the module's point.</li></ul><h4>📌 Main concept</h4><p>The Golden Rule cannot be applied literally.</p><h4>🪤 The teacher's trick</h4><p>Students assume a famous saying is literal. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Golden Rule = modify. 🔁</p><h4>🆕 Similar example</h4><p>Is 'treat others as you wish' always literal? No. 🧾</p>"
+  },
+  {
+   "id": 11,
+   "type": "mcq",
+   "q": "Which pairing of thinker and position is CORRECT?",
+   "o": [
+    "Bentham: quality of pleasure",
+    "Mill: quantity via the hedonic calculus",
+    "Mill: quantity only",
+    "Bentham: quantity via the hedonic calculus"
+   ],
+   "options": [
+    "Bentham: quality of pleasure",
+    "Mill: quantity via the hedonic calculus",
+    "Mill: quantity only",
+    "Bentham: quantity via the hedonic calculus"
+   ],
+   "a": 3,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which pair is correct. 🔀</p><h4>🧠 Concepts from zero</h4><p>Bentham measured quantity; Mill valued quality. 📏 Example: a cheap snack versus a good meal.</p><h4>🔢 Step by step</h4><ol><li>Bentham uses the hedonic calculus for quantity.</li><li>Mill prefers higher-quality pleasures.</li><li>Option D pairs Bentham with quantity.</li></ol><h4>✅ Why the correct answer is correct</h4><p>D. Bentham measured the quantity of pleasure with the hedonic calculus.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Quality is Mill's view, so the pair is swapped.</li><li>B: Mill is about quality, not quantity.</li><li>C: Mill also valued quality, so 'quantity only' is wrong.</li></ul><h4>📌 Main concept</h4><p>Bentham = quantity; Mill = quality.</p><h4>🪤 The teacher's trick</h4><p>Swapped names are the trap. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Bentham quantity, Mill quality. 🔁</p><h4>🆕 Similar example</h4><p>Who said higher pleasures are superior? Mill. 🧾</p>"
+  },
+  {
+   "id": 12,
+   "type": "mcq",
+   "q": "Which of these is NOT one of the seven aspects of Bentham's hedonic calculus?",
+   "o": [
+    "Honesty",
+    "Intensity",
+    "Duration",
+    "Certainty"
+   ],
+   "options": [
+    "Honesty",
+    "Intensity",
+    "Duration",
+    "Certainty"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which item is NOT an aspect. 🚫</p><h4>🧠 Concepts from zero</h4><p>The hedonic calculus scores pleasure by seven aspects. 🧮 Example: a holiday scored by how strong and how long.</p><h4>🔢 Step by step</h4><ol><li>The seven aspects: intensity, duration, certainty, nearness, fruitfulness, purity, extent.</li><li>Honesty is not on the list.</li><li>So option C is NOT an aspect.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. Honesty is not one of the seven aspects.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: Intensity is an aspect.</li><li>C: Duration is an aspect.</li><li>D: Certainty is an aspect.</li></ul><h4>📌 Main concept</h4><p>Seven aspects: intensity, duration, certainty, nearness, fruitfulness, purity, extent.</p><h4>🪤 The teacher's trick</h4><p>Moral words like honesty sound related but are not on the list. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Learn the seven aspects. 🔁</p><h4>🆕 Similar example</h4><p>Is 'purity' an aspect of pleasure? Yes. 🧾</p>"
+  },
+  {
+   "id": 13,
+   "type": "fill_blank",
+   "q": "Mill said it is better to be a dissatisfied human than a satisfied ______. <i>[Options added by app]</i>",
+   "o": [
+    "cow",
+    "pig",
+    "king",
+    "horse"
+   ],
+   "options": [
+    "cow",
+    "pig",
+    "king",
+    "horse"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the animal in Mill's quote. 🐷</p><h4>🧠 Concepts from zero</h4><p>Mill argued that higher pleasures matter more. 🧠 Example: choosing a reading session over only watching TV.</p><h4>🔢 Step by step</h4><ol><li>Mill's famous line uses an animal.</li><li>The animal is the pig.</li><li>So option A fits.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. The line is about a satisfied pig.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: A cow is not in the quote.</li><li>C: A king is not in the quote.</li><li>D: A horse is not in the quote.</li></ul><h4>📌 Main concept</h4><p>Mill's higher-pleasure argument.</p><h4>🪤 The teacher's trick</h4><p>Animals look alike in options. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Mill's quote: pig. 🔁</p><h4>🆕 Similar example</h4><p>Which animal does Mill mention? Pig. 🧾</p>"
+  },
+  {
+   "id": 14,
+   "type": "mcq",
+   "q": "Which statement correctly contrasts act- and rule-utilitarianism?",
+   "o": [
+    "Act: judge acts by rules; rule: judge each act alone",
+    "Both judge each act alone",
+    "Act: judge each act alone; rule: judge acts by a rule whose acceptance maximises utility",
+    "Both require only rules"
+   ],
+   "options": [
+    "Act: judge acts by rules; rule: judge each act alone",
+    "Both judge each act alone",
+    "Act: judge each act alone; rule: judge acts by a rule whose acceptance maximises utility",
+    "Both require only rules"
+   ],
+   "a": 2,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the correct contrast. ⚖️</p><h4>🧠 Concepts from zero</h4><p>Act-utilitarians check each act; rule-utilitarians check rules. 📋 Example: a rule 'always keep promises' tested for overall utility.</p><h4>🔢 Step by step</h4><ol><li>Act-utilitarianism applies utility to each act.</li><li>Rule-utilitarianism applies utility to a rule's acceptance.</li><li>So option A is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>C. Act judges each act; rule judges acts by a rule's utility.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: The two labels are reversed.</li><li>B: Rule-utilitarians do not judge each act alone.</li><li>D: Act-utilitarians do not require rules only.</li></ul><h4>📌 Main concept</h4><p>Act = each act; rule = rule's utility.</p><h4>🪤 The teacher's trick</h4><p>Option A swaps the definitions. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Act: each act. Rule: acceptance of rule. 🔁</p><h4>🆕 Similar example</h4><p>Is 'always keep promises' tested by rule-utilitarianism? Yes. 🧾</p>"
+  },
+  {
+   "id": 15,
+   "type": "true_false",
+   "q": "Act-utilitarians always have enough time to calculate the consequences of every act.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It checks whether calculating is always possible. ⏱️</p><h4>🧠 Concepts from zero</h4><p>We often act quickly, so rules of thumb help. 🧭 Example: a rule 'never drive drunk' saves time.</p><h4>🔢 Step by step</h4><ol><li>The module says we often act spontaneously.</li><li>Rules of thumb help where time is short.</li><li>So the statement is false.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. False. People often act quickly and need rules of thumb.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: True ignores the module's point about time.</li></ul><h4>📌 Main concept</h4><p>Calculation is not always possible in real life.</p><h4>🪤 The teacher's trick</h4><p>'Always' is the trap. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Rules of thumb for speed. 🔁</p><h4>🆕 Similar example</h4><p>Is there time to calculate every choice on a bus? Usually not. 🧾</p>"
+  },
+  {
+   "id": 16,
+   "type": "mcq",
+   "q": "Which of these is NOT a strength the module gives utilitarianism?",
+   "o": [
+    "It rests on one principle",
+    "It has a material core",
+    "It gives a good answer for posterity",
+    "It never makes mistakes"
+   ],
+   "options": [
+    "It rests on one principle",
+    "It has a material core",
+    "It gives a good answer for posterity",
+    "It never makes mistakes"
+   ],
+   "a": 3,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which claim is not a strength. 🚫</p><h4>🧠 Concepts from zero</h4><p>Utilitarianism has strengths and weaknesses. 🧩 Example: a fair plan for future generations.</p><h4>🔢 Step by step</h4><ol><li>The module lists one principle, a material core and posterity as strengths.</li><li>'Never makes mistakes' is not claimed.</li><li>So option D is NOT a strength.</li></ol><h4>✅ Why the correct answer is correct</h4><p>D. Utilitarianism is not claimed to never make mistakes.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: One principle is a strength.</li><li>B: A material core is a strength.</li><li>C: Posterity is a strength.</li></ul><h4>📌 Main concept</h4><p>Strengths: one principle, material core, posterity.</p><h4>🪤 The teacher's trick</h4><p>The NOT question hides an absolute claim. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Absolute claims are usually wrong. 🔁</p><h4>🆕 Similar example</h4><p>Is 'never wrong' a strength of any theory here? No. 🧾</p>"
+  },
+  {
+   "id": 17,
+   "type": "mcq",
+   "q": "Which objection says utilitarianism would leave us almost no rest or enjoyment?",
+   "o": [
+    "The no-rest objection",
+    "The publicity objection",
+    "The justice objection",
+    "The relativism objection"
+   ],
+   "options": [
+    "The no-rest objection",
+    "The publicity objection",
+    "The justice objection",
+    "The relativism objection"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which objection concerns rest. 😴</p><h4>🧠 Concepts from zero</h4><p>Utilitarianism demands always choosing the act with most utility. 🎯 Example: giving all your money to the poor and never resting.</p><h4>🔢 Step by step</h4><ol><li>The objection says we must always choose the best act.</li><li>That leaves no rest.</li><li>So option A is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. The no-rest objection describes this demand.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: Publicity is about principles being known.</li><li>C: Justice is about fairness.</li><li>D: Relativism is about culture or community.</li></ul><h4>📌 Main concept</h4><p>No-rest objection: always maximise, so no rest.</p><h4>🪤 The teacher's trick</h4><p>Objections have similar sounding names. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>No-rest = always maximise. 🔁</p><h4>🆕 Similar example</h4><p>Does the no-rest objection concern justice? No. 🧾</p>"
+  },
+  {
+   "id": 18,
+   "type": "mcq",
+   "q": "The consistency objection is aimed at which theory?",
+   "o": [
+    "Ethical egoism",
+    "Rule-utilitarianism",
+    "Kant's categorical imperative",
+    "Virtue ethics"
+   ],
+   "options": [
+    "Ethical egoism",
+    "Rule-utilitarianism",
+    "Kant's categorical imperative",
+    "Virtue ethics"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which theory the consistency objection targets. 🎯</p><h4>🧠 Concepts from zero</h4><p>A rule must be consistent. 📐 Example: a rule that is applied in some cases and dropped in others.</p><h4>🔢 Step by step</h4><ol><li>The consistency objection says rule-utilitarianism must become deontological or act-utilitarian.</li><li>So the target is rule-utilitarianism.</li><li>Option B is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. The consistency objection targets rule-utilitarianism.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Egoism is not the target.</li><li>C: Kant is not the target.</li><li>D: Virtue ethics is not the target.</li></ul><h4>📌 Main concept</h4><p>Consistency objection: rule-utilitarianism.</p><h4>🪤 The teacher's trick</h4><p>Kant is a tempting name because of 'universal'. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Consistency → rule-utilitarianism. 🔁</p><h4>🆕 Similar example</h4><p>Which theory must choose between rules and acts? Rule-utilitarianism. 🧾</p>"
+  },
+  {
+   "id": 19,
+   "type": "short_answer",
+   "q": "In the 'ends justify immoral means' argument, premise (1) says a theory that justifies universally impermissible actions must be: <i>[Options added by app]</i>",
+   "o": [
+    "accepted",
+    "ignored",
+    "rejected",
+    "revised only in part"
+   ],
+   "options": [
+    "accepted",
+    "ignored",
+    "rejected",
+    "revised only in part"
+   ],
+   "a": 2,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the first premise's conclusion. 🧠</p><h4>🧠 Concepts from zero</h4><p>A reductio rejects a theory that allows clear wrongs. ❌ Example: a plan to punish innocent people for the greater good.</p><h4>🔢 Step by step</h4><ol><li>Premise (1) says such a theory must be rejected.</li><li>Premise (2) says utilitarianism justifies such actions.</li><li>So premise (1) states rejection.</li></ol><h4>✅ Why the correct answer is correct</h4><p>C. Premise (1) says the theory must be rejected.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: It is not accepted.</li><li>B: It is not ignored.</li><li>D: It is not partly revised.</li></ul><h4>📌 Main concept</h4><p>The argument rejects theories that justify clear wrongs.</p><h4>🪤 The teacher's trick</h4><p>'Revised' looks like a reasonable option. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Clear wrongs → reject. 🔁</p><h4>🆕 Similar example</h4><p>If a theory allows torture, must it be rejected? Yes. 🧾</p>"
+  },
+  {
+   "id": 20,
+   "type": "mcq",
+   "q": "Pufendorf's three headings of duties are:",
+   "o": [
+    "God, state, others",
+    "Oneself, others, nature",
+    "God, oneself, law",
+    "God, oneself, others"
+   ],
+   "options": [
+    "God, state, others",
+    "Oneself, others, nature",
+    "God, oneself, law",
+    "God, oneself, others"
+   ],
+   "a": 3,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks Pufendorf's three headings. 📋</p><h4>🧠 Concepts from zero</h4><p>Pufendorf sorted duties by who they are owed to. 🧭 Example: a duty to your parents, to yourself and to God.</p><h4>🔢 Step by step</h4><ol><li>Pufendorf's headings are duties to God, oneself and others.</li><li>Options with 'state', 'nature' or 'law' are not his headings.</li><li>So option A is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>D. His three headings are God, oneself and others.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: 'State' is not his heading.</li><li>B: 'Nature' is not his heading.</li><li>C: 'Law' is not his heading.</li></ul><h4>📌 Main concept</h4><p>Pufendorf: God, oneself, others.</p><h4>🪤 The teacher's trick</h4><p>Options look like lists of duties but use the wrong headings. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Pufendorf = God, self, others. 🔁</p><h4>🆕 Similar example</h4><p>Is a duty to oneself one of Pufendorf's headings? Yes. 🧾</p>"
+  },
+  {
+   "id": 21,
+   "type": "true_false",
+   "q": "Deontology holds that the end justifies the means.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It checks deontology's view of means and ends. 🔍</p><h4>🧠 Concepts from zero</h4><p>'The end justifies the means' belongs to teleology. 🎯 Example: lying to win a case is judged by the rule, not the result.</p><h4>🔢 Step by step</h4><ol><li>Deontology says duty and principles decide.</li><li>'The end justifies the means' is teleological.</li><li>So the statement is false.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. False. The end-justifies-means phrase belongs to teleology.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: True puts teleology's phrase in deontology.</li></ul><h4>📌 Main concept</h4><p>Deontology: duty decides, not results.</p><h4>🪤 The teacher's trick</h4><p>A famous phrase is placed in the wrong theory. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>End justifies means = teleology. 🔁</p><h4>🆕 Similar example</h4><p>Does a deontologist accept lying to get a good result? No. 🧾</p>"
+  },
+  {
+   "id": 22,
+   "type": "mcq",
+   "q": "Which is an absolute duty to others, as opposed to a conditional duty?",
+   "o": [
+    "Avoiding wronging others",
+    "Repaying a loan you agreed to",
+    "Keeping a promise you made",
+    "Honouring a contract you signed"
+   ],
+   "options": [
+    "Avoiding wronging others",
+    "Repaying a loan you agreed to",
+    "Keeping a promise you made",
+    "Honouring a contract you signed"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which duty is absolute. 🔒</p><h4>🧠 Concepts from zero</h4><p>Absolute duties bind everyone; conditional duties arise from agreements. 📜 Example: a loan creates a conditional duty to repay.</p><h4>🔢 Step by step</h4><ol><li>Absolute duties bind everyone.</li><li>The three options are agreements, so they are conditional.</li><li>So option C is absolute.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. Avoiding wronging others is an absolute duty.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: A loan is an agreement, so conditional.</li><li>C: A promise creates a conditional duty.</li><li>D: A signed contract is an agreement, so conditional.</li></ul><h4>📌 Main concept</h4><p>Absolute = universal; conditional = from agreements.</p><h4>🪤 The teacher's trick</h4><p>Three options look 'binding', which hides the difference. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Agreement → conditional. Universal → absolute. 🔁</p><h4>🆕 Similar example</h4><p>Is keeping a promise absolute or conditional? Conditional. 🧾</p>"
+  },
+  {
+   "id": 23,
+   "type": "mcq",
+   "q": "Which problem did the module name for the divine command theory?",
+   "o": [
+    "Relativism: morality depends on culture",
+    "Arbitrariness: morality may become whatever God decides, even cruelty",
+    "Egoism: morality serves oneself",
+    "Hedonism: morality equals pleasure"
+   ],
+   "options": [
+    "Relativism: morality depends on culture",
+    "Arbitrariness: morality may become whatever God decides, even cruelty",
+    "Egoism: morality serves oneself",
+    "Hedonism: morality equals pleasure"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the arbitrariness problem. ⚠️</p><h4>🧠 Concepts from zero</h4><p>If God's decree is the only standard, cruelty could become good. 🙏 Example: a command to harm the innocent.</p><h4>🔢 Step by step</h4><ol><li>The arbitrariness problem says God's decree decides everything.</li><li>That would make cruel acts good if commanded.</li><li>So option A is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. The arbitrariness problem: morality may follow any divine decree.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Relativism is a different objection.</li><li>C: Egoism is not the DCT problem.</li><li>D: Hedonism is not the DCT problem.</li></ul><h4>📌 Main concept</h4><p>DCT arbitrariness: any decree becomes good.</p><h4>🪤 The teacher's trick</h4><p>Relativism looks like a problem too, but it is another theory. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Arbitrary = any decree is good. 🔁</p><h4>🆕 Similar example</h4><p>If God commanded cruelty, would DCT call it good? Yes. 🧾</p>"
+  },
+  {
+   "id": 24,
+   "type": "true_false",
+   "q": "If there is no God, the divine command theory says nothing is ethically wrong, required or permitted.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It checks the consequence of DCT without God. 🙏</p><h4>🧠 Concepts from zero</h4><p>DCT makes morality depend on God. 🧠 Example: without a commander, no command exists.</p><h4>🔢 Step by step</h4><ol><li>DCT says morality comes from God's commands.</li><li>Without God, there are no commands.</li><li>So nothing is wrong, required or permitted.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. True. This is the nihilist implication of DCT.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: False ignores that DCT depends on God.</li></ul><h4>📌 Main concept</h4><p>DCT implies moral nihilism without God.</p><h4>🪤 The teacher's trick</h4><p>Students assume morality survives without God. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>No God → no DCT morality. 🔁</p><h4>🆕 Similar example</h4><p>Does DCT give morality without a divine source? No. 🧾</p>"
+  },
+  {
+   "id": 25,
+   "type": "mcq",
+   "q": "Which feature of moral rights is NOT correct?",
+   "o": [
+    "They are natural",
+    "They are universal",
+    "They can be sold",
+    "They are equal"
+   ],
+   "options": [
+    "They are natural",
+    "They are universal",
+    "They can be sold",
+    "They are equal"
+   ],
+   "a": 2,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which feature is wrong. 🚫</p><h4>🧠 Concepts from zero</h4><p>Moral rights are inalienable; they cannot be given away or sold. 🔐 Example: a person cannot sell their freedom.</p><h4>🔢 Step by step</h4><ol><li>The module lists natural, universal, equal and inalienable.</li><li>Inalienable means not sellable.</li><li>So option C is NOT a feature.</li></ol><h4>✅ Why the correct answer is correct</h4><p>C. Moral rights cannot be sold; they are inalienable.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Moral rights are natural.</li><li>B: Moral rights are universal.</li><li>D: Moral rights are equal.</li></ul><h4>📌 Main concept</h4><p>Moral rights: natural, universal, equal, inalienable.</p><h4>🪤 The teacher's trick</h4><p>'Sold' is a clear trap; check the list. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Inalienable = not sellable. 🔁</p><h4>🆕 Similar example</h4><p>Can someone sell their right to life? No. 🧾</p>"
+  },
+  {
+   "id": 26,
+   "type": "mcq",
+   "q": "If I have a right to be paid, which party has a correlative duty?",
+   "o": [
+    "Me",
+    "The state",
+    "Nobody",
+    "Smith, the payer"
+   ],
+   "options": [
+    "Me",
+    "The state",
+    "Nobody",
+    "Smith, the payer"
+   ],
+   "a": 3,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks who has the duty. 🔗</p><h4>🧠 Concepts from zero</h4><p>Rights and duties are correlative: one person's right is another's duty. 🤝 Example: a worker's right to wages is the employer's duty.</p><h4>🔢 Step by step</h4><ol><li>A right is a claim against another person.</li><li>The correlative duty is held by the other party.</li><li>So Smith has the duty.</li></ol><h4>✅ Why the correct answer is correct</h4><p>D. The payer, Smith, has the duty.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: I hold the right, not the duty.</li><li>B: The state is not the duty-holder here.</li><li>C: There is always a correlative duty-holder.</li></ul><h4>📌 Main concept</h4><p>Rights imply duties for others.</p><h4>🪤 The teacher's trick</h4><p>Students put the duty on the right-holder. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Right of A = duty of B. 🔁</p><h4>🆕 Similar example</h4><p>A tenant's right to housing: whose duty? The landlord. 🧾</p>"
+  },
+  {
+   "id": 27,
+   "type": "mcq",
+   "q": "Which of the following is a hypothetical imperative, as opposed to a categorical one?",
+   "o": [
+    "If you want a good job, go to college",
+    "You ought to keep promises",
+    "Never lie, under any condition",
+    "Always treat people as ends"
+   ],
+   "options": [
+    "If you want a good job, go to college",
+    "You ought to keep promises",
+    "Never lie, under any condition",
+    "Always treat people as ends"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which imperative depends on a desire. 🎯</p><h4>🧠 Concepts from zero</h4><p>Hypothetical imperatives depend on what you want. 🧭 Example: 'If you want to pass, study.'</p><h4>🔢 Step by step</h4><ol><li>Categorical imperatives apply regardless of desire.</li><li>Hypothetical ones begin with 'if'.</li><li>Option A begins with 'if you want'.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. 'If you want a good job' depends on a desire.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: This is categorical.</li><li>C: This is categorical.</li><li>D: This is categorical.</li></ul><h4>📌 Main concept</h4><p>Hypothetical = conditional on desire.</p><h4>🪤 The teacher's trick</h4><p>Look for the 'if' condition. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>If + desire = hypothetical. 🔁</p><h4>🆕 Similar example</h4><p>'If you want fitness, run.' Hypothetical? Yes. 🧾</p>"
+  },
+  {
+   "id": 28,
+   "type": "mcq",
+   "q": "What did Kant say is good in itself?",
+   "o": [
+    "Intelligence",
+    "A good will",
+    "Wealth",
+    "Health"
+   ],
+   "options": [
+    "Intelligence",
+    "A good will",
+    "Wealth",
+    "Health"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks what Kant calls good in itself. 💡</p><h4>🧠 Concepts from zero</h4><p>A good will acts from duty. 🧠 Example: helping because it is right, not for reward.</p><h4>🔢 Step by step</h4><ol><li>Kant says only a good will is good without qualification.</li><li>Intelligence is good only if the will using it is good.</li><li>So option B is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. Kant said a good will is good in itself.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Intelligence is good only with a good will.</li><li>C: Wealth can be misused.</li><li>D: Health can be used for bad ends.</li></ul><h4>📌 Main concept</h4><p>Good will is good in itself.</p><h4>🪤 The teacher's trick</h4><p>Intelligence sounds like a virtue. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Only good will = good without qualification. 🔁</p><h4>🆕 Similar example</h4><p>Is wealth good in itself for Kant? No. 🧾</p>"
+  },
+  {
+   "id": 29,
+   "type": "mcq",
+   "q": "Which formulation of the categorical imperative is linked to the 'Kingdom of Ends'?",
+   "o": [
+    "Universality",
+    "Humanity as an end",
+    "Autonomy",
+    "Reparation"
+   ],
+   "options": [
+    "Universality",
+    "Humanity as an end",
+    "Autonomy",
+    "Reparation"
+   ],
+   "a": 2,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which formulation the Kingdom of Ends belongs to. 👑</p><h4>🧠 Concepts from zero</h4><p>The Kingdom of Ends is the third formulation: autonomy. 🏛️ Example: a community where everyone makes and follows laws they accept.</p><h4>🔢 Step by step</h4><ol><li>Kant gives three formulations.</li><li>The third is the principle of autonomy.</li><li>The Kingdom of Ends belongs to autonomy.</li></ol><h4>✅ Why the correct answer is correct</h4><p>C. The Kingdom of Ends belongs to autonomy.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Universality is the first formulation.</li><li>B: Humanity as an end is the second formulation.</li><li>D: Reparation is one of Ross's duties.</li></ul><h4>📌 Main concept</h4><p>Kant: universality, humanity, autonomy.</p><h4>🪤 The teacher's trick</h4><p>Humanity sounds like the Kingdom of Ends, but it is the second. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>3rd formulation = autonomy. 🔁</p><h4>🆕 Similar example</h4><p>Which formulation is about treating persons as ends? The second. 🧾</p>"
+  },
+  {
+   "id": 30,
+   "type": "true_false",
+   "q": "Kant allows using people as means if they freely agree.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It checks whether Kant allows using people as means. 🔍</p><h4>🧠 Concepts from zero</h4><p>Persons must never be used merely as means. 🧍 Example: a worker hired for a job must not be treated as a machine.</p><h4>🔢 Step by step</h4><ol><li>Kant says persons are ends in themselves.</li><li>Free agreement does not make it allowed.</li><li>So the statement is false.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. False. Persons must never be merely used as means.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: True ignores the second formulation.</li></ul><h4>📌 Main concept</h4><p>Humanity formulation: never merely as means.</p><h4>🪤 The teacher's trick</h4><p>Consent sounds like a justification. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Never merely as means. 🔁</p><h4>🆕 Similar example</h4><p>Is it allowed to treat a patient as a tool? No. 🧾</p>"
+  },
+  {
+   "id": 31,
+   "type": "mcq",
+   "q": "Which statement correctly distinguishes perfect and imperfect duties?",
+   "o": [
+    "Perfect duties bring praise if done; imperfect duties bring blame if not",
+    "Imperfect duties bring blame if not met; perfect duties bring praise if done",
+    "Imperfect duties must always be completed",
+    "Perfect duties bring blame if not met, e.g. not stealing; imperfect duties bring praise if done"
+   ],
+   "options": [
+    "Perfect duties bring praise if done; imperfect duties bring blame if not",
+    "Imperfect duties bring blame if not met; perfect duties bring praise if done",
+    "Imperfect duties must always be completed",
+    "Perfect duties bring blame if not met, e.g. not stealing; imperfect duties bring praise if done"
+   ],
+   "a": 3,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the correct difference. ⚖️</p><h4>🧠 Concepts from zero</h4><p>Perfect duties are strict; imperfect duties allow flexibility. 📏 Example: not stealing is strict; cultivating talent is flexible.</p><h4>🔢 Step by step</h4><ol><li>Perfect duties are strict: breaking them brings blame.</li><li>Imperfect duties bring praise when done.</li><li>So option C is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>D. Perfect duties bring blame; imperfect duties bring praise.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: The praise and blame are reversed.</li><li>B: The praise and blame are reversed.</li><li>C: Imperfect duties are never completed in full.</li></ul><h4>📌 Main concept</h4><p>Perfect = strict, blame; imperfect = praise.</p><h4>🪤 The teacher's trick</h4><p>Options A and B reverse the praise and blame. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Perfect = blame if broken. 🔁</p><h4>🆕 Similar example</h4><p>Is helping others a perfect or imperfect duty? Imperfect. 🧾</p>"
+  },
+  {
+   "id": 32,
+   "type": "mcq",
+   "q": "What is the main problem of the categorical imperative, according to the module?",
+   "o": [
+    "Its rigidity: it allows no exceptions, even in extreme cases",
+    "It allows exceptions",
+    "It is a hedonistic theory",
+    "It ignores duty completely"
+   ],
+   "options": [
+    "Its rigidity: it allows no exceptions, even in extreme cases",
+    "It allows exceptions",
+    "It is a hedonistic theory",
+    "It ignores duty completely"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the central problem. ⚠️</p><h4>🧠 Concepts from zero</h4><p>Strict rules can give bad results in extreme cases. 🧱 Example: a rule 'never lie' when a murderer asks where your friend is.</p><h4>🔢 Step by step</h4><ol><li>The module gives the axe-murderer example.</li><li>Strict rules forbid lying even then.</li><li>So option B is the main problem.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. The problem is its rigidity, with no exceptions.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: The problem is rigidity, not exceptions.</li><li>C: Kant is not a hedonist.</li><li>D: Kant's theory is built on duty.</li></ul><h4>📌 Main concept</h4><p>Categorical imperative: rigid, no exceptions.</p><h4>🪤 The teacher's trick</h4><p>Option B reverses the problem. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Rigid rules fail in extremes. 🔁</p><h4>🆕 Similar example</h4><p>Does 'never lie' always give good results? No. 🧾</p>"
+  },
+  {
+   "id": 33,
+   "type": "mcq",
+   "q": "Which statement correctly contrasts prima facie duties and actual duty?",
+   "o": [
+    "Prima facie duty is final after weighing; actual duty is a reason",
+    "Prima facie duty binds other things equal; actual duty is what we ought to do after weighing all",
+    "Both are identical",
+    "Actual duty is always a rule"
+   ],
+   "options": [
+    "Prima facie duty is final after weighing; actual duty is a reason",
+    "Prima facie duty binds other things equal; actual duty is what we ought to do after weighing all",
+    "Both are identical",
+    "Actual duty is always a rule"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the difference. ⚖️</p><h4>🧠 Concepts from zero</h4><p>Prima facie duties are reasons; the actual duty is the conclusion after weighing. 🧮 Example: a promise is a reason; the final choice follows after weighing.</p><h4>🔢 Step by step</h4><ol><li>A prima facie duty binds unless overridden.</li><li>The actual duty is the result after weighing.</li><li>So option B is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. Prima facie duty binds other things equal; actual duty results after weighing.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: The two terms are reversed.</li><li>C: They are different.</li><li>D: Actual duty is a result, not a rule.</li></ul><h4>📌 Main concept</h4><p>Prima facie = reason; actual = conclusion after weighing.</p><h4>🪤 The teacher's trick</h4><p>Option A reverses the terms. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Prima facie = reason; actual = conclusion. 🔁</p><h4>🆕 Similar example</h4><p>Is a promise an actual duty always? No. 🧾</p>"
+  },
+  {
+   "id": 34,
+   "type": "mcq",
+   "q": "You promised to meet a friend but find an injured child on the road. According to Ross, what is your actual duty?",
+   "o": [
+    "Keep the promise always",
+    "Ignore both duties",
+    "Help the child, since that duty is more obligatory, and apologise to your friend",
+    "Follow Kant's rule without exception"
+   ],
+   "options": [
+    "Keep the promise always",
+    "Ignore both duties",
+    "Help the child, since that duty is more obligatory, and apologise to your friend",
+    "Follow Kant's rule without exception"
+   ],
+   "a": 2,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the actual duty in a conflict. 🚑</p><h4>🧠 Concepts from zero</h4><p>Conflicts are settled by weighing prima facie duties. ⚖️ Example: a student who leaves an exam to help a fainted classmate.</p><h4>🔢 Step by step</h4><ol><li>Fidelity conflicts with beneficence and non-maleficence.</li><li>The more obligatory duty is helping the child.</li><li>So the actual duty is to help, then apologise.</li></ol><h4>✅ Why the correct answer is correct</h4><p>C. Helping the child is the actual duty, then apologise.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Fidelity is overridden here.</li><li>B: Ignoring both is not a duty.</li><li>D: Kant's rule is rigid and does not weigh duties.</li></ul><h4>📌 Main concept</h4><p>Ross: weigh prima facie duties to find the actual duty.</p><h4>🪤 The teacher's trick</h4><p>Option A sounds faithful but ignores weighing. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Weigh duties, then act. 🔁</p><h4>🆕 Similar example</h4><p>Should a student skip an exam to save a life? Yes. 🧾</p>"
+  },
+  {
+   "id": 35,
+   "type": "mcq",
+   "q": "Which of the following is NOT one of Ross's seven prima facie duties?",
+   "o": [
+    "Fidelity",
+    "Reparation",
+    "Gratitude",
+    "Obedience to the state"
+   ],
+   "options": [
+    "Fidelity",
+    "Reparation",
+    "Gratitude",
+    "Obedience to the state"
+   ],
+   "a": 3,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which item is not on Ross's list. 🚫</p><h4>🧠 Concepts from zero</h4><p>Ross lists seven duties: fidelity, reparation, gratitude, justice, beneficence, self-improvement, non-maleficence. 📋 Example: paying back a debt is reparation.</p><h4>🔢 Step by step</h4><ol><li>The seven duties are listed in the module.</li><li>Obedience to the state is not one of them.</li><li>So option D is NOT on the list.</li></ol><h4>✅ Why the correct answer is correct</h4><p>D. Obedience to the state is not one of Ross's seven duties.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Fidelity is on the list.</li><li>B: Reparation is on the list.</li><li>C: Gratitude is on the list.</li></ul><h4>📌 Main concept</h4><p>Ross's seven duties.</p><h4>🪤 The teacher's trick</h4><p>State obedience sounds like a duty. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Ross list: fidelity, reparation, gratitude, justice, beneficence, self-improvement, non-maleficence. 🔁</p><h4>🆕 Similar example</h4><p>Is justice on Ross's list? Yes. 🧾</p>"
+  },
+  {
+   "id": 36,
+   "type": "mcq",
+   "q": "For the virtue of courage with regard to fear, which pairing is CORRECT?",
+   "o": [
+    "Mean: courage; deficiency: cowardice; excess: foolhardiness",
+    "Mean: courage; deficiency: foolhardiness; excess: cowardice",
+    "Mean: caution; deficiency: courage; excess: anger",
+    "Mean: pride; deficiency: courage; excess: foolhardiness"
+   ],
+   "options": [
+    "Mean: courage; deficiency: cowardice; excess: foolhardiness",
+    "Mean: courage; deficiency: foolhardiness; excess: cowardice",
+    "Mean: caution; deficiency: courage; excess: anger",
+    "Mean: pride; deficiency: courage; excess: foolhardiness"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which vice is the deficiency and which the excess. 🧮</p><h4>🧠 Concepts from zero</h4><p>Aristotle's mean sits between excess and deficiency. 🎯 Example: spending: waste is excess; stinginess is deficiency.</p><h4>🔢 Step by step</h4><ol><li>Courage is the mean.</li><li>Cowardice is too little fear: deficiency.</li><li>Foolhardiness is too much: excess.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. Mean: courage; deficiency: cowardice; excess: foolhardiness.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: Deficiency and excess are swapped.</li><li>C: Caution is not the mean.</li><li>D: Pride is not the mean.</li></ul><h4>📌 Main concept</h4><p>Courage is between cowardice and foolhardiness.</p><h4>🪤 The teacher's trick</h4><p>The labels are swapped in option A. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Deficiency = too little; excess = too much. 🔁</p><h4>🆕 Similar example</h4><p>Generosity between stinginess and wastefulness: mean is generosity. 🧾</p>"
+  },
+  {
+   "id": 37,
+   "type": "mcq",
+   "q": "What is phronesis, in Aristotle's account?",
+   "o": [
+    "A vice of excessive anger",
+    "Practical wisdom that finds the mean in each situation",
+    "A table of virtues",
+    "A kind of pleasure"
+   ],
+   "options": [
+    "A vice of excessive anger",
+    "Practical wisdom that finds the mean in each situation",
+    "A table of virtues",
+    "A kind of pleasure"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks what phronesis means. 🧠</p><h4>🧠 Concepts from zero</h4><p>Phronesis is the wisdom to see the right action in context. 🧭 Example: knowing how much to speak in a debate.</p><h4>🔢 Step by step</h4><ol><li>Phronesis is practical wisdom.</li><li>It finds the mean for the situation.</li><li>So option A is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. Phronesis is practical wisdom that finds the mean.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Anger is not phronesis.</li><li>C: A table is not phronesis.</li><li>D: Pleasure is not phronesis.</li></ul><h4>📌 Main concept</h4><p>Phronesis = practical wisdom.</p><h4>🪤 The teacher's trick</h4><p>Options B to D are random definitions. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Phronesis = practical wisdom. 🔁</p><h4>🆕 Similar example</h4><p>Who knows when to speak and when to listen? A person with phronesis. 🧾</p>"
+  },
+  {
+   "id": 38,
+   "type": "true_false",
+   "q": "The doctrine of the mean means that ethics is relative to each culture.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It checks whether the mean implies relativism. 🔍</p><h4>🧠 Concepts from zero</h4><p>The mean is relative to the person, but standards still apply. 🏋️ Example: a weight-lifter and a ballerina need different diets, under the same standard of health.</p><h4>🔢 Step by step</h4><ol><li>The module says the mean is relative to circumstances.</li><li>It denies that standards disappear.</li><li>So the statement is false.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. False. Standards still apply, though circumstances differ.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: True confuses relative circumstances with relative standards.</li></ul><h4>📌 Main concept</h4><p>The mean is relative to circumstances, not to standards.</p><h4>🪤 The teacher's trick</h4><p>Relative circumstances sound like relative morality. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Circumstances vary; standards do not. 🔁</p><h4>🆕 Similar example</h4><p>Does a diet differ for two athletes but health stay the standard? Yes. 🧾</p>"
+  },
+  {
+   "id": 39,
+   "type": "mcq",
+   "q": "Which statement correctly describes eudaimonia in Aristotle's ethics?",
+   "o": [
+    "Pleasure as the final end",
+    "Obedience to God's commands",
+    "Activity of the soul in accordance with virtue",
+    "Accumulating wealth"
+   ],
+   "options": [
+    "Pleasure as the final end",
+    "Obedience to God's commands",
+    "Activity of the soul in accordance with virtue",
+    "Accumulating wealth"
+   ],
+   "a": 2,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks Aristotle's meaning of eudaimonia. 🌟</p><h4>🧠 Concepts from zero</h4><p>Eudaimonia is living well through activity of the soul in accordance with virtue. 🌱 Example: a student who studies, helps others and stays honest over a life.</p><h4>🔢 Step by step</h4><ol><li>Eudaimonia is the highest human good.</li><li>It is activity of the soul in accordance with arete.</li><li>So option B is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>C. Eudaimonia is activity of the soul in accordance with virtue.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Pleasure is a side-product, not the end.</li><li>B: That is divine command theory.</li><li>D: Wealth is an external good only.</li></ul><h4>📌 Main concept</h4><p>Eudaimonia = living well through virtuous activity.</p><h4>🪤 The teacher's trick</h4><p>Pleasure sounds like happiness, which is a trap. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Eudaimonia = activity + virtue. 🔁</p><h4>🆕 Similar example</h4><p>Is wealth alone eudaimonia? No. 🧾</p>"
+  },
+  {
+   "id": 40,
+   "type": "true_false",
+   "q": "For Aristotle, moral virtue alone is the end of life.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It checks whether virtue alone is the end. 🔍</p><h4>🧠 Concepts from zero</h4><p>Virtue can exist without activity and well-being. 🧘 Example: a sick person who is virtuous but unable to act.</p><h4>🔢 Step by step</h4><ol><li>Aristotle says moral virtue can go with inactivity and misery.</li><li>Happiness is activity in accordance with reason.</li><li>So the statement is false.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. False. Happiness, the end of life, is activity in accordance with reason.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: True ignores that virtue can exist without activity.</li></ul><h4>📌 Main concept</h4><p>Eudaimonia needs activity, not virtue alone.</p><h4>🪤 The teacher's trick</h4><p>Virtue sounds like the whole answer. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Virtue + activity = happiness. 🔁</p><h4>🆕 Similar example</h4><p>Can a virtuous person be miserable and inactive? Yes. 🧾</p>"
+  },
+  {
+   "id": 41,
+   "type": "mcq",
+   "q": "According to Aristotle, how is pleasure evaluated?",
+   "o": [
+    "As good in itself and to be sought directly",
+    "As always bad",
+    "As the sole end of life",
+    "As neither good nor bad as such, a side-product of unimpeded activity"
+   ],
+   "options": [
+    "As good in itself and to be sought directly",
+    "As always bad",
+    "As the sole end of life",
+    "As neither good nor bad as such, a side-product of unimpeded activity"
+   ],
+   "a": 3,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks Aristotle's view of pleasure. 🌈</p><h4>🧠 Concepts from zero</h4><p>Pleasure accompanies activity done well; it is not the goal. 🎯 Example: enjoying a football match because you play well.</p><h4>🔢 Step by step</h4><ol><li>Aristotle says pleasure is not good or bad as such.</li><li>It is a natural accompaniment of activity.</li><li>So option B is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>D. Pleasure is neither good nor bad as such; it accompanies activity.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Pleasure is not to be sought directly.</li><li>B: Pleasure is not always bad.</li><li>C: Pleasure is not the sole end.</li></ul><h4>📌 Main concept</h4><p>Pleasure accompanies good activity.</p><h4>🪤 The teacher's trick</h4><p>The 'side-product' idea is the key. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Pleasure follows activity. 🔁</p><h4>🆕 Similar example</h4><p>Should you chase pleasure directly? Aristotle says no. 🧾</p>"
+  },
+  {
+   "id": 42,
+   "type": "mcq",
+   "q": "In Aristotle's account, the 'second self' refers to:",
+   "o": [
+    "A friend",
+    "A teacher",
+    "The state",
+    "A rule"
+   ],
+   "options": [
+    "A friend",
+    "A teacher",
+    "The state",
+    "A rule"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks what 'second self' refers to. 👥</p><h4>🧠 Concepts from zero</h4><p>Friendship is a relation where a friend is like one's own self. 🤝 Example: a close friend who feels like your other self.</p><h4>🔢 Step by step</h4><ol><li>Aristotle describes friendship as the second self.</li><li>The relation to a friend equals relation to oneself.</li><li>So option A is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. The second self refers to a friend.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: A teacher is not described as a second self.</li><li>C: The state is not the second self.</li><li>D: A rule is not the second self.</li></ul><h4>📌 Main concept</h4><p>A friend is a second self.</p><h4>🪤 The teacher's trick</h4><p>Teachers may feel close, but the term is about friends. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Second self = friend. 🔁</p><h4>🆕 Similar example</h4><p>Who is called a second self in friendship? A friend. 🧾</p>"
+  },
+  {
+   "id": 43,
+   "type": "mcq",
+   "q": "Which pairing of first-order and second-order questions is CORRECT?",
+   "o": [
+    "First-order: the meaning of 'good'; second-order: whether to return a wallet",
+    "First-order: which party is right and why; second-order: what the parties are doing when they debate",
+    "First-order: what the parties do when debating; second-order: which party is right",
+    "Both are about the meaning of morality"
+   ],
+   "options": [
+    "First-order: the meaning of 'good'; second-order: whether to return a wallet",
+    "First-order: which party is right and why; second-order: what the parties are doing when they debate",
+    "First-order: what the parties do when debating; second-order: which party is right",
+    "Both are about the meaning of morality"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the correct pairing. 🔀</p><h4>🧠 Concepts from zero</h4><p>First-order questions are about what is right; second-order about the debate itself. 🧠 Example: arguing about famine relief is first-order; asking what the argument means is second-order.</p><h4>🔢 Step by step</h4><ol><li>First-order: normative judgment.</li><li>Second-order: meta-ethical question about the debate.</li><li>So option B is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. First-order asks who is right; second-order asks what the debate is.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: The two levels are swapped.</li><li>C: The two levels are reversed.</li><li>D: The two levels differ.</li></ul><h4>📌 Main concept</h4><p>First-order = normative; second-order = meta-ethics.</p><h4>🪤 The teacher's trick</h4><p>Option C reverses the levels. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>First-order = right/wrong; second-order = debate. 🔁</p><h4>🆕 Similar example</h4><p>Is asking whether a moral term has meaning first-order? No. 🧾</p>"
+  },
+  {
+   "id": 44,
+   "type": "mcq",
+   "q": "Which of these is a meta-ethical question?",
+   "o": [
+    "Should I return this wallet?",
+    "Which route is shortest?",
+    "What does 'life is sacred' mean?",
+    "What is the price of rice?"
+   ],
+   "options": [
+    "Should I return this wallet?",
+    "Which route is shortest?",
+    "What does 'life is sacred' mean?",
+    "What is the price of rice?"
+   ],
+   "a": 2,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which question is meta-ethical. 🧭</p><h4>🧠 Concepts from zero</h4><p>Meta-ethics asks about moral language and judgments. 🔍 Example: what it means to say something is 'good'.</p><h4>🔢 Step by step</h4><ol><li>Return a wallet is a first-order moral question.</li><li>Meaning of a moral claim is meta-ethical.</li><li>So option B is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>C. Meta-ethics asks what a moral claim means.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: This is a first-order moral question.</li><li>B: This is not a moral question.</li><li>D: This is not a moral question.</li></ul><h4>📌 Main concept</h4><p>Meta-ethics asks about moral language and facts.</p><h4>🪤 The teacher's trick</h4><p>Option A looks moral, but it is first-order. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Meaning of moral claims = meta-ethics. 🔁</p><h4>🆕 Similar example</h4><p>Does 'what is goodness?' belong to meta-ethics? Yes. 🧾</p>"
+  },
+  {
+   "id": 45,
+   "type": "mcq",
+   "q": "Mackie's error-theory says moral judgments are:",
+   "o": [
+    "Always true",
+    "Not apt to be true or false",
+    "True only when God commands",
+    "Apt to be true or false, but always false"
+   ],
+   "options": [
+    "Always true",
+    "Not apt to be true or false",
+    "True only when God commands",
+    "Apt to be true or false, but always false"
+   ],
+   "a": 3,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the core claim of error-theory. 🧩</p><h4>🧠 Concepts from zero</h4><p>Error-theory says moral claims aim at truth but always fail. ❌ Example: believing in a fact that does not exist.</p><h4>🔢 Step by step</h4><ol><li>Error-theory says moral judgments are truth-apt.</li><li>But moral properties do not exist.</li><li>So they are always false.</li></ol><h4>✅ Why the correct answer is correct</h4><p>D. Moral judgments are truth-apt but always false.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Error-theory denies moral truth.</li><li>B: That is non-cognitivism.</li><li>C: That is divine command theory.</li></ul><h4>📌 Main concept</h4><p>Error-theory: truth-apt but always false.</p><h4>🪤 The teacher's trick</h4><p>Option B is non-cognitivism, a close look-alike. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Error-theory: aim true, always false. 🔁</p><h4>🆕 Similar example</h4><p>Is believing in ghosts that do not exist an error? Yes. 🧾</p>"
+  },
+  {
+   "id": 46,
+   "type": "mcq",
+   "q": "Which pairing of metaethical theory and claim is CORRECT?",
+   "o": [
+    "Error-theory: no moral facts exist; best-opinion: moral facts exist but depend on opinion",
+    "Error-theory: moral facts exist; best-opinion: no moral facts",
+    "Both accept moral facts independent of opinion",
+    "Both deny that moral judgments are truth-apt"
+   ],
+   "options": [
+    "Error-theory: no moral facts exist; best-opinion: moral facts exist but depend on opinion",
+    "Error-theory: moral facts exist; best-opinion: no moral facts",
+    "Both accept moral facts independent of opinion",
+    "Both deny that moral judgments are truth-apt"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which pairing is right. 🔀</p><h4>🧠 Concepts from zero</h4><p>Error-theory denies moral facts; best-opinion accepts them but makes them depend on opinion. 🧮 Example: a standard set by what a group thinks best.</p><h4>🔢 Step by step</h4><ol><li>Error-theory: no moral facts.</li><li>Best-opinion: moral facts depend on human opinion.</li><li>So option B is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. Error-theory denies moral facts; best-opinion makes them opinion-dependent.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: The two claims are swapped.</li><li>C: Best-opinion denies independence.</li><li>D: Both views accept truth-aptness.</li></ul><h4>📌 Main concept</h4><p>Error-theory: no facts. Best-opinion: opinion-dependent facts.</p><h4>🪤 The teacher's trick</h4><p>Option B swaps the two theories. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Error = none; best-opinion = depends on opinion. 🔁</p><h4>🆕 Similar example</h4><p>Does a best-opinion theory say moral facts are independent? No. 🧾</p>"
+  },
+  {
+   "id": 47,
+   "type": "true_false",
+   "q": "Naturalists and non-naturalists are both moral realists.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It checks whether both are moral realists. 🔍</p><h4>🧠 Concepts from zero</h4><p>Realists believe moral facts exist independently of opinion. 🌍 Example: a mountain exists whether people believe in it or not.</p><h4>🔢 Step by step</h4><ol><li>Naturalists and non-naturalists both hold moral facts exist.</li><li>Both are strong cognitivist realists.</li><li>So the statement is true.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. True. Both are moral realists.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: False ignores that both accept moral facts.</li></ul><h4>📌 Main concept</h4><p>Naturalism and non-naturalism are both realist.</p><h4>🪤 The teacher's trick</h4><p>They differ on what moral facts are, not on existence. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Both realist; differ on nature of facts. 🔁</p><h4>🆕 Similar example</h4><p>Is Moore's non-naturalism a realist view? Yes. 🧾</p>"
+  },
+  {
+   "id": 48,
+   "type": "mcq",
+   "q": "According to non-cognitivists, what are moral judgments?",
+   "o": [
+    "Beliefs that are true or false",
+    "Expressions of emotions or desires, not truth-apt",
+    "God's commands",
+    "Natural facts about the world"
+   ],
+   "options": [
+    "Beliefs that are true or false",
+    "Expressions of emotions or desires, not truth-apt",
+    "God's commands",
+    "Natural facts about the world"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks what non-cognitivists say moral judgments are. 🎭</p><h4>🧠 Concepts from zero</h4><p>Non-cognitivism says moral judgments express attitudes, not beliefs. 💬 Example: saying 'Cheating is wrong!' expresses disapproval.</p><h4>🔢 Step by step</h4><ol><li>Non-cognitivists deny truth-aptness.</li><li>They say judgments express emotions or desires.</li><li>So option B is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. They express emotions or desires and are not truth-apt.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: That is cognitivism.</li><li>C: That is divine command theory.</li><li>D: That is naturalism.</li></ul><h4>📌 Main concept</h4><p>Non-cognitivism: judgments express attitudes.</p><h4>🪤 The teacher's trick</h4><p>Option A is the cognitivist view, a close look-alike. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Non-cognitive = attitude, not truth. 🔁</p><h4>🆕 Similar example</h4><p>Does 'Hooray!' have a truth value? No. 🧾</p>"
+  },
+  {
+   "id": 49,
+   "type": "mcq",
+   "q": "What does the Frege–Geach problem challenge?",
+   "o": [
+    "The claim that murder is allowed",
+    "The claim that desires are true",
+    "Emotivism's account of conditionals like 'If murder is wrong, then...'",
+    "Hume's account of belief"
+   ],
+   "options": [
+    "The claim that murder is allowed",
+    "The claim that desires are true",
+    "Emotivism's account of conditionals like 'If murder is wrong, then...'",
+    "Hume's account of belief"
+   ],
+   "a": 2,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks what problem Frege–Geach raises. 🧩</p><h4>🧠 Concepts from zero</h4><p>A shout of disapproval cannot be the antecedent of an 'if' sentence. 🔗 Example: 'If lying is wrong, then asking your friend to lie is wrong too.'</p><h4>🔢 Step by step</h4><ol><li>The problem concerns embedded moral sentences.</li><li>Emotivism struggles with 'if'.</li><li>So option A is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>C. Emotivism struggles to explain embedded conditionals.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: The problem is not about allowing murder.</li><li>B: The problem is not about desires being true.</li><li>D: The problem is not about Hume's belief account.</li></ul><h4>📌 Main concept</h4><p>Frege–Geach: emotivism and embedded sentences.</p><h4>🪤 The teacher's trick</h4><p>Options B to D borrow terms from the chapter. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Embedded moral sentences = Frege–Geach. 🔁</p><h4>🆕 Similar example</h4><p>Does 'If stealing is wrong, then...' fit emotivism easily? No. 🧾</p>"
+  },
+  {
+   "id": 50,
+   "type": "mcq",
+   "q": "Which pairing of philosopher and theory is CORRECT?",
+   "o": [
+    "Ayer: quasi-realism; Blackburn: emotivism; Gibbard: norm-expressivism",
+    "Ayer: norm-expressivism; Blackburn: emotivism; Gibbard: quasi-realism",
+    "Ayer: emotivism; Blackburn: norm-expressivism; Gibbard: quasi-realism",
+    "Ayer: emotivism; Blackburn: quasi-realism; Gibbard: norm-expressivism"
+   ],
+   "options": [
+    "Ayer: quasi-realism; Blackburn: emotivism; Gibbard: norm-expressivism",
+    "Ayer: norm-expressivism; Blackburn: emotivism; Gibbard: quasi-realism",
+    "Ayer: emotivism; Blackburn: norm-expressivism; Gibbard: quasi-realism",
+    "Ayer: emotivism; Blackburn: quasi-realism; Gibbard: norm-expressivism"
+   ],
+   "a": 3,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which list of pairs is correct. 🔀</p><h4>🧠 Concepts from zero</h4><p>Each non-cognitivist has a named theory. 🏷️ Example: emotivism means moral words express feelings.</p><h4>🔢 Step by step</h4><ol><li>Ayer proposed emotivism.</li><li>Blackburn proposed quasi-realism.</li><li>Gibbard proposed norm-expressivism.</li></ol><h4>✅ Why the correct answer is correct</h4><p>D. Ayer: emotivism; Blackburn: quasi-realism; Gibbard: norm-expressivism.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Ayer and Blackburn are swapped.</li><li>B: Several names are swapped.</li><li>C: Blackburn and Gibbard are swapped.</li></ul><h4>📌 Main concept</h4><p>Ayer, Blackburn, Gibbard: emotivism, quasi-realism, norm-expressivism.</p><h4>🪤 The teacher's trick</h4><p>Each option swaps two theories. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Ayer = emotivism; Blackburn = quasi-realism; Gibbard = norm-expressivism. 🔁</p><h4>🆕 Similar example</h4><p>Which philosopher proposed norm-expressivism? Gibbard. 🧾</p>"
+  },
+  {
+   "id": 51,
+   "type": "true_false",
+   "q": "Ayer's emotivism was first proposed in 1936.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It checks the date of Ayer's emotivism. 📅</p><h4>🧠 Concepts from zero</h4><p>Dates help place theories in history. 🗓️ Example: knowing which theory came first.</p><h4>🔢 Step by step</h4><ol><li>The module dates Ayer's emotivism to 1936.</li><li>Blackburn is 1984 and Gibbard is 1990.</li><li>So the statement is true.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. True. Ayer's emotivism is dated 1936.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: False ignores the module's date.</li></ul><h4>📌 Main concept</h4><p>Ayer 1936; Blackburn 1984; Gibbard 1990.</p><h4>🪤 The teacher's trick</h4><p>Students mix up the years of the three. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>1936 Ayer, 1984 Blackburn, 1990 Gibbard. 🔁</p><h4>🆕 Similar example</h4><p>Which theory is later, Ayer's or Gibbard's? Gibbard's. 🧾</p>"
+  },
+  {
+   "id": 52,
+   "type": "mcq",
+   "q": "Which definition of internalism is correct?",
+   "o": [
+    "A conceptual connection between sincerely making a moral judgment and being motivated to act on it",
+    "Motivation is only an external, contingent link to moral judgment",
+    "Moral facts are natural properties",
+    "Moral values are God's commands"
+   ],
+   "options": [
+    "A conceptual connection between sincerely making a moral judgment and being motivated to act on it",
+    "Motivation is only an external, contingent link to moral judgment",
+    "Moral facts are natural properties",
+    "Moral values are God's commands"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the definition of internalism. 🧭</p><h4>🧠 Concepts from zero</h4><p>Internalists say moral belief necessarily motivates. 💡 Example: a person who sincerely thinks helping is right feels pulled to help.</p><h4>🔢 Step by step</h4><ol><li>Internalism is a claim about a conceptual link.</li><li>The link is between judgment and motivation.</li><li>So option B is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. Internalism says judgment and motivation are conceptually linked.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: That is externalism.</li><li>C: That is naturalism.</li><li>D: That is divine command theory.</li></ul><h4>📌 Main concept</h4><p>Internalism: conceptual link between judgment and motivation.</p><h4>🪤 The teacher's trick</h4><p>Option B describes the opposite view, externalism. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Internal = necessary link. 🔁</p><h4>🆕 Similar example</h4><p>Does an internalist say a person can sincerely judge right and feel no pull? No. 🧾</p>"
+  },
+  {
+   "id": 53,
+   "type": "true_false",
+   "q": "According to the Humean theory, motivation needs both a belief and a desire.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It checks the Humean view of motivation. 🔍</p><h4>🧠 Concepts from zero</h4><p>Hume: beliefs alone do not move us; desires do. 🧠 Example: knowing a bus is late does not make you run without wanting to catch it.</p><h4>🔢 Step by step</h4><ol><li>The Humean theory says motivation needs belief and desire.</li><li>Anti-Humeans like McDowell deny this.</li><li>So the statement is true for the Humean view.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. True. This is the Humean theory.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: False ignores the Humean theory.</li></ul><h4>📌 Main concept</h4><p>Humean theory: belief plus desire.</p><h4>🪤 The teacher's trick</h4><p>Students mix the Humean and anti-Humean views. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Humean: belief + desire. 🔁</p><h4>🆕 Similar example</h4><p>Does belief alone move a Humean to act? No. 🧾</p>"
+  },
+  {
+   "id": 54,
+   "type": "mcq",
+   "q": "Which premise is part of the argument from moral psychology?",
+   "o": [
+    "God commands all acts",
+    "Motivation needs belief plus desire; a moral judgment motivates necessarily; no belief is necessarily connected to a desire",
+    "Pleasure is the highest good",
+    "Some acts are always right"
+   ],
+   "options": [
+    "God commands all acts",
+    "Motivation needs belief plus desire; a moral judgment motivates necessarily; no belief is necessarily connected to a desire",
+    "Pleasure is the highest good",
+    "Some acts are always right"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which statement is a premise of the argument. 📜</p><h4>🧠 Concepts from zero</h4><p>The argument concludes that moral judgments are not beliefs. 🧩 Example: a moral judgment that always moves the person.</p><h4>🔢 Step by step</h4><ol><li>The argument uses Hume's point about belief and desire.</li><li>Moral judgments necessarily motivate.</li><li>So option A is the premise.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. These are premises of the argument from moral psychology.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: This is divine command theory.</li><li>C: This is utilitarian.</li><li>D: This is a deontological claim.</li></ul><h4>📌 Main concept</h4><p>Argument from moral psychology.</p><h4>🪤 The teacher's trick</h4><p>Options B to D sound like premises but belong to other theories. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Argument premises: motivation, necessity, Hume. 🔁</p><h4>🆕 Similar example</h4><p>Does the argument conclude moral judgments are beliefs? No. 🧾</p>"
+  },
+  {
+   "id": 55,
+   "type": "mcq",
+   "q": "Which of the following is a contemporary ethical theory named in the chapter summary?",
+   "o": [
+    "Egoism, altruism and divine command theory",
+    "Kant, Ross and Mill",
+    "Principlism, narrative ethics and feminist ethics",
+    "None of these"
+   ],
+   "options": [
+    "Egoism, altruism and divine command theory",
+    "Kant, Ross and Mill",
+    "Principlism, narrative ethics and feminist ethics",
+    "None of these"
+   ],
+   "a": 2,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which set of theories the summary names as contemporary. 📚</p><h4>🧠 Concepts from zero</h4><p>Principlism, narrative and feminist ethics are contemporary approaches. 🆕 Example: feminist ethics focuses on care and justice in relationships.</p><h4>🔢 Step by step</h4><ol><li>The summary names contemporary theories.</li><li>They are principlism, narrative ethics and feminist ethics.</li><li>So option A is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>C. The summary names principlism, narrative ethics and feminist ethics.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: These are classic theories.</li><li>B: These are classic philosophers, not contemporary theories.</li><li>D: The summary does name contemporary theories.</li></ul><h4>📌 Main concept</h4><p>Contemporary theories: principlism, narrative ethics, feminist ethics.</p><h4>🪤 The teacher's trick</h4><p>Classic names look contemporary. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Contemporary = principlism, narrative, feminist. 🔁</p><h4>🆕 Similar example</h4><p>Is Kant a contemporary theory in this list? No. 🧾</p>"
+  },
+  {
+   "id": 56,
+   "type": "fill_blank",
+   "q": "Gibbard's theory is called norm-______, which says moral judgments express acceptance of norms. <i>[Options added by app]</i>",
+   "o": [
+    "realism",
+    "egoism",
+    "cognitivism",
+    "expressivism"
+   ],
+   "options": [
+    "realism",
+    "egoism",
+    "cognitivism",
+    "expressivism"
+   ],
+   "a": 3,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the missing word of Gibbard's theory. 🏷️</p><h4>🧠 Concepts from zero</h4><p>Expressivism means judgments express attitudes. 🎭 Example: a judgment that expresses acceptance of a norm.</p><h4>🔢 Step by step</h4><ol><li>Gibbard's theory is norm-expressivism.</li><li>The missing word is expressivism.</li><li>So option A fits.</li></ol><h4>✅ Why the correct answer is correct</h4><p>D. Norm-expressivism is Gibbard's theory.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Realism is not the name.</li><li>B: Egoism is not the name.</li><li>C: Cognitivism is not the name.</li></ul><h4>📌 Main concept</h4><p>Gibbard: norm-expressivism.</p><h4>🪤 The teacher's trick</h4><p>Cognitivism is the opposite; a common confusion. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Gibbard = norm-expressivism. 🔁</p><h4>🆕 Similar example</h4><p>Which theory do non-cognitivists like Gibbard hold? Norm-expressivism. 🧾</p>"
+  },
+  {
+   "id": 57,
+   "type": "mcq",
+   "q": "Which is a non-normative (meta-ethical) question?",
+   "o": [
+    "What does 'murder is wrong' mean?",
+    "Should I help my neighbour today?",
+    "Which route is shortest?",
+    "What is the price of bread?"
+   ],
+   "options": [
+    "What does 'murder is wrong' mean?",
+    "Should I help my neighbour today?",
+    "Which route is shortest?",
+    "What is the price of bread?"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which question is meta-ethical. 🧭</p><h4>🧠 Concepts from zero</h4><p>Meta-ethics asks about moral language. 🔍 Example: asking whether 'good' names a property.</p><h4>🔢 Step by step</h4><ol><li>The first asks about the meaning of a moral claim.</li><li>That is meta-ethical.</li><li>So option A is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. It asks about the meaning of a moral claim.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: This is a first-order moral question.</li><li>C: This is not a moral question.</li><li>D: This is not a moral question.</li></ul><h4>📌 Main concept</h4><p>Meta-ethics asks about moral claims.</p><h4>🪤 The teacher's trick</h4><p>Option B is moral but first-order. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Meaning = meta-ethics. 🔁</p><h4>🆕 Similar example</h4><p>Is 'what makes an act right?' meta-ethical? No, it is normative. 🧾</p>"
+  },
+  {
+   "id": 58,
+   "type": "mcq",
+   "q": "A teleologist says a harmful result makes an act wrong even if the intention was good. Which statement is the teleologist's view?",
+   "o": [
+    "Good intention justifies a harmful result",
+    "Only outcomes decide rightness",
+    "Only duty decides, ignoring outcomes",
+    "Virtue decides by character alone"
+   ],
+   "options": [
+    "Good intention justifies a harmful result",
+    "Only outcomes decide rightness",
+    "Only duty decides, ignoring outcomes",
+    "Virtue decides by character alone"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which view matches a teleologist. 🎯</p><h4>🧠 Concepts from zero</h4><p>Teleologists judge by outcomes, not intentions. 🧮 Example: a medicine that harms patients is wrong even if meant to help.</p><h4>🔢 Step by step</h4><ol><li>The teleologist looks at the result.</li><li>A harmful result makes the act wrong.</li><li>So option B matches.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. For a teleologist, only outcomes decide rightness.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Good intention alone does not justify harm for teleologists.</li><li>C: That is deontology.</li><li>D: That is virtue ethics.</li></ul><h4>📌 Main concept</h4><p>Teleology: outcomes decide.</p><h4>🪤 The teacher's trick</h4><p>Option A repeats the intention trap. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Teleology = results. 🔁</p><h4>🆕 Similar example</h4><p>Is a good intention enough for a teleologist if harm follows? No. 🧾</p>"
+  },
+  {
+   "id": 59,
+   "type": "true_false",
+   "q": "Deontologists deny that the value of consequences is the only right-making feature of an act.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "options": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It checks the deontological view of consequences. 🔍</p><h4>🧠 Concepts from zero</h4><p>Deontologists say duties and principles can also make an act right. ⚖️ Example: keeping a promise can be right even if another outcome is slightly better.</p><h4>🔢 Step by step</h4><ol><li>The module says deontologists deny that consequences are the only feature.</li><li>So the statement is true.</li><li>Duty and principle also matter.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. True. Deontologists add duties and principles.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: False reverses the deontological view.</li></ul><h4>📌 Main concept</h4><p>Deontology: duties and principles also make acts right.</p><h4>🪤 The teacher's trick</h4><p>A subtle 'only' changes the meaning. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Deontology: not only consequences. 🔁</p><h4>🆕 Similar example</h4><p>Can keeping a promise be right when another outcome is slightly better? Yes. 🧾</p>"
+  },
+  {
+   "id": 60,
+   "type": "mcq",
+   "q": "Which theory counts only the agent's own good when judging an act?",
+   "o": [
+    "Utilitarianism",
+    "Altruism",
+    "Ethical egoism",
+    "Rights theory"
+   ],
+   "options": [
+    "Utilitarianism",
+    "Altruism",
+    "Ethical egoism",
+    "Rights theory"
+   ],
+   "a": 2,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which theory counts only the agent's good. 🎯</p><h4>🧠 Concepts from zero</h4><p>Egoism counts only the agent's good; utilitarianism counts everyone's. 🧩 Example: choosing a study plan based only on your grade, not on your group's.</p><h4>🔢 Step by step</h4><ol><li>Egoism uses only the agent's good.</li><li>Utilitarianism counts all affected parties.</li><li>So option B is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>C. Ethical egoism counts only the agent's good.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Utilitarianism counts all affected parties.</li><li>B: Altruism counts others' good.</li><li>D: Rights theory counts claims, not only own good.</li></ul><h4>📌 Main concept</h4><p>Egoism: agent's good only.</p><h4>🪤 The teacher's trick</h4><p>Utilitarianism is the look-alike; it counts all. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Egoism = self only. 🔁</p><h4>🆕 Similar example</h4><p>Does utilitarianism count only the actor? No. 🧾</p>"
+  },
+  {
+   "id": 61,
+   "type": "mcq",
+   "q": "Which statement correctly defines altruism as the module does?",
+   "o": [
+    "Consequences favourable only to oneself",
+    "Actions that are neutral to everyone",
+    "Acts done only from duty",
+    "Consequences favourable to others, even at a cost to oneself"
+   ],
+   "options": [
+    "Consequences favourable only to oneself",
+    "Actions that are neutral to everyone",
+    "Acts done only from duty",
+    "Consequences favourable to others, even at a cost to oneself"
+   ],
+   "a": 3,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the module's definition of altruism. 🤝</p><h4>🧠 Concepts from zero</h4><p>Altruism puts others' good first, even at cost to self. 💞 Example: giving up a seat or money to help another.</p><h4>🔢 Step by step</h4><ol><li>The module defines altruism by consequences for others.</li><li>It holds even at cost to self.</li><li>So option A is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>D. Altruism is favourable consequences for others, even at cost to oneself.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: That is egoism.</li><li>B: Neutral acts are not altruism.</li><li>C: Duty-based acts are deontological, not altruistic.</li></ul><h4>📌 Main concept</h4><p>Altruism: others' good, even at cost.</p><h4>🪤 The teacher's trick</h4><p>Option C is deontology, a look-alike. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Altruism = others first. 🔁</p><h4>🆕 Similar example</h4><p>Is giving up your seat altruistic? Yes. 🧾</p>"
+  },
+  {
+   "id": 62,
+   "type": "mcq",
+   "q": "Which reason for giving to famine relief matches an act-utilitarian?",
+   "o": [
+    "This act maximises happiness",
+    "A rule of giving maximises utility",
+    "Universal refusal would be inconsistent",
+    "It is God's command"
+   ],
+   "options": [
+    "This act maximises happiness",
+    "A rule of giving maximises utility",
+    "Universal refusal would be inconsistent",
+    "It is God's command"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the act-utilitarian's reason. 🧠</p><h4>🧠 Concepts from zero</h4><p>Act-utilitarians judge each act's consequences. 🧮 Example: giving today maximises the happiness of this family.</p><h4>🔢 Step by step</h4><ol><li>Act-utilitarianism judges each act.</li><li>Option A states that this act maximises happiness.</li><li>So option A is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. The act-utilitarian says this act maximises happiness.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: That is rule-utilitarian.</li><li>C: That is Kantian.</li><li>D: That is divine command theory.</li></ul><h4>📌 Main concept</h4><p>Act-utilitarian: this act maximises happiness.</p><h4>🪤 The teacher's trick</h4><p>Option B is the rule-utilitarian look-alike. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Act = this act; rule = a rule. 🔁</p><h4>🆕 Similar example</h4><p>Which theory says 'a rule of giving maximises utility'? Rule-utilitarianism. 🧾</p>"
+  },
+  {
+   "id": 63,
+   "type": "mcq",
+   "q": "In the rule-utilitarian reply, which is the third-level 'remainder' rule?",
+   "o": [
+    "Never torture",
+    "Do what your best judgment says maximises utility",
+    "Obey God",
+    "Obey the state"
+   ],
+   "options": [
+    "Never torture",
+    "Do what your best judgment says maximises utility",
+    "Obey God",
+    "Obey the state"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the third-level remainder rule. 🧩</p><h4>🧠 Concepts from zero</h4><p>The remainder rule applies when no other rule does. 🪜 Example: a choice where no rule covers the case.</p><h4>🔢 Step by step</h4><ol><li>The module gives a three-level structure.</li><li>The third level is the remainder rule.</li><li>It says follow best judgment about utility.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. The remainder rule is to do what best judgment says maximises utility.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Never torture is a first-level rule.</li><li>C: Obey God is divine command theory.</li><li>D: Obey the state is not in the module.</li></ul><h4>📌 Main concept</h4><p>Rule-utilitarian reply: three levels.</p><h4>🪤 The teacher's trick</h4><p>Option A sounds like a rule but is first-level. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Remainder = best judgment. 🔁</p><h4>🆕 Similar example</h4><p>When no rule applies, what do you do? Best judgment on utility. 🧾</p>"
+  },
+  {
+   "id": 64,
+   "type": "mcq",
+   "q": "Framing an innocent man stops a riot. Which objection to utilitarianism does this example raise?",
+   "o": [
+    "The no-rest objection",
+    "The publicity objection",
+    "The justice objection",
+    "The relativism objection"
+   ],
+   "options": [
+    "The no-rest objection",
+    "The publicity objection",
+    "The justice objection",
+    "The relativism objection"
+   ],
+   "a": 2,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which objection the sheriff example raises. 👮</p><h4>🧠 Concepts from zero</h4><p>Justice objections say some acts are unjust even if they maximise utility. ⚖️ Example: punishing an innocent person to calm a crowd.</p><h4>🔢 Step by step</h4><ol><li>The sheriff example frames an innocent man.</li><li>It seems to maximise utility.</li><li>But it violates justice, so it is the justice objection.</li></ol><h4>✅ Why the correct answer is correct</h4><p>C. The sheriff example raises the justice objection.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: No-rest is about always maximising.</li><li>B: Publicity is about principles known to all.</li><li>D: Relativism is about culture or community.</li></ul><h4>📌 Main concept</h4><p>Justice objection: utility can violate justice.</p><h4>🪤 The teacher's trick</h4><p>Stopping a riot sounds like a utility gain, a trap. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Unjust utility gain = justice objection. 🔁</p><h4>🆕 Similar example</h4><p>Is punishing an innocent to calm a crowd just? No. 🧾</p>"
+  },
+  {
+   "id": 65,
+   "type": "fill_blank",
+   "q": "The seven aspects of the hedonic calculus are intensity, duration, certainty, nearness, fruitfulness, purity and ______. <i>[Options added by app]</i>",
+   "o": [
+    "honesty",
+    "courage",
+    "speed",
+    "extent"
+   ],
+   "options": [
+    "honesty",
+    "courage",
+    "speed",
+    "extent"
+   ],
+   "a": 3,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the seventh aspect. 🧮</p><h4>🧠 Concepts from zero</h4><p>The hedonic calculus scores pleasure by seven aspects. 📏 Example: a pleasure is scored by how many people share it.</p><h4>🔢 Step by step</h4><ol><li>The seven aspects are listed.</li><li>The last aspect is extent.</li><li>So option A completes the list.</li></ol><h4>✅ Why the correct answer is correct</h4><p>D. The seventh aspect is extent.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Honesty is not an aspect.</li><li>B: Courage is not an aspect.</li><li>C: Speed is not an aspect.</li></ul><h4>📌 Main concept</h4><p>Seven aspects end with extent.</p><h4>🪤 The teacher's trick</h4><p>'Speed' sounds like a pleasure aspect. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Seven: ... purity, extent. 🔁</p><h4>🆕 Similar example</h4><p>Which aspect counts how many people benefit? Extent. 🧾</p>"
+  },
+  {
+   "id": 66,
+   "type": "short_answer",
+   "q": "Which Greek term means practical wisdom in Aristotle's ethics? <i>[Options added by app]</i>",
+   "o": [
+    "Phronesis",
+    "Eudaimonia",
+    "Arete",
+    "Aporia"
+   ],
+   "options": [
+    "Phronesis",
+    "Eudaimonia",
+    "Arete",
+    "Aporia"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the Greek term for practical wisdom. 🧠</p><h4>🧠 Concepts from zero</h4><p>Phronesis is practical wisdom that finds the mean. 🧭 Example: knowing how to act well in a new situation.</p><h4>🔢 Step by step</h4><ol><li>Practical wisdom is phronesis.</li><li>Eudaimonia is living well.</li><li>Arete is virtue.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. Phronesis means practical wisdom.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: Eudaimonia means living well.</li><li>C: Arete means virtue.</li><li>D: Aporia means puzzlement.</li></ul><h4>📌 Main concept</h4><p>Phronesis = practical wisdom.</p><h4>🪤 The teacher's trick</h4><p>Three Greek terms look similar in the options. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Phronesis = wisdom; arete = virtue; eudaimonia = well-being. 🔁</p><h4>🆕 Similar example</h4><p>Which term means virtue? Arete. 🧾</p>"
+  },
+  {
+   "id": 67,
+   "type": "mcq",
+   "q": "Which thinker is linked in the module to the question of how we ought to live?",
+   "o": [
+    "Mill",
+    "Socrates",
+    "Rawls",
+    "Guy"
+   ],
+   "options": [
+    "Mill",
+    "Socrates",
+    "Rawls",
+    "Guy"
+   ],
+   "a": 1,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which thinker asked how we ought to live. 🏛️</p><h4>🧠 Concepts from zero</h4><p>Socrates asked how a person should live well. 🕯️ Example: a student asking what a good life is.</p><h4>🔢 Step by step</h4><ol><li>The module links Socrates to morality.</li><li>He asked how we ought to live.</li><li>So option B is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>B. Socrates asked how we ought to live.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Mill is linked to progress.</li><li>C: Rawls is linked to justice.</li><li>D: Guy is linked to defining ethics.</li></ul><h4>📌 Main concept</h4><p>Socrates asked how we ought to live.</p><h4>🪤 The teacher's trick</h4><p>Guy is named in the definition, a look-alike. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Socrates = how to live. 🔁</p><h4>🆕 Similar example</h4><p>Who asked 'What is a good life?' Socrates. 🧾</p>"
+  },
+  {
+   "id": 68,
+   "type": "short_answer",
+   "q": "Which term names the view that moral judgments are apt to be true or false? <i>[Options added by app]</i>",
+   "o": [
+    "Non-cognitivism",
+    "Emotivism",
+    "Cognitivism",
+    "Egoism"
+   ],
+   "options": [
+    "Non-cognitivism",
+    "Emotivism",
+    "Cognitivism",
+    "Egoism"
+   ],
+   "a": 2,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the term for truth-apt moral judgments. 🔍</p><h4>🧠 Concepts from zero</h4><p>Cognitivism says moral judgments are beliefs that can be true. 🧠 Example: 'Stealing is wrong' is a belief that can be true.</p><h4>🔢 Step by step</h4><ol><li>Cognitivism says judgments are truth-apt.</li><li>Non-cognitivism denies that.</li><li>So option A is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>C. Cognitivism says moral judgments are truth-apt.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Non-cognitivism denies truth-aptness.</li><li>B: Emotivism is a non-cognitivist theory.</li><li>D: Egoism is a normative theory.</li></ul><h4>📌 Main concept</h4><p>Cognitivism: truth-apt judgments.</p><h4>🪤 The teacher's trick</h4><p>Non-cognitivism is the opposite and a close look-alike. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Cognitivist = truth-apt. 🔁</p><h4>🆕 Similar example</h4><p>Is 'Hooray!' truth-apt? No, so non-cognitive. 🧾</p>"
+  },
+  {
+   "id": 69,
+   "type": "mcq",
+   "q": "According to Mill, which pleasure is ranked higher?",
+   "o": [
+    "Eating sweets",
+    "Sleeping late",
+    "Buying shoes",
+    "Reading a poem"
+   ],
+   "options": [
+    "Eating sweets",
+    "Sleeping late",
+    "Buying shoes",
+    "Reading a poem"
+   ],
+   "a": 3,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks which pleasure is higher for Mill. 📖</p><h4>🧠 Concepts from zero</h4><p>Mill ranks higher pleasures, such as intellectual ones, above lower ones. 🧠 Example: a good book above a quick snack.</p><h4>🔢 Step by step</h4><ol><li>Mill distinguishes higher and lower pleasures.</li><li>Intellectual pleasures are higher.</li><li>So option A is correct.</li></ol><h4>✅ Why the correct answer is correct</h4><p>D. Reading a poem is a higher, intellectual pleasure.</p><h4>❌ Why wrong options are wrong</h4><ul><li>A: Sweets are a lower pleasure.</li><li>B: Sleep is a lower bodily pleasure.</li><li>C: Shopping is a lower pleasure.</li></ul><h4>📌 Main concept</h4><p>Mill: higher pleasures are intellectual.</p><h4>🪤 The teacher's trick</h4><p>All options are pleasures; rank by quality. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Mill: higher = intellectual. 🔁</p><h4>🆕 Similar example</h4><p>Is a lower pleasure ever higher for Mill? No. 🧾</p>"
+  },
+  {
+   "id": 70,
+   "type": "mcq",
+   "q": "What does Ross's duty of reparation require?",
+   "o": [
+    "Repaying a wrong you have done",
+    "Thanking a benefactor",
+    "Telling the truth to a friend",
+    "Improving your own character"
+   ],
+   "options": [
+    "Repaying a wrong you have done",
+    "Thanking a benefactor",
+    "Telling the truth to a friend",
+    "Improving your own character"
+   ],
+   "a": 0,
+   "explain": "<h4>🎯 What is the question asking?</h4><p>It asks the duty of reparation. 🩹</p><h4>🧠 Concepts from zero</h4><p>Reparation is repairing harm you have caused. 🧾 Example: paying for a window you broke.</p><h4>🔢 Step by step</h4><ol><li>Reparation repairs a harm.</li><li>Thanking a benefactor is gratitude.</li><li>Telling the truth and self-improvement are other duties.</li></ol><h4>✅ Why the correct answer is correct</h4><p>A. Reparation means repaying a wrong you have done.</p><h4>❌ Why wrong options are wrong</h4><ul><li>B: Thanking a benefactor is gratitude.</li><li>C: Truth-telling is a different duty in the module.</li><li>D: Improving character is self-improvement.</li></ul><h4>📌 Main concept</h4><p>Reparation: repair harm done.</p><h4>🪤 The teacher's trick</h4><p>Gratitude sounds similar. ⚠️</p><h4>🔁 Trick for similar questions</h4><p>Reparation = repair harm. 🔁</p><h4>🆕 Similar example</h4><p>Does paying for a broken phone show reparation? Yes. 🧾</p>"
+  }
+ ]
+}
