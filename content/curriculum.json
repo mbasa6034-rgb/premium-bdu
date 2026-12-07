@@ -10,7 +10,6 @@
     {"slug": "general-psychology", "name": "General Psychology", "natural": 5},
     {"slug": "communicative-english-language-skills-i", "name": "Communicative English Language Skills I", "natural": 6, "social": 6},
     {"slug": "Civics", "name": "Civics and Ethical Education", "natural": 7},
-    {"slug": "physical-fitness", "name": "Physical Fitness", "natural": 8},
     {"slug": "entrepreneurship", "name": "Entrepreneurship", "social": 1},
     {"slug": "emerging-technology", "name": "Emerging Technology", "social": 2},
     {"slug": "history", "name": "History", "social": 3},
