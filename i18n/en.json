@@ -280,5 +280,9 @@
  "empty_drafts": "No drafts waiting",
  "chapter_id": "Chapter ID",
  "nav_pnotes": "Premium Note",
- "err_method": "Choose a payment method first"
+ "err_method": "Choose a payment method first",
+ "remove_access": "Remove access",
+ "remove_access_pay": "Undo this approval? The subjects from this payment will be locked again.",
+ "remove_all_access": "Remove all access",
+ "remove_all_access_body": "This removes premium and every unlocked subject, and logs the user out of their phone."
 }
