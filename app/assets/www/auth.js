@@ -38,7 +38,7 @@ ov.addEventListener('click',function(e){var b=e.target.closest('[data-l]');if(!b
 function welcome(){cur=welcome;ov.className='dk';
  ov.innerHTML=lsw()+'<div class="au-c"><div class="au-m">B</div><h1>BDU PREMIUM</h1><p>'+esc(tt('tagline'))+'</p></div><button class="au-b w" id="w1">'+esc(tt('login'))+'</button><button class="au-b o" id="w2">'+esc(tt('create_account'))+'</button>';
  $('w1').onclick=function(){form('in')};$('w2').onclick=function(){form('up')}}
-var CAMPUS=['Salam Campus','Peda Campus','Zenzelma Campus','Yibab Campus'],FIELDS=['Freshman','Natural Science (1st Semester)','Social Science (1st Semester)','Pre-Engineering (2nd Semester)','Other Natural Science (2nd Semester)','Other Social Science (2nd Semester)'];
+var CAMPUS=['Salam Campus','Peda Campus','Zenzelma Campus','Yibab Campus'],FIELDS=['Natural Science (1st Semester)','Social Science (1st Semester)','Pre-Engineering (2nd Semester)','Other Natural Science (2nd Semester)','Other Social Science (2nd Semester)'];
 function pick(id,list){if(!list.length)return '<input id="'+id+'" type="text" maxlength="80">';
  return '<select id="'+id+'"><option value="">'+esc(tt('choose'))+'</option>'+list.map(function(v){return '<option value="'+esc(v)+'">'+esc(v)+'</option>'}).join('')+'</select>'}
 function form(m){cur=function(){form(m)};ov.className='';try{localStorage.setItem('bdu_seen','1')}catch(e){}
