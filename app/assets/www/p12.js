@@ -1,17 +1,32 @@
 (function(){
-var W=window,D=document,B=W.BDU,S=B.S,A=B.A,R=B.R,esc=B.esc;
-function w(o,k,f){var p=o[k];if(p)o[k]=function(){var r=p.apply(this,arguments);return r&&r.then?r.then(f):f(r)}}
-function cfg(){return B.get('app_config?select=*&id=eq.1').then(function(r){return r[0]||{}}).catch(function(){return{}})}
-function newer(c){var b=S.U&&S.U.info&&+S.U.info.b;return !!(c.update_url&&b&&+c.build>b)}
-function open(u){var a=D.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';D.body.appendChild(a);a.click();a.remove()}
-w(R,'changelog',function(r){if(!r||typeof r.h!='string')return r;return cfg().then(function(c){if(!newer(c))r.h=r.h.replace(/<button class="bt" data-a="upd"[\s\S]*?<\/button>/,'');return r})});
-w(R,'notices',function(r){if(!r||typeof r.h!='string')return r;return cfg().then(function(c){if(!newer(c))return r;var d=D.createElement('div');d.innerHTML=r.h;var f=0;d.querySelectorAll('.cd').forEach(function(x){var h=x.querySelector('h3');if(!f&&h&&/^\s*🚀/.test(h.textContent)){f=1;x.setAttribute('data-a','relgo');x.style.cursor='pointer';var b=D.createElement('div');b.className='bt sm';b.style.marginTop='8px';b.textContent='⬇ '+(B.am()?'አውርድ':'Download');x.appendChild(b)}});r.h=d.innerHTML;return r})});
-A.relgo=function(){cfg().then(function(c){if(c.update_url)open(c.update_url)})};
-
-var vb=B.vib;B.vib=function(){if(D.getElementById('qt'))return;vb&&vb()};
-function keep(k,top){var f=A[k];if(!f)return;A[k]=function(){var m=D.getElementById('mn'),y=top?0:(m?m.scrollTop:0),r=f.apply(this,arguments);m=D.getElementById('mn');if(m){m.scrollTop=y;requestAnimationFrame(function(){m.scrollTop=y})}return r}}
-keep('qp');keep('qpg');keep('qnext',1);keep('qprev',1);keep('qgo',1);
-var st=D.createElement('style');st.textContent=':root[data-theme=dark] .nt [style*="background:#"]{color:#1b2233!important}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .nt [style*="background:#"]{color:#1b2233!important}}#mn .op,#mn .bt,#mn .chip,#mn .q{transition:none!important;animation:none!important}#mn{touch-action:pan-y}#qt{font-variant-numeric:tabular-nums;min-width:64px;justify-content:center;text-align:center}#mn.qz>.row:first-child{position:sticky;top:0;z-index:6;background:var(--bg);padding:6px 0;margin:0 0 6px}#mn.qz>.row:last-child{position:sticky;bottom:0;z-index:6;background:var(--bg);padding:10px 0 6px;margin:0}#mn.qz .q{min-height:3.4em}#mn.qz .op{min-height:52px}';D.head.appendChild(st);
-function qz(){var m=D.getElementById('mn');if(m)m.classList.toggle('qz',!!D.getElementById('qt'))}
-new MutationObserver(qz).observe(D.getElementById('app')||D.body,{childList:true,subtree:true});qz();
+var W=window,D=document,B=W.BDU,S=B.S,A=B.A,R=B.R,esc=B.esc,SB=W.SB,noop=function(){};
+var M=function(a,e){return B.am()?a:e};
+var oc=B.cached;
+B.cached=function(k,q){
+if(k!='courses'&&k!='chs')return oc.apply(this,arguments);
+return B.get(q).then(function(j){
+if(j&&j.length){B.kv.set('c:'+k,j);return j}
+return B.kv.get('c:'+k).then(function(v){return v&&v.length?v:(j||[])})
+}).catch(function(){return B.kv.get('c:'+k).then(function(v){return v&&v.length?v:[]})})
+};
+function entitled(){return !!(SB.admin||(S.prof&&S.prof.is_premium)||Object.keys(S.own||{}).length)}
+function box(m,retry){return '<div class="cd"><p>'+esc(m)+'</p>'+(retry?'<button class="bt" data-a="bdu_retry">↻ '+M('እንደገና ሞክር','Retry')+'</button>':'')+'</div>'}
+A.bdu_retry=function(){S.load().then(function(){B.refreshView()}).catch(noop)};
+var ob=R.buy;
+R.buy=function(p){
+return Promise.resolve(ob.apply(this,arguments)).then(function(r){
+if(!r||typeof r.h!='string')return r;
+if(!S.prof||!S.prof.id)return{t:r.t,h:box(M('ለመመዝገብ መጀመሪያ ይመዝገቡ።','Please register first to see subjects and prices.'))};
+var co=S.courses||[];
+if(!co.length){
+if(p&&p._r)return{t:r.t,h:box(M('ትምህርቶች አልተጫኑም። ኢንተርኔትዎን ይፈትሹ።','Could not load subjects. Check your internet.'),1)};
+return Promise.resolve(S.load()).catch(noop).then(function(){return R.buy(Object.assign({},p,{_r:1}))});
+}
+if(entitled())return r;
+var t=B.T('all_unlocked'),d=D.createElement('div'),f=0;d.innerHTML=r.h;
+d.querySelectorAll('*').forEach(function(e){if(!f&&!e.children.length&&e.textContent.trim()==t){f=1;e.outerHTML=box(M('ለትምህርት መስክዎ ገና ትምህርት የለም። መስክዎን በ"እኔ" ገጽ ይቀይሩ።','No subjects for your field yet. Change it in Me › Field of study.'))}});
+if(f)r.h=d.innerHTML;
+return r;
+});
+};
 })();
