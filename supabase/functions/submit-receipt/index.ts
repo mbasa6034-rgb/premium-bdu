@@ -34,7 +34,11 @@ serve(async (req) => {
 
   const p = w.p;
   const { data: pay, error } = await sb.from("payments").insert({ user_id: w.u.id, phone: p.phone, full_name: p.full_name, campus: p.campus, field_of_study: p.field_of_study, course_ids: ids, bank, subtotal, discount_pct: pct, total, receipt_path: path, status: "pending" }).select("id").single();
-  if (error) throw new Error("payment: " + error.message);
+  if (error) {
+    await sb.storage.from("receipts").remove([path]);
+    if (/duplicate key|one_pending_payment/.test(error.message)) throw new HttpErr(409, "pending");
+    throw new Error("payment: " + error.message);
+  }
 
   const names = (courses || []).map((c: any) => c.title).join(", ");
   const cap = `<b>New payment #${pay.id}</b>\n${esc(p.full_name)} · ${esc(p.phone)}\n${esc(p.campus)} · ${esc(p.field_of_study)}\n\n<b>Subjects:</b> ${esc(names)}\nSubtotal ${subtotal} · Discount ${pct}% · <b>Total ${total} ETB</b>\n<b>Bank:</b> ${esc(bank)}`;
