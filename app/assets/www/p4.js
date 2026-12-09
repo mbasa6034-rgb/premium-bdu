@@ -50,10 +50,10 @@ R.leaderboard=function(){var r=rl.apply(this,arguments);return Promise.resolve(r
 
 A.lbprof=function(a){B.go('lbprof',{i:+a.getAttribute('data-i')})};
 R.lbprof=function(p){var r=(W.__lb||[])[p.i];if(!r)return{t:L('profile','Profile'),h:B.empty('user',L('no_profile','Profile not found'))};
- var min=+r.minutes||0,cor=+r.correct||0,fs=Math.floor(min/30),fa=Math.floor(cor/10),tot=(+r.coins)||fs+fa;
+ var min=+r.minutes||0,cor=+r.correct||0,fs=Math.floor(min/60),fa=Math.floor(cor/30),tot=(+r.coins)||fs+fa;
  function tile(i,v,l){return'<div class="stt"><b>'+i+' '+esc(v)+'</b><span>'+esc(l)+'</span></div>'}
  var h='<div class="cd" style="text-align:center">'+(B.av?B.av(r.avatar||0,96):'')+'<h2 style="margin:10px 0 4px">'+esc(r.full_name||'—')+'</h2><div class="sm" style="white-space:pre-wrap;word-break:break-word">'+esc(r.bio||L('no_bio','No bio yet'))+'</div></div>'
  +'<div class="sts">'+tile('🪙',tot,L('coins','Coins'))+tile('⏱',tm(min),L('study_time','Study time'))+tile('✓',cor,L('correct','Correct answers'))+tile('🏅','#'+r.rank,L('rank','Rank'))+'</div>'
- +'<div class="cd"><h3>'+esc(L('coin_from','Where coins come from'))+'</h3><div class="sm" style="margin-bottom:10px">'+esc(L('coin_rule','1 coin per 30 study minutes + 1 coin per 10 correct answers'))+'</div><div class="li" style="cursor:default"><div class="b"><b>⏱ '+esc(L('study','Study'))+'</b></div><b>'+fs+'</b></div><div class="li" style="cursor:default"><div class="b"><b>✓ '+esc(L('answers','Correct answers'))+'</b></div><b>'+fa+'</b></div></div>';
+ +'<div class="cd"><h3>'+esc(L('coin_from','Where coins come from'))+'</h3><div class="sm" style="margin-bottom:10px">'+esc(L('coin_rule','1 coin per 1 study hour + 1 coin per 30 correct answers'))+'</div><div class="li" style="cursor:default"><div class="b"><b>⏱ '+esc(L('study','Study'))+'</b></div><b>'+fs+'</b></div><div class="li" style="cursor:default"><div class="b"><b>✓ '+esc(L('answers','Correct answers'))+'</b></div><b>'+fa+'</b></div></div>';
  return{t:r.full_name||L('profile','Profile'),h:h}};
 })();
