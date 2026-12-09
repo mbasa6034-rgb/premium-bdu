@@ -1,0 +1,1 @@
+(function(){var B=window.BDU,o=B.patch;B.patch=function(t){var p=o.apply(this,arguments);if(t!=='profiles')return p;return Promise.resolve(p).then(function(r){if(!r||!r.length)throw new Error('no_profile');return r})};})();
