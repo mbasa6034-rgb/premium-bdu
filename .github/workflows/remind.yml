@@ -1,0 +1,18 @@
+name: Reminders
+on:
+  schedule:
+    - cron: '0 */3 * * *'
+    - cron: '0 16 * * *'
+  workflow_dispatch:
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send reminder
+        env:
+          WS: ${{ secrets.WEBHOOK_SECRET }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          [ -z "$WS" ] && { echo "WEBHOOK_SECRET not set"; exit 0; }
+          M=pay; [ "$CRON" = "0 16 * * *" ] && M=streak
+          curl -s "https://gpqmzioipdpgfwymjjfp.supabase.co/functions/v1/remind?mode=$M" -H "x-webhook-secret: $WS"
