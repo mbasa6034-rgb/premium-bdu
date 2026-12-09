@@ -16,6 +16,17 @@ export function serve(fn: (req: Request) => Promise<Response>) {
   });
 }
 
+export async function all(q: any, step = 1000, max = 200000) {
+  const out: any[] = [];
+  for (let f = 0; f < max; f += step) {
+    const { data, error } = await q.range(f, f + step - 1);
+    if (error) throw new Error(error.message);
+    out.push(...(data || []));
+    if (!data || data.length < step) break;
+  }
+  return out;
+}
+
 export async function rpc(n: string, a: Record<string, unknown> = {}) {
   const r = await sb.rpc(n, a);
   if (r.error) throw new Error(`${n}: ${r.error.message}`);
@@ -43,15 +54,12 @@ export async function needAdmin(req: Request) {
   return w;
 }
 
+export const ip = (req: Request) => ((req.headers.get("x-forwarded-for") || "").split(",").pop() || "x").trim();
+
 export async function limit(key: string, max: number, secs: number) {
-  const { data } = await sb.from("rate_limits").select("*").eq("key", key).maybeSingle();
-  const now = Date.now();
-  if (!data || now - new Date(data.window_start).getTime() > secs * 1000) {
-    await sb.from("rate_limits").upsert({ key, window_start: new Date().toISOString(), count: 1 });
-    return;
-  }
-  if (data.count >= max) throw new HttpErr(429, "rate");
-  await sb.from("rate_limits").update({ count: data.count + 1 }).eq("key", key);
+  const r = await sb.rpc("rate_hit", { p_key: key, p_max: max, p_secs: secs });
+  if (r.error) throw new Error("rate: " + r.error.message);
+  if (!r.data) throw new HttpErr(429, "rate");
 }
 
 export const esc = (s: unknown) => String(s ?? "").replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]!));
@@ -106,11 +114,10 @@ export async function pushTo(userIds: string[], m: Msg) {
   try { tok = await fcmToken(sa); } catch (e) { pushDiag.why.push("Google auth failed: " + String((e as Error).message || e)); return 0; }
   let sent = 0;
   for (let i = 0; i < userIds.length; i += 200) {
-    const { data, error } = await sb.from("device_tokens").select("token,language").in("user_id", userIds.slice(i, i + 200));
-    if (error) pushDiag.why.push("device_tokens query: " + error.message);
-    pushDiag.tokens += (data || []).length;
-    for (let j = 0; j < (data || []).length; j += 40) {
-      await Promise.all((data || []).slice(j, j + 40).map(async (d: any) => {
+    const data = await all(sb.from("device_tokens").select("token,language").in("user_id", userIds.slice(i, i + 200)));
+    pushDiag.tokens += data.length;
+    for (let j = 0; j < data.length; j += 40) {
+      await Promise.all(data.slice(j, j + 40).map(async (d: any) => {
         const t = d.language === "am" && m.am ? m.am : m.en;
         const r = await fetch(`https://fcm.googleapis.com/v1/projects/${sa.project_id}/messages:send`, { method: "POST", headers: { Authorization: `Bearer ${tok}`, "Content-Type": "application/json" }, body: JSON.stringify({ message: { token: d.token, notification: { title: t.title, body: t.body.slice(0, 200) }, data: { open: "notices" }, android: { priority: "HIGH" } } }) });
         if (r.ok) { sent++; return; }
@@ -127,14 +134,13 @@ export async function pushTo(userIds: string[], m: Msg) {
 
 export type Audience = { premium?: "all" | "premium" | "free"; fields?: string[]; campuses?: string[]; phones?: string[] };
 export async function audienceUsers(a: Audience) {
-  let q = sb.from("profiles").select("id,phone,is_premium").limit(20000);
+  let q = sb.from("profiles").select("id,phone,is_premium");
   if (a.fields?.length) q = q.in("field_of_study", a.fields);
   if (a.campuses?.length) q = q.in("campus", a.campuses);
   if (a.phones?.length) q = q.in("phone", a.phones);
-  const { data } = await q; let us = data || [];
+  let us: any[] = await all(q);
   if (a.premium && a.premium !== "all") {
-    const { data: pu } = await sb.from("purchases").select("user_id").limit(50000);
-    const paid = new Set((pu || []).map((x: any) => x.user_id));
+    const paid = new Set((await all(sb.from("purchases").select("user_id"))).map((x: any) => x.user_id));
     us = us.filter((u: any) => (u.is_premium || paid.has(u.id)) === (a.premium === "premium"));
   }
   return us.map((u: any) => u.id as string);
